@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-23-creamstack-v2-warmest-leads",
+    "created_at": "2026-11-23T23:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "research/2026-11-23-creamstack-v2-hooks.md (owner: #11 primary, #12 rejected)",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md",
+      "memory/brand/marketing-guidelines.md",
+      "content/2026-11-23-creamstack-post-engagers/06-script.json (approved run-001 lines reused where possible)",
+      "shared/rubrics/script-rubric.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "DRAFT awaiting owner approval. Nothing is voiced or rendered yet.",
+      "Hook #12 is excluded by the owner and does not appear anywhere in this script.",
+      "Durations are estimates at the measured Prabhat pace (~2.1 words/s). The generated voice will set the real timing."
+    ]
+  },
+  "result": {
+    "title": "The warmest leads are in the comments",
+    "hook_id": "H11",
+    "target_duration_s": 30,
+    "estimated_duration_s": 30.8,
+    "word_count": 65,
+    "main_message": "Warm prospects are the people already commenting on posts in your niche; Creamstack turns a post link into those prospects with role and company, so you can open with the post instead of a pitch.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "The warmest leads on LinkedIn aren't in search. They're in the comments.",
+        "on_screen_text": "The warmest leads aren't in search. They're in the comments.",
+        "visual_ref": "0-3 s: huge kinetic words slam in on the spoken beat ('The warmest leads'), 'search' dims, 'comments' lands in the accent colour; fast eased zoom; no logo, no product yet",
+        "est_seconds": 6.2
+      },
+      {
+        "n": 2,
+        "purpose": "tension",
+        "voiceover": "Search gives you strangers.",
+        "on_screen_text": "Search gives you strangers.",
+        "visual_ref": "Kinetic typography, single line, quick cut",
+        "est_seconds": 2.2
+      },
+      {
+        "n": 3,
+        "purpose": "context",
+        "voiceover": "Commenters have already told you what they care about.",
+        "on_screen_text": "They've already told you what they care about.",
+        "visual_ref": "Illustrative floating cards carrying the spoken line (no names, no real comments)",
+        "est_seconds": 4.3
+      },
+      {
+        "n": 4,
+        "purpose": "product",
+        "voiceover": "Paste the post link into Creamstack to see who engaged, with role and company.",
+        "on_screen_text": "Paste the post link into Creamstack",
+        "visual_ref": "Illustrative Creamstack-style window: Name / Role / Company columns, skeleton rows sliding in (no invented people or data)",
+        "est_seconds": 6.5
+      },
+      {
+        "n": 5,
+        "purpose": "value",
+        "voiceover": "Keep the decision-makers. Open with the post, not a pitch, and let Creamstack's AI help with the first line.",
+        "on_screen_text": "Keep the decision-makers. Open with the post, not a pitch.",
+        "visual_ref": "Illustrative 3-step workflow: Paste the post link / Keep the decision-makers / Open with the post, not a pitch",
+        "est_seconds": 8.3
+      },
+      {
+        "n": 6,
+        "purpose": "cta",
+        "voiceover": "Save this for your next prospecting day.",
+        "on_screen_text": "Save this for your next prospecting day",
+        "visual_ref": "Brand reveal 'Creamstack' into large CTA text and a floating Save button",
+        "est_seconds": 3.3
+      }
+    ],
+    "product_integration": "Creamstack appears at the solution beat (post link → people who engaged, with role and company) and the value beat (AI help with the first line), after the problem is established.",
+    "benefits": [
+      { "text": "A post link becomes a list of the people who engaged", "fact_ids": ["F-CS-003", "F-CS-005"] },
+      { "text": "Each comes with role and company", "fact_ids": ["F-CS-004"] },
+      { "text": "AI help with the first line of the message", "fact_ids": ["F-CS-008", "F-CS-012"] }
+    ],
+    "claims": [
+      { "text": "Paste the post link into Creamstack to see who engaged", "fact_ids": ["F-CS-003", "F-CS-005"] },
+      { "text": "with role and company", "fact_ids": ["F-CS-004"] },
+      { "text": "let Creamstack's AI help with the first line", "fact_ids": ["F-CS-008", "F-CS-012"] }
+    ],
+    "cta": { "text": "Save this for your next prospecting day", "objective": "saves" },
+    "originality_checked": true,
+    "self_scores": {
+      "hook_delivery": { "score": 5, "reason": "Hook #11 is the first spoken line and the first kinetic text" },
+      "structure": { "score": 5, "reason": "Hook → tension → context → product → value → CTA, one idea per beat" },
+      "single_message": { "score": 5, "reason": "Warm leads are in the comments" },
+      "product_integration": { "score": 4, "reason": "Product enters only after the problem; named twice" },
+      "benefit_clarity": { "score": 4, "reason": "Three concrete, verified benefits; no numbers" },
+      "visual_ability": { "score": 5, "reason": "Every beat maps to an existing animation type" },
+      "pacing": { "score": 4, "reason": "Short lines; beat 5 is the longest (19 words)" },
+      "voice_match": { "score": 4, "reason": "Practitioner tone, plain words; owner voice samples still pending" },
+      "cta": { "score": 5, "reason": "Save matches a how-to Reel" }
+    }
+  }
+}

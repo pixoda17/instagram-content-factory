@@ -9,6 +9,11 @@ sources:
 ---
 # Creamstack V2: hook evaluation
 
+> **Owner decision (2026-11-23):**
+> - **#11 is the primary hook** for Reel V2.
+> - Approved alternatives: #1–#10, #13, #14, #15.
+> - **#12 is rejected** and fully excluded from V2: script, storyboard, captions and video.
+
 ## Trend notes (permitted web search, 2026-11-23)
 
 These are **creative inspiration, not verified trends.** The sources are mostly vendor and agency blogs, their
@@ -48,7 +53,7 @@ account's analytics will decide later.
 | 9 | "Your competitor's comment section is a lead list. Most people never open it." | curiosity gap | 8 | 9 | 5 | 9 | 8 | 39 |
 | 10 | "Don't post more. Read more comments." | contrarian / pattern interrupt | 7 | 8 | 7 | 7 | 8 | 37 |
 | 11 | **"The warmest leads on LinkedIn aren't in search. They're in the comments."** | contrarian + curiosity | 8 | 9 | 7 | 10 | 9 | **43** |
-| 12 | **"Your cold message opens with 'Hope you're well.' Theirs opens with their own comment."** | specific problem + contrast | 8 | 8 | 8 | 9 | 8 | **41** |
+| 12 | ~~"Your cold message opens with 'Hope you're well.' Theirs opens with their own comment."~~ **REJECTED by owner; excluded from V2** | specific problem + contrast | 8 | 8 | 8 | 9 | 8 | 41 |
 | 13 | "People tell you what they care about in public. Every day. In the comments." | unexpected observation | 7 | 8 | 8 | 7 | 6 | 36 |
 | 14 | "Spending hours finding prospects? One post link can start the list." | frustration + solution tease | 5 | 9 | 4 | 8 | 6 | 32 |
 | 15 | **"One LinkedIn post URL is enough to start a warm prospect list."** | outcome first (product) | 8 | 9 | 7 | 9 | 8 | **41** |

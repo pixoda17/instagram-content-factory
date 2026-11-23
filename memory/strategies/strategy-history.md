@@ -22,3 +22,15 @@ Decisions are added, never rewritten. Later decisions supersede earlier ones exp
 - **Strategy:** saves · tutorial · MOFU · founders/agency owners + SDRs · "a competitor's busy post is a public
   list of interested people".
 - **Hook:** H01 (curiosity gap). A/B candidate: H07 (result first).
+
+## 2026-11-23: Creamstack Reel V2 hook decision (owner)
+- **Primary hook:** #11, "The warmest leads on LinkedIn aren't in search. They're in the comments." (43/50).
+- **Approved alternatives** (kept for later Reels/A-B tests): #1–#10, #13, #14, #15
+  (`research/2026-11-23-creamstack-v2-hooks.md`).
+- **Rejected:** #12. Never use it in V2 script, storyboard, captions or video.
+- **Direction:**
+  - story built around #11;
+  - first 3 s with strong kinetic typography and animation;
+  - natural, short, professional narration;
+  - default voices unchanged unless the owner approves a change.
+- **Status:** script drafted in `content/2026-11-23-creamstack-v2-warmest-leads/`, awaiting owner approval.

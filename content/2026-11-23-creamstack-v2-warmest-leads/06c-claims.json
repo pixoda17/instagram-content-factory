@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "skill": "claims-guard",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-23-creamstack-v2-warmest-leads",
+    "created_at": "2026-11-23T23:05:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-23-creamstack-v2-warmest-leads/06-script.json",
+      "memory/products/creamstack.md",
+      "memory/brand/marketing-guidelines.md",
+      "shared/rules/claims-policy.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Owner-rejected hook #12 checked absent from all beats."
+    ]
+  },
+  "result": {
+    "target": "content/2026-11-23-creamstack-v2-warmest-leads/06-script.json",
+    "product_slug": "creamstack",
+    "claims": [
+      {
+        "text": "The warmest leads on LinkedIn aren't in search. They're in the comments.",
+        "location": "beat 1",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Framing/opinion about where warm prospects are; no product or results claim, no numbers"
+      },
+      {
+        "text": "Search gives you strangers.",
+        "location": "beat 2",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Rhetorical contrast, no product claim"
+      },
+      {
+        "text": "Commenters have already told you what they care about.",
+        "location": "beat 3",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Observation that commenting signals interest in the topic; not a product claim"
+      },
+      {
+        "text": "Paste the post link into Creamstack to see who engaged",
+        "location": "beat 4",
+        "fact_ids": [
+          "F-CS-003",
+          "F-CS-005"
+        ],
+        "verdict": "supported",
+        "reason": "Post-URL enrichment and Past Engagers are verified"
+      },
+      {
+        "text": "with role and company",
+        "location": "beat 4",
+        "fact_ids": [
+          "F-CS-004"
+        ],
+        "verdict": "supported",
+        "reason": "Enrichment returns designation and company; no every claimed"
+      },
+      {
+        "text": "let Creamstack's AI help with the first line",
+        "location": "beat 5",
+        "fact_ids": [
+          "F-CS-008",
+          "F-CS-012"
+        ],
+        "verdict": "supported",
+        "reason": "AI icebreakers and AI-assisted writing are verified; does not claim the AI references the specific post"
+      }
+    ],
+    "verdict": "pass"
+  }
+}
