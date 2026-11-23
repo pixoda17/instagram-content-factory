@@ -351,8 +351,19 @@ export function render(storyboardPath, { mode = "final", outDir = null, template
   if (audio.voiceover?.mode !== "none" && !hasVo) report.warnings.push("voiceover planned but no voiceover file found: rendered without voice");
   if (audio.music?.file && !hasMusic) report.warnings.push(`music file not found: ${audio.music.file}`);
   let aLabel;
-  if (hasVo) { audioInputs.push("-i", voFile); parts.push(`[${n}:a]${loudnormTwoPass(ffmpeg, voFile)},apad[vo]`); aLabel = "vo"; }
-  if (hasMusic) {
+  // A premixed soundtrack from tools/sound-design.mjs (voice + ducked original music + SFX, loudness-checked) is used
+  // as-is, but only while it was built from exactly this voice file. Otherwise the renderer mixes the voice itself.
+  const sound = manifest?.sound ?? null;
+  const soundMix = sound?.mix ? resolve(PROJECT_ROOT, sound.mix) : null;
+  const usePremix = Boolean(hasVo && soundMix && existsSync(soundMix) && sound.voice_sha256 === voHashBefore);
+  if (sound?.mix && !usePremix) report.warnings.push("sound-design mix ignored: missing, or built from a different voice file (rebuild with tools/sound-design.mjs build)");
+  if (usePremix) {
+    audioInputs.push("-i", soundMix);
+    parts.push(`[${n}:a]apad[premix]`);
+    aLabel = "premix";
+    report.sound = { mix: sound.mix, plan: sound.plan ?? null, music_licence: sound.music_licence ?? null };
+  } else if (hasVo) { audioInputs.push("-i", voFile); parts.push(`[${n}:a]${loudnormTwoPass(ffmpeg, voFile)},apad[vo]`); aLabel = "vo"; }
+  if (hasMusic && !usePremix) {
     const mi = n + (hasVo ? 1 : 0);
     audioInputs.push("-stream_loop", "-1", "-i", musicFile);
     if (hasVo && audio.ducking) {

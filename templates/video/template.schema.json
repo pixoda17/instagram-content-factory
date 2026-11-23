@@ -353,7 +353,8 @@
         "row",
         "skeleton",
         "muted",
-        "label_box"
+        "label_box",
+        "accent_text"
       ],
       "additionalProperties": false,
       "properties": {
@@ -401,6 +402,9 @@
           "type": "string"
         },
         "label_box": {
+          "type": "string"
+        },
+        "accent_text": {
           "type": "string"
         }
       }

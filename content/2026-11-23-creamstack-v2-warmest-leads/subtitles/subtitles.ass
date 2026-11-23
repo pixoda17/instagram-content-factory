@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Segoe UI,58,&H00FFFFFF,&H00FFFFFF,&H66000000,&H00000000,1,0,0,0,100,100,0,0,3,14,0,2,80,80,480,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.31,0:00:03.52,Sub,,0,0,0,,The warmest leads on\NLinkedIn aren't in search.
+Dialogue: 0,0:00:03.69,0:00:05.15,Sub,,0,0,0,,They're in the comments.
+Dialogue: 0,0:00:05.41,0:00:07.33,Sub,,0,0,0,,Search gives you strangers.
+Dialogue: 0,0:00:07.59,0:00:11.30,Sub,,0,0,0,,Commenters have already told\Nyou what they care about.
+Dialogue: 0,0:00:11.53,0:00:13.96,Sub,,0,0,0,,Paste the post link\Ninto Creamstack to
+Dialogue: 0,0:00:13.98,0:00:17.13,Sub,,0,0,0,,see who engaged, with\Nrole and company.
+Dialogue: 0,0:00:17.41,0:00:19.10,Sub,,0,0,0,,Keep the decision-makers.
+Dialogue: 0,0:00:19.21,0:00:21.63,Sub,,0,0,0,,Open with the post, not a pitch,
+Dialogue: 0,0:00:21.72,0:00:25.17,Sub,,0,0,0,,and let Creamstack's AI\Nhelp with the first line.
+Dialogue: 0,0:00:25.40,0:00:28.23,Sub,,0,0,0,,Save this for your\Nnext prospecting day.

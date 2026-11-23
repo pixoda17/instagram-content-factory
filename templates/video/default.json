@@ -114,6 +114,7 @@
     "row": "0xF9FAFB",
     "skeleton": "0xE5E7EB",
     "muted": "0x9CA3AF",
-    "label_box": "black@0.35"
+    "label_box": "black@0.35",
+    "accent_text": "0xA5B4FC"
   }
 }

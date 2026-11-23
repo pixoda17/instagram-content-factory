@@ -1,0 +1,210 @@
+[
+  {
+    "template": "bright",
+    "file": "content/2026-11-23-creamstack-v2-warmest-leads/output/previews/preview-2026-11-23_12-05-18.mp4",
+    "sha256": "d09ab92c11f80b2d255affd59fc3b59cfa9fed4df9d3a204870e49a105660f1e",
+    "checks": [
+      {
+        "check": "resolution",
+        "result": "pass",
+        "value": "1080x1920",
+        "method": "probe"
+      },
+      {
+        "check": "aspect_ratio",
+        "result": "pass",
+        "value": "0.5625 (9:16 = 0.5625)",
+        "method": "probe"
+      },
+      {
+        "check": "frame_rate",
+        "result": "pass",
+        "value": "30.000 fps",
+        "method": "probe"
+      },
+      {
+        "check": "duration",
+        "result": "pass",
+        "value": "28.67 s (target 28.67 s)",
+        "method": "probe"
+      },
+      {
+        "check": "codecs",
+        "result": "pass",
+        "value": "h264/yuv420p + aac, faststart",
+        "method": "probe"
+      },
+      {
+        "check": "audio_present",
+        "result": "pass",
+        "value": "audio present",
+        "method": "probe"
+      },
+      {
+        "check": "loudness",
+        "result": "pass",
+        "value": "-14.4 LUFS, peak -1.5 dBFS",
+        "method": "probe"
+      },
+      {
+        "check": "black_frames",
+        "result": "pass",
+        "value": "longest 0 s",
+        "method": "probe"
+      },
+      {
+        "check": "frozen_frames",
+        "result": "warn",
+        "value": "longest 2.4 s (check in visual review if planned)",
+        "method": "probe"
+      },
+      {
+        "check": "silence",
+        "result": "pass",
+        "value": "longest 0 s",
+        "method": "probe"
+      },
+      {
+        "check": "export_integrity",
+        "result": "pass",
+        "value": "0 decode error line(s)",
+        "method": "probe"
+      },
+      {
+        "check": "subtitles",
+        "result": "pass",
+        "value": "10 cues, max sync offset 0.000 s: readable, synced to the voice track",
+        "method": "probe"
+      },
+      {
+        "check": "text_readability",
+        "result": "pass",
+        "value": "kinetic 104 px, cards 40-46 px, subtitles 58 px boxed; accent text contrast fixed",
+        "method": "visual"
+      },
+      {
+        "check": "safe_zones",
+        "result": "pass",
+        "value": "text between y 300 and 1460; subtitles above the bottom UI zone",
+        "method": "visual"
+      },
+      {
+        "check": "scene_consistency",
+        "result": "pass",
+        "value": "6 scenes match the storyboard order; no placeholders",
+        "method": "visual"
+      },
+      {
+        "check": "brand_consistency",
+        "result": "fail",
+        "value": "no brand kit yet (logo, colours, font); neutral template bright",
+        "method": "visual"
+      }
+    ],
+    "verdict": "fail"
+  },
+  {
+    "template": "default",
+    "file": "content/2026-11-23-creamstack-v2-warmest-leads/output/previews/preview-2026-11-23_12-04-38.mp4",
+    "sha256": "06123a03182762b1213f3d7e6513da70b4519b5a0684c7d72bbf11ef1f596f11",
+    "checks": [
+      {
+        "check": "resolution",
+        "result": "pass",
+        "value": "1080x1920",
+        "method": "probe"
+      },
+      {
+        "check": "aspect_ratio",
+        "result": "pass",
+        "value": "0.5625 (9:16 = 0.5625)",
+        "method": "probe"
+      },
+      {
+        "check": "frame_rate",
+        "result": "pass",
+        "value": "30.000 fps",
+        "method": "probe"
+      },
+      {
+        "check": "duration",
+        "result": "pass",
+        "value": "28.67 s (target 28.67 s)",
+        "method": "probe"
+      },
+      {
+        "check": "codecs",
+        "result": "pass",
+        "value": "h264/yuv420p + aac, faststart",
+        "method": "probe"
+      },
+      {
+        "check": "audio_present",
+        "result": "pass",
+        "value": "audio present",
+        "method": "probe"
+      },
+      {
+        "check": "loudness",
+        "result": "pass",
+        "value": "-14.4 LUFS, peak -1.5 dBFS",
+        "method": "probe"
+      },
+      {
+        "check": "black_frames",
+        "result": "pass",
+        "value": "longest 0 s",
+        "method": "probe"
+      },
+      {
+        "check": "frozen_frames",
+        "result": "warn",
+        "value": "longest 2.4 s (check in visual review if planned)",
+        "method": "probe"
+      },
+      {
+        "check": "silence",
+        "result": "pass",
+        "value": "longest 0 s",
+        "method": "probe"
+      },
+      {
+        "check": "export_integrity",
+        "result": "pass",
+        "value": "0 decode error line(s)",
+        "method": "probe"
+      },
+      {
+        "check": "subtitles",
+        "result": "pass",
+        "value": "10 cues, max sync offset 0.000 s: readable, synced to the voice track",
+        "method": "probe"
+      },
+      {
+        "check": "text_readability",
+        "result": "pass",
+        "value": "kinetic 104 px, cards 40-46 px, subtitles 58 px boxed; accent text contrast fixed",
+        "method": "visual"
+      },
+      {
+        "check": "safe_zones",
+        "result": "pass",
+        "value": "text between y 300 and 1460; subtitles above the bottom UI zone",
+        "method": "visual"
+      },
+      {
+        "check": "scene_consistency",
+        "result": "pass",
+        "value": "6 scenes match the storyboard order; no placeholders",
+        "method": "visual"
+      },
+      {
+        "check": "brand_consistency",
+        "result": "fail",
+        "value": "no brand kit yet (logo, colours, font); neutral template default",
+        "method": "visual"
+      }
+    ],
+    "verdict": "fail"
+  }
+]

@@ -16,7 +16,8 @@
 | `TA` | `ta-IN-ValluvarNeural` (male, Tamil, India) | −4% | Alternatives in the free list: ta-LK-Kumar, ta-MY-Surya, ta-SG-Anbu (regional accents) |
 
 - The schema allows only these two voices, so changing the default needs a deliberate config and schema change.
-- There's no voice cloning and no paid service. Auditions of alternatives are in `research/voice-auditions/`.
+- There's no voice cloning and no paid service. Auditions of alternatives are in `research/voice-auditions/` (Phase 1) and
+  `research/voice-auditions/v2/` (identical V2 script for every voice).
 
 ## Voice script and mixed language
 
@@ -35,6 +36,18 @@ TA: பிறகு முடிவெடுப்பவர்களை மட�
   - EN text that differs from the approved storyboard voiceover;
   - unknown labels;
   - a Reel that has an approved final video (`approval.md` with `decision: approved`).
+
+## Delivery controls (same voice, same words)
+
+| Syntax | Effect |
+|---|---|
+| `EN[rate=+3%,pitch=+0Hz,volume=+0%]: text` | Per-line prosody. Rate is limited to ±12%, so speech can't be made unnaturally fast or slow; unknown settings are refused |
+| `PAUSE: 0.12` | Extra silence after the previous line, inside a scene (0–1.5 s) |
+
+- EN lines still have to join up to the approved storyboard voiceover, so the delivery can change but the words
+  can't.
+- V2 uses a +3% hook and a 0.12 s beat before the payoff.
+- A pitch lift was tested and rejected after whisper misheard the hook word.
 
 ## Text preparation and pronunciation
 

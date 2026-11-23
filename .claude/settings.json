@@ -13,7 +13,8 @@
       "Bash(node tools/subtitles.mjs:*)",
       "Bash(node tools/check-package.mjs:*)",
       "Bash(node tools/retime.mjs:*)",
-      "Bash(node tools/assets.mjs:*)"
+      "Bash(node tools/assets.mjs:*)",
+      "Bash(node tools/sound-design.mjs:*)"
     ],
     "deny": [
       "Read(./.env)",

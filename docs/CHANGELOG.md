@@ -1,5 +1,15 @@
 # Project changelog
 
+## 0.11.0 — 2026-11-23 — Reel V2 voice, sound design and previews
+- `ai_voice.py`: per-line delivery (`EN[rate=..]:`, limited to ±12%) and `PAUSE:` lines; words are unchanged.
+- V2 auditions (6 voices/variants, identical script) + report. Recommendation: keep en-IN-PrabhatNeural.
+- V2 narration (28.67 s), voice-synced subtitles (≤ 0.012 s onset offset), scenes re-timed to the voice.
+- New `tools/sound-design.mjs`: original SFX + original music bed, event plan from the render timeline, ducked mix,
+  audio QA (all checks pass for V2). The renderer uses the premix while the voice matches.
+- Templates: readable `accent_text`; new neutral `bright` template.
+- V2 previews (default and bright) + video QA report. Brand consistency fails until the brand kit arrives.
+- 79 tests.
+
 ## 0.10.0 — 2026-11-23 — Animation-first production, V2 preparation (Phase 1)
 - Fixed the 2 failing tests with an independent fixture (`tests/fixtures/run-001/storyboard.original.json`).
 - Animation-first scenes in `assets.json`: kinetic_text, ui_mockup, dashboard_cards, workflow, counter, brand_reveal,

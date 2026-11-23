@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "skill": "reel-builder",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-23-creamstack-v2-warmest-leads",
+    "created_at": "2026-11-23T11:53:53.314Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-23-creamstack-v2-warmest-leads/06-script.json",
+      "content/2026-11-23-creamstack-v2-warmest-leads/06c-claims.json"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Animation-first: no recordings. Durations are estimates until re-timed to the generated voice.",
+      "Illustrative UI only: no real names, data or features beyond verified facts."
+    ]
+  },
+  "result": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "total_duration_s": 28.67,
+    "audio": {
+      "voiceover": {
+        "mode": "tts",
+        "file": "content/2026-11-23-creamstack-v2-warmest-leads/assets/voice-ai.wav"
+      },
+      "music": {
+        "note": "Original music bed generated in-project (tools/sound-design.mjs); no third-party music"
+      },
+      "ducking": true
+    },
+    "scenes": [
+      {
+        "n": 1,
+        "beat_ref": 1,
+        "duration_s": 5.35,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Kinetic hook typography",
+        "camera_angle": "Full-frame motion graphics",
+        "camera_movement": "static",
+        "background": "Template gradient",
+        "action": "Hook lines land as spoken; search muted, comments in accent",
+        "text_overlay": {
+          "text": "The warmest leads aren't in search. They're in the comments.",
+          "position": "center",
+          "style": "kinetic"
+        },
+        "voiceover": "The warmest leads on LinkedIn aren't in search. They're in the comments.",
+        "transition_out": "cut",
+        "sfx": "cinematic impact at 0.0 s; light text tick on comments"
+      },
+      {
+        "n": 2,
+        "beat_ref": 2,
+        "duration_s": 2.18,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Kinetic single line",
+        "camera_angle": "Full-frame motion graphics",
+        "camera_movement": "static",
+        "background": "Template gradient",
+        "action": "One hard line",
+        "text_overlay": {
+          "text": "Search gives you strangers.",
+          "position": "center",
+          "style": "kinetic"
+        },
+        "voiceover": "Search gives you strangers.",
+        "transition_out": "slide_left",
+        "sfx": "low bass hit on the line"
+      },
+      {
+        "n": 3,
+        "beat_ref": 3,
+        "duration_s": 3.94,
+        "visual_type": "screen_recording",
+        "asset": null,
+        "subject": "Illustrative floating cards",
+        "camera_angle": "Full-frame motion graphics",
+        "camera_movement": "static",
+        "background": "Template gradient",
+        "action": "Two cards float in from alternating sides",
+        "text_overlay": {
+          "text": "They've already told you what they care about.",
+          "position": "top",
+          "style": "label"
+        },
+        "voiceover": "Commenters have already told you what they care about.",
+        "transition_out": "zoom",
+        "sfx": "soft whoosh on transition"
+      },
+      {
+        "n": 4,
+        "beat_ref": 4,
+        "duration_s": 5.89,
+        "visual_type": "screen_recording",
+        "asset": null,
+        "subject": "Illustrative Creamstack-style window (no real data)",
+        "camera_angle": "Full-frame motion graphics",
+        "camera_movement": "static",
+        "background": "Template gradient",
+        "action": "Window enters, rows slide in, one row highlights",
+        "text_overlay": {
+          "text": "Paste the post link into Creamstack",
+          "position": "top",
+          "style": "label"
+        },
+        "voiceover": "Paste the post link into Creamstack to see who engaged, with role and company.",
+        "transition_out": "slide_left",
+        "sfx": "bass impact on solution reveal; UI click; notification on highlight"
+      },
+      {
+        "n": 5,
+        "beat_ref": 5,
+        "duration_s": 7.98,
+        "visual_type": "screen_recording",
+        "asset": null,
+        "subject": "Illustrative 3-step workflow",
+        "camera_angle": "Full-frame motion graphics",
+        "camera_movement": "static",
+        "background": "Template gradient",
+        "action": "Steps appear and connect",
+        "text_overlay": {
+          "text": "Keep the decision-makers. Open with the post, not a pitch.",
+          "position": "top",
+          "style": "label"
+        },
+        "voiceover": "Keep the decision-makers. Open with the post, not a pitch, and let Creamstack's AI help with the first line.",
+        "transition_out": "crossfade",
+        "sfx": "subtle riser; digital blips as steps connect"
+      },
+      {
+        "n": 6,
+        "beat_ref": 6,
+        "duration_s": 3.33,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Brand wordmark + CTA",
+        "camera_angle": "Full-frame motion graphics",
+        "camera_movement": "static",
+        "background": "Template gradient",
+        "action": "Creamstack wordmark, CTA lines, floating Save button",
+        "text_overlay": {
+          "text": "Save this for your next prospecting day",
+          "position": "center",
+          "style": "cta"
+        },
+        "voiceover": "Save this for your next prospecting day.",
+        "transition_out": "none",
+        "sfx": "brand reveal shimmer; clean ending impact on CTA"
+      }
+    ],
+    "shots_to_film": [],
+    "ai_generated_footage": false
+  }
+}

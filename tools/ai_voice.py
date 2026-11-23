@@ -18,6 +18,8 @@ Voice script format (UTF-8). Each line is one segment; the label picks the voice
     EN: Your competitor already found your next customers.
     TA: <Tamil text>
 Lines starting with # are comments. EN -> en-IN-PrabhatNeural, TA -> ta-IN-ValluvarNeural (config/voice.json).
+Delivery (same voice, same words): EN[rate=+4%,pitch=+2Hz]: text  -> per-line prosody (rate limited to +/-12%);
+PAUSE: 0.3 -> extra pause after the previous line (inside a scene).
 """
 from __future__ import annotations
 
@@ -122,12 +124,32 @@ def parse_voice_script(text: str) -> list[dict]:
                 raise VoiceError(f"line {i}: scene {cur['n']} appears twice")
             scenes.append(cur)
             continue
-        m = re.fullmatch(r"(EN|TA)\s*:\s*(.+)", line, re.I)
+        mp = re.fullmatch(r"PAUSE\s*:\s*([0-9]*\.?[0-9]+)", line, re.I)
+        if mp:  # extra pause before the next segment (delivery only; no words change)
+            if cur is None or not cur["segments"]:
+                raise VoiceError(f"line {i}: PAUSE must follow a text line")
+            p = float(mp.group(1))
+            if not 0 < p <= 1.5:
+                raise VoiceError(f"line {i}: PAUSE must be between 0 and 1.5 s")
+            cur["segments"][-1]["pause_after"] = p
+            continue
+        # Optional per-line delivery: EN[rate=+5%,pitch=+2Hz,volume=+0%]: text  (same voice; words unchanged)
+        m = re.fullmatch(r"(EN|TA)(?:\[([^\]]*)\])?\s*:\s*(.+)", line, re.I)
         if not m:
-            raise VoiceError(f"line {i}: expected '[scene N]' or 'EN: text' / 'TA: text', got: {line[:60]}")
+            raise VoiceError(f"line {i}: expected '[scene N]' or 'EN: text' / 'TA: text' (also EN[rate=..]: and 'PAUSE: s'), got: {line[:60]}")
         if cur is None:
             raise VoiceError(f"line {i}: text before the first [scene N]")
-        cur["segments"].append({"lang": m.group(1).upper(), "text": m.group(2).strip()})
+        over = {}
+        for part in filter(None, (m.group(2) or "").split(",")):
+            k, _, v = part.strip().partition("=")
+            k, v = k.strip().lower(), v.strip()
+            pat = {"rate": r"[+-]\d{1,2}%", "pitch": r"[+-]\d{1,2}Hz", "volume": r"[+-]\d{1,2}%"}.get(k)
+            if not pat or not re.fullmatch(pat, v):
+                raise VoiceError(f"line {i}: bad delivery setting '{part.strip()}' (allowed: rate=+5%, pitch=+2Hz, volume=+0%)")
+            if k == "rate" and abs(int(v[:-1])) > 12:
+                raise VoiceError(f"line {i}: rate {v} is outside +/-12% (no unnaturally fast or slow speech)")
+            over[k] = v
+        cur["segments"].append({"lang": m.group(1).upper(), "text": m.group(3).strip(), "prosody_override": over})
     if not scenes:
         raise VoiceError("voice script has no scenes")
     return scenes
@@ -277,7 +299,7 @@ def cmd_build(run_dir: Path, only: list[int], force: bool) -> dict:
     for sc in scenes:
         for k, seg in enumerate(sc["segments"], 1):
             lang_cfg = cfg["languages"][seg["lang"]]
-            prosody = {x: lang_cfg[x] for x in ("rate", "pitch", "volume")}
+            prosody = {**{x: lang_cfg[x] for x in ("rate", "pitch", "volume")}, **seg.get("prosody_override", {})}
             spoken = prepare_text(seg["text"], seg["lang"], cfg)
             key = segment_key(spoken, lang_cfg["voice"], prosody)
             stem = f"scene-{sc['n']:02d}-{k}-{seg['lang']}"
@@ -321,7 +343,7 @@ def cmd_build(run_dir: Path, only: list[int], force: bool) -> dict:
         scene_pcm_start = len(pcm)
         for k, seg in enumerate(sc["segments"]):
             if k:
-                pcm += silence(p["between_segments"])
+                pcm += silence(p["between_segments"] + sc["segments"][k - 1].get("pause_after", 0.0))
             seg_start = pos()
             frames, fr, ch, sw = read_pcm(ROOT / seg["wav"])
             if (fr, ch, sw) != (sr, out_cfg["channels"], 2):

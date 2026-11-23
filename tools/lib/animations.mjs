@@ -123,7 +123,8 @@ export function animationScene(ffmpeg, work, { sceneN, anim, tpl, len, words = [
         const t0 = words[wi]?.start ?? (len * i) / Math.max(n, 1) * 0.8;
         wi += count;
         const hot = (anim.emphasis ?? []).some((e) => normText(ln).includes(normText(e)));
-        text(`${id(`k${i}`)}.txt`, ln, { size: 104, colour: hot ? P.accent : P.text, y: top + i * lineH, t0: Math.max(0, t0 - 0.05), rise: 50 });
+        const dim = (anim.mute ?? []).some((e) => normText(ln).includes(normText(e)));
+        text(`${id(`k${i}`)}.txt`, ln, { size: 104, colour: hot ? P.accent_text : dim ? P.muted : P.text, y: top + i * lineH, t0: Math.max(0, t0 - 0.05), rise: 50 });
       });
       break;
     }
@@ -183,7 +184,7 @@ export function animationScene(ffmpeg, work, { sceneN, anim, tpl, len, words = [
       // Counts up to a VERIFIED value (validated before rendering). Shows the source.
       const v = Number(anim.value), d = Math.min(1.6, len * 0.5);
       writeFileSync(join(work, `${id("cnt")}.txt`), "");
-      texts.push(`drawtext=fontfile=font.ttf:text='${(anim.prefix ?? "").replace(/'/g, "")}%{eif\\:min(${v}\\,${v}*t/${d})\\:d}${(anim.suffix ?? "").replace(/'/g, "")}':fontsize=200:fontcolor=${P.accent}:x=(w-text_w)/2:y=720:alpha='${ease(0.05, 0.3)}'`);
+      texts.push(`drawtext=fontfile=font.ttf:text='${(anim.prefix ?? "").replace(/'/g, "")}%{eif\\:min(${v}\\,${v}*t/${d})\\:d}${(anim.suffix ?? "").replace(/'/g, "")}':fontsize=200:fontcolor=${P.accent_text}:x=(w-text_w)/2:y=720:alpha='${ease(0.05, 0.3)}'`);
       if (anim.caption) text(`${id("cap")}.txt`, wrapLines(anim.caption, 22).join("\n"), { size: 58, y: 980, t0: 0.3 });
       text(`${id("src")}.txt`, `Source: verified product info (${anim.fact_id})`, { size: 28, colour: P.muted, y: 1300, t0: 0.5, rise: 0 });
       break;
@@ -199,6 +200,10 @@ export function animationScene(ffmpeg, work, { sceneN, anim, tpl, len, words = [
     }
     case "cta": {
       const lines = anim.lines?.length ? anim.lines : wrapLines(anim.text, 16);
+      if (anim.title) { // brand wordmark above the call to action
+        text(`${id("brandmark")}.txt`, anim.title, { size: 72, colour: P.text, y: 520, t0: 0.05, rise: 30 });
+        addLayer(cardPng(ffmpeg, work, id("brandbar"), { w: 300, h: 10, r: 5, fill: P.accent }), { x: (W - 300) / 2, y: 622, t0: 0.3, rise: 0, fromX: -200 });
+      }
       lines.forEach((ln, i) => text(`${id(`cta${i}`)}.txt`, ln, { size: 96, y: 700 + i * 120, t0: 0.1 + i * 0.15 }));
       const pill = cardPng(ffmpeg, work, id("pill"), { w: 420, h: 110, r: 55, fill: P.accent, texts: [{ text: anim.button ?? "Save", size: 52, colour: "white" }] });
       addLayer(pill, { x: (W - 420) / 2, y: 760 + lines.length * 120, t0: 0.5 + lines.length * 0.15, rise: 60, float: 8, period: 1.4 });

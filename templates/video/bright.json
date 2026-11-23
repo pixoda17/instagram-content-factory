@@ -1,0 +1,120 @@
+{
+  "$schema": "./template.schema.json",
+  "name": "bright",
+  "description": "Neutral BRIGHT style (no brand colours or logo). For comparison until the owner supplies the brand kit.",
+  "brand_specific": false,
+  "fonts": {
+    "candidates": [
+      "C:/Windows/Fonts/segoeuib.ttf",
+      "C:/Windows/Fonts/arialbd.ttf",
+      "C:/Windows/Fonts/arial.ttf",
+      "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+      "/Library/Fonts/Arial Bold.ttf"
+    ]
+  },
+  "overlay": {
+    "box_colour": "black@0.55",
+    "box_border": 26,
+    "font_colour": "white",
+    "line_spacing": 14,
+    "positions": {
+      "top": {
+        "y": "300",
+        "font_size": 54,
+        "wrap": 26
+      },
+      "center": {
+        "y": "(h-text_h)/2",
+        "font_size": 66,
+        "wrap": 22
+      },
+      "bottom": {
+        "y": "h-460-text_h",
+        "font_size": 54,
+        "wrap": 26
+      }
+    }
+  },
+  "text_animation": {
+    "enabled": true,
+    "delay_s": 0.12,
+    "duration_s": 0.35,
+    "rise_px": 36
+  },
+  "motion": {
+    "default_zoom": 0.04,
+    "focus_zoom": 0.35
+  },
+  "layouts": {
+    "framed": {
+      "width": 960,
+      "y": 600,
+      "radius": 28,
+      "shadow": true,
+      "background": {
+        "c0": "0xF8FAFC",
+        "c1": "0xDBEAFE"
+      }
+    }
+  },
+  "progress_bar": {
+    "enabled": true,
+    "colour": "0x4F46E5@0.9",
+    "height": 8,
+    "y": 0
+  },
+  "text_card": {
+    "background": "0xF1F5F9"
+  },
+  "placeholder": {
+    "background": "0x2b2f36",
+    "font_colour": "0xF5C542",
+    "font_size": 36,
+    "y": "500"
+  },
+  "subtitles": {
+    "style": {
+      "font": "Segoe UI",
+      "size": 58,
+      "bold": 1,
+      "primary": "&H00FFFFFF",
+      "outline_colour": "&H66000000",
+      "back": "&H00000000",
+      "outline": 14,
+      "shadow": 0,
+      "margin_v": 480,
+      "margin_h": 80,
+      "border_style": 3
+    },
+    "rules": {
+      "max_chars_per_line": 32,
+      "max_lines": 2,
+      "min_duration_s": 0.8,
+      "max_cps_warn": 20,
+      "max_cps_fail": 25,
+      "sync_tolerance_s": 0.15,
+      "tail_s": 0.25
+    }
+  },
+  "end_card": {
+    "logo": null,
+    "recap": true
+  },
+  "animation": {
+    "background": {
+      "c0": "0xF8FAFC",
+      "c1": "0xDBEAFE"
+    },
+    "text": "0x0F172A",
+    "accent": "0x4F46E5",
+    "accent_soft": "0xE0E7FF",
+    "card": "white",
+    "card_header": "0xF1F5F9",
+    "card_text": "0x0F172A",
+    "row": "0xF8FAFC",
+    "skeleton": "0xE2E8F0",
+    "muted": "0x64748B",
+    "label_box": "white@0.7",
+    "accent_text": "0x4338CA"
+  }
+}

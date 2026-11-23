@@ -110,6 +110,55 @@ Screen recordings are **optional**. In `assets.json`, a scene with no `file` can
 
 The animation palette lives in the template's `animation` block. It's neutral until the brand kit arrives.
 
+## Sound design (`tools/sound-design.mjs`)
+
+```powershell
+node tools/sound-design.mjs build content/<run>
+```
+```powershell
+node tools/sound-design.mjs qa content/<run>
+```
+
+**Effects:**
+- Original effects only, synthesised with FFmpeg: impact, bass hit, whoosh, click, notify, blip, riser, text tick,
+  reveal, CTA end.
+- They're planned from the render timeline: re-timed scene starts, animation entrance times and spoken words.
+- They're sparse and story-led, with at most one whoosh per story transition.
+- An effect whose loud part overlaps a word is turned down by 6 dB.
+
+**Music:**
+- An original synthesised bed (112 bpm, Am–F–C–G) that builds from the hook through the solution and resolves on
+  the CTA.
+- It has no licence issues. A track you supply and are licensed to use can replace it.
+
+**Mix:**
+1. The voice gets two-pass loudness normalisation.
+2. The music (+1 dB) is sidechain-ducked under the voice (ratio 4).
+3. The effects are added.
+4. A limiter caps peaks at −1.5 dBFS.
+5. A two-pass normalisation brings the whole mix to −14 LUFS.
+
+The renderer uses `assets/sound/mix.wav` only while its recorded voice SHA-256 matches the voice file.
+
+**Audio QA (`qa`):**
+- integrated loudness (−16 to −12 LUFS);
+- true peak (≤ −1 dBTP);
+- loudness range;
+- voice over music+SFX while speaking (median ≥ 12 LU, 10th percentile ≥ 6 LU);
+- music audible (median ≤ 22 LU);
+- effects under speech;
+- sudden jumps (short-term loudness > 6 LU in 0.5 s, outside planned hits);
+- gaps (silence over 0.4 s);
+- event sync, mix duration, voice unchanged.
+
+V2 result: PASS on every check (`content/2026-11-23-creamstack-v2-warmest-leads/sound-design.md`).
+
+## Templates
+- `default`: neutral dark.
+- `bright`: neutral light, for comparison; not brand colours.
+
+Both include a readable `accent_text` colour for emphasised words. Pick one with `--template`.
+
 ## Deliverables per Reel (checked by `check-package.mjs`)
 
 | Deliverable | File | Must be true |

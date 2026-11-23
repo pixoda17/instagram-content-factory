@@ -1,0 +1,43 @@
+{
+  "note": "AUDITION ONLY: identical V2 narration for every voice. Not final content.",
+  "auditions": [
+    {
+      "id": "v2-1-prabhat-default",
+      "voice": "en-IN-PrabhatNeural",
+      "lang": "EN",
+      "text": "The warmest leads on LinkedIn aren't in search. They're in the comments. Search gives you strangers. Commenters have already told you what they care about. Paste the post link into Creamstack to see who engaged, with role and company. Keep the decision-makers. Open with the post, not a pitch, and let Creamstack's AI help with the first line. Save this for your next prospecting day."
+    },
+    {
+      "id": "v2-2-prabhat-energetic",
+      "voice": "en-IN-PrabhatNeural",
+      "lang": "EN",
+      "text": "The warmest leads on LinkedIn aren't in search. They're in the comments. Search gives you strangers. Commenters have already told you what they care about. Paste the post link into Creamstack to see who engaged, with role and company. Keep the decision-makers. Open with the post, not a pitch, and let Creamstack's AI help with the first line. Save this for your next prospecting day.",
+      "rate": "+5%"
+    },
+    {
+      "id": "v2-3-prabhat-measured",
+      "voice": "en-IN-PrabhatNeural",
+      "lang": "EN",
+      "text": "The warmest leads on LinkedIn aren't in search. They're in the comments. Search gives you strangers. Commenters have already told you what they care about. Paste the post link into Creamstack to see who engaged, with role and company. Keep the decision-makers. Open with the post, not a pitch, and let Creamstack's AI help with the first line. Save this for your next prospecting day.",
+      "rate": "-4%"
+    },
+    {
+      "id": "v2-4-andrew-us",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "lang": "EN",
+      "text": "The warmest leads on LinkedIn aren't in search. They're in the comments. Search gives you strangers. Commenters have already told you what they care about. Paste the post link into Creamstack to see who engaged, with role and company. Keep the decision-makers. Open with the post, not a pitch, and let Creamstack's AI help with the first line. Save this for your next prospecting day."
+    },
+    {
+      "id": "v2-5-brian-us",
+      "voice": "en-US-BrianMultilingualNeural",
+      "lang": "EN",
+      "text": "The warmest leads on LinkedIn aren't in search. They're in the comments. Search gives you strangers. Commenters have already told you what they care about. Paste the post link into Creamstack to see who engaged, with role and company. Keep the decision-makers. Open with the post, not a pitch, and let Creamstack's AI help with the first line. Save this for your next prospecting day."
+    },
+    {
+      "id": "v2-6-william-au",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "lang": "EN",
+      "text": "The warmest leads on LinkedIn aren't in search. They're in the comments. Search gives you strangers. Commenters have already told you what they care about. Paste the post link into Creamstack to see who engaged, with role and company. Keep the decision-makers. Open with the post, not a pitch, and let Creamstack's AI help with the first line. Save this for your next prospecting day."
+    }
+  ]
+}

@@ -79,7 +79,7 @@ and none may be added without the owner's approval.
   skill's behaviour without the `skill-evolution` approval flow. `node tools/check-skills.mjs` must pass.
 - Video: see docs/VIDEO-PRODUCTION.md. Order: `tools/assets.mjs check` (must be READY; it names each scene that
   needs a recording) → `tools/subtitles.mjs transcribe|build` (voice-synced, text from the approved script) →
-  `tools/retime.mjs --write` → `tools/render.mjs --subtitles-file` (final mode refuses placeholders; previews go to
+  `tools/retime.mjs --write` → `tools/sound-design.mjs build|qa` (optional) → `tools/render.mjs --subtitles-file` (final mode refuses placeholders; previews go to
   output/previews/ and never replace animatic.mp4) → `tools/probe-video.mjs --subtitles` + video-qa visual review
   → content-audit → `tools/check-package.mjs --write`. Never call a Reel finished unless check-package says
   ready_for_approval; never write approval.md without the owner's explicit words. Never modify the owner's voice file or recordings. Never invent screenshots, UI, customer data or features: footage comes only from the owner's files.

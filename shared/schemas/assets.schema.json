@@ -231,11 +231,41 @@
                   "suffix": {
                     "type": "string",
                     "maxLength": 8
+                  },
+                  "mute": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
                   }
                 }
               }
             ]
           }
+        }
+      }
+    },
+    "sound": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mix",
+        "voice_sha256"
+      ],
+      "description": "Pre-mixed soundtrack from tools/sound-design.mjs (voice + ducked music + SFX). Used by the renderer only while voice_sha256 matches the voice file.",
+      "properties": {
+        "mix": {
+          "type": "string"
+        },
+        "plan": {
+          "type": "string"
+        },
+        "voice_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "music_licence": {
+          "type": "string"
         }
       }
     }
