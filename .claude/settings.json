@@ -7,7 +7,9 @@
       "Bash(node tools/append-history.mjs:*)",
       "Bash(node tools/check-memory.mjs:*)",
       "Bash(node --test:*)",
-      "Bash(pnpm test:*)"
+      "Bash(pnpm test:*)",
+      "Bash(node tools/render.mjs:*)",
+      "Bash(node tools/probe-video.mjs:*)"
     ],
     "deny": [
       "Read(./.env)",

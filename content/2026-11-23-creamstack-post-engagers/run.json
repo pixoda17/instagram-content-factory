@@ -3,26 +3,135 @@
     "skill": "content-factory",
     "skill_version": "0.1.0",
     "run_id": "2026-11-23-creamstack-post-engagers",
-    "created_at": "2026-11-23T18:30:00+05:30",
+    "created_at": "2026-11-23T09:08:17.443Z",
     "status": "ok",
-    "inputs_used": ["memory/INDEX.md", "config/factory.config.json", "research/2026-11-23-creamstack-reel-ideas.md"],
-    "missing_inputs": ["Screen recordings listed in shot-list.md (demo data)", "Creamstack logo, brand colours and fonts", "Voiceover recording or a decision to go text/subtitles only"],
-    "warnings": ["Script approved by owner; video not produced; publishing approval (S11) still required"]
+    "inputs_used": [
+      "memory/INDEX.md",
+      "config/factory.config.json",
+      "research/2026-11-23-creamstack-reel-ideas.md"
+    ],
+    "missing_inputs": [
+      "Screen recordings listed in shot-list.md (demo data)",
+      "Creamstack logo, brand colours and fonts",
+      "Voiceover recording or a decision to go text/subtitles only"
+    ],
+    "warnings": [
+      "Script approved by owner; video not produced; publishing approval (S11) still required"
+    ]
   },
   "result": {
     "workflow": "full",
     "product_slug": "creamstack",
     "package_dir": "content/2026-11-23-creamstack-post-engagers",
     "stages": [
-      { "id": "S1", "name": "Product knowledge", "required": true, "status": "passed", "skills": ["product-intelligence"], "output_files": ["content/2026-11-23-creamstack-post-engagers/01-product.json"], "validated": true, "notes": "Reused memory/products/creamstack.md" },
-      { "id": "S4", "name": "Content strategy", "required": true, "status": "passed", "skills": ["going-viral"], "output_files": ["content/2026-11-23-creamstack-post-engagers/04-strategy.json"], "validated": true, "notes": "Objective saves; tutorial; MOFU" },
-      { "id": "S5", "name": "Hook generation", "required": true, "status": "passed", "skills": ["viral-hook-writer"], "output_files": ["content/2026-11-23-creamstack-post-engagers/05-hooks.json"], "validated": true, "notes": "8 hooks, H08 rejected (implied 'free'); recommended H01, A/B alternative H07" },
-      { "id": "S6", "name": "Script writing", "required": true, "status": "passed", "skills": ["reel-scripter", "humanizer", "claims-guard"], "output_files": ["content/2026-11-23-creamstack-post-engagers/06-script.json", "content/2026-11-23-creamstack-post-engagers/06b-humanized.json", "content/2026-11-23-creamstack-post-engagers/06c-claims.json", "content/2026-11-23-creamstack-post-engagers/script.md"], "validated": true, "notes": "74 words, ~29.5 s; 2 humanizer edits; claims-guard pass (5 claims supported). Script approved by owner 2026-11-23 ('Looks good'); not publishing approval" },
-      { "id": "S7", "name": "Storyboard", "required": true, "status": "passed", "skills": ["reel-builder"], "output_files": ["content/2026-11-23-creamstack-post-engagers/storyboard.json", "content/2026-11-23-creamstack-post-engagers/shot-list.md"], "validated": true, "notes": "8 scenes, 29.5 s; all 8 need owner recordings/brand assets (shots_to_film)" },
-      { "id": "S8", "name": "Video production", "required": true, "status": "blocked", "skills": [], "output_files": [], "validated": false, "notes": "Blocked: no screen recordings, logo or voiceover yet; FFmpeg and tools/render arrive in Phase 5" }
+      {
+        "id": "S1",
+        "name": "Product knowledge",
+        "required": true,
+        "status": "passed",
+        "skills": [
+          "product-intelligence"
+        ],
+        "output_files": [
+          "content/2026-11-23-creamstack-post-engagers/01-product.json"
+        ],
+        "validated": true,
+        "notes": "Reused memory/products/creamstack.md"
+      },
+      {
+        "id": "S4",
+        "name": "Content strategy",
+        "required": true,
+        "status": "passed",
+        "skills": [
+          "going-viral"
+        ],
+        "output_files": [
+          "content/2026-11-23-creamstack-post-engagers/04-strategy.json"
+        ],
+        "validated": true,
+        "notes": "Objective saves; tutorial; MOFU"
+      },
+      {
+        "id": "S5",
+        "name": "Hook generation",
+        "required": true,
+        "status": "passed",
+        "skills": [
+          "viral-hook-writer"
+        ],
+        "output_files": [
+          "content/2026-11-23-creamstack-post-engagers/05-hooks.json"
+        ],
+        "validated": true,
+        "notes": "8 hooks, H08 rejected (implied 'free'); recommended H01, A/B alternative H07"
+      },
+      {
+        "id": "S6",
+        "name": "Script writing",
+        "required": true,
+        "status": "passed",
+        "skills": [
+          "reel-scripter",
+          "humanizer",
+          "claims-guard"
+        ],
+        "output_files": [
+          "content/2026-11-23-creamstack-post-engagers/06-script.json",
+          "content/2026-11-23-creamstack-post-engagers/06b-humanized.json",
+          "content/2026-11-23-creamstack-post-engagers/06c-claims.json",
+          "content/2026-11-23-creamstack-post-engagers/script.md"
+        ],
+        "validated": true,
+        "notes": "74 words, ~29.5 s; 2 humanizer edits; claims-guard pass (5 claims supported). Script approved by owner 2026-11-23 ('Looks good'); not publishing approval"
+      },
+      {
+        "id": "S7",
+        "name": "Storyboard",
+        "required": true,
+        "status": "passed",
+        "skills": [
+          "reel-builder"
+        ],
+        "output_files": [
+          "content/2026-11-23-creamstack-post-engagers/storyboard.json",
+          "content/2026-11-23-creamstack-post-engagers/shot-list.md"
+        ],
+        "validated": true,
+        "notes": "8 scenes, 29.5 s; all 8 need owner recordings/brand assets (shots_to_film)"
+      },
+      {
+        "id": "S8",
+        "name": "Video production",
+        "required": true,
+        "status": "blocked",
+        "skills": [],
+        "output_files": [
+          "content/2026-11-23-creamstack-post-engagers/output/render-report.json"
+        ],
+        "validated": false,
+        "notes": "tools/render.mjs works (Phase 5). Rendered output/animatic.mp4 = timing preview with placeholders for scenes 1-7; real reel.mp4 blocked on recordings, voiceover and brand kit"
+      },
+      {
+        "id": "S9",
+        "name": "Video quality check",
+        "required": true,
+        "status": "failed",
+        "skills": [
+          "video-qa"
+        ],
+        "output_files": [
+          "content/2026-11-23-creamstack-post-engagers/qa-report.json",
+          "content/2026-11-23-creamstack-post-engagers/qa-report.md"
+        ],
+        "validated": true,
+        "notes": "QA of the animatic: technical checks pass; fails on silent audio, placeholder scenes and missing brand assets (expected for a preview)"
+      }
     ],
-    "approval": { "status": "none" },
-    "next_action": "Owner records the shots in shot-list.md and supplies logo/colours/voiceover; then Phase 5 tools render S8",
+    "approval": {
+      "status": "none"
+    },
+    "next_action": "Owner records shots (shot-list.md), voiceover and brand kit; then set asset paths in storyboard.json, re-render reel.mp4 and re-run QA",
     "open_questions": [
       "Does Past Engagers include reactions, or comments only?",
       "Can the AI icebreaker reference the specific post the prospect engaged with?",

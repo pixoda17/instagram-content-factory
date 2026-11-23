@@ -1,6 +1,6 @@
 # AI Instagram Content Factory: Blueprint (rev. 4, Claude-only)
 
-Status: **APPROVED by owner 2026-11-23. Phases 2–3 done; Phase 4 next.**
+Status: **APPROVED by owner 2026-11-23. Phases 2–3 done; Phases 4–5 in progress (run-001 scripted; FFmpeg render pipeline built).**
 Date: 2026-11-23
 Supersedes: rev. 3 (SaaS architecture). Rev. 3 is preserved unchanged at [archive/BLUEPRINT-rev3-saas.md](archive/BLUEPRINT-rev3-saas.md).
 Budget: **₹0**. This is a permanent constraint until the owner changes it in writing.

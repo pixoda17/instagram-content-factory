@@ -39,6 +39,18 @@ Commands:
 node tools/check-memory.mjs
 ```
 
+## Phase 5 results so far (2026-11-23)
+
+| Exit test (BLUEPRINT §13) | Result | Evidence |
+|---|---|---|
+| A storyboard renders 1080×1920, 30 fps, H.264/AAC, within duration | **Pass** (synthetic media) | `tests/video.test.mjs`: video + image + text card with crossfade and voiceover → all probe checks pass, duration within 0.1 s, loudness within ±1.5 LU of −14 |
+| QA catches injected faults | **Pass** | A 16:9 video fails resolution and aspect ratio (CLI exits 1); a silent track fails when a voiceover is expected; an invalid storyboard (`ai_generated_footage: true`) is refused |
+| Missing footage is never passed off as a finished Reel | **Pass** | Scenes without assets → `animatic.mp4` with placeholders, never `reel.mp4` |
+| Cut → crossfade → cut joins correctly | **Pass** | Regression test added after the real run-001 storyboard exposed a timebase bug |
+| Full package reaches approval | **Not yet** | Needs real footage, voiceover and brand kit, plus the S10 caption stage |
+
+Totals: **41/41 automated tests pass** (video tests skip automatically if FFmpeg is not installed).
+
 ## Manual routing checklist (new session)
 
 For each request, confirm Claude loads the expected skill. Only the routing step is checked: there is no

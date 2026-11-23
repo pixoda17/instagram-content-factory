@@ -1,5 +1,14 @@
 # Project changelog
 
+## 0.6.0 — 2026-11-23 — Phase 5 (part 1): local video production
+- Installed FFmpeg 9.1 (owner approved) to `.tools/ffmpeg` on D:, with its SHA-256 verified and pinned
+  (`tools/setup-tools.mjs`, `tools/tools.lock.json`).
+- Added `tools/render.mjs` (storyboard → vertical MP4, placeholders → animatic), `tools/probe-video.mjs`
+  (measured QA checks) and `tools/lib/ffmpeg.mjs`.
+- Run 001: script approved, storyboard and shot list written, animatic rendered, QA recorded (fails as expected
+  without footage).
+- Tests now use `.tmp/` on D: (C: is full). 41 tests.
+
 ## 0.5.0 — 2026-11-23 — Phase 3: AI Brain
 - Created the `memory/` tree (brand, products, competitors, hooks, scripts, strategies, analytics) and `INDEX.md`.
 - Added Creamstack product memory: 30 fact-ID'd entries (20 verified, 10 needing evidence), from the live website

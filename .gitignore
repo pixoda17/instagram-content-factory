@@ -30,3 +30,4 @@ content/**/frames/
 
 # Test scratch folders
 .tmp/
+content/**/.render/

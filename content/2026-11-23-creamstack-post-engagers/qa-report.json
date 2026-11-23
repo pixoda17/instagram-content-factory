@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "skill": "video-qa",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-23-creamstack-post-engagers",
+    "created_at": "2026-11-23T09:07:42.446Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-23-creamstack-post-engagers/output/animatic.mp4",
+      "content/2026-11-23-creamstack-post-engagers/storyboard.json",
+      "content/2026-11-23-creamstack-post-engagers/output/render-report.json",
+      "tools/probe-video.mjs",
+      "shared/rubrics/video-qa-thresholds.md",
+      "config/factory.config.json"
+    ],
+    "missing_inputs": [
+      "screen recordings (scenes 1-7)",
+      "voiceover file",
+      "brand kit"
+    ],
+    "warnings": [
+      "This is a timing preview (animatic), not a Reel. It is expected to fail QA until real footage and voice exist."
+    ]
+  },
+  "result": {
+    "video_path": "content/2026-11-23-creamstack-post-engagers/output/animatic.mp4",
+    "sha256": "02a2fcd887175116fcafa93778372089b06a38fc5a66bdd4ac6ade07e84a2598",
+    "checks": [
+      {
+        "check": "resolution",
+        "result": "pass",
+        "value": "1080x1920",
+        "method": "probe"
+      },
+      {
+        "check": "aspect_ratio",
+        "result": "pass",
+        "value": "0.5625 (9:16 = 0.5625)",
+        "method": "probe"
+      },
+      {
+        "check": "frame_rate",
+        "result": "pass",
+        "value": "30.000 fps",
+        "method": "probe"
+      },
+      {
+        "check": "duration",
+        "result": "pass",
+        "value": "29.5 s (target 29.5 s)",
+        "method": "probe"
+      },
+      {
+        "check": "codecs",
+        "result": "pass",
+        "value": "h264/yuv420p + aac, faststart",
+        "method": "probe"
+      },
+      {
+        "check": "audio_present",
+        "result": "fail",
+        "value": "track is silent; voiceover/music expected",
+        "method": "probe"
+      },
+      {
+        "check": "loudness",
+        "result": "fail",
+        "value": "no audible audio",
+        "method": "probe"
+      },
+      {
+        "check": "black_frames",
+        "result": "pass",
+        "value": "longest 0 s",
+        "method": "probe"
+      },
+      {
+        "check": "frozen_frames",
+        "result": "warn",
+        "value": "longest 4.033333 s (check in visual review if planned)",
+        "method": "probe"
+      },
+      {
+        "check": "export_integrity",
+        "result": "pass",
+        "value": "0 decode error line(s)",
+        "method": "probe"
+      },
+      {
+        "check": "subtitles",
+        "result": "warn",
+        "value": "burned in from script timing (no voiceover yet, so not synced to speech)",
+        "method": "visual"
+      },
+      {
+        "check": "text_readability",
+        "result": "pass",
+        "value": "overlays 56-68 px bold white on 60% black boxes; subtitles 58 px with outline",
+        "method": "visual"
+      },
+      {
+        "check": "safe_zones",
+        "result": "pass",
+        "value": "step labels start y=300 (below top 220 px); subtitles above bottom 420 px; centre text mid-frame",
+        "method": "visual"
+      },
+      {
+        "check": "scene_consistency",
+        "result": "fail",
+        "value": "scenes 1-7 are PLACEHOLDER cards; order and timing match storyboard",
+        "method": "visual"
+      },
+      {
+        "check": "brand_consistency",
+        "result": "fail",
+        "value": "no logo, colours or fonts supplied; end card uses default dark background",
+        "method": "visual"
+      }
+    ],
+    "verdict": "fail",
+    "fixes": [
+      "Record scenes 1-7 per shot-list.md and set each scene asset path in storyboard.json",
+      "Record the voiceover and set audio.voiceover.file; re-render (audio_present, loudness, subtitles sync)",
+      "Supply logo + brand colours for the end card and overlay styling",
+      "Frozen frames: re-check after real screen recordings (static UI moments are expected)"
+    ]
+  }
+}
