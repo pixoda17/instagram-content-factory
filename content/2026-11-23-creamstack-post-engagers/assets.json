@@ -1,0 +1,97 @@
+{
+  "$schema": "../../shared/schemas/assets.schema.json",
+  "run_id": "2026-11-23-creamstack-post-engagers",
+  "voiceover": {
+    "file": null
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "file": null,
+      "in": 0,
+      "out": null,
+      "layout": "auto",
+      "focus": null,
+      "blur": [],
+      "real_people_visible": "unknown",
+      "notes": "Recommended: layout fill, focus on the comment section. Real names/photos visible: set real_people_visible \"yes\" and add blur areas, or use a demo post."
+    },
+    {
+      "n": 2,
+      "file": null,
+      "in": 0,
+      "out": null,
+      "layout": "auto",
+      "focus": null,
+      "blur": [],
+      "real_people_visible": "unknown",
+      "notes": "Recommended: layout framed (whole search results page), browser zoom 125-150%."
+    },
+    {
+      "n": 3,
+      "file": null,
+      "in": 0,
+      "out": null,
+      "layout": "auto",
+      "focus": null,
+      "blur": [],
+      "real_people_visible": "unknown",
+      "notes": "Recommended: layout fill, focus on the Creamstack post-URL input and the Run/Enrich button so the text is readable."
+    },
+    {
+      "n": 4,
+      "file": null,
+      "in": 0,
+      "out": null,
+      "layout": "auto",
+      "focus": null,
+      "blur": [],
+      "real_people_visible": "unknown",
+      "notes": "Recommended: layout framed with focus on the name/designation/company columns (camera zoom_in). Use demo prospects or blur names, emails and phone numbers."
+    },
+    {
+      "n": 5,
+      "file": null,
+      "in": 0,
+      "out": null,
+      "layout": "auto",
+      "focus": null,
+      "blur": [],
+      "real_people_visible": "unknown",
+      "notes": "Recommended: layout fill, focus on the selected rows and the designation column. Demo data or blur names."
+    },
+    {
+      "n": 6,
+      "file": null,
+      "in": 0,
+      "out": null,
+      "layout": "auto",
+      "focus": null,
+      "blur": [],
+      "real_people_visible": "unknown",
+      "notes": "Recommended: layout fill, focus on the message composer and the AI suggestion. Blur the prospect name if real."
+    },
+    {
+      "n": 7,
+      "file": null,
+      "in": 0,
+      "out": null,
+      "layout": "auto",
+      "focus": null,
+      "blur": [],
+      "real_people_visible": "unknown",
+      "notes": "Recommended: layout fill, focus on the composer while you edit the AI line."
+    },
+    {
+      "n": 8,
+      "file": null,
+      "in": 0,
+      "out": null,
+      "layout": "auto",
+      "focus": null,
+      "blur": [],
+      "real_people_visible": "unknown",
+      "notes": "No recording needed: built from on-screen text (logo and colours from the brand kit once supplied)."
+    }
+  ]
+}

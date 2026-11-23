@@ -49,6 +49,10 @@ test("package gate: only a fully checked package can be approved, and later chan
     sb.result.total_duration_s = 6;
     sb.result.audio = { voiceover: { mode: "owner_recorded", file: relp(vo) }, music: {}, ducking: true };
     writeFileSync(join(pkg, "storyboard.json"), JSON.stringify(sb));
+    writeFileSync(join(pkg, "assets.json"), JSON.stringify({ run_id: "test", voiceover: { file: relp(vo) }, scenes: [
+      { n: 1, file: relp(clip), in: 0, out: null, layout: "framed", focus: null, blur: [], real_people_visible: "no" },
+      { n: 2, file: null, in: 0, out: null, layout: "auto", focus: null, blur: [], real_people_visible: "no" },
+    ] }));
     const rep = render(join(pkg, "storyboard.json"), { subtitlesFile: join(pkg, "subtitles", "subtitles.ass"), fast: true });
     assert.equal(rep.kind, "reel");
     assert.equal(sha(vo), voHash, "voice recording untouched");

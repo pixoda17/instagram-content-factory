@@ -88,11 +88,11 @@ export function parseSrt(text) {
 
 /** ASS for burn-in, styled from the template's subtitle block. */
 export function toAss(cues, style, { width = 1080, height = 1920 } = {}) {
-  const s = { font: "Arial", size: 60, primary: "&H00FFFFFF", outline_colour: "&H00000000", back: "&H64000000", bold: 1, outline: 4, shadow: 1, margin_v: 480, margin_h: 80, ...style };
+  const s = { font: "Arial", size: 60, primary: "&H00FFFFFF", outline_colour: "&H00000000", back: "&H64000000", bold: 1, outline: 4, shadow: 1, margin_v: 480, margin_h: 80, border_style: 1, ...style };
   const t = (x) => ts(x, ".").replace(/^0/, "").slice(0, -1); // H:MM:SS.cc
   return `[Script Info]\nScriptType: v4.00+\nPlayResX: ${width}\nPlayResY: ${height}\nWrapStyle: 2\n\n[V4+ Styles]\n` +
     "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n" +
-    `Style: Sub,${s.font},${s.size},${s.primary},${s.primary},${s.outline_colour},${s.back},${s.bold},0,0,0,100,100,0,0,1,${s.outline},${s.shadow},2,${s.margin_h},${s.margin_h},${s.margin_v},1\n\n` +
+    `Style: Sub,${s.font},${s.size},${s.primary},${s.primary},${s.outline_colour},${s.back},${s.bold},0,0,0,100,100,0,0,${s.border_style},${s.outline},${s.shadow},2,${s.margin_h},${s.margin_h},${s.margin_v},1\n\n` +
     "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n" +
     cues.map((c) => `Dialogue: 0,${t(c.start)},${t(c.end)},Sub,,0,0,0,,${c.text.replace(/[{}]/g, "").replace(/\n/g, "\\N")}`).join("\n") + "\n";
 }

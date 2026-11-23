@@ -3,63 +3,382 @@
   "$id": "https://icf.local/templates/video/template.schema.json",
   "title": "Video template",
   "type": "object",
-  "required": ["name", "brand_specific", "fonts", "overlay", "text_card", "placeholder", "subtitles", "end_card"],
+  "required": [
+    "name",
+    "brand_specific",
+    "fonts",
+    "overlay",
+    "text_card",
+    "placeholder",
+    "subtitles",
+    "end_card",
+    "text_animation",
+    "motion",
+    "layouts",
+    "progress_bar"
+  ],
   "additionalProperties": false,
   "properties": {
-    "$schema": { "type": "string" },
-    "name": { "type": "string", "pattern": "^[a-z0-9-]+$" },
-    "description": { "type": "string" },
-    "brand_specific": { "type": "boolean" },
-    "brand_kit_source": { "type": "string", "description": "Required for brand templates: where the owner-supplied brand kit lives." },
+    "$schema": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "description": {
+      "type": "string"
+    },
+    "brand_specific": {
+      "type": "boolean"
+    },
+    "brand_kit_source": {
+      "type": "string",
+      "description": "Required for brand templates: where the owner-supplied brand kit lives."
+    },
     "fonts": {
-      "type": "object", "required": ["candidates"], "additionalProperties": false,
-      "properties": { "candidates": { "type": "array", "items": { "type": "string" }, "minItems": 1 } }
+      "type": "object",
+      "required": [
+        "candidates"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "candidates": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        }
+      }
     },
     "overlay": {
-      "type": "object", "required": ["box_colour", "box_border", "font_colour", "line_spacing", "positions"], "additionalProperties": false,
+      "type": "object",
+      "required": [
+        "box_colour",
+        "box_border",
+        "font_colour",
+        "line_spacing",
+        "positions"
+      ],
+      "additionalProperties": false,
       "properties": {
-        "box_colour": { "type": "string" }, "box_border": { "type": "integer", "minimum": 0 },
-        "font_colour": { "type": "string" }, "line_spacing": { "type": "integer", "minimum": 0 },
+        "box_colour": {
+          "type": "string"
+        },
+        "box_border": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "font_colour": {
+          "type": "string"
+        },
+        "line_spacing": {
+          "type": "integer",
+          "minimum": 0
+        },
         "positions": {
-          "type": "object", "required": ["top", "center", "bottom"], "additionalProperties": false,
+          "type": "object",
+          "required": [
+            "top",
+            "center",
+            "bottom"
+          ],
+          "additionalProperties": false,
           "properties": {
-            "top": { "$ref": "#/$defs/position" }, "center": { "$ref": "#/$defs/position" }, "bottom": { "$ref": "#/$defs/position" }
+            "top": {
+              "$ref": "#/$defs/position"
+            },
+            "center": {
+              "$ref": "#/$defs/position"
+            },
+            "bottom": {
+              "$ref": "#/$defs/position"
+            }
           }
         }
       }
     },
-    "text_card": { "type": "object", "required": ["background"], "additionalProperties": false, "properties": { "background": { "type": "string" } } },
+    "text_card": {
+      "type": "object",
+      "required": [
+        "background"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "background": {
+          "type": "string"
+        }
+      }
+    },
     "placeholder": {
-      "type": "object", "required": ["background", "font_colour", "font_size", "y"], "additionalProperties": false,
-      "properties": { "background": { "type": "string" }, "font_colour": { "type": "string" }, "font_size": { "type": "integer", "minimum": 20 }, "y": { "type": "string" } }
+      "type": "object",
+      "required": [
+        "background",
+        "font_colour",
+        "font_size",
+        "y"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "background": {
+          "type": "string"
+        },
+        "font_colour": {
+          "type": "string"
+        },
+        "font_size": {
+          "type": "integer",
+          "minimum": 20
+        },
+        "y": {
+          "type": "string"
+        }
+      }
     },
     "subtitles": {
-      "type": "object", "required": ["style", "rules"], "additionalProperties": false,
+      "type": "object",
+      "required": [
+        "style",
+        "rules"
+      ],
+      "additionalProperties": false,
       "properties": {
-        "style": { "type": "object" },
+        "style": {
+          "type": "object"
+        },
         "rules": {
-          "type": "object", "additionalProperties": false,
+          "type": "object",
+          "additionalProperties": false,
           "properties": {
-            "max_chars_per_line": { "type": "integer", "minimum": 16, "maximum": 42 },
-            "max_lines": { "type": "integer", "minimum": 1, "maximum": 2 },
-            "min_duration_s": { "type": "number", "minimum": 0.5 },
-            "max_cps_warn": { "type": "number", "maximum": 22 },
-            "max_cps_fail": { "type": "number", "maximum": 28 },
-            "sync_tolerance_s": { "type": "number", "maximum": 0.3 },
-            "tail_s": { "type": "number", "minimum": 0, "maximum": 1 }
+            "max_chars_per_line": {
+              "type": "integer",
+              "minimum": 16,
+              "maximum": 42
+            },
+            "max_lines": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 2
+            },
+            "min_duration_s": {
+              "type": "number",
+              "minimum": 0.5
+            },
+            "max_cps_warn": {
+              "type": "number",
+              "maximum": 22
+            },
+            "max_cps_fail": {
+              "type": "number",
+              "maximum": 28
+            },
+            "sync_tolerance_s": {
+              "type": "number",
+              "maximum": 0.3
+            },
+            "tail_s": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
           }
         }
       }
     },
-    "end_card": { "type": "object", "required": ["logo"], "additionalProperties": false, "properties": { "logo": { "type": ["string", "null"] } } }
+    "end_card": {
+      "type": "object",
+      "required": [
+        "logo",
+        "recap"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "logo": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "recap": {
+          "type": "boolean"
+        }
+      }
+    },
+    "text_animation": {
+      "type": "object",
+      "required": [
+        "enabled",
+        "delay_s",
+        "duration_s",
+        "rise_px"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "delay_s": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "duration_s": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 1
+        },
+        "rise_px": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 120
+        }
+      }
+    },
+    "motion": {
+      "type": "object",
+      "required": [
+        "default_zoom",
+        "focus_zoom"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "default_zoom": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 0.15
+        },
+        "focus_zoom": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 0.8
+        }
+      }
+    },
+    "layouts": {
+      "type": "object",
+      "required": [
+        "framed"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "framed": {
+          "type": "object",
+          "required": [
+            "width",
+            "y",
+            "radius",
+            "shadow",
+            "background"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "width": {
+              "type": "integer",
+              "minimum": 600,
+              "maximum": 1080
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 220,
+              "maximum": 1000
+            },
+            "radius": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 80
+            },
+            "shadow": {
+              "type": "boolean"
+            },
+            "background": {
+              "type": "object",
+              "required": [
+                "c0",
+                "c1"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "c0": {
+                  "type": "string"
+                },
+                "c1": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "progress_bar": {
+      "type": "object",
+      "required": [
+        "enabled",
+        "colour",
+        "height",
+        "y"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "colour": {
+          "type": "string"
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 30
+        },
+        "y": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1900
+        }
+      }
+    }
   },
   "$defs": {
     "position": {
-      "type": "object", "required": ["y", "font_size", "wrap"], "additionalProperties": false,
-      "properties": { "y": { "type": "string" }, "font_size": { "type": "integer", "minimum": 40 }, "wrap": { "type": "integer", "minimum": 10, "maximum": 30 } }
+      "type": "object",
+      "required": [
+        "y",
+        "font_size",
+        "wrap"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "y": {
+          "type": "string"
+        },
+        "font_size": {
+          "type": "integer",
+          "minimum": 40
+        },
+        "wrap": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 30
+        }
+      }
     }
   },
   "allOf": [
-    { "if": { "properties": { "brand_specific": { "const": true } } }, "then": { "required": ["brand_kit_source"] } }
+    {
+      "if": {
+        "properties": {
+          "brand_specific": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "brand_kit_source"
+        ]
+      }
+    }
   ]
 }

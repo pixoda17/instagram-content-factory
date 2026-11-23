@@ -1,5 +1,20 @@
 # Project changelog
 
+## 0.8.0 — 2026-11-23 — Real-footage pipeline: asset manifest, final/preview modes, motion design
+- Added the `assets.json` manifest and `tools/assets.mjs` (init / check / apply). The per-scene checklist names
+  exactly what is missing or wrong.
+- Final render:
+  - refuses placeholders and lists each scene that needs a recording;
+  - requires the voice and voice-aligned subtitles;
+  - versions an older `reel.mp4` instead of overwriting it.
+- Preview renders go to `output/previews/`; `animatic.mp4` is never overwritten.
+- New layouts: framed (rounded card, shadow, gradient) and fill (focus crop). Eased zooms and pans, privacy blur,
+  text fade/rise, boxed subtitles, progress bar, end-card recap of the script's steps. All of these live in the
+  template.
+- run-001: transitions smoothed, `assets.json` and recording guide written. Scenes 1–7 and the voice are still
+  missing.
+- 65 tests.
+
 ## 0.7.1 — 2026-11-23 — whisper.cpp installed; sync verified on real audio
 - Installed whisper.cpp b5454 and `ggml-base.en` (owner approved), with SHA-256 verified and pinned; 164 MB on D:.
 - Fixed: the binary finder picked the deprecated `main.exe` stub; it now prefers `whisper-cli.exe`.

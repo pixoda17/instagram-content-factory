@@ -49,7 +49,7 @@ export function checkPackage(pkgDir) {
 
   // 1. Final video.
   const reel = join(pkg, "output", "reel.mp4");
-  const report = load("output/render-report.json");
+  const report = load("output/reel-render-report.json");
   const reelOk = existsSync(reel) && report?.kind === "reel" && !report.placeholders?.length && report.output_sha256 === fileSha(reel);
   item("reel.mp4", reelOk, !existsSync(reel) ? (existsSync(join(pkg, "output", "animatic.mp4")) ? "only an animatic (timing preview) exists" : "not rendered")
     : !reelOk ? "render report missing or does not match the file" : `${report.total_duration_s} s, template ${report.template}`, existsSync(reel) ? rel(reel) : null);

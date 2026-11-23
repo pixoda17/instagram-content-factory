@@ -9,6 +9,7 @@ owner's voice recording ──► subtitles.mjs transcribe ──► words.json 
 approved 06-script.json ─┐
                          └► subtitles.mjs build ──► subtitles/subtitles.srt + .ass + .json
                                (text = approved script, timing = your voice; refuses if the recording differs)
+assets.json ──► assets.mjs check (READY? else: exactly which scene needs which recording)
 storyboard.json ──► retime.mjs --subtitles-meta subtitles/subtitles.json --write (scenes follow the spoken beats)
 storyboard.json + footage + template ──► render.mjs --subtitles-file subtitles/subtitles.ass ──► output/reel.mp4
 output/reel.mp4 ──► probe-video.mjs --subtitles … + video-qa visual review ──► qa-report.json
@@ -17,6 +18,9 @@ check-package.mjs ──► deliverables.md: incomplete | ready_for_approval | a
 ```
 
 Commands:
+```powershell
+node tools/assets.mjs check content/<run> --write
+```
 ```powershell
 node tools/subtitles.mjs transcribe content/<run>/assets/voice.m4a --out content/<run>/subtitles/words.json
 ```
@@ -35,6 +39,45 @@ node tools/probe-video.mjs content/<run>/output/reel.mp4 --storyboard content/<r
 ```powershell
 node tools/check-package.mjs content/<run> --write
 ```
+
+## Final vs preview renders (2026-11-23)
+
+| | Final (default) | Preview (`--preview`) |
+|---|---|---|
+| Footage | Only the owner's recordings listed in `assets.json` | Placeholders allowed (labelled) |
+| Missing recording | **Refuses**, naming each scene, what to record, and the voice if missing | Shown as a labelled placeholder |
+| Voice + subtitles | Required; subtitles must be voice-aligned | Optional; script-timed subtitles allowed |
+| Output | `output/reel.mp4` (+ cover, `reel-render-report.json`); an older reel moves to `output/versions/` | `output/previews/preview-<time>.mp4`; never replaces `animatic.mp4` |
+
+### Asset manifest: `content/<run>/assets.json`
+
+Create it with `node tools/assets.mjs init <run>`. It is never overwritten. Per scene:
+- `file`: one of the owner's recordings;
+- `in` / `out`: seconds within the file;
+- `layout`: `framed` = the whole screen in a rounded card with a soft shadow on a gradient; `fill` = cropped to the
+  focus area and filling the vertical frame, so UI text is large; `auto` = framed for landscape;
+- `focus`: the area to zoom towards;
+- `blur`: areas to blur (names, photos, emails, phone numbers), optionally limited to a time window;
+- `real_people_visible`: `no` / `yes` (needs blur areas) / `unknown` (blocks the final render).
+
+`node tools/assets.mjs check <run> --write` writes `assets-checklist.md`. It reports, scene by scene:
+- missing files;
+- clips too short for their (re-timed) scene;
+- in/out points beyond the end of the file;
+- unsupported files;
+- unconfirmed privacy;
+- low resolution or over-enlarged focus areas.
+
+### Motion and typography (template-driven, `templates/video/default.json`)
+- Eased (smoothstep) zooms and pans on every clip: a subtle 4% drift by default, zooming towards the focus area
+  when one is set.
+- Overlay text fades and rises in (0.35 s).
+- Subtitles in semi-transparent boxes, readable over busy UI.
+- Overlays and subtitles share one typeface (Segoe UI Bold on this PC).
+- Slide transitions between steps, cuts within one continuous action, a crossfade into the end card.
+- A thin progress bar across the top.
+- End card lists the script's own steps one by one ("1. …", "2. …"), then the call to action. Nothing invented.
+- Brand colours, logo and font arrive as a brand template once the brand kit is supplied; no code changes needed.
 
 ## Deliverables per Reel (checked by `check-package.mjs`)
 

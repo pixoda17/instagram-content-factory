@@ -3,7 +3,7 @@
     "skill": "content-factory",
     "skill_version": "0.1.0",
     "run_id": "2026-11-23-creamstack-post-engagers",
-    "created_at": "2026-11-23T09:24:04.048Z",
+    "created_at": "2026-11-23T21:00:00+05:30",
     "status": "ok",
     "inputs_used": [
       "memory/INDEX.md",
@@ -95,10 +95,12 @@
         ],
         "output_files": [
           "content/2026-11-23-creamstack-post-engagers/storyboard.json",
-          "content/2026-11-23-creamstack-post-engagers/shot-list.md"
+          "content/2026-11-23-creamstack-post-engagers/shot-list.md",
+          "content/2026-11-23-creamstack-post-engagers/assets.json",
+          "content/2026-11-23-creamstack-post-engagers/assets-checklist.md"
         ],
         "validated": true,
-        "notes": "8 scenes, 29.5 s; all 8 need owner recordings/brand assets (shots_to_film)"
+        "notes": "8 scenes; transitions revised for smoother flow; assets.json + recording guide written. 7 scenes need owner recordings"
       },
       {
         "id": "S8",
@@ -110,7 +112,7 @@
           "content/2026-11-23-creamstack-post-engagers/output/render-report.json"
         ],
         "validated": false,
-        "notes": "tools/render.mjs works (Phase 5). Rendered output/animatic.mp4 = timing preview with placeholders for scenes 1-7; real reel.mp4 blocked on recordings, voiceover and brand kit"
+        "notes": "Final render refuses until assets-checklist is READY (scenes 1-7 recordings + voice missing). Existing output/animatic.mp4 is preserved unchanged; previews go to output/previews/"
       },
       {
         "id": "S9",
@@ -150,7 +152,7 @@
     "approval": {
       "status": "none"
     },
-    "next_action": "Owner: record shots + voiceover, send brand kit, approve whisper.cpp download. Then transcribe → subtitles build → render reel.mp4 → QA → content-audit → check-package → owner approval",
+    "next_action": "Owner records scenes 1-7 and the voice (shot-list.md), sends the brand kit; then assets check → subtitles → retime → final render → QA → audit → check-package → owner approval",
     "open_questions": [
       "Does Past Engagers include reactions, or comments only?",
       "Can the AI icebreaker reference the specific post the prospect engaged with?",

@@ -1,0 +1,125 @@
+{
+  "checked_at": "2026-11-23T09:56:21.176Z",
+  "manifest": "content/…/assets.json",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_s": 4,
+      "needs": "Scroll the LinkedIn feed and stop on a busy post, then scroll into its comments. Use your own or a demo post; names and photos will be blurred.",
+      "visual_type": "screen_recording",
+      "status": "missing",
+      "problems": [
+        "no recording supplied for scene 1"
+      ],
+      "warnings": [],
+      "file": null,
+      "media": null,
+      "note": "Recommended: layout fill, focus on the comment section. Real names/photos visible: set real_people_visible \"yes\" and add blur areas, or use a demo post."
+    },
+    {
+      "n": 2,
+      "duration_s": 3,
+      "needs": "Type a niche keyword in LinkedIn search and hover a post with many comments.",
+      "visual_type": "screen_recording",
+      "status": "missing",
+      "problems": [
+        "no recording supplied for scene 2"
+      ],
+      "warnings": [],
+      "file": null,
+      "media": null,
+      "note": "Recommended: layout framed (whole search results page), browser zoom 125-150%."
+    },
+    {
+      "n": 3,
+      "duration_s": 3.5,
+      "needs": "Copy the post link, paste it into Creamstack's post-URL / Past Engagers input and start the enrichment.",
+      "visual_type": "screen_recording",
+      "status": "missing",
+      "problems": [
+        "no recording supplied for scene 3"
+      ],
+      "warnings": [],
+      "file": null,
+      "media": null,
+      "note": "Recommended: layout fill, focus on the Creamstack post-URL input and the Run/Enrich button so the text is readable."
+    },
+    {
+      "n": 4,
+      "duration_s": 3.5,
+      "needs": "Let the results table fill in (demo or test prospects). Keep the name, designation and company columns visible.",
+      "visual_type": "screen_recording",
+      "status": "missing",
+      "problems": [
+        "no recording supplied for scene 4"
+      ],
+      "warnings": [],
+      "file": null,
+      "media": null,
+      "note": "Recommended: layout framed with focus on the name/designation/company columns (camera zoom_in). Use demo prospects or blur names, emails and phone numbers."
+    },
+    {
+      "n": 5,
+      "duration_s": 4,
+      "needs": "Tick 3–5 rows whose role is Founder / Head of Sales.",
+      "visual_type": "screen_recording",
+      "status": "missing",
+      "problems": [
+        "no recording supplied for scene 5"
+      ],
+      "warnings": [],
+      "file": null,
+      "media": null,
+      "note": "Recommended: layout fill, focus on the selected rows and the designation column. Demo data or blur names."
+    },
+    {
+      "n": 6,
+      "duration_s": 4,
+      "needs": "Open the first message step for a selected prospect and trigger the AI writing assistant.",
+      "visual_type": "screen_recording",
+      "status": "missing",
+      "problems": [
+        "no recording supplied for scene 6"
+      ],
+      "warnings": [],
+      "file": null,
+      "media": null,
+      "note": "Recommended: layout fill, focus on the message composer and the AI suggestion. Blur the prospect name if real."
+    },
+    {
+      "n": 7,
+      "duration_s": 4,
+      "needs": "Edit a few words of the AI suggestion by hand.",
+      "visual_type": "screen_recording",
+      "status": "missing",
+      "problems": [
+        "no recording supplied for scene 7"
+      ],
+      "warnings": [],
+      "file": null,
+      "media": null,
+      "note": "Recommended: layout fill, focus on the composer while you edit the AI line."
+    },
+    {
+      "n": 8,
+      "duration_s": 3.5,
+      "needs": "Nothing to record: built from on-screen text (logo and colours from the brand kit once supplied).",
+      "visual_type": "text_card",
+      "status": "ok",
+      "problems": [],
+      "warnings": [],
+      "file": null,
+      "media": null,
+      "note": "No recording needed: built from on-screen text (logo and colours from the brand kit once supplied)."
+    }
+  ],
+  "voiceover": {
+    "status": "missing",
+    "detail": "no voice recording supplied"
+  },
+  "brand_kit": {
+    "status": "missing",
+    "detail": "no brand kit yet (logo, colours, font)"
+  },
+  "ready": false
+}

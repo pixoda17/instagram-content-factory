@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/schemas/assets.schema.json",
+  "title": "Per-scene asset manifest (content/<run>/assets.json)",
+  "description": "Links each storyboard scene to the owner's real recording: which file, which part (in/out), how to frame it, and which areas to blur. Only owner-supplied files may be listed; nothing is generated.",
+  "type": "object",
+  "required": ["run_id", "voiceover", "scenes"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "run_id": { "type": "string" },
+    "voiceover": {
+      "type": "object", "required": ["file"], "additionalProperties": false,
+      "properties": { "file": { "type": ["string", "null"] }, "notes": { "type": "string" } }
+    },
+    "scenes": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["n", "file", "in", "out", "layout", "focus", "blur", "real_people_visible"],
+        "additionalProperties": false,
+        "properties": {
+          "n": { "type": "integer", "minimum": 1 },
+          "file": { "type": ["string", "null"], "description": "Project-relative path to the owner's recording or image; null = not supplied yet" },
+          "in": { "type": "number", "minimum": 0, "description": "Start time in the file (s)" },
+          "out": { "type": ["number", "null"], "description": "End time in the file (s); null = until the scene is filled" },
+          "layout": { "enum": ["auto", "fill", "framed"], "description": "fill = crop to the focus area and fill the vertical frame; framed = whole screen in a card on a background; auto = framed for landscape screen recordings, fill otherwise" },
+          "focus": {
+            "description": "Area of the source to show/zoom towards, as fractions of the source width/height (0-1).",
+            "oneOf": [
+              { "type": "null" },
+              { "$ref": "#/$defs/rect" }
+            ]
+          },
+          "blur": {
+            "type": "array",
+            "description": "Areas to blur (fractions of the source), e.g. names, photos, emails, phone numbers. Optional time window within the clip.",
+            "items": {
+              "allOf": [{ "$ref": "#/$defs/rect" }],
+              "type": "object",
+              "properties": { "x": true, "y": true, "w": true, "h": true, "from": { "type": "number", "minimum": 0 }, "to": { "type": "number", "minimum": 0 } },
+              "additionalProperties": false
+            }
+          },
+          "real_people_visible": {
+            "enum": ["unknown", "no", "yes"],
+            "description": "Does the clip show real people's names, photos, comments or contact details? 'yes' requires blur areas covering them."
+          },
+          "notes": { "type": "string" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "rect": {
+      "type": "object", "required": ["x", "y", "w", "h"],
+      "properties": {
+        "x": { "type": "number", "minimum": 0, "maximum": 1 },
+        "y": { "type": "number", "minimum": 0, "maximum": 1 },
+        "w": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "h": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 }
+      }
+    }
+  }
+}

@@ -12,7 +12,8 @@
       "Bash(node tools/probe-video.mjs:*)",
       "Bash(node tools/subtitles.mjs:*)",
       "Bash(node tools/check-package.mjs:*)",
-      "Bash(node tools/retime.mjs:*)"
+      "Bash(node tools/retime.mjs:*)",
+      "Bash(node tools/assets.mjs:*)"
     ],
     "deny": [
       "Read(./.env)",
