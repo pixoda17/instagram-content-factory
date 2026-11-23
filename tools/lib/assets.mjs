@@ -1,8 +1,11 @@
 // Per-scene asset manifest (content/<run>/assets.json): load, check and report.
-import { existsSync, readdirSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { join, resolve, extname } from "node:path";
 import { PROJECT_ROOT, readJson, createAjv, formatErrors } from "./schemas.mjs";
 import { requireBin, runOrThrow } from "./ffmpeg.mjs";
+
+const sha256File = (p) => createHash("sha256").update(readFileSync(p)).digest("hex");
 
 export const VIDEO_EXT = [".mp4", ".mov", ".m4v", ".webm", ".mkv"];
 export const IMAGE_EXT = [".jpg", ".jpeg", ".png", ".webp"];
@@ -27,7 +30,7 @@ export function emptyManifest(storyboard, runId) {
   return {
     $schema: "../../shared/schemas/assets.schema.json",
     run_id: runId,
-    voiceover: { file: storyboard.result.audio?.voiceover?.file ?? null },
+    voiceover: { file: storyboard.result.audio?.voiceover?.file ?? null, source: storyboard.result.audio?.voiceover?.mode === "tts" ? "ai_tts" : "owner_recorded", manifest: null },
     scenes: storyboard.result.scenes.map((s) => ({
       n: s.n, file: null, in: 0, out: null, layout: "auto", focus: null, blur: [], real_people_visible: "unknown",
       notes: s.visual_type === "text_card" ? "No recording needed: built from text + brand kit." : "",
@@ -107,11 +110,20 @@ export function checkAssets(pkg, storyboard, manifest = loadManifest(pkg)) {
   const vo = manifest?.voiceover?.file ?? storyboard.result.audio?.voiceover?.file ?? null;
   const voNeeded = storyboard.result.audio?.voiceover?.mode !== "none";
   if (!voNeeded) report.voiceover = { status: "ok", detail: "no voiceover planned" };
-  else if (!vo) report.voiceover = { status: "missing", detail: "no voice recording supplied" };
+  else if (!vo) report.voiceover = { status: "missing", detail: "no voice yet: record it (shot-list.md) or generate the AI voice (tools/ai_voice.py)" };
   else if (!existsSync(resolve(PROJECT_ROOT, vo))) report.voiceover = { status: "problem", detail: `file not found: ${vo}` };
   else {
     const m = probeMedia(resolve(PROJECT_ROOT, vo));
-    report.voiceover = m.kind === "audio" || m.has_audio ? { status: "ok", detail: `${vo} (${m.duration?.toFixed(1)} s)`, file: vo } : { status: "problem", detail: `${vo} has no audio track` };
+    const source = manifest?.voiceover?.source ?? "owner_recorded";
+    if (!(m.kind === "audio" || m.has_audio)) report.voiceover = { status: "problem", detail: `${vo} has no audio track` };
+    else if (source === "ai_tts") {
+      // AI voice: must match the manifest it was built from (no stale or hand-edited audio).
+      const mp = manifest.voiceover.manifest ? resolve(PROJECT_ROOT, manifest.voiceover.manifest) : null;
+      const vm = mp && existsSync(mp) ? readJson(mp) : null;
+      if (!vm) report.voiceover = { status: "problem", detail: "AI voice selected but its manifest is missing (run tools/ai_voice.py build)" };
+      else if (vm.file !== vo || vm.sha256 !== sha256File(resolve(PROJECT_ROOT, vo))) report.voiceover = { status: "problem", detail: "AI voice file does not match its manifest (rebuild with tools/ai_voice.py build)" };
+      else report.voiceover = { status: "ok", source, file: vo, detail: `AI voice: ${vo} (${m.duration?.toFixed(1)} s; ${[...new Set(vm.scenes.flatMap((s) => s.segments.map((g) => g.voice)))].join(", ")})` };
+    } else report.voiceover = { status: "ok", source, file: vo, detail: `recorded voice: ${vo} (${m.duration?.toFixed(1)} s)` };
   }
   // Brand kit (needed for consistent branding; does not block rendering, blocks QA brand_consistency).
   const brandTemplates = existsSync(join(PROJECT_ROOT, "templates", "video"))

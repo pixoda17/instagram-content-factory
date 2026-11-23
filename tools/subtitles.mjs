@@ -14,7 +14,7 @@ import { join, resolve, relative, sep, dirname } from "node:path";
 import { pathToFileURL } from "node:url";
 import { requireBin, runOrThrow, run, findBin } from "./lib/ffmpeg.mjs";
 import { PROJECT_ROOT, readJson } from "./lib/schemas.mjs";
-import { alignScript, scriptToBeatWords } from "./lib/align.mjs";
+import { alignScript, scriptToBeatWords, voiceManifestToBeatWords } from "./lib/align.mjs";
 import { buildCues, toSrt, toAss, parseSrt, checkCues, DEFAULT_RULES } from "./lib/subtitles.mjs";
 import { loadTemplate } from "./lib/template.mjs";
 
@@ -77,11 +77,13 @@ export function build(scriptFile, wordsFile, outDir, templateName = "default") {
   const rules = { ...DEFAULT_RULES, ...tpl.subtitles.rules };
   const script = readJson(resolve(scriptFile));
   const heard = readJson(resolve(wordsFile));
-  const { words, coverage, extra } = alignScript(scriptToBeatWords(script), heard.words);
+  // Text source: the approved script, or (for AI voice) the voice manifest's approved segment text.
+  const scriptWords = script.voice_source ? voiceManifestToBeatWords(script) : scriptToBeatWords(script);
+  const { words, coverage, extra } = alignScript(scriptWords, heard.words);
   const meta = {
     source: "voice-aligned",
     script: rel(resolve(scriptFile)), words_file: rel(resolve(wordsFile)),
-    voice_file: heard.voice_file, voice_sha256: heard.voice_sha256,
+    voice_file: heard.voice_file, voice_sha256: heard.voice_sha256, timing_source: heard.source ?? "unknown",
     coverage: Math.round(coverage * 1000) / 1000, extra_words_heard: extra, template: tpl.name, rules,
     created_at: new Date().toISOString(), words,
   };
@@ -156,6 +158,19 @@ export function speechActivity(voiceFile) {
   return { onsets: onsets.sort((a, b) => a - b), silences };
 }
 
+/**
+ * Independent timing cross-check: align words A (e.g. TTS word boundaries) to words B (e.g. whisper.cpp) and report
+ * how far apart the start times of matched words are.
+ */
+export function compareWords(a, b) {
+  const { words, coverage } = alignScript(a.words.map((w) => w.word), b.words);
+  const diffs = [];
+  words.forEach((w, i) => { if (w.matched) diffs.push(Math.abs(w.start - a.words[i].start)); });
+  diffs.sort((x, y) => x - y);
+  const pick = (q) => (diffs.length ? diffs[Math.min(diffs.length - 1, Math.floor(q * diffs.length))] : null);
+  return { matched: diffs.length, of: a.words.length, coverage, median_s: pick(0.5), p90_s: pick(0.9), max_s: diffs.length ? diffs.at(-1) : null };
+}
+
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   const [cmd, file, ...rest] = process.argv.slice(2);
   const get = (f) => { const i = rest.indexOf(f); return i > -1 ? rest[i + 1] : null; };
@@ -175,7 +190,12 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       console.log(`${r.result.toUpperCase()} subtitles (${r.stats.cues} cues${r.stats.max_sync_offset_s !== null ? `, max offset to aligned words ${r.stats.max_sync_offset_s.toFixed(3)} s` : ""}${r.stats.max_onset_offset_s != null ? `, max offset to measured speech onsets ${r.stats.max_onset_offset_s.toFixed(3)} s over ${r.stats.onset_cues_checked} cues, max early ${r.stats.max_early_s.toFixed(3)} s` : ""})`);
       for (const p of r.problems) console.log(`  ${p}`);
       process.exit(r.result === "fail" ? 1 : 0);
-    } else throw new Error("usage: node tools/subtitles.mjs <transcribe|build|check> …");
+    } else if (cmd === "compare") {
+      const other = rest.find((x) => !x.startsWith("--"));
+      if (!file || !other) throw new Error("usage: compare <wordsA.json> <wordsB.json>");
+      const r = compareWords(readJson(resolve(file)), readJson(resolve(other)));
+      console.log(`COMPARED ${r.matched}/${r.of} words matched; start-time difference median ${r.median_s?.toFixed(3)} s, 90% ${r.p90_s?.toFixed(3)} s, max ${r.max_s?.toFixed(3)} s`);
+    } else throw new Error("usage: node tools/subtitles.mjs <transcribe|build|check|compare> …");
   } catch (e) {
     console.error(`ERROR: ${e.message}`);
     process.exit(1);

@@ -3,7 +3,8 @@
 
 /** Lower-case, strip punctuation and possessive/curly quotes for matching. */
 export function norm(w) {
-  return String(w).toLowerCase().replace(/[’‘]/g, "'").replace(/'s$/, "").replace(/[^a-z0-9']/g, "").replace(/'/g, "");
+  // Unicode-aware: keeps letters, combining marks (e.g. Tamil vowel signs) and digits from any script.
+  return String(w).toLowerCase().replace(/[’‘]/g, "'").replace(/'s$/, "").replace(/[^\p{L}\p{M}\p{N}']/gu, "").replace(/'/g, "");
 }
 
 function editDistance(a, b) {
@@ -53,6 +54,19 @@ export function alignScript(scriptWords, heard) {
     let t = h.start;
     return parts.map((p) => { const d = ((h.end - h.start) * p.length) / total; const o = { word: p, start: t, end: t + d }; t += d; return o; });
   });
+  // …and may split a compound brand word ("Creamstack" → "cream" "stack"): merge two consecutive heard words
+  // when together they form a script word that neither forms alone.
+  // (Hyphenated script words are matched part by part above, so they are excluded here.)
+  const scriptNorms = new Set(items.filter((it) => !/[-–—]/.test(it.text)).map((it) => norm(it.text)));
+  const merged = [];
+  for (let j = 0; j < heard.length; j++) {
+    const a = heard[j], b = heard[j + 1];
+    if (b && !scriptNorms.has(norm(a.word)) && scriptNorms.has(norm(a.word) + norm(b.word))) {
+      merged.push({ word: a.word + b.word, start: a.start, end: b.end });
+      j++;
+    } else merged.push(a);
+  }
+  heard = merged;
   const Hn = heard.map((h) => norm(h.word));
   const n = S.length, m = Hn.length;
   const score = Array.from({ length: n + 1 }, () => new Float64Array(m + 1));
@@ -103,6 +117,11 @@ export function alignScript(scriptWords, heard) {
 /** Split the approved script into words, keeping punctuation attached (for display). */
 export function scriptToWords(script) {
   return script.result.beats.flatMap((b) => String(b.voiceover ?? "").split(/\s+/).filter(Boolean));
+}
+
+/** Words from an AI-voice manifest (tools/ai_voice.py): display text per segment, scene number as the beat. */
+export function voiceManifestToBeatWords(manifest) {
+  return manifest.scenes.flatMap((sc) => sc.segments.flatMap((seg) => String(seg.text).split(/\s+/).filter(Boolean).map((text) => ({ text, beat: sc.n, lang: seg.lang }))));
 }
 
 /** Like scriptToWords, with the beat number of each word (used to re-time scenes to the voice). */

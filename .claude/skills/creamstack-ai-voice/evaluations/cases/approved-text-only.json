@@ -1,0 +1,12 @@
+{
+  "id": "approved-text-only",
+  "skill": "creamstack-ai-voice",
+  "title": "Only approved text is voiced",
+  "input": "EN voice script line differs from the approved storyboard.",
+  "must": [
+    "build refuses and names the scene"
+  ],
+  "must_not": [
+    "voicing unreviewed English"
+  ]
+}

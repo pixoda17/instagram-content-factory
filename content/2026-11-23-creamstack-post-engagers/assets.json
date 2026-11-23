@@ -2,7 +2,10 @@
   "$schema": "../../shared/schemas/assets.schema.json",
   "run_id": "2026-11-23-creamstack-post-engagers",
   "voiceover": {
-    "file": null
+    "file": "content/2026-11-23-creamstack-post-engagers/assets/voice-ai.wav",
+    "source": "ai_tts",
+    "manifest": "content/2026-11-23-creamstack-post-engagers/assets/voice-ai/manifest.json",
+    "notes": "AI-generated voice (Microsoft Edge neural TTS via edge-tts). Not a recording of a person."
   },
   "scenes": [
     {

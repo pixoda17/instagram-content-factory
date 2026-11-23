@@ -27,7 +27,7 @@
   },
   "providers": {
     "ai_video_generation": "disabled",
-    "tts": "none",
+    "tts": "edge-tts",
     "transcription": "none"
   }
 }

@@ -112,7 +112,7 @@ export function probe(videoPath, { storyboard = null, subtitles = null, config =
   if (subtitles) {
     // Readability + sync with the recorded voice (tools/subtitles.mjs); the burned-in look is checked visually.
     const r = checkSubtitles(subtitles.srt, { metaFile: subtitles.meta, video: videoPath });
-    const detail = r.problems.length ? r.problems.slice(0, 4).join("; ") : "readable, synced to the recorded voice";
+    const detail = r.problems.length ? r.problems.slice(0, 4).join("; ") : "readable, synced to the voice track";
     add("subtitles", r.result, `${r.stats.cues} cues${r.stats.max_sync_offset_s !== null ? `, max sync offset ${r.stats.max_sync_offset_s.toFixed(3)} s` : ""}: ${detail}`);
   }
 

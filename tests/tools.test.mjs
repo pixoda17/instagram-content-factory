@@ -16,9 +16,9 @@ function tempProject() {
 }
 const skillMd = (root, s) => join(root, ".claude", "skills", s, "SKILL.md");
 
-test("check-skills passes on the real project with 22 skills", () => {
+test("check-skills passes on the real project with 23 skills", () => {
   const { count, problems } = checkSkills(PROJECT_ROOT);
-  assert.equal(count, 22);
+  assert.equal(count, 23);
   assert.deepEqual(problems, []);
 });
 
@@ -56,12 +56,12 @@ test("check-skills rejects a missing schema, a valid fixture that fails and a dr
   } finally { rmSync(root, { recursive: true, force: true }); }
 });
 
-test("check-skills rejects a missing skill folder (count ≠ 22)", () => {
+test("check-skills rejects a missing skill folder (count ≠ 23)", () => {
   const root = tempProject();
   try {
     rmSync(join(root, ".claude/skills/comment-responder"), { recursive: true });
     const { problems } = checkSkills(root);
-    assert.ok(problems.some((p) => p.includes("expected 22 skill folders, found 21")), problems.join("\n"));
+    assert.ok(problems.some((p) => p.includes("expected 23 skill folders, found 22")), problems.join("\n"));
     assert.ok(problems.some((p) => p.includes('"comment-responder" has no skill folder')), problems.join("\n"));
   } finally { rmSync(root, { recursive: true, force: true }); }
 });

@@ -1,0 +1,14 @@
+{
+  "$schema": "./voice.schema.json",
+  "engine": "edge-tts",
+  "languages": {
+    "EN": { "voice": "en-IN-PrabhatNeural", "rate": "+0%", "pitch": "+0Hz", "volume": "+0%" },
+    "TA": { "voice": "ta-IN-ValluvarNeural", "rate": "-4%", "pitch": "+0Hz", "volume": "+0%" }
+  },
+  "pauses_s": { "lead_in": 0.25, "between_segments": 0.18, "between_scenes": 0.38, "tail": 0.6 },
+  "trim_silence_to_s": 0.06,
+  "output": { "sample_rate": 48000, "channels": 1, "codec": "pcm_s16le" },
+  "protected_terms": ["Creamstack", "LinkedIn", "AI", "URL", "Past Engagers"],
+  "pronunciation": { "EN": {}, "TA": {} },
+  "retry": { "attempts": 4, "backoff_s": 2 }
+}

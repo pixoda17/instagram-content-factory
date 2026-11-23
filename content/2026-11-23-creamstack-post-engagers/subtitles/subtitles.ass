@@ -1,0 +1,24 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Segoe UI,58,&H00FFFFFF,&H00FFFFFF,&H66000000,&H00000000,1,0,0,0,100,100,0,0,3,14,0,2,80,80,480,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.31,0:00:03.87,Sub,,0,0,0,,Your competitor already\Nfound your next customers.
+Dialogue: 0,0:00:04.51,0:00:06.36,Sub,,0,0,0,,They're sitting in the comments.
+Dialogue: 0,0:00:06.63,0:00:09.80,Sub,,0,0,0,,First, find a busy\Npost in your niche.
+Dialogue: 0,0:00:10.05,0:00:12.65,Sub,,0,0,0,,Paste the post link\Ninto Creamstack.
+Dialogue: 0,0:00:12.91,0:00:15.31,Sub,,0,0,0,,It pulls in the\Npeople who engaged,
+Dialogue: 0,0:00:15.36,0:00:17.40,Sub,,0,0,0,,with their role and company.
+Dialogue: 0,0:00:17.72,0:00:19.41,Sub,,0,0,0,,Keep the decision-makers.
+Dialogue: 0,0:00:20.03,0:00:23.27,Sub,,0,0,0,,Founders, heads of\Nsales, whoever signs.
+Dialogue: 0,0:00:23.53,0:00:26.05,Sub,,0,0,0,,Then message them\Nabout that post.
+Dialogue: 0,0:00:26.68,0:00:27.65,Sub,,0,0,0,,Not a pitch.
+Dialogue: 0,0:00:27.93,0:00:32.43,Sub,,0,0,0,,Let Creamstack's AI draft the\Nfirst line, then make it yours.
+Dialogue: 0,0:00:32.68,0:00:35.52,Sub,,0,0,0,,Save this for your\Nnext prospecting day.

@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-11-23T09:56:21.176Z",
+  "checked_at": "2026-11-23T10:13:58.868Z",
   "manifest": "content/…/assets.json",
   "scenes": [
     {
       "n": 1,
-      "duration_s": 4,
+      "duration_s": 6.58,
       "needs": "Scroll the LinkedIn feed and stop on a busy post, then scroll into its comments. Use your own or a demo post; names and photos will be blurred.",
       "visual_type": "screen_recording",
       "status": "missing",
@@ -18,7 +18,7 @@
     },
     {
       "n": 2,
-      "duration_s": 3,
+      "duration_s": 3.42,
       "needs": "Type a niche keyword in LinkedIn search and hover a post with many comments.",
       "visual_type": "screen_recording",
       "status": "missing",
@@ -32,7 +32,7 @@
     },
     {
       "n": 3,
-      "duration_s": 3.5,
+      "duration_s": 2.85,
       "needs": "Copy the post link, paste it into Creamstack's post-URL / Past Engagers input and start the enrichment.",
       "visual_type": "screen_recording",
       "status": "missing",
@@ -46,7 +46,7 @@
     },
     {
       "n": 4,
-      "duration_s": 3.5,
+      "duration_s": 4.81,
       "needs": "Let the results table fill in (demo or test prospects). Keep the name, designation and company columns visible.",
       "visual_type": "screen_recording",
       "status": "missing",
@@ -60,7 +60,7 @@
     },
     {
       "n": 5,
-      "duration_s": 4,
+      "duration_s": 5.82,
       "needs": "Tick 3–5 rows whose role is Founder / Head of Sales.",
       "visual_type": "screen_recording",
       "status": "missing",
@@ -74,7 +74,7 @@
     },
     {
       "n": 6,
-      "duration_s": 4,
+      "duration_s": 4.4,
       "needs": "Open the first message step for a selected prospect and trigger the AI writing assistant.",
       "visual_type": "screen_recording",
       "status": "missing",
@@ -88,7 +88,7 @@
     },
     {
       "n": 7,
-      "duration_s": 4,
+      "duration_s": 4.75,
       "needs": "Edit a few words of the AI suggestion by hand.",
       "visual_type": "screen_recording",
       "status": "missing",
@@ -102,7 +102,7 @@
     },
     {
       "n": 8,
-      "duration_s": 3.5,
+      "duration_s": 3.33,
       "needs": "Nothing to record: built from on-screen text (logo and colours from the brand kit once supplied).",
       "visual_type": "text_card",
       "status": "ok",
@@ -114,8 +114,10 @@
     }
   ],
   "voiceover": {
-    "status": "missing",
-    "detail": "no voice recording supplied"
+    "status": "ok",
+    "source": "ai_tts",
+    "file": "content/2026-11-23-creamstack-post-engagers/assets/voice-ai.wav",
+    "detail": "AI voice: content/2026-11-23-creamstack-post-engagers/assets/voice-ai.wav (35.9 s; en-IN-PrabhatNeural)"
   },
   "brand_kit": {
     "status": "missing",

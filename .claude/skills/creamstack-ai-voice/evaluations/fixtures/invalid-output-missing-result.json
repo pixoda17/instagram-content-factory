@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "skill": "creamstack-ai-voice",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-23-creamstack-post-engagers",
+    "created_at": "2026-11-23T16:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  }
+}

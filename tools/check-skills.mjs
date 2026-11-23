@@ -7,7 +7,7 @@ import { readdirSync, readFileSync, existsSync, statSync } from "node:fs";
 import { join, dirname, resolve } from "node:path";
 import { createAjv, readJson, skillDir, skillValidator, formatErrors, validateConfig, PROJECT_ROOT } from "./lib/schemas.mjs";
 
-export const EXPECTED_SKILL_COUNT = 22;
+export const EXPECTED_SKILL_COUNT = 23; // 22 core + creamstack-ai-voice (owner request 2026-11-23)
 const STATUSES = ["draft", "active", "deprecated"];
 const SEMVER = /^[0-9]+\.[0-9]+\.[0-9]+$/;
 const NAME = /^[a-z0-9]+(-[a-z0-9]+)*$/;

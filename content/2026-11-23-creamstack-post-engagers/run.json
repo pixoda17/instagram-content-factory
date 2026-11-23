@@ -3,7 +3,7 @@
     "skill": "content-factory",
     "skill_version": "0.1.0",
     "run_id": "2026-11-23-creamstack-post-engagers",
-    "created_at": "2026-11-23T21:00:00+05:30",
+    "created_at": "2026-11-23T22:00:00+05:30",
     "status": "ok",
     "inputs_used": [
       "memory/INDEX.md",
@@ -16,7 +16,8 @@
       "Voiceover recording or a decision to go text/subtitles only"
     ],
     "warnings": [
-      "Script approved by owner; video not produced; publishing approval (S11) still required"
+      "Script approved by owner; video not produced; publishing approval (S11) still required",
+      "Voice is AI-generated (Microsoft Edge neural TTS via edge-tts, unofficial free API). Owner to confirm use before publishing; consider disclosing AI voice."
     ]
   },
   "result": {
@@ -109,10 +110,13 @@
         "status": "blocked",
         "skills": [],
         "output_files": [
-          "content/2026-11-23-creamstack-post-engagers/output/render-report.json"
+          "content/2026-11-23-creamstack-post-engagers/voice-script.txt",
+          "content/2026-11-23-creamstack-post-engagers/assets/voice-ai.wav",
+          "content/2026-11-23-creamstack-post-engagers/assets/voice-ai/manifest.json",
+          "content/2026-11-23-creamstack-post-engagers/subtitles/subtitles.srt"
         ],
         "validated": false,
-        "notes": "Final render refuses until assets-checklist is READY (scenes 1-7 recordings + voice missing). Existing output/animatic.mp4 is preserved unchanged; previews go to output/previews/"
+        "notes": "AI voice selected (edge-tts en-IN-PrabhatNeural, 35.96 s, natural pace 2.28 words/s; voice check PASS). Subtitles from the generated audio: 12 cues, 100% of the approved script, within 0.034 s of measured speech onsets. Storyboard re-timed per scene to the voice (29.5 s -> 35.96 s). Preview render (placeholders) passes all measured checks. Final render still refused: scenes 1-7 screen recordings missing. animatic.mp4 unchanged."
       },
       {
         "id": "S9",
@@ -152,7 +156,7 @@
     "approval": {
       "status": "none"
     },
-    "next_action": "Owner records scenes 1-7 and the voice (shot-list.md), sends the brand kit; then assets check → subtitles → retime → final render → QA → audit → check-package → owner approval",
+    "next_action": "Owner records scenes 1-7 (shot-list.md) and sends the brand kit; then final render with the AI voice (or a recorded voice), QA, audit, check-package, owner approval",
     "open_questions": [
       "Does Past Engagers include reactions, or comments only?",
       "Can the AI icebreaker reference the specific post the prospect engaged with?",

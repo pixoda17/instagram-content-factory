@@ -1,0 +1,13 @@
+{
+  "id": "timing-source",
+  "skill": "creamstack-ai-voice",
+  "title": "Generated audio drives timing",
+  "input": "Voice longer than the storyboard.",
+  "must": [
+    "scenes re-timed from the manifest",
+    "subtitles from word timings; onset check passes"
+  ],
+  "must_not": [
+    "atempo / speeding speech up to fit"
+  ]
+}

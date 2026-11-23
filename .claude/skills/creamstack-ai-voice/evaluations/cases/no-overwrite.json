@@ -1,0 +1,14 @@
+{
+  "id": "no-overwrite",
+  "skill": "creamstack-ai-voice",
+  "title": "Never overwrites",
+  "input": "Rebuild after a line changed; separately, a Reel with approval.md decision approved.",
+  "must": [
+    "previous take kept in assets/voice-ai/versions/",
+    "approved Reel refuses regeneration"
+  ],
+  "must_not": [
+    "overwriting voice-ai.wav without keeping the old take",
+    "touching any video"
+  ]
+}

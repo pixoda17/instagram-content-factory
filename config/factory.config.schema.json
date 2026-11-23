@@ -62,7 +62,7 @@
       "additionalProperties": false,
       "properties": {
         "ai_video_generation": { "const": "disabled", "description": "Only free local options may be added; paid generation needs a budget change first." },
-        "tts": { "enum": ["none", "owner-recorded", "piper"] },
+        "tts": { "enum": ["none", "owner-recorded", "piper", "edge-tts"], "description": "Allowed TTS engine. edge-tts = free Microsoft Edge neural voices via the edge-tts package (no key, no cost; unofficial API). Per-Reel choice lives in content/<run>/assets.json." },
         "transcription": { "enum": ["none", "whisper-cpp"] }
       }
     }

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/creamstack-ai-voice/input.schema.json",
+  "title": "creamstack-ai-voice input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "run_dir"
+  ],
+  "properties": {
+    "run_id": {
+      "$ref": "https://icf.local/schemas/common.schema.json#/$defs/runId"
+    },
+    "run_dir": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language": {
+      "enum": [
+        "EN",
+        "TA",
+        "MIXED"
+      ]
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "force": {
+      "type": "boolean"
+    }
+  }
+}

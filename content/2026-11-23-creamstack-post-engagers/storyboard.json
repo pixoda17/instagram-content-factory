@@ -29,10 +29,11 @@
       "height": 1920,
       "fps": 30
     },
-    "total_duration_s": 29.5,
+    "total_duration_s": 35.96,
     "audio": {
       "voiceover": {
-        "mode": "owner_recorded"
+        "mode": "tts",
+        "file": "content/2026-11-23-creamstack-post-engagers/assets/voice-ai.wav"
       },
       "music": {
         "note": "Optional low-volume instrumental chosen by the owner (royalty-free, or Instagram in-app audio added at upload)"
@@ -43,7 +44,7 @@
       {
         "n": 1,
         "beat_ref": 1,
-        "duration_s": 4,
+        "duration_s": 6.58,
         "visual_type": "screen_recording",
         "asset": null,
         "subject": "A busy LinkedIn post (demo post, names and photos blurred)",
@@ -63,7 +64,7 @@
       {
         "n": 2,
         "beat_ref": 2,
-        "duration_s": 3,
+        "duration_s": 3.42,
         "visual_type": "screen_recording",
         "asset": null,
         "subject": "LinkedIn search for a niche topic",
@@ -83,7 +84,7 @@
       {
         "n": 3,
         "beat_ref": 3,
-        "duration_s": 3.5,
+        "duration_s": 2.85,
         "visual_type": "screen_recording",
         "asset": null,
         "subject": "Copying the post URL and pasting it into Creamstack",
@@ -103,7 +104,7 @@
       {
         "n": 4,
         "beat_ref": 3,
-        "duration_s": 3.5,
+        "duration_s": 4.81,
         "visual_type": "screen_recording",
         "asset": null,
         "subject": "Enriched prospect list (demo data)",
@@ -123,7 +124,7 @@
       {
         "n": 5,
         "beat_ref": 4,
-        "duration_s": 4,
+        "duration_s": 5.82,
         "visual_type": "screen_recording",
         "asset": null,
         "subject": "Selecting decision-makers by role",
@@ -143,7 +144,7 @@
       {
         "n": 6,
         "beat_ref": 5,
-        "duration_s": 4,
+        "duration_s": 4.4,
         "visual_type": "screen_recording",
         "asset": null,
         "subject": "Message composer for a selected prospect",
@@ -163,7 +164,7 @@
       {
         "n": 7,
         "beat_ref": 5,
-        "duration_s": 4,
+        "duration_s": 4.75,
         "visual_type": "screen_recording",
         "asset": null,
         "subject": "Editing the AI draft by hand",
@@ -183,7 +184,7 @@
       {
         "n": 8,
         "beat_ref": 6,
-        "duration_s": 3.5,
+        "duration_s": 3.33,
         "visual_type": "text_card",
         "asset": null,
         "subject": "End card: the four steps + Creamstack logo",

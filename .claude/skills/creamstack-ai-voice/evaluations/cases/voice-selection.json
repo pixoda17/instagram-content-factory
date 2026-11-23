@@ -1,0 +1,15 @@
+{
+  "id": "voice-selection",
+  "skill": "creamstack-ai-voice",
+  "title": "Language labels pick the right male voice",
+  "input": "Voice script with EN, TA and a mixed scene.",
+  "must": [
+    "EN segments use en-IN-PrabhatNeural",
+    "TA segments use ta-IN-ValluvarNeural",
+    "mixed scene = separate segments, one voice each"
+  ],
+  "must_not": [
+    "a voice switch inside one segment",
+    "any other voice or paid service"
+  ]
+}

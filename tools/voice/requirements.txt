@@ -1,0 +1,6 @@
+# AI voice generation (owner-approved 2026-11-23). Installed into the project-local venv .tools/pyenv (on D:):
+#   python -m venv .tools/pyenv
+#   .tools/pyenv/Scripts/python.exe -m pip install -r tools/voice/requirements.txt
+# edge-tts uses Microsoft Edge's online Read Aloud voices: free, no account or key, but NOT an official Microsoft API
+# (see docs/VOICE.md for the terms/availability caveats).
+edge-tts==7.3.1

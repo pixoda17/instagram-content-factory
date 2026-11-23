@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/creamstack-ai-voice/output.schema.json",
+  "title": "creamstack-ai-voice output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "result"
+  ],
+  "properties": {
+    "meta": {
+      "allOf": [
+        {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/meta"
+        },
+        {
+          "properties": {
+            "skill": {
+              "const": "creamstack-ai-voice"
+            }
+          }
+        }
+      ]
+    },
+    "result": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "voice_source",
+        "engine",
+        "file",
+        "sha256",
+        "duration",
+        "format",
+        "scenes",
+        "check",
+        "speed_changed"
+      ],
+      "properties": {
+        "voice_source": {
+          "const": "ai_tts"
+        },
+        "engine": {
+          "const": "edge-tts"
+        },
+        "file": {
+          "type": "string",
+          "pattern": "assets/voice-ai.wav$"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "duration": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "format": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sample_rate",
+            "channels",
+            "codec"
+          ],
+          "properties": {
+            "sample_rate": {
+              "enum": [
+                44100,
+                48000
+              ]
+            },
+            "channels": {
+              "enum": [
+                1,
+                2
+              ]
+            },
+            "codec": {
+              "const": "pcm_s16le"
+            }
+          }
+        },
+        "scenes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "n",
+              "start",
+              "end",
+              "segments"
+            ],
+            "properties": {
+              "n": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "start": {
+                "type": "number",
+                "minimum": 0
+              },
+              "end": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "segments": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "lang",
+                    "voice",
+                    "wav",
+                    "duration"
+                  ],
+                  "properties": {
+                    "lang": {
+                      "enum": [
+                        "EN",
+                        "TA"
+                      ]
+                    },
+                    "voice": {
+                      "enum": [
+                        "en-IN-PrabhatNeural",
+                        "ta-IN-ValluvarNeural"
+                      ]
+                    },
+                    "wav": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "duration": {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "lang": {
+                            "const": "EN"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "voice": {
+                            "const": "en-IN-PrabhatNeural"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "if": {
+                        "properties": {
+                          "lang": {
+                            "const": "TA"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "voice": {
+                            "const": "ta-IN-ValluvarNeural"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "check": {
+          "enum": [
+            "pass",
+            "warn",
+            "fail"
+          ]
+        },
+        "speed_changed": {
+          "const": false,
+          "description": "Speech is never sped up to fit a scene"
+        }
+      }
+    }
+  }
+}

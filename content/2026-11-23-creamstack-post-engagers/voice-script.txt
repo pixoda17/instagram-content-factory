@@ -1,0 +1,27 @@
+# Voice script for content/2026-11-23-creamstack-post-engagers. One line per segment; the label picks the voice:
+#   EN = en-IN-PrabhatNeural, TA = ta-IN-ValluvarNeural
+# EN lines must match the approved storyboard. Tamil lines must be approved by the owner before publishing.
+
+[scene 1]
+EN: Your competitor already found your next customers. They're sitting in the comments.
+
+[scene 2]
+EN: First, find a busy post in your niche.
+
+[scene 3]
+EN: Paste the post link into Creamstack.
+
+[scene 4]
+EN: It pulls in the people who engaged, with their role and company.
+
+[scene 5]
+EN: Keep the decision-makers. Founders, heads of sales, whoever signs.
+
+[scene 6]
+EN: Then message them about that post. Not a pitch.
+
+[scene 7]
+EN: Let Creamstack's AI draft the first line, then make it yours.
+
+[scene 8]
+EN: Save this for your next prospecting day.

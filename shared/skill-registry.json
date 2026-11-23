@@ -177,6 +177,14 @@
       "stage": "after_S12",
       "full_instructions_phase": 6,
       "path": ".claude/skills/comment-responder"
+    },
+    {
+      "name": "creamstack-ai-voice",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "S8",
+      "full_instructions_phase": 5,
+      "path": ".claude/skills/creamstack-ai-voice"
     }
   ]
 }

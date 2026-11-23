@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "skill": "creamstack-ai-voice",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-23-creamstack-post-engagers",
+    "created_at": "2026-11-23T16:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "voice_source": "ai_tts",
+    "engine": "edge-tts",
+    "file": "content/2026-11-23-creamstack-post-engagers/assets/voice-ai.wav",
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "duration": 28.4,
+    "format": {
+      "sample_rate": 48000,
+      "channels": 1,
+      "codec": "pcm_s16le"
+    },
+    "scenes": [
+      {
+        "n": 1,
+        "start": 0.25,
+        "end": 4.3,
+        "segments": [
+          {
+            "lang": "EN",
+            "voice": "en-IN-PrabhatNeural",
+            "wav": "content/x/assets/voice-ai/segments/scene-01-1-EN.wav",
+            "duration": 3.6
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "start": 4.3,
+        "end": 8.9,
+        "segments": [
+          {
+            "lang": "TA",
+            "voice": "en-IN-PrabhatNeural",
+            "wav": "content/x/assets/voice-ai/segments/scene-02-1-TA.wav",
+            "duration": 4.2
+          }
+        ]
+      }
+    ],
+    "check": "pass",
+    "speed_changed": false
+  }
+}
