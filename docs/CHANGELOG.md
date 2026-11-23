@@ -1,5 +1,20 @@
 # Project changelog
 
+## 0.7.0 — 2026-11-23 — Phase 5 (part 2): voice-synced subtitles, templates, package gate
+- `tools/subtitles.mjs` (transcribe / build / check):
+  - subtitle text comes from the approved script, timing from the recorded voice via whisper.cpp;
+  - refuses recordings that differ from the script;
+  - mobile readability rules.
+- whisper.cpp and the `base.en` model are prepared in `setup-tools.mjs` with pinned SHA-256s, but **not downloaded**
+  (awaiting owner approval).
+- `templates/video/default.json` and its schema hold all visual settings (neutral, not brand-specific).
+  `render.mjs` reads templates, burns voice-synced subtitles, and verifies the original voice file is unchanged.
+- `probe-video.mjs --subtitles` adds the subtitle check to QA.
+- `tools/check-package.mjs`: per-Reel deliverables gate (incomplete / ready for approval / approved /
+  invalidated).
+- Run 001: caption package (3 variants, 9 hashtags, cover text, first comment, alt text), humanizer pass, claims pass.
+- 55 tests.
+
 ## 0.6.0 — 2026-11-23 — Phase 5 (part 1): local video production
 - Installed FFmpeg 9.1 (owner approved) to `.tools/ffmpeg` on D:, with its SHA-256 verified and pinned
   (`tools/setup-tools.mjs`, `tools/tools.lock.json`).

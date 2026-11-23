@@ -51,6 +51,21 @@ node tools/check-memory.mjs
 
 Totals: **41/41 automated tests pass** (video tests skip automatically if FFmpeg is not installed).
 
+### Subtitles, templates and package gate (2026-11-23)
+
+| Requirement | Result | Evidence (`tests/subtitles.test.mjs`, `tests/package.test.mjs`) |
+|---|---|---|
+| Subtitles sync with the recorded voice | **Pass (simulated timings)** | Alignment uses the voice's word times; cues start within 0.15 s of the spoken word; out-of-sync, script-timed or unknown-source subtitles fail. **Not yet run on a real recording**: needs whisper.cpp (awaiting approval) and your voice file |
+| Subtitle text = approved script | **Pass** | A recording matching < 85% of the script is refused (no unreviewed words get published) |
+| Original voice preserved | **Pass** | Render hashes the voice file before and after; the gate re-checks it; a changed byte is detected |
+| Mobile readability | **Pass** | ≤ 2 lines × 32 chars, ≥ 0.8 s, ≤ 20 cps (25 fails), no overlaps, inside video length |
+| Modular templates, no brand template | **Pass** | Only neutral `default.json`; template schema validated; brand templates require a brand kit path |
+| Video QA before final | **Pass** | Gate fails unless QA ran on the current `reel.mp4` with all 15 checks and no fail/not_checked |
+| Caption package alongside the video | **Pass** | Gate requires caption, hashtags, cover text, both claims checks and content audit |
+| Approval before publishing | **Pass** | Approval needs the owner's quote and file hashes; editing the caption afterwards invalidates it |
+
+Totals: **55/55 automated tests pass.**
+
 ## Manual routing checklist (new session)
 
 For each request, confirm Claude loads the expected skill. Only the routing step is checked: there is no

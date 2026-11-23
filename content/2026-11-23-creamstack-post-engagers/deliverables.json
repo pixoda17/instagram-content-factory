@@ -1,0 +1,71 @@
+{
+  "package": "content/2026-11-23-creamstack-post-engagers",
+  "status": "incomplete",
+  "production_complete": false,
+  "items": [
+    {
+      "name": "reel.mp4",
+      "status": "fail",
+      "detail": "only an animatic (timing preview) exists",
+      "file": null
+    },
+    {
+      "name": "original voice preserved",
+      "status": "fail",
+      "detail": "no voiceover in the render",
+      "file": null
+    },
+    {
+      "name": "subtitle file",
+      "status": "fail",
+      "detail": "subtitles not built from the recorded voice yet",
+      "file": null
+    },
+    {
+      "name": "caption",
+      "status": "pass",
+      "detail": "3 variants",
+      "file": "content/2026-11-23-creamstack-post-engagers/10-caption.json"
+    },
+    {
+      "name": "hashtags",
+      "status": "pass",
+      "detail": "9 hashtags",
+      "file": null
+    },
+    {
+      "name": "cover text",
+      "status": "pass",
+      "detail": "Comments are your lead list",
+      "file": null
+    },
+    {
+      "name": "caption claims check",
+      "status": "pass",
+      "detail": "verdict pass",
+      "file": null
+    },
+    {
+      "name": "script claims check",
+      "status": "pass",
+      "detail": "verdict pass",
+      "file": null
+    },
+    {
+      "name": "content audit",
+      "status": "fail",
+      "detail": "content-audit not run on the final package",
+      "file": null
+    },
+    {
+      "name": "QA report",
+      "status": "fail",
+      "detail": "QA was not run on the current reel.mp4",
+      "file": "content/2026-11-23-creamstack-post-engagers/qa-report.json"
+    }
+  ],
+  "approval": {
+    "status": "not_ready"
+  },
+  "checked_at": "2026-11-23T09:24:04.528Z"
+}

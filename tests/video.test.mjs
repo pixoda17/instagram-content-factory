@@ -45,7 +45,7 @@ test("render: video + image + text card with crossfade and voiceover → spec-va
       { duration_s: 1.5, visual_type: "product_image", asset: relp(m.still), camera_movement: "pan_right", transition_out: "cut" },
       { duration_s: 1.5, visual_type: "text_card", asset: null, camera_movement: "static", transition_out: "none" },
     ], m.vo);
-    const r = render(sbPath, { subtitles: true, fast: true });
+    const r = render(sbPath, { previewSubtitles: true, fast: true });
     assert.equal(r.kind, "reel");
     assert.deepEqual(r.placeholders, []);
     assert.equal(r.ai_generated_footage, false);
@@ -145,10 +145,8 @@ test("wrap and subtitle helpers", () => {
   assert.ok(w.every((l) => l.length <= 22));
   assert.ok(w.at(-1).split(" ").length > 1, "no one-word last line");
   assert.equal(wrap("Name · role · company", 22), "Name · role · company");
-  const ass = buildAss([{ duration_s: 2, voiceover: "First, find a busy post." }]);
-  const lines = ass.split("\n").filter((l) => l.startsWith("Dialogue"));
-  assert.equal(lines.length, 2);
-  assert.match(lines[0], /,First, find a$/);
-  assert.match(lines[1], /,busy post.$/);
-  assert.ok(!lines.some((l) => /,post\.$/.test(l)), "no single orphan word");
+  // Preview subtitles: one short sentence stays one cue; a long sentence splits at a clause.
+  const ass = buildAss([{ duration_s: 2, voiceover: "First, find a busy post." }, { duration_s: 4, voiceover: "Then message them about that post. Not a pitch." }]);
+  const lines = ass.split("\n").filter((l) => l.startsWith("Dialogue")).map((l) => l.split(",,0,0,0,,")[1].replace(/\\N/g, " "));
+  assert.deepEqual(lines, ["First, find a busy post.", "Then message them about that post.", "Not a pitch."]);
 });

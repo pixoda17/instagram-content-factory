@@ -76,7 +76,11 @@ and none may be added without the owner's approval.
   screen. Never use the `needs_evidence` statistics. See `memory/brand/marketing-guidelines.md`.
 - Skill versions: active skills live in `.claude/skills/`; proposals in `skills-lab/`. Never edit an active
   skill's behaviour without the `skill-evolution` approval flow. `node tools/check-skills.mjs` must pass.
-- Video: `node tools/render.mjs <storyboard.json> --subtitles` then `node tools/probe-video.mjs <mp4> --storyboard <file>`.
+- Video: see docs/VIDEO-PRODUCTION.md. Order: `tools/subtitles.mjs transcribe|build` (voice-synced, text from the
+  approved script) → `tools/render.mjs --subtitles-file` → `tools/probe-video.mjs --subtitles` + video-qa visual review
+  → content-audit → `tools/check-package.mjs --write`. Never call a Reel finished unless check-package says
+  ready_for_approval; never write approval.md without the owner's explicit words. Never modify the owner's voice file.
+  No brand templates until the owner supplies the brand kit. No downloads (e.g. whisper.cpp) without explicit approval.
   Media tools (FFmpeg now; whisper.cpp, Piper later) live in `.tools/` on D: (C: is full). If a tool is missing,
   say so; do not fake its output.
 - Shell: Windows 11; prefer Node scripts in `tools/` over ad-hoc shell for anything deterministic.

@@ -3,7 +3,7 @@
     "skill": "content-factory",
     "skill_version": "0.1.0",
     "run_id": "2026-11-23-creamstack-post-engagers",
-    "created_at": "2026-11-23T09:08:17.443Z",
+    "created_at": "2026-11-23T09:24:04.048Z",
     "status": "ok",
     "inputs_used": [
       "memory/INDEX.md",
@@ -126,12 +126,31 @@
         ],
         "validated": true,
         "notes": "QA of the animatic: technical checks pass; fails on silent audio, placeholder scenes and missing brand assets (expected for a preview)"
+      },
+      {
+        "id": "S10",
+        "name": "Caption and metadata",
+        "required": true,
+        "status": "in_progress",
+        "skills": [
+          "caption-hashtags",
+          "humanizer",
+          "claims-guard",
+          "content-audit"
+        ],
+        "output_files": [
+          "content/2026-11-23-creamstack-post-engagers/10-caption.json",
+          "content/2026-11-23-creamstack-post-engagers/10b-humanized.json",
+          "content/2026-11-23-creamstack-post-engagers/10d-claims.json"
+        ],
+        "validated": true,
+        "notes": "Caption (3 variants), 9 hashtags, first comment, cover text, alt text done; humanizer 2 edits; claims pass. content-audit runs on the final package after the real video exists"
       }
     ],
     "approval": {
       "status": "none"
     },
-    "next_action": "Owner records shots (shot-list.md), voiceover and brand kit; then set asset paths in storyboard.json, re-render reel.mp4 and re-run QA",
+    "next_action": "Owner: record shots + voiceover, send brand kit, approve whisper.cpp download. Then transcribe → subtitles build → render reel.mp4 → QA → content-audit → check-package → owner approval",
     "open_questions": [
       "Does Past Engagers include reactions, or comments only?",
       "Can the AI icebreaker reference the specific post the prospect engaged with?",

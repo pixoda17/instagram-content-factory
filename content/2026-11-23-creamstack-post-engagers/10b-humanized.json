@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "skill": "humanizer",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-23-creamstack-post-engagers",
+    "created_at": "2026-11-23T09:21:00.807Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-23-creamstack-post-engagers/10-caption.json",
+      "memory/brand/brand-voice.md",
+      "memory/brand/marketing-guidelines.md",
+      ".claude/skills/humanizer/references/ai-tells.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Brand voice is the proposed working voice; owner samples still missing"
+    ]
+  },
+  "result": {
+    "kind": "caption",
+    "original": "Your competitor's comment section is a list of people who care about what you sell.\n\n1. Find a busy post in your niche\n2. Paste the post link into Creamstack\n3. Keep the decision-makers\n4. Message them about that post, not a pitch\n\nSave this for your next prospecting day.\n\n---\n\nCold lists are full of strangers. A busy post in your niche isn't.\n\nEveryone in those comments has already shown they care about the topic. So start there.\n\nCopy the post link and paste it into Creamstack. It pulls in the people who engaged, with their role and company. Keep the founders and sales leads, the people who can say yes.\n\nThen write to them about the post itself. Let the AI draft a first line, and rewrite it until it sounds like you.\n\nSave this so it's there on your next prospecting day.\n\n---\n\nA warmer prospect list in 4 steps ↓\n\n→ Find a post in your niche with lots of comments\n→ Paste its link into Creamstack to see who engaged, with role and company\n→ Keep the decision-makers\n→ Open with the post they engaged with, not your pitch\n\nWhy it works: your first message has a real reason to exist.\n\nSave this for your next prospecting day.",
+    "revised": "Your competitor's comment section is a list of people who care about your topic.\n\n1. Find a busy post in your niche\n2. Paste the post link into Creamstack\n3. Keep the decision-makers\n4. Message them about that post, not a pitch\n\nSave this for your next prospecting day.\n\n---\n\nCold lists are full of strangers. A busy post in your niche isn't.\n\nEveryone in those comments has already shown they care about the topic. So start there.\n\nCopy the post link and paste it into Creamstack. It pulls in the people who engaged, with their role and company. Keep the founders and sales leads, the people who can say yes.\n\nThen write to them about the post itself. Let the AI draft a first line, and rewrite it until it sounds like you.\n\nSave this so it's there on your next prospecting day.\n\n---\n\nA warmer prospect list in 4 steps ↓\n\n→ Find a post in your niche with lots of comments\n→ Paste its link into Creamstack to see who engaged, with role and company\n→ Keep the decision-makers\n→ Open with the post they engaged with, not your pitch\n\nIt works because your first message has a real reason to exist.\n\nSave this for your next prospecting day.",
+    "edits": [
+      {
+        "before": "Your competitor's comment section is a list of people who care about what you sell.",
+        "after": "Your competitor's comment section is a list of people who care about your topic.",
+        "reason": "exaggeration"
+      },
+      {
+        "before": "Why it works: your first message has a real reason to exist.",
+        "after": "It works because your first message has a real reason to exist.",
+        "reason": "ai_phrase"
+      }
+    ],
+    "meaning_preserved": true,
+    "new_claims_added": false
+  }
+}

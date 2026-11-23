@@ -1,27 +1,33 @@
 #!/usr/bin/env node
 // Render a storyboard.json (reel-builder output) to a vertical MP4 with FFmpeg.
-//   node tools/render.mjs <storyboard.json> [--out-dir <dir>] [--subtitles] [--fast]
+//   node tools/render.mjs <storyboard.json> [--template <name>] [--subtitles-file <subtitles.ass>]
+//                         [--preview-subtitles] [--out-dir <dir>] [--fast]
 //
+// Modular: every visual setting comes from templates/video/<name>.json (default: neutral "default").
 // - Scenes with a real asset (video or image) are scaled/cropped to 1080x1920, with simulated camera motion.
-// - Scenes with no asset are rendered as clearly labelled PLACEHOLDER cards. If any placeholder is used, the
-//   output is named animatic.mp4 (a timing preview), never reel.mp4.
-// - text_card scenes are rendered from text (brand logo overlay comes later).
-// - Audio: voiceover file (loudness-normalised to about -14 LUFS) and optional music (ducked under the voice).
-//   With neither, a silent AAC track is added so the file is valid for Instagram.
+// - Scenes without an asset become labelled PLACEHOLDER cards; the output is then animatic.mp4, never reel.mp4.
+// - Subtitles: --subtitles-file burns voice-synced subtitles (tools/subtitles.mjs build). --preview-subtitles
+//   burns script-timed subtitles for previews only; they are recorded as "script-timing" and fail the package gate.
+// - Voiceover: the original file is only read. Its SHA-256 is checked before and after rendering.
+//   The output is loudness-normalised (about -14 LUFS); music is ducked under the voice.
 // - Nothing is AI-generated. render-report.json records exactly what was used.
+import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, writeFileSync, rmSync, copyFileSync, readFileSync } from "node:fs";
 import { join, resolve, dirname, extname, relative, sep } from "node:path";
 import { pathToFileURL } from "node:url";
 import { requireBin, runOrThrow } from "./lib/ffmpeg.mjs";
 import { PROJECT_ROOT, readJson, createAjv, validateData } from "./lib/schemas.mjs";
+import { loadTemplate } from "./lib/template.mjs";
+import { buildCues, toAss, DEFAULT_RULES } from "./lib/subtitles.mjs";
 
 const W = 1080, H = 1920, FPS = 30, XFADE_S = 0.4;
 const XFADE = { crossfade: "fade", slide_left: "slideleft", slide_up: "slideup", zoom: "zoomin", whip: "wipeleft" };
 const VIDEO_EXT = [".mp4", ".mov", ".m4v", ".webm", ".mkv"];
 const IMAGE_EXT = [".jpg", ".jpeg", ".png", ".webp"];
 const rel = (p) => relative(PROJECT_ROOT, p).split(sep).join("/");
+const sha256 = (p) => createHash("sha256").update(readFileSync(p)).digest("hex");
 
-/** Greedy word wrap for drawtext (which does not wrap). */
+/** Balanced word wrap for drawtext (which does not wrap): keeps the greedy line count, avoids one-word last lines. */
 export function wrap(text, max = 22) {
   const greedy = (width) => {
     const lines = [];
@@ -33,7 +39,6 @@ export function wrap(text, max = 22) {
     if (line) lines.push(line);
     return lines;
   };
-  // Balanced: keep the greedy line count but use the narrowest width that achieves it (no one-word last line).
   const n = greedy(max).length;
   const len = String(text).trim().length;
   for (let width = Math.ceil(len / n); width < max; width++) {
@@ -41,13 +46,6 @@ export function wrap(text, max = 22) {
     if (lines.length === n) return lines.join("\n");
   }
   return greedy(max).join("\n");
-}
-
-function findFont() {
-  const candidates = ["C:/Windows/Fonts/arialbd.ttf", "C:/Windows/Fonts/arial.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "/Library/Fonts/Arial Bold.ttf"];
-  const f = candidates.find((p) => existsSync(p));
-  if (!f) throw new Error("No usable font found for on-screen text");
-  return f;
 }
 
 /** Camera motion as a zoompan filter (d=1 → one output frame per input frame). */
@@ -68,48 +66,31 @@ function motion(move, frames) {
   }
 }
 
-function overlayFilter(overlay, textFile) {
-  if (!overlay?.text) return null;
-  const big = overlay.position === "center";
-  const y = overlay.position === "top" ? "300" : overlay.position === "bottom" ? `h-460-text_h` : "(h-text_h)/2";
-  return `drawtext=fontfile=font.ttf:textfile=${textFile}:fontsize=${big ? 68 : 56}:fontcolor=white:line_spacing=14:` +
-    `box=1:boxcolor=black@0.6:boxborderw=28:text_align=C:x=(w-text_w)/2:y=${y}`;
-}
-
-function srtTime(t) {
-  const h = Math.floor(t / 3600), m = Math.floor((t % 3600) / 60), s = Math.floor(t % 60), cs = Math.round((t % 1) * 100);
-  return `${h}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}.${String(cs).padStart(2, "0")}`;
-}
-
-/** ASS subtitles from scene voiceover, split into ~4-word chunks spread evenly over each scene. */
-export function buildAss(scenes) {
-  const head = `[Script Info]\nScriptType: v4.00+\nPlayResX: ${W}\nPlayResY: ${H}\n\n[V4+ Styles]\n` +
-    "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n" +
-    "Style: Sub,Arial,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,1,2,80,80,480,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n";
+/** Script-timed words (each scene's voiceover spread evenly over the scene). Previews only. */
+export function scriptTimedWords(scenes) {
   let t = 0;
-  const lines = [];
+  const words = [];
   for (const sc of scenes) {
-    const words = String(sc.voiceover ?? "").split(/\s+/).filter(Boolean);
-    // Balanced chunks of at most 4 words (5 words → 3 + 2, never 4 + 1).
-    const count = Math.ceil(words.length / 4);
-    const size = Math.ceil(words.length / Math.max(count, 1));
-    const chunks = [];
-    for (let i = 0; i < words.length; i += size) chunks.push(words.slice(i, i + size).join(" "));
-    chunks.forEach((c, i) => {
-      const s = t + (sc.duration_s * i) / chunks.length, e = t + (sc.duration_s * (i + 1)) / chunks.length;
-      lines.push(`Dialogue: 0,${srtTime(s)},${srtTime(e)},Sub,,0,0,0,,${c.replace(/[{}]/g, "")}`);
-    });
+    const ws = String(sc.voiceover ?? "").split(/\s+/).filter(Boolean);
+    ws.forEach((w, i) => words.push({ text: w, start: t + (sc.duration_s * i) / ws.length, end: t + (sc.duration_s * (i + 1)) / ws.length }));
     t += sc.duration_s;
   }
-  return head + lines.join("\n") + "\n";
+  return words;
 }
 
-export function render(storyboardPath, { outDir = null, subtitles = false, fast = false } = {}) {
+/** Preview ASS from script timing (NOT synced to a voice). */
+export function buildAss(scenes, tpl = loadTemplate("default")) {
+  return toAss(buildCues(scriptTimedWords(scenes), { ...DEFAULT_RULES, ...tpl.subtitles.rules }), tpl.subtitles.style);
+}
+
+export function render(storyboardPath, { outDir = null, template = "default", subtitlesFile = null, previewSubtitles = false, fast = false } = {}) {
   const ffmpeg = requireBin("ffmpeg");
+  const tpl = loadTemplate(template);
   const sbFile = resolve(storyboardPath);
   const sb = readJson(sbFile);
   const check = validateData(createAjv(), PROJECT_ROOT, "reel-builder", sb);
   if (!check.valid) throw new Error(`storyboard is invalid:\n  ${check.errors.join("\n  ")}`);
+  if (subtitlesFile && previewSubtitles) throw new Error("use either --subtitles-file or --preview-subtitles, not both");
   const { scenes, audio } = sb.result;
   const pkg = dirname(sbFile);
   const out = resolve(outDir ?? join(pkg, "output"));
@@ -117,9 +98,17 @@ export function render(storyboardPath, { outDir = null, subtitles = false, fast 
   rmSync(work, { recursive: true, force: true });
   mkdirSync(work, { recursive: true });
   mkdirSync(out, { recursive: true });
-  copyFileSync(findFont(), join(work, "font.ttf"));
+  const font = tpl.fonts.candidates.find((p) => existsSync(p));
+  if (!font) throw new Error(`template ${tpl.name}: none of its fonts exist on this machine`);
+  copyFileSync(font, join(work, "font.ttf"));
   const enc = ["-c:v", "libx264", "-preset", fast ? "veryfast" : "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-r", String(FPS)];
-  const report = { storyboard: rel(sbFile), scenes: [], placeholders: [], warnings: [], ai_generated_footage: false };
+  const report = { storyboard: rel(sbFile), template: tpl.name, brand_specific_template: tpl.brand_specific, scenes: [], placeholders: [], warnings: [], ai_generated_footage: false };
+  const ov = tpl.overlay;
+
+  // Voiceover: hash first; the original file is never written.
+  const voFile = audio.voiceover?.file ? resolve(PROJECT_ROOT, audio.voiceover.file) : null;
+  const hasVo = Boolean(voFile && existsSync(voFile));
+  const voHashBefore = hasVo ? sha256(voFile) : null;
 
   const segLens = [];
   scenes.forEach((sc, idx) => {
@@ -130,8 +119,7 @@ export function render(storyboardPath, { outDir = null, subtitles = false, fast 
     const assetPath = sc.asset ? resolve(PROJECT_ROOT, sc.asset) : null;
     const ext = assetPath ? extname(assetPath).toLowerCase() : "";
     const filters = [];
-    let inputs;
-    let kind;
+    let inputs, kind;
     if (assetPath && existsSync(assetPath) && (VIDEO_EXT.includes(ext) || IMAGE_EXT.includes(ext))) {
       kind = VIDEO_EXT.includes(ext) ? "video" : "image";
       inputs = kind === "video" ? ["-i", assetPath] : ["-loop", "1", "-framerate", String(FPS), "-i", assetPath];
@@ -141,19 +129,22 @@ export function render(storyboardPath, { outDir = null, subtitles = false, fast 
       if (mv) filters.push(mv);
     } else if (sc.visual_type === "text_card") {
       kind = "text_card";
-      inputs = ["-f", "lavfi", "-i", `color=c=0x111827:s=${W}x${H}:r=${FPS}:d=${len}`];
-      if (!sc.asset) report.warnings.push(`scene ${sc.n}: text card rendered without logo/brand assets`);
+      inputs = ["-f", "lavfi", "-i", `color=c=${tpl.text_card.background}:s=${W}x${H}:r=${FPS}:d=${len}`];
+      if (!tpl.end_card.logo) report.warnings.push(`scene ${sc.n}: text card rendered without a logo (no brand kit yet)`);
     } else {
       kind = "placeholder";
       if (sc.asset) report.warnings.push(`scene ${sc.n}: asset not found or unsupported: ${sc.asset}`);
       report.placeholders.push(sc.n);
-      inputs = ["-f", "lavfi", "-i", `color=c=0x2b2f36:s=${W}x${H}:r=${FPS}:d=${len}`];
+      const ph = tpl.placeholder;
+      inputs = ["-f", "lavfi", "-i", `color=c=${ph.background}:s=${W}x${H}:r=${FPS}:d=${len}`];
       writeFileSync(join(work, `ph${sc.n}.txt`), `PLACEHOLDER ${sc.n}: ${sc.visual_type.replace(/_/g, " ")}\n${wrap(sc.subject, 34)}`);
-      filters.push(`drawtext=fontfile=font.ttf:textfile=ph${sc.n}.txt:fontsize=36:fontcolor=0xF5C542:line_spacing=8:text_align=C:x=(w-text_w)/2:y=500`);
+      filters.push(`drawtext=fontfile=font.ttf:textfile=ph${sc.n}.txt:fontsize=${ph.font_size}:fontcolor=${ph.font_colour}:line_spacing=8:text_align=C:x=(w-text_w)/2:y=${ph.y}`);
     }
     if (sc.text_overlay?.text) {
-      writeFileSync(join(work, `ov${sc.n}.txt`), wrap(sc.text_overlay.text, sc.text_overlay.position === "center" ? 22 : 26));
-      filters.push(overlayFilter(sc.text_overlay, `ov${sc.n}.txt`));
+      const pos = ov.positions[sc.text_overlay.position] ?? ov.positions.center;
+      writeFileSync(join(work, `ov${sc.n}.txt`), wrap(sc.text_overlay.text, pos.wrap));
+      filters.push(`drawtext=fontfile=font.ttf:textfile=ov${sc.n}.txt:fontsize=${pos.font_size}:fontcolor=${ov.font_colour}:line_spacing=${ov.line_spacing}:` +
+        `box=1:boxcolor=${ov.box_colour}:boxborderw=${ov.box_border}:text_align=C:x=(w-text_w)/2:y=${pos.y}`);
     }
     filters.push("format=yuv420p");
     const seg = `seg${String(sc.n).padStart(2, "0")}.mp4`;
@@ -162,10 +153,9 @@ export function render(storyboardPath, { outDir = null, subtitles = false, fast 
     report.scenes.push({ n: sc.n, kind, asset: kind === "video" || kind === "image" ? sc.asset : null, duration_s: sc.duration_s, transition_out: isLast ? "none" : sc.transition_out });
   });
 
-  // Join segments: xfade where the storyboard asks for a transition, plain concat for cuts.
+  // Join segments. Every link gets the same timebase (AVTB) so xfade can follow concat and vice versa.
   const total = scenes.reduce((s, x) => s + x.duration_s, 0);
   const inputs = segLens.flatMap((_, i) => ["-i", `seg${String(scenes[i].n).padStart(2, "0")}.mp4`]);
-  // Every link gets the same timebase (AVTB) so xfade can follow concat and vice versa.
   const parts = segLens.map((_, i) => `[${i}:v]setpts=PTS-STARTPTS,fps=${FPS},settb=AVTB,setsar=1[s${i}]`);
   let acc = "s0", accLen = segLens[0];
   for (let i = 1; i < segLens.length; i++) {
@@ -181,8 +171,21 @@ export function render(storyboardPath, { outDir = null, subtitles = false, fast 
     }
     acc = outLabel;
   }
+  let subtitles = null;
+  if (subtitlesFile) {
+    const src = resolve(subtitlesFile);
+    if (!existsSync(src)) throw new Error(`subtitles file not found: ${subtitlesFile}`);
+    const metaFile = join(dirname(src), "subtitles.json");
+    const meta = existsSync(metaFile) ? readJson(metaFile) : null;
+    copyFileSync(src, join(work, "subs.ass"));
+    subtitles = { source: meta?.source ?? "unknown", file: rel(src) };
+    if (meta?.voice_sha256 && hasVo && meta.voice_sha256 !== voHashBefore) throw new Error("subtitles were built from a different voice recording than the storyboard's voiceover file");
+  } else if (previewSubtitles) {
+    writeFileSync(join(work, "subs.ass"), buildAss(scenes, tpl));
+    subtitles = { source: "script-timing", file: null };
+    report.warnings.push("subtitles are script-timed (preview only), not synced to a recorded voice");
+  }
   if (subtitles) {
-    writeFileSync(join(work, "subs.ass"), buildAss(scenes));
     parts.push(`[${acc}]ass=subs.ass:fontsdir=.[vsub]`);
     acc = "vsub";
   }
@@ -190,9 +193,7 @@ export function render(storyboardPath, { outDir = null, subtitles = false, fast 
   // Audio.
   const audioInputs = [];
   const n = segLens.length;
-  const voFile = audio.voiceover?.file ? resolve(PROJECT_ROOT, audio.voiceover.file) : null;
   const musicFile = audio.music?.file ? resolve(PROJECT_ROOT, audio.music.file) : null;
-  const hasVo = Boolean(voFile && existsSync(voFile));
   const hasMusic = Boolean(musicFile && existsSync(musicFile));
   if (audio.voiceover?.mode !== "none" && !hasVo) report.warnings.push("voiceover planned but no voiceover file found: rendered without voice");
   if (audio.music?.file && !hasMusic) report.warnings.push(`music file not found: ${audio.music.file}`);
@@ -218,6 +219,7 @@ export function render(storyboardPath, { outDir = null, subtitles = false, fast 
   }
   const name = report.placeholders.length ? "animatic" : "reel";
   const outFile = join(out, `${name}.mp4`);
+  if (hasVo && resolve(outFile) === voFile) throw new Error("output path would overwrite the voiceover file");
   writeFileSync(join(work, "graph.txt"), parts.join(";\n"));
   runOrThrow(ffmpeg, ["-y", "-hide_banner", "-loglevel", "error", ...inputs, ...audioInputs,
     "-/filter_complex", "graph.txt", "-map", `[${acc}]`, "-map", aLabel.includes(":") ? aLabel : `[${aLabel}]`,
@@ -226,9 +228,15 @@ export function render(storyboardPath, { outDir = null, subtitles = false, fast 
   const cover = join(out, `${name}-cover.jpg`);
   runOrThrow(ffmpeg, ["-y", "-hide_banner", "-loglevel", "error", "-ss", String(Math.min(1, total / 2)), "-i", outFile, "-frames:v", "1", "-q:v", "3", cover]);
 
+  let voiceover = null;
+  if (hasVo) {
+    const after = sha256(voFile);
+    if (after !== voHashBefore) throw new Error("the original voiceover file changed during rendering");
+    voiceover = { file: rel(voFile), sha256: voHashBefore, unchanged: true };
+  }
   Object.assign(report, {
-    output: rel(outFile), cover: rel(cover), kind: name, total_duration_s: total, subtitles,
-    voiceover: hasVo ? rel(voFile) : null, music: hasMusic ? rel(musicFile) : null, rendered_at: new Date().toISOString(),
+    output: rel(outFile), output_sha256: sha256(outFile), cover: rel(cover), kind: name, total_duration_s: total,
+    subtitles, voiceover, music: hasMusic ? rel(musicFile) : null, rendered_at: new Date().toISOString(),
   });
   writeFileSync(join(out, "render-report.json"), JSON.stringify(report, null, 2) + "\n");
   rmSync(work, { recursive: true, force: true });
@@ -237,13 +245,15 @@ export function render(storyboardPath, { outDir = null, subtitles = false, fast 
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   const args = process.argv.slice(2);
-  const i = args.indexOf("--out-dir");
-  const sb = args.find((x, j) => !x.startsWith("--") && args[j - 1] !== "--out-dir");
+  const get = (f) => { const i = args.indexOf(f); return i > -1 ? args[i + 1] : null; };
+  const valued = ["--out-dir", "--template", "--subtitles-file"];
+  const sb = args.find((x, j) => !x.startsWith("--") && !valued.includes(args[j - 1]));
   try {
-    if (!sb) throw new Error("usage: node tools/render.mjs <storyboard.json> [--out-dir <dir>] [--subtitles] [--fast]");
-    const r = render(sb, { outDir: i > -1 ? args[i + 1] : null, subtitles: args.includes("--subtitles"), fast: args.includes("--fast") });
-    console.log(`RENDERED ${r.output} (${r.kind}, ${r.total_duration_s} s)`);
+    if (!sb) throw new Error("usage: node tools/render.mjs <storyboard.json> [--template <name>] [--subtitles-file <ass>] [--preview-subtitles] [--out-dir <dir>] [--fast]");
+    const r = render(sb, { outDir: get("--out-dir"), template: get("--template") ?? "default", subtitlesFile: get("--subtitles-file"), previewSubtitles: args.includes("--preview-subtitles"), fast: args.includes("--fast") });
+    console.log(`RENDERED ${r.output} (${r.kind}, ${r.total_duration_s} s, template ${r.template})`);
     if (r.placeholders.length) console.log(`  placeholders for scenes: ${r.placeholders.join(", ")} (timing preview only, not a finished Reel)`);
+    if (r.voiceover) console.log(`  voiceover preserved: ${r.voiceover.file} (sha256 unchanged)`);
     for (const w of r.warnings) console.log(`  warning: ${w}`);
   } catch (e) {
     console.error(`ERROR: ${e.message}`);

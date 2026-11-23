@@ -1,0 +1,51 @@
+{
+  "$schema": "./template.schema.json",
+  "name": "default",
+  "description": "Neutral, brand-free style. Brand templates (e.g. creamstack.json) are added only after the owner supplies the brand kit.",
+  "brand_specific": false,
+  "fonts": {
+    "candidates": [
+      "C:/Windows/Fonts/arialbd.ttf",
+      "C:/Windows/Fonts/arial.ttf",
+      "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+      "/Library/Fonts/Arial Bold.ttf"
+    ]
+  },
+  "overlay": {
+    "box_colour": "black@0.6",
+    "box_border": 28,
+    "font_colour": "white",
+    "line_spacing": 14,
+    "positions": {
+      "top": { "y": "300", "font_size": 56, "wrap": 26 },
+      "center": { "y": "(h-text_h)/2", "font_size": 68, "wrap": 22 },
+      "bottom": { "y": "h-460-text_h", "font_size": 56, "wrap": 26 }
+    }
+  },
+  "text_card": { "background": "0x111827" },
+  "placeholder": { "background": "0x2b2f36", "font_colour": "0xF5C542", "font_size": 36, "y": "500" },
+  "subtitles": {
+    "style": {
+      "font": "Arial",
+      "size": 60,
+      "bold": 1,
+      "primary": "&H00FFFFFF",
+      "outline_colour": "&H00000000",
+      "back": "&H64000000",
+      "outline": 4,
+      "shadow": 1,
+      "margin_v": 480,
+      "margin_h": 80
+    },
+    "rules": {
+      "max_chars_per_line": 32,
+      "max_lines": 2,
+      "min_duration_s": 0.8,
+      "max_cps_warn": 20,
+      "max_cps_fail": 25,
+      "sync_tolerance_s": 0.15,
+      "tail_s": 0.25
+    }
+  },
+  "end_card": { "logo": null }
+}

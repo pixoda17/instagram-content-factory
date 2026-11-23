@@ -9,7 +9,9 @@
       "Bash(node --test:*)",
       "Bash(pnpm test:*)",
       "Bash(node tools/render.mjs:*)",
-      "Bash(node tools/probe-video.mjs:*)"
+      "Bash(node tools/probe-video.mjs:*)",
+      "Bash(node tools/subtitles.mjs:*)",
+      "Bash(node tools/check-package.mjs:*)"
     ],
     "deny": [
       "Read(./.env)",

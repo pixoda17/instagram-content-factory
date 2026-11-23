@@ -1,0 +1,78 @@
+// Align the approved script's words to word timestamps recognised from the owner's recorded voice.
+// Subtitle TEXT always comes from the approved script; TIMING comes from the real voice.
+
+/** Lower-case, strip punctuation and possessive/curly quotes for matching. */
+export function norm(w) {
+  return String(w).toLowerCase().replace(/[’‘]/g, "'").replace(/'s$/, "").replace(/[^a-z0-9']/g, "").replace(/'/g, "");
+}
+
+function editDistance(a, b) {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++)
+    for (let j = 1; j <= b.length; j++)
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+  return d[a.length][b.length];
+}
+
+/** Similar enough to count as the same spoken word (handles small recognition slips, e.g. "creamstacks"). */
+export function similar(a, b) {
+  if (!a || !b) return false;
+  if (a === b) return true;
+  const max = Math.max(a.length, b.length);
+  return max >= 4 && editDistance(a, b) <= (max >= 8 ? 2 : 1);
+}
+
+/**
+ * Global alignment (Needleman–Wunsch) of script tokens to recognised words.
+ * @param {string[]} scriptWords  words as written in the approved script (punctuation kept)
+ * @param {{word:string,start:number,end:number}[]} heard  recognised words with times in seconds
+ * @returns {{ words: {text,start,end,matched:boolean}[], coverage:number, extra:string[] }}
+ */
+export function alignScript(scriptWords, heard) {
+  const S = scriptWords.map(norm), Hn = heard.map((h) => norm(h.word));
+  const n = S.length, m = Hn.length;
+  const score = Array.from({ length: n + 1 }, () => new Float64Array(m + 1));
+  const back = Array.from({ length: n + 1 }, () => new Uint8Array(m + 1)); // 1 diag, 2 up (skip script), 3 left (skip heard)
+  const GAP = -1;
+  for (let i = 1; i <= n; i++) { score[i][0] = i * GAP; back[i][0] = 2; }
+  for (let j = 1; j <= m; j++) { score[0][j] = j * GAP; back[0][j] = 3; }
+  for (let i = 1; i <= n; i++) {
+    for (let j = 1; j <= m; j++) {
+      const diag = score[i - 1][j - 1] + (similar(S[i - 1], Hn[j - 1]) ? 2 : -1);
+      const up = score[i - 1][j] + GAP, left = score[i][j - 1] + GAP;
+      const best = Math.max(diag, up, left);
+      score[i][j] = best;
+      back[i][j] = best === diag ? 1 : best === up ? 2 : 3;
+    }
+  }
+  const match = new Array(n).fill(-1);
+  const extra = [];
+  for (let i = n, j = m; i > 0 || j > 0;) {
+    const b = i > 0 && j > 0 ? back[i][j] : i > 0 ? 2 : 3;
+    if (b === 1) { if (similar(S[i - 1], Hn[j - 1])) match[i - 1] = j - 1; else extra.unshift(heard[j - 1].word); i--; j--; }
+    else if (b === 2) i--;
+    else { extra.unshift(heard[j - 1].word); j--; }
+  }
+  // Timing: matched words use the voice timestamps; unmatched words are interpolated between neighbours.
+  const words = scriptWords.map((text, i) => (match[i] >= 0
+    ? { text, start: heard[match[i]].start, end: heard[match[i]].end, matched: true }
+    : { text, start: null, end: null, matched: false }));
+  for (let i = 0; i < words.length; i++) {
+    if (words[i].matched) continue;
+    let p = i - 1; while (p >= 0 && !words[p].matched) p--;
+    let q = i + 1; while (q < words.length && !words[q].matched) q++;
+    const t0 = p >= 0 ? words[p].end : (q < words.length ? Math.max(0, words[q].start - 0.4) : 0);
+    const t1 = q < words.length ? words[q].start : t0 + 0.4 * (q - p - 1);
+    const slots = q - p - 1, k = i - p;
+    words[i].start = t0 + ((t1 - t0) * (k - 1)) / slots;
+    words[i].end = t0 + ((t1 - t0) * k) / slots;
+  }
+  const matched = words.filter((w) => w.matched).length;
+  return { words, coverage: n ? matched / n : 0, extra };
+}
+
+/** Split the approved script into words, keeping punctuation attached (for display). */
+export function scriptToWords(script) {
+  return script.result.beats.flatMap((b) => String(b.voiceover ?? "").split(/\s+/).filter(Boolean));
+}

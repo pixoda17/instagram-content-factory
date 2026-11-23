@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Measure a rendered Reel and score it against shared/rubrics/video-qa-thresholds.md.
-//   node tools/probe-video.mjs <video.mp4> [--storyboard <storyboard.json>] [--out <report.json>]
+//   node tools/probe-video.mjs <video.mp4> [--storyboard <storyboard.json>] [--subtitles <subtitles.srt>] [--out <report.json>]
 // Produces only "probe" checks. Visual checks (readability, safe zones, scene and brand consistency) are added
 // by the video-qa skill from sampled frames.
 import { createHash } from "node:crypto";
@@ -9,6 +9,7 @@ import { resolve, relative, sep } from "node:path";
 import { pathToFileURL } from "node:url";
 import { requireBin, run, runOrThrow } from "./lib/ffmpeg.mjs";
 import { PROJECT_ROOT, readJson } from "./lib/schemas.mjs";
+import { check as checkSubtitles } from "./subtitles.mjs";
 
 const rel = (p) => relative(PROJECT_ROOT, p).split(sep).join("/");
 const num = (s) => { if (!s) return null; const [a, b] = String(s).split("/").map(Number); return b ? a / b : a; };
@@ -34,7 +35,7 @@ function hasFaststart(path) {
   } finally { closeSync(fd); }
 }
 
-export function probe(videoPath, { storyboard = null, config = readJson(resolve(PROJECT_ROOT, "config/factory.config.json")) } = {}) {
+export function probe(videoPath, { storyboard = null, subtitles = null, config = readJson(resolve(PROJECT_ROOT, "config/factory.config.json")) } = {}) {
   const ffprobe = requireBin("ffprobe");
   const ffmpeg = requireBin("ffmpeg");
   const info = JSON.parse(runOrThrow(ffprobe, ["-v", "error", "-show_streams", "-show_format", "-of", "json", videoPath]).stdout);
@@ -108,6 +109,12 @@ export function probe(videoPath, { storyboard = null, config = readJson(resolve(
   add("frozen_frames", m.longest_freeze_s > 1 ? "warn" : "pass", `longest ${m.longest_freeze_s} s (check in visual review if planned)`);
   if (!silent && voExpected) add("silence", m.longest_silence_s > 1.5 ? "warn" : "pass", `longest ${m.longest_silence_s} s`);
   add("export_integrity", m.decode_errors === 0 ? "pass" : "fail", `${m.decode_errors} decode error line(s)`);
+  if (subtitles) {
+    // Readability + sync with the recorded voice (tools/subtitles.mjs); the burned-in look is checked visually.
+    const r = checkSubtitles(subtitles.srt, { metaFile: subtitles.meta, video: videoPath });
+    const detail = r.problems.length ? r.problems.slice(0, 4).join("; ") : "readable, synced to the recorded voice";
+    add("subtitles", r.result, `${r.stats.cues} cues${r.stats.max_sync_offset_s !== null ? `, max sync offset ${r.stats.max_sync_offset_s.toFixed(3)} s` : ""}: ${detail}`);
+  }
 
   const sha256 = createHash("sha256").update(readFileSync(videoPath)).digest("hex");
   return { video_path: rel(videoPath), sha256, measurements: m, checks };
@@ -116,11 +123,13 @@ export function probe(videoPath, { storyboard = null, config = readJson(resolve(
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   const args = process.argv.slice(2);
   const get = (f) => { const i = args.indexOf(f); return i > -1 ? args[i + 1] : null; };
-  const video = args.find((x, i) => !x.startsWith("--") && !["--storyboard", "--out"].includes(args[i - 1]));
+  const video = args.find((x, i) => !x.startsWith("--") && !["--storyboard", "--out", "--subtitles"].includes(args[i - 1]));
   try {
     if (!video || !existsSync(video)) throw new Error("usage: node tools/probe-video.mjs <video.mp4> [--storyboard <file>] [--out <file>]");
     const sbPath = get("--storyboard");
-    const report = probe(resolve(video), { storyboard: sbPath ? readJson(resolve(sbPath)) : null });
+    const srt = get("--subtitles");
+    const subtitles = srt ? { srt: resolve(srt), meta: resolve(srt).replace(/\.srt$/, ".json") } : null;
+    const report = probe(resolve(video), { storyboard: sbPath ? readJson(resolve(sbPath)) : null, subtitles });
     const json = JSON.stringify(report, null, 2) + "\n";
     if (get("--out")) writeFileSync(resolve(get("--out")), json);
     for (const c of report.checks) console.log(`${c.result.toUpperCase().padEnd(11)} ${c.check.padEnd(16)} ${c.value}`);
