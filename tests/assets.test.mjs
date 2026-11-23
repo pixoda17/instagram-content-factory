@@ -16,7 +16,8 @@ const RUN = join(PROJECT_ROOT, "content/2026-11-23-creamstack-post-engagers");
 
 function pkgWithStoryboard() {
   const dir = makeTemp("icf-assets-");
-  copyFileSync(join(RUN, "storyboard.json"), join(dir, "storyboard.json"));
+  // Independent fixture: run-001 storyboard as it was before the AI-voice re-timing (commit 22a054f).
+  copyFileSync(join(PROJECT_ROOT, "tests/fixtures/run-001/storyboard.original.json"), join(dir, "storyboard.json"));
   return dir;
 }
 

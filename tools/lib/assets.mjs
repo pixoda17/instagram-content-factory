@@ -4,6 +4,8 @@ import { createHash } from "node:crypto";
 import { join, resolve, extname } from "node:path";
 import { PROJECT_ROOT, readJson, createAjv, formatErrors } from "./schemas.mjs";
 import { requireBin, runOrThrow } from "./ffmpeg.mjs";
+import { loadFacts } from "./memory.mjs";
+import { validateAnimation, approvedCorpus } from "./animations.mjs";
 
 const sha256File = (p) => createHash("sha256").update(readFileSync(p)).digest("hex");
 
@@ -66,6 +68,7 @@ export function checkAssets(pkg, storyboard, manifest = loadManifest(pkg)) {
   const shots = new Map((storyboard.result.shots_to_film ?? []).map((s) => [s.scene, s.description]));
   const byN = new Map((manifest?.scenes ?? []).map((s) => [s.n, s]));
   const report = { manifest: manifest ? "content/…/assets.json" : null, scenes: [], voiceover: null, brand_kit: null, ready: false };
+  const { facts } = loadFacts(PROJECT_ROOT);
   scenes.forEach((sc, idx) => {
     const isLast = idx === scenes.length - 1;
     const needed = sc.duration_s + (!isLast && XFADE.includes(sc.transition_out) ? XFADE_PAD_S : 0);
@@ -77,7 +80,16 @@ export function checkAssets(pkg, storyboard, manifest = loadManifest(pkg)) {
       return;
     }
     if (!entry) { r.status = "missing"; r.problems.push(`no recording supplied for scene ${sc.n} (${manifest?.scenes?.length ? "scene not listed in assets.json" : "create assets.json with: node tools/assets.mjs init <run>"})`); return; }
-    if (!entry.file) { r.status = "missing"; r.problems.push(`no recording supplied for scene ${sc.n}`); return; }
+    if (!entry.file && entry.animation) {
+      // Animation-first scene: no recording needed. Text must come from the approved script or verified facts.
+      r.kind = "animation";
+      r.animation = entry.animation.type;
+      r.needs = `Animation (${entry.animation.type}); no recording needed.`;
+      r.problems.push(...validateAnimation(entry.animation, { corpus: approvedCorpus(storyboard, facts), facts }));
+      if (r.problems.length) r.status = "problem";
+      return;
+    }
+    if (!entry.file) { r.status = "missing"; r.problems.push(`no recording or animation for scene ${sc.n} (add a recording file, or an "animation" block in assets.json)`); return; }
     const path = resolve(PROJECT_ROOT, entry.file);
     if (!existsSync(path)) { r.status = "problem"; r.problems.push(`file not found: ${entry.file}`); return; }
     const ext = extname(path).toLowerCase();
@@ -139,6 +151,7 @@ function readdirJson(dir) {
 
 export function checklistMarkdown(report, storyboard, runDir) {
   const icon = { ok: "✅", missing: "⬜ missing", problem: "❌ problem" };
+  // A scene is ready with either a real recording or a validated animation.
   let t = 0;
   const rows = report.scenes.map((s) => {
     const sc = storyboard.result.scenes.find((x) => x.n === s.n);

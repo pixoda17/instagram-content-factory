@@ -1,0 +1,70 @@
+{
+  "note": "AUDITION ONLY - not final content. Tamil text is a draft translation for comparison and needs owner approval.",
+  "auditions": [
+    {
+      "id": "en-1-prabhat-current",
+      "voice": "en-IN-PrabhatNeural",
+      "lang": "EN",
+      "text": "The warmest leads on LinkedIn aren't in search. They're in the comments. Paste the post link into Creamstack, and keep the decision-makers."
+    },
+    {
+      "id": "en-2-prabhat-slower",
+      "voice": "en-IN-PrabhatNeural",
+      "lang": "EN",
+      "text": "The warmest leads on LinkedIn aren't in search. They're in the comments. Paste the post link into Creamstack, and keep the decision-makers.",
+      "rate": "-6%"
+    },
+    {
+      "id": "en-3-andrew-multilingual",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "lang": "EN",
+      "text": "The warmest leads on LinkedIn aren't in search. They're in the comments. Paste the post link into Creamstack, and keep the decision-makers."
+    },
+    {
+      "id": "en-4-brian-multilingual",
+      "voice": "en-US-BrianMultilingualNeural",
+      "lang": "EN",
+      "text": "The warmest leads on LinkedIn aren't in search. They're in the comments. Paste the post link into Creamstack, and keep the decision-makers."
+    },
+    {
+      "id": "en-5-william-multilingual",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "lang": "EN",
+      "text": "The warmest leads on LinkedIn aren't in search. They're in the comments. Paste the post link into Creamstack, and keep the decision-makers."
+    },
+    {
+      "id": "ta-1-valluvar-current",
+      "voice": "ta-IN-ValluvarNeural",
+      "lang": "TA",
+      "text": "LinkedIn-ல் சிறந்த வாடிக்கையாளர்கள் தேடலில் இல்லை. அவர்கள் கமெண்ட்களில் இருக்கிறார்கள். போஸ்ட் லிங்கை Creamstack-ல் பேஸ்ட் செய்யுங்கள்."
+    },
+    {
+      "id": "ta-2-valluvar-brand-tamil",
+      "voice": "ta-IN-ValluvarNeural",
+      "lang": "TA",
+      "text": "LinkedIn-ல் சிறந்த வாடிக்கையாளர்கள் தேடலில் இல்லை. அவர்கள் கமெண்ட்களில் இருக்கிறார்கள். போஸ்ட் லிங்கை Creamstack-ல் பேஸ்ட் செய்யுங்கள்.",
+      "pronunciation": {
+        "Creamstack": "க்ரீம்ஸ்டாக்",
+        "LinkedIn": "லிங்க்ட்இன்"
+      }
+    },
+    {
+      "id": "ta-3-kumar-sri-lanka",
+      "voice": "ta-LK-KumarNeural",
+      "lang": "TA",
+      "text": "LinkedIn-ல் சிறந்த வாடிக்கையாளர்கள் தேடலில் இல்லை. அவர்கள் கமெண்ட்களில் இருக்கிறார்கள். போஸ்ட் லிங்கை Creamstack-ல் பேஸ்ட் செய்யுங்கள்."
+    },
+    {
+      "id": "ta-4-surya-malaysia",
+      "voice": "ta-MY-SuryaNeural",
+      "lang": "TA",
+      "text": "LinkedIn-ல் சிறந்த வாடிக்கையாளர்கள் தேடலில் இல்லை. அவர்கள் கமெண்ட்களில் இருக்கிறார்கள். போஸ்ட் லிங்கை Creamstack-ல் பேஸ்ட் செய்யுங்கள்."
+    },
+    {
+      "id": "ta-5-anbu-singapore",
+      "voice": "ta-SG-AnbuNeural",
+      "lang": "TA",
+      "text": "LinkedIn-ல் சிறந்த வாடிக்கையாளர்கள் தேடலில் இல்லை. அவர்கள் கமெண்ட்களில் இருக்கிறார்கள். போஸ்ட் லிங்கை Creamstack-ல் பேஸ்ட் செய்யுங்கள்."
+    }
+  ]
+}

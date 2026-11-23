@@ -99,5 +99,21 @@
   "end_card": {
     "logo": null,
     "recap": true
+  },
+  "animation": {
+    "background": {
+      "c0": "0x0f141b",
+      "c1": "0x1c2432"
+    },
+    "text": "white",
+    "accent": "0x6366F1",
+    "accent_soft": "0xE0E7FF",
+    "card": "white",
+    "card_header": "0xF3F4F6",
+    "card_text": "0x111827",
+    "row": "0xF9FAFB",
+    "skeleton": "0xE5E7EB",
+    "muted": "0x9CA3AF",
+    "label_box": "black@0.35"
   }
 }

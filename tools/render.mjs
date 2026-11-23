@@ -10,7 +10,9 @@
 // PREVIEW mode may use labelled placeholders and writes output/previews/preview-<time>.mp4. Neither mode ever
 // touches output/animatic.mp4 or any other existing preview.
 //
-// Footage comes only from the owner's files listed in content/<run>/assets.json (file, in/out, layout, focus, blur).
+// Footage comes only from the owner's files listed in content/<run>/assets.json (file, in/out, layout, focus, blur),
+// or a scene is animation-first (assets.json "animation": kinetic_text, ui_mockup, dashboard_cards, workflow, counter,
+// brand_reveal, cta). Recordings are optional; conceptual UI is labelled "Illustrative".
 // Layouts: "framed" = whole screen recording in a rounded card on a gradient; "fill" = crop to the focus area and fill
 // the frame. Motion: eased zoom/pan, text fade-and-rise, progress bar, end-card recap of the script's own steps.
 // Every visual setting comes from templates/video/<name>.json. Nothing is AI-generated.
@@ -23,6 +25,7 @@ import { PROJECT_ROOT, readJson, createAjv, validateData } from "./lib/schemas.m
 import { loadTemplate } from "./lib/template.mjs";
 import { buildCues, toAss, DEFAULT_RULES } from "./lib/subtitles.mjs";
 import { loadManifest, checkAssets, probeMedia, effectiveLayout, VIDEO_EXT, IMAGE_EXT, XFADE_PAD_S } from "./lib/assets.mjs";
+import { animationScene } from "./lib/animations.mjs";
 
 const W = 1080, H = 1920, FPS = 30, XFADE_S = XFADE_PAD_S;
 const XFADE = { crossfade: "fade", slide_left: "slideleft", slide_up: "slideup", zoom: "zoomin", whip: "wipeleft" };
@@ -184,6 +187,10 @@ export function render(storyboardPath, { mode = "final", outDir = null, template
   const hasVo = Boolean(voFile && existsSync(voFile));
   const voHashBefore = hasVo ? sha256(voFile) : null;
 
+  // Voice word timings (from the voice-synced subtitles) drive kinetic typography in animation scenes.
+  const subMetaPath = subtitlesFile ? join(dirname(resolve(subtitlesFile)), "subtitles.json") : null;
+  const voiceWords = subMetaPath && existsSync(subMetaPath) ? (readJson(subMetaPath).words ?? []) : [];
+
   // Steps shown on the end card come from the storyboard's own step overlays (nothing invented).
   const steps = scenes.map((s) => s.text_overlay?.text ?? "").filter((t) => /^Step \d+:/i.test(t));
 
@@ -245,6 +252,15 @@ export function render(storyboardPath, { mode = "final", outDir = null, template
         } else g.push(`[${n0}:v]format=yuv420p[bg]`, `[bg][card]overlay=${cx}:${cy}[base]`);
       }
       report.scenes.push({ n: sc.n, kind, layout, asset: assetRel, in: entry?.in ?? 0, focus, blur_areas: (entry?.blur ?? []).length, duration_s: sc.duration_s });
+    } else if (entry?.animation) {
+      // Animation-first scene (no recording): kinetic text timed to the voice's words, illustrative UI, cards, etc.
+      kind = "animation";
+      const sceneStart = scenes.slice(0, idx).reduce((a, s) => a + s.duration_s, 0);
+      const sceneWords = voiceWords.filter((w) => w.start >= sceneStart - 0.05 && w.start < sceneStart + sc.duration_s - 0.05).map((w) => ({ text: w.text, start: w.start - sceneStart }));
+      const a = animationScene(ffmpeg, work, { sceneN: sc.n, anim: entry.animation, tpl, len, words: sceneWords });
+      inputs.push(...a.inputs);
+      g.push(...a.graph);
+      report.scenes.push({ n: sc.n, kind, animation: entry.animation.type, illustrative: a.illustrative, asset: null, duration_s: sc.duration_s });
     } else if (sc.visual_type === "text_card") {
       kind = "text_card";
       inputs.push("-f", "lavfi", "-i", gradient(len));
@@ -275,8 +291,9 @@ export function render(storyboardPath, { mode = "final", outDir = null, template
         writeFileSync(join(work, `ov${sc.n}.txt`), wrap(sc.text_overlay.text, 22));
         texts.push(textFilter(`ov${sc.n}.txt`, 64, String(560 + steps.length * 120 + 60), tpl, { delay: 0.25 + steps.length * 0.18 }));
       }
-    } else if (sc.text_overlay?.text) {
-      const pos = tpl.overlay.positions[sc.text_overlay.position] ?? tpl.overlay.positions.center;
+    } else if (sc.text_overlay?.text && !(kind === "animation" && ["kinetic_text", "cta", "brand_reveal", "counter"].includes(entry.animation.type))) {
+      // (Text-led animations already show the words; other scenes animate their overlay in.)
+      const pos = kind === "animation" ? tpl.overlay.positions.top : (tpl.overlay.positions[sc.text_overlay.position] ?? tpl.overlay.positions.center);
       writeFileSync(join(work, `ov${sc.n}.txt`), wrap(sc.text_overlay.text, pos.wrap));
       texts.push(textFilter(`ov${sc.n}.txt`, pos.font_size, pos.y, tpl));
     }

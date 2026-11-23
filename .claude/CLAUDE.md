@@ -59,6 +59,7 @@ and none may be added without the owner's approval.
 | "Check these claims" | claims-guard |
 | "Repurpose this" | content-repurposer |
 | "Reply to these comments" | comment-responder (drafts only) |
+| "AI voice", "voiceover", "Tamil voiceover" | creamstack-ai-voice |
 
 - Don't make the owner invoke skills manually. Ask a question only when a required input is missing.
 
@@ -82,7 +83,8 @@ and none may be added without the owner's approval.
   output/previews/ and never replace animatic.mp4) → `tools/probe-video.mjs --subtitles` + video-qa visual review
   → content-audit → `tools/check-package.mjs --write`. Never call a Reel finished unless check-package says
   ready_for_approval; never write approval.md without the owner's explicit words. Never modify the owner's voice file or recordings. Never invent screenshots, UI, customer data or features: footage comes only from the owner's files.
-  No brand templates until the owner supplies the brand kit. No new downloads without explicit approval (FFmpeg and whisper.cpp base.en are approved and installed).
+  No brand templates until the owner supplies the brand kit. Scenes may be animation-first (assets.json "animation";
+  text only from the approved script/verified facts; conceptual UI labelled Illustrative) — recordings are optional. No new downloads without explicit approval (FFmpeg and whisper.cpp base.en are approved and installed).
   Media tools (FFmpeg now; whisper.cpp, Piper later) live in `.tools/` on D: (C: is full). If a tool is missing,
   say so; do not fake its output.
 - Shell: Windows 11; prefer Node scripts in `tools/` over ad-hoc shell for anything deterministic.

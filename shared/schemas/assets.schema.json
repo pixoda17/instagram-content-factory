@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://icf.local/schemas/assets.schema.json",
   "title": "Per-scene asset manifest (content/<run>/assets.json)",
-  "description": "Links each storyboard scene to the owner's real recording: which file, which part (in/out), how to frame it, and which areas to blur. Only owner-supplied files may be listed; nothing is generated.",
+  "description": "Links each storyboard scene to the owner's real recording: which file, which part (in/out), how to frame it, and which areas to blur. Recordings are optional: a scene may instead be an animation (kinetic text, illustrative UI, cards, workflow, verified counter, brand reveal, CTA). Only owner-supplied files may be listed; animation text must come from the approved script or verified facts.",
   "type": "object",
   "required": [
     "run_id",
@@ -145,6 +145,96 @@
           },
           "notes": {
             "type": "string"
+          },
+          "animation": {
+            "description": "Animation-first scene (used when no recording file is set).",
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "required": [
+                  "type"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "type": {
+                    "enum": [
+                      "kinetic_text",
+                      "ui_mockup",
+                      "dashboard_cards",
+                      "workflow",
+                      "counter",
+                      "brand_reveal",
+                      "cta"
+                    ]
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "text": {
+                    "type": "string"
+                  },
+                  "caption": {
+                    "type": "string"
+                  },
+                  "button": {
+                    "type": "string"
+                  },
+                  "lines": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "emphasis": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "items": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "columns": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "maxItems": 3
+                  },
+                  "rows": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 6
+                  },
+                  "highlight_row": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 5
+                  },
+                  "fact_id": {
+                    "type": "string",
+                    "pattern": "^F-[A-Z0-9]{2,12}-[0-9]{3,}$"
+                  },
+                  "value": {
+                    "type": "number"
+                  },
+                  "prefix": {
+                    "type": "string",
+                    "maxLength": 3
+                  },
+                  "suffix": {
+                    "type": "string",
+                    "maxLength": 8
+                  }
+                }
+              }
+            ]
           }
         }
       }

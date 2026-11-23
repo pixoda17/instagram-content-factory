@@ -225,7 +225,8 @@ test("independent sync check: cues are compared with speech onsets measured in t
 });
 
 test("retime: scenes follow the spoken beats; multi-scene beats keep their proportions", () => {
-  const sb = structuredClone(readJson(join(PROJECT_ROOT, "content/2026-11-23-creamstack-post-engagers/storyboard.json")));
+  // Independent fixture: run-001 storyboard before the AI-voice re-timing (commit 22a054f).
+  const sb = structuredClone(readJson(join(PROJECT_ROOT, "tests/fixtures/run-001/storyboard.original.json")));
   const W = scriptToBeatWords(SCRIPT);
   // Simulated voice: 0.4 s per word, 0.5 s pause between beats.
   let t = 0.2, last = W[0].beat;

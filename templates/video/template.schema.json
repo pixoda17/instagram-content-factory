@@ -15,7 +15,8 @@
     "text_animation",
     "motion",
     "layouts",
-    "progress_bar"
+    "progress_bar",
+    "animation"
   ],
   "additionalProperties": false,
   "properties": {
@@ -336,6 +337,71 @@
           "type": "integer",
           "minimum": 0,
           "maximum": 1900
+        }
+      }
+    },
+    "animation": {
+      "type": "object",
+      "required": [
+        "background",
+        "text",
+        "accent",
+        "accent_soft",
+        "card",
+        "card_header",
+        "card_text",
+        "row",
+        "skeleton",
+        "muted",
+        "label_box"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "background": {
+          "type": "object",
+          "required": [
+            "c0",
+            "c1"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "c0": {
+              "type": "string"
+            },
+            "c1": {
+              "type": "string"
+            }
+          }
+        },
+        "text": {
+          "type": "string"
+        },
+        "accent": {
+          "type": "string"
+        },
+        "accent_soft": {
+          "type": "string"
+        },
+        "card": {
+          "type": "string"
+        },
+        "card_header": {
+          "type": "string"
+        },
+        "card_text": {
+          "type": "string"
+        },
+        "row": {
+          "type": "string"
+        },
+        "skeleton": {
+          "type": "string"
+        },
+        "muted": {
+          "type": "string"
+        },
+        "label_box": {
+          "type": "string"
         }
       }
     }

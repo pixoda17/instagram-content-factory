@@ -1,0 +1,248 @@
+{
+  "meta": {
+    "skill": "reel-builder",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-23-creamstack-post-engagers",
+    "created_at": "2026-11-23T09:56:00.078Z",
+    "status": "partial",
+    "inputs_used": [
+      "content/2026-11-23-creamstack-post-engagers/06-script.json",
+      "content/2026-11-23-creamstack-post-engagers/06c-claims.json",
+      "memory/brand/marketing-guidelines.md"
+    ],
+    "missing_inputs": [
+      "All screen recordings (no assets in products/creamstack/ yet); see shots_to_film",
+      "Creamstack logo file and brand colours/fonts for overlays and the end card",
+      "Voiceover recording (who voices it is undecided)",
+      "Video templates (templates/video/ is built in Phase 5)"
+    ],
+    "warnings": [
+      "Voiceover mode set to owner_recorded as the planning default; config providers.tts is 'none' until the owner chooses",
+      "Every LinkedIn post, name, photo and comment must be demo data or blurred before rendering",
+      "Overlay positions keep text out of the top ~220 px and bottom ~420 px Instagram UI zones (estimated values)",
+      "Revised 2026-11-23: smoother transitions (slide between steps, cut within one action, crossfade into the end card). Scene timings will be re-fitted to the owner voice with tools/retime.mjs."
+    ]
+  },
+  "result": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "total_duration_s": 29.5,
+    "audio": {
+      "voiceover": {
+        "mode": "owner_recorded"
+      },
+      "music": {
+        "note": "Optional low-volume instrumental chosen by the owner (royalty-free, or Instagram in-app audio added at upload)"
+      },
+      "ducking": true
+    },
+    "scenes": [
+      {
+        "n": 1,
+        "beat_ref": 1,
+        "duration_s": 4,
+        "visual_type": "screen_recording",
+        "asset": null,
+        "subject": "A busy LinkedIn post (demo post, names and photos blurred)",
+        "camera_angle": "Full-screen UI, post centred",
+        "camera_movement": "push_in",
+        "background": "LinkedIn feed UI",
+        "action": "Scroll stops on the post; fast push-in to the comment section by 1.5 s",
+        "text_overlay": {
+          "text": "Your competitor's comments are your lead list",
+          "position": "center",
+          "style": "bold white, dark box, 2 lines max"
+        },
+        "voiceover": "Your competitor already found your next customers. They're sitting in the comments.",
+        "transition_out": "slide_left",
+        "sfx": "soft whoosh on the push-in"
+      },
+      {
+        "n": 2,
+        "beat_ref": 2,
+        "duration_s": 3,
+        "visual_type": "screen_recording",
+        "asset": null,
+        "subject": "LinkedIn search for a niche topic",
+        "camera_angle": "UI close-up on results",
+        "camera_movement": "zoom_in",
+        "background": "LinkedIn search results",
+        "action": "Type a niche keyword, cursor lands on a post with a high comment count",
+        "text_overlay": {
+          "text": "Step 1: find a busy post in your niche",
+          "position": "top",
+          "style": "step label, brand colour"
+        },
+        "voiceover": "First, find a busy post in your niche.",
+        "transition_out": "slide_left",
+        "sfx": "keyboard clicks (subtle)"
+      },
+      {
+        "n": 3,
+        "beat_ref": 3,
+        "duration_s": 3.5,
+        "visual_type": "screen_recording",
+        "asset": null,
+        "subject": "Copying the post URL and pasting it into Creamstack",
+        "camera_angle": "UI close-up on the URL field",
+        "camera_movement": "static",
+        "background": "Creamstack enrichment screen",
+        "action": "Copy link from the post menu, paste into Creamstack's post-URL / Past Engagers input, click run",
+        "text_overlay": {
+          "text": "Step 2: paste the post URL into Creamstack",
+          "position": "top",
+          "style": "step label, brand colour"
+        },
+        "voiceover": "Paste the post link into Creamstack.",
+        "transition_out": "cut",
+        "sfx": "click"
+      },
+      {
+        "n": 4,
+        "beat_ref": 3,
+        "duration_s": 3.5,
+        "visual_type": "screen_recording",
+        "asset": null,
+        "subject": "Enriched prospect list (demo data)",
+        "camera_angle": "Table view",
+        "camera_movement": "zoom_in",
+        "background": "Creamstack results table",
+        "action": "Rows appear with name / designation / company columns; slow zoom onto the designation column",
+        "text_overlay": {
+          "text": "Name · role · company",
+          "position": "center",
+          "style": "small label over the table"
+        },
+        "voiceover": "It pulls in the people who engaged, with their role and company.",
+        "transition_out": "slide_left",
+        "sfx": ""
+      },
+      {
+        "n": 5,
+        "beat_ref": 4,
+        "duration_s": 4,
+        "visual_type": "screen_recording",
+        "asset": null,
+        "subject": "Selecting decision-makers by role",
+        "camera_angle": "Table close-up",
+        "camera_movement": "pan_right",
+        "background": "Creamstack results table",
+        "action": "Cursor ticks rows with Founder / Head of Sales; other rows dim (dimming can be added in edit)",
+        "text_overlay": {
+          "text": "Step 3: keep the decision-makers",
+          "position": "top",
+          "style": "step label, brand colour"
+        },
+        "voiceover": "Keep the decision-makers. Founders, heads of sales, whoever signs.",
+        "transition_out": "slide_left",
+        "sfx": "tick sounds on each selection"
+      },
+      {
+        "n": 6,
+        "beat_ref": 5,
+        "duration_s": 4,
+        "visual_type": "screen_recording",
+        "asset": null,
+        "subject": "Message composer for a selected prospect",
+        "camera_angle": "Composer close-up",
+        "camera_movement": "static",
+        "background": "Creamstack message / sequence editor",
+        "action": "Open the first message step; the AI writing assistant suggests a first line",
+        "text_overlay": {
+          "text": "Step 4: open with the post, not a pitch",
+          "position": "top",
+          "style": "step label, brand colour"
+        },
+        "voiceover": "Then message them about that post. Not a pitch.",
+        "transition_out": "cut",
+        "sfx": ""
+      },
+      {
+        "n": 7,
+        "beat_ref": 5,
+        "duration_s": 4,
+        "visual_type": "screen_recording",
+        "asset": null,
+        "subject": "Editing the AI draft by hand",
+        "camera_angle": "Composer close-up",
+        "camera_movement": "push_in",
+        "background": "Creamstack message editor",
+        "action": "Cursor edits a few words of the suggested first line so it sounds personal",
+        "text_overlay": {
+          "text": "AI drafts it. You make it yours.",
+          "position": "center",
+          "style": "bold white, dark box"
+        },
+        "voiceover": "Let Creamstack's AI draft the first line, then make it yours.",
+        "transition_out": "crossfade",
+        "sfx": ""
+      },
+      {
+        "n": 8,
+        "beat_ref": 6,
+        "duration_s": 3.5,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "End card: the four steps + Creamstack logo",
+        "camera_angle": "Flat card",
+        "camera_movement": "static",
+        "background": "Brand colour background",
+        "action": "Four steps appear one by one; logo fades in",
+        "text_overlay": {
+          "text": "Save this for your next prospecting day",
+          "position": "center",
+          "style": "large, high contrast"
+        },
+        "voiceover": "Save this for your next prospecting day.",
+        "transition_out": "none",
+        "sfx": "soft chime"
+      }
+    ],
+    "shots_to_film": [
+      {
+        "scene": 1,
+        "description": "Scroll the LinkedIn feed and stop on a busy post, then scroll into its comments. Use your own or a demo post; names and photos will be blurred.",
+        "why": "Hook visual; no footage supplied"
+      },
+      {
+        "scene": 2,
+        "description": "Type a niche keyword in LinkedIn search and hover a post with many comments.",
+        "why": "Shows step 1"
+      },
+      {
+        "scene": 3,
+        "description": "Copy the post link, paste it into Creamstack's post-URL / Past Engagers input and start the enrichment.",
+        "why": "Shows step 2; the core product moment"
+      },
+      {
+        "scene": 4,
+        "description": "Let the results table fill in (demo or test prospects). Keep the name, designation and company columns visible.",
+        "why": "Shows the enriched list"
+      },
+      {
+        "scene": 5,
+        "description": "Tick 3–5 rows whose role is Founder / Head of Sales.",
+        "why": "Shows step 3"
+      },
+      {
+        "scene": 6,
+        "description": "Open the first message step for a selected prospect and trigger the AI writing assistant.",
+        "why": "Shows step 4"
+      },
+      {
+        "scene": 7,
+        "description": "Edit a few words of the AI suggestion by hand.",
+        "why": "Shows that the person stays in control of the message"
+      },
+      {
+        "scene": 8,
+        "description": "Supply the Creamstack logo (PNG/SVG, transparent) and brand colours/fonts. No filming needed.",
+        "why": "End card is built from brand assets"
+      }
+    ],
+    "ai_generated_footage": false
+  }
+}

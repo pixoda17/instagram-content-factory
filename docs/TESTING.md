@@ -86,3 +86,12 @@ product data until Phase 3, so the skills should stop and ask for inputs.
 | "Improve the hook-writing skill." | skill-evolution |
 | "Prepare a publishing package." | content-factory |
 | "Run the complete Content Factory." | content-factory |
+
+## Phase 1 for V2 (2026-11-23)
+
+| Item | Result | Evidence |
+|---|---|---|
+| Two failing tests fixed without weakening them | **Pass** | `assets.test.mjs` and `subtitles.test.mjs` now read `tests/fixtures/run-001/storyboard.original.json`, a copy of run-001's storyboard at commit 22a054f. Only the data source line changed; the assertions are identical |
+| Animation-only Reel renders in final mode with zero recordings | **Pass** | `tests/animation.test.mjs`: all 7 animation types; mockups, cards and workflows marked illustrative |
+| Invented text / unverified numbers refused | **Pass** | Unapproved card/CTA text rejected; a counter on a `needs_evidence` fact, a wrong value or an unknown fact ID is rejected |
+| AI voice (EN/TA/mixed) | **Pass** | `tests/voice.test.mjs` (live edge-tts) |

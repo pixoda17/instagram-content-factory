@@ -40,6 +40,11 @@ node tools/probe-video.mjs content/<run>/output/reel.mp4 --storyboard content/<r
 node tools/check-package.mjs content/<run> --write
 ```
 
+## Voice options
+
+Each Reel uses either the owner's recording or an AI voice (Edge TTS; see `docs/VOICE.md`). Choose with
+`node tools/assets.mjs voice <run> ai|recorded`. The chosen voice drives subtitle timing and scene durations.
+
 ## Final vs preview renders (2026-11-23)
 
 | | Final (default) | Preview (`--preview`) |
@@ -78,6 +83,32 @@ Create it with `node tools/assets.mjs init <run>`. It is never overwritten. Per 
 - A thin progress bar across the top.
 - End card lists the script's own steps one by one ("1. …", "2. …"), then the call to action. Nothing invented.
 - Brand colours, logo and font arrive as a brand template once the brand kit is supplied; no code changes needed.
+
+## Animation-first scenes (2026-11-23)
+
+Screen recordings are **optional**. In `assets.json`, a scene with no `file` can have an `animation` block instead.
+`tools/lib/animations.mjs` renders it with FFmpeg only.
+
+| Type | What it shows | Text source |
+|---|---|---|
+| `kinetic_text` | Large lines that appear as the voice speaks them (timed from the voice-synced subtitles); `emphasis` words in the accent colour | The scene's voiceover, or `lines` |
+| `ui_mockup` | **Illustrative** app window: title bar, column headers, skeleton rows (no names, no data) | `title`, `columns` (generic UI words allowed) |
+| `dashboard_cards` | **Illustrative** floating cards entering from alternating sides | `items` |
+| `workflow` | **Illustrative** numbered steps with connectors | `items` |
+| `counter` | Number counting up, with "Source: verified product info (F-…)" | Must be a **verified** fact whose statement contains the exact `value` |
+| `brand_reveal` | Wordmark + accent bar (logo once the brand kit exists) | `text`, `caption` |
+| `cta` | Large call to action + floating button | `text`/`lines`, `button` |
+
+**Safety:**
+- `tools/assets.mjs check` rejects any animation text that isn't in the approved script, overlays or verified
+  product facts.
+- Counters need a verified fact with the exact value.
+- Mockups, cards and workflows always carry an "Illustrative" label; the render report marks them
+  `illustrative: true`.
+- When a scene has both a recording and an animation, the recording wins. All recording features (layouts, focus,
+  blur, privacy) are unchanged.
+
+The animation palette lives in the template's `animation` block. It's neutral until the brand kit arrives.
 
 ## Deliverables per Reel (checked by `check-package.mjs`)
 

@@ -1,5 +1,21 @@
 # Project changelog
 
+## 0.10.0 — 2026-11-23 — Animation-first production, V2 preparation (Phase 1)
+- Fixed the 2 failing tests with an independent fixture (`tests/fixtures/run-001/storyboard.original.json`).
+- Animation-first scenes in `assets.json`: kinetic_text, ui_mockup, dashboard_cards, workflow, counter, brand_reveal,
+  cta. Recordings are now optional.
+  - Text is checked against the approved script and verified facts.
+  - Conceptual UI is labelled Illustrative.
+  - Counters require verified facts.
+- Added `tools/voice_audition.py` and 10 auditions (`research/voice-auditions/`). Default voices are unchanged.
+- Added the V2 hook evaluation: `research/2026-11-23-creamstack-v2-hooks.md` (15 scored hooks, top 3, sourced
+  trend notes).
+- Docs: rewrote VOICE.md from the implementation; added animation-first and voice-option sections to
+  VIDEO-PRODUCTION.md.
+
+## 0.9.0 — 2026-11-23 — AI voice (edge-tts)
+- See docs/VOICE.md. Skill `creamstack-ai-voice` added; 23 skills.
+
 ## 0.8.0 — 2026-11-23 — Real-footage pipeline: asset manifest, final/preview modes, motion design
 - Added the `assets.json` manifest and `tools/assets.mjs` (init / check / apply). The per-scene checklist names
   exactly what is missing or wrong.
