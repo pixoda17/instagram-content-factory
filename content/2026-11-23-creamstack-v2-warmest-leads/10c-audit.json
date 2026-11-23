@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "skill": "content-audit",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-23-creamstack-v2-warmest-leads",
+    "created_at": "2026-11-24T00:10:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-23-creamstack-v2-warmest-leads/06-script.json",
+      "content/2026-11-23-creamstack-v2-warmest-leads/06c-claims.json",
+      "content/2026-11-23-creamstack-v2-warmest-leads/10-caption.json",
+      "content/2026-11-23-creamstack-v2-warmest-leads/10d-claims.json",
+      "content/2026-11-23-creamstack-v2-warmest-leads/qa-report.json",
+      "content/2026-11-23-creamstack-v2-warmest-leads/brand-check-final.json",
+      "content/2026-11-23-creamstack-v2-warmest-leads/sound-design.md",
+      "memory/brand/brand-voice.md",
+      "memory/brand/marketing-guidelines.md",
+      "memory/content/production-history.md",
+      "memory/competitors/competitor-index.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "No competitor transcripts are stored, so originality is checked against own content and the owner's hook list only",
+      "No analytics yet: scores are ai_interpretation, not predictions"
+    ]
+  },
+  "result": {
+    "scope": "package",
+    "scores": {
+      "brand_consistency": { "score": 4, "reason": "Official logo in opening and CTA, exact logo colours, brand fonts verified; wordmark spelling (CreamStack vs Creamstack) still open" },
+      "content_quality": { "score": 4, "reason": "Clear 6-beat story in 28.7 s, natural narration, synced subtitles, audio QA pass" },
+      "hook_quality": { "score": 5, "reason": "Owner-selected hook #11 (43/50); kinetic delivery in the first 3 s" },
+      "storytelling": { "score": 4, "reason": "Hook, tension, context, solution, value, CTA in order; context beat is short" },
+      "product_accuracy": { "score": 5, "reason": "All product statements cite verified facts (F-CS-003/004/005/008/012); claims checks pass for script and captions" },
+      "cta": { "score": 5, "reason": "Single save CTA matching a how-to Reel; consistent across video, captions and button" },
+      "visual_quality": { "score": 4, "reason": "Bright branded animation, readable type; animation-only (no real product footage), conceptual UI labelled Illustrative" },
+      "originality": { "score": 5, "reason": "Original wording; no competitor text stored or reused; rejected hook #12 absent" },
+      "repetition": { "score": 3, "reason": "Same method and identical CTA line as run-001 (not yet published); fine as a single post, repetitive if both go live" }
+    },
+    "issues": [
+      { "severity": "minor", "area": "repetition", "finding": "CTA 'Save this for your next prospecting day' and the 4-step method repeat run-001", "fix": "Publish only one of run-001/V2, or vary the CTA in the next Reel" },
+      { "severity": "minor", "area": "brand", "finding": "Logo wordmark reads 'CreamStack'; captions, subtitles and narration use 'Creamstack'", "fix": "Owner to confirm the preferred spelling; text can be updated before publishing" },
+      { "severity": "minor", "area": "disclosure", "finding": "Narration is an AI-generated voice (Edge TTS)", "fix": "Accept Instagram's AI label if prompted; owner to confirm Edge TTS use for commercial content" },
+      { "severity": "minor", "area": "visual", "finding": "Conceptual UI rather than real product screens", "fix": "Already labelled Illustrative; real screen recordings can replace scenes later without changing the narration" }
+    ],
+    "verdict": "pass",
+    "double_down": [],
+    "stop_doing": []
+  }
+}

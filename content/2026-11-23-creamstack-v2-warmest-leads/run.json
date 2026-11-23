@@ -3,17 +3,16 @@
     "skill": "content-factory",
     "skill_version": "0.1.0",
     "run_id": "2026-11-23-creamstack-v2-warmest-leads",
-    "created_at": "2026-11-23T12:17:11.235Z",
-    "status": "partial",
+    "created_at": "2026-11-23T12:38:33.645Z",
+    "status": "ok",
     "inputs_used": [
       "research/2026-11-23-creamstack-v2-hooks.md",
       "memory/products/creamstack.md",
       "config/factory.config.json"
     ],
     "missing_inputs": [
-      "Brand kit (logo, colours, font) for brand consistency",
-      "Owner listening approval of voice + music",
-      "Owner final approval"
+      "Owner publishing approval",
+      "Owner decision: CreamStack vs Creamstack"
     ],
     "warnings": [
       "Visual direction: owner chose the BRIGHT preview (template bright) on 2026-11-23.",
@@ -90,37 +89,69 @@
         "id": "S8",
         "name": "Video production",
         "required": true,
-        "status": "in_progress",
+        "status": "passed",
         "skills": [
           "creamstack-ai-voice"
         ],
         "output_files": [
-          "content/2026-11-23-creamstack-v2-warmest-leads/voice-script.txt",
-          "content/2026-11-23-creamstack-v2-warmest-leads/sound-design.md",
-          "content/2026-11-23-creamstack-v2-warmest-leads/output/previews/preview-2026-11-23_12-05-18.mp4"
+          "content/2026-11-23-creamstack-v2-warmest-leads/output/reel.mp4",
+          "content/2026-11-23-creamstack-v2-warmest-leads/output/reel-render-report.json",
+          "content/2026-11-23-creamstack-v2-warmest-leads/sound-design.md"
         ],
         "validated": true,
-        "notes": "AI voice (Prabhat, tuned delivery), synced subtitles, original sound design (audio QA pass), bright preview rendered. Final render waits for owner approval."
+        "notes": "Final render (template creamstack, owner-approved Bright preview): AI voice, synced subtitles, original sound design, brand logo/colours/fonts"
       },
       {
         "id": "S9",
         "name": "Video quality check",
         "required": true,
-        "status": "failed",
+        "status": "passed",
         "skills": [
           "video-qa"
         ],
         "output_files": [
-          "content/2026-11-23-creamstack-v2-warmest-leads/qa-report-v2-previews.md"
+          "content/2026-11-23-creamstack-v2-warmest-leads/qa-report.json",
+          "content/2026-11-23-creamstack-v2-warmest-leads/qa-report.md",
+          "content/2026-11-23-creamstack-v2-warmest-leads/brand-check-final.json"
         ],
         "validated": true,
-        "notes": "Preview QA: all measured checks pass; brand_consistency fails (no brand kit)"
+        "notes": "pass_with_warnings: intentional still holds; CreamStack/Creamstack spelling open"
+      },
+      {
+        "id": "S10",
+        "required": true,
+        "validated": true,
+        "skills": [
+          "caption-hashtags",
+          "claims-guard",
+          "content-audit"
+        ],
+        "output_files": [
+          "content/2026-11-23-creamstack-v2-warmest-leads/10-caption.json",
+          "content/2026-11-23-creamstack-v2-warmest-leads/10d-claims.json",
+          "content/2026-11-23-creamstack-v2-warmest-leads/10c-audit.json"
+        ],
+        "name": "Caption and metadata",
+        "status": "passed",
+        "notes": "Captions/hashtags/cover; claims pass; audit pass (4 minor issues)"
+      },
+      {
+        "id": "S11",
+        "required": true,
+        "validated": false,
+        "skills": [],
+        "output_files": [
+          "content/2026-11-23-creamstack-v2-warmest-leads/deliverables.md"
+        ],
+        "name": "Owner approval",
+        "status": "pending",
+        "notes": "check-package: READY_FOR_APPROVAL. Publishing approval not given; approval.md not written."
       }
     ],
     "approval": {
-      "status": "none"
+      "status": "requested"
     },
-    "next_action": "Owner: send brand kit (or decide to publish without), listen to voice + music, approve. Then final render with --template bright, QA, content audit, check-package.",
+    "next_action": "Owner reviews output/reel.mp4 + caption package and approves (or requests changes) for publishing",
     "open_questions": [
       "Publish without a brand kit, or wait for it?",
       "Edge TTS voice acceptable for commercial use?"

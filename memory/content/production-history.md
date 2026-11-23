@@ -11,3 +11,4 @@ Append-only. Written only by `node tools/append-history.mjs`. Each line is chain
 - 2026-11-23T12:17:38.792Z | run V2 | owner chose BRIGHT preview | caption package + claims pass | check-package incomplete (no final render/audit/QA yet; brand kit missing) <!-- chain:a8c780559c6c -->
 - 2026-11-23T12:29:13.111Z | run V2 | brand kit applied (official logo, exact colours) | creamstack template preview | brand check PASS with warnings (fonts, spelling) | NOT approved <!-- chain:bb28a160c50a -->
 - 2026-11-23T12:35:49.674Z | run V2 | brand fonts (DM Sans headlines, Satoshi supporting) | typography check PASS | new Bright preview + QA | NOT approved <!-- chain:afa425be6ff1 -->
+- 2026-11-23T12:38:34.083Z | run V2 | FINAL render reel.mp4 (creamstack template) | QA pass_with_warnings, brand pass_with_warnings, audit pass | check-package READY_FOR_APPROVAL | not published <!-- chain:a71119b1085a -->

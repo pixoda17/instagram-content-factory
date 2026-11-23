@@ -1,24 +1,24 @@
 {
   "package": "content/2026-11-23-creamstack-v2-warmest-leads",
-  "status": "incomplete",
-  "production_complete": false,
+  "status": "ready_for_approval",
+  "production_complete": true,
   "items": [
     {
       "name": "reel.mp4",
-      "status": "fail",
-      "detail": "not rendered",
-      "file": null
+      "status": "pass",
+      "detail": "28.67 s, template creamstack",
+      "file": "content/2026-11-23-creamstack-v2-warmest-leads/output/reel.mp4"
     },
     {
       "name": "original voice preserved",
-      "status": "fail",
-      "detail": "no voiceover in the render",
-      "file": null
+      "status": "pass",
+      "detail": "content/2026-11-23-creamstack-v2-warmest-leads/assets/voice-ai.wav unchanged (sha256 e3412c5c915c…)",
+      "file": "content/2026-11-23-creamstack-v2-warmest-leads/assets/voice-ai.wav"
     },
     {
       "name": "subtitle file",
-      "status": "fail",
-      "detail": "the video was not rendered with these voice-synced subtitles",
+      "status": "pass",
+      "detail": "10 cues, pass, max sync offset 0.000 s",
       "file": "content/2026-11-23-creamstack-v2-warmest-leads/subtitles/subtitles.srt"
     },
     {
@@ -53,19 +53,19 @@
     },
     {
       "name": "content audit",
-      "status": "fail",
-      "detail": "content-audit not run on the final package",
+      "status": "pass",
+      "detail": "verdict pass",
       "file": null
     },
     {
       "name": "QA report",
-      "status": "fail",
-      "detail": "video QA not run",
-      "file": null
+      "status": "pass",
+      "detail": "verdict pass_with_warnings",
+      "file": "content/2026-11-23-creamstack-v2-warmest-leads/qa-report.json"
     }
   ],
   "approval": {
-    "status": "not_ready"
+    "status": "awaiting_owner_approval"
   },
-  "checked_at": "2026-11-23T12:17:38.594Z"
+  "checked_at": "2026-11-23T12:38:21.254Z"
 }
