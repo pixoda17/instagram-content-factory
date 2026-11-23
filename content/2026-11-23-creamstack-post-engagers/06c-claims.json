@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "skill": "claims-guard",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-23-creamstack-post-engagers",
+    "created_at": "2026-11-23T18:25:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-23-creamstack-post-engagers/06-script.json",
+      "memory/products/creamstack.md",
+      "memory/brand/marketing-guidelines.md",
+      "shared/rules/claims-policy.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Beat 5 visual: only show the AI draft referencing the specific post if the real demo does that; F-CS-008 documents icebreakers from a prospect's recent posts, funding and tech stack",
+      "Beat 3: enrichment may not return role and company for every person; the script does not say 'every', keep it that way in captions",
+      "Owner to confirm whether Past Engagers includes reactions or only comments (open question in 01-product.json)"
+    ]
+  },
+  "result": {
+    "target": "content/2026-11-23-creamstack-post-engagers/06-script.json",
+    "product_slug": "creamstack",
+    "claims": [
+      {
+        "text": "Your competitor already found your next customers. They're sitting in the comments.",
+        "location": "beat 1 voiceover + on-screen text",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Rhetorical framing of potential customers, not a product or results claim"
+      },
+      {
+        "text": "Paste the post link into Creamstack. It pulls in the people who engaged",
+        "location": "beat 3 voiceover; beat 3 on-screen 'paste the post URL into Creamstack'",
+        "fact_ids": ["F-CS-003", "F-CS-005"],
+        "verdict": "supported",
+        "reason": "Post-URL enrichment (F-CS-005) and the Past Engagers ingest method (F-CS-003) are verified"
+      },
+      {
+        "text": "with their role and company",
+        "location": "beat 3 voiceover",
+        "fact_ids": ["F-CS-004"],
+        "verdict": "supported",
+        "reason": "Enrichment returns designation and company (F-CS-004)"
+      },
+      {
+        "text": "Keep the decision-makers. Founders, heads of sales, whoever signs.",
+        "location": "beat 4 voiceover + on-screen",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Describes the viewer's own selection step; no in-app filter is claimed"
+      },
+      {
+        "text": "Let Creamstack's AI draft the first line",
+        "location": "beat 5 voiceover",
+        "fact_ids": ["F-CS-008", "F-CS-012"],
+        "verdict": "supported",
+        "reason": "AI icebreakers (F-CS-008) and AI-assisted message writing (F-CS-012) are verified"
+      }
+    ],
+    "verdict": "pass"
+  }
+}

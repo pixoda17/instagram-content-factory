@@ -2,7 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { cpSync, mkdtempSync, readFileSync, writeFileSync, rmSync, existsSync, mkdirSync } from "node:fs";
-import { tmpdir } from "node:os";
+import { makeTemp } from "./helpers.mjs";
 import { join } from "node:path";
 import { execFileSync, spawnSync } from "node:child_process";
 import { checkSkills, parseFrontmatter } from "../tools/check-skills.mjs";
@@ -10,7 +10,7 @@ import { append, verify } from "../tools/append-history.mjs";
 import { createAjv, validateConfig, PROJECT_ROOT } from "../tools/lib/schemas.mjs";
 
 function tempProject() {
-  const dir = mkdtempSync(join(tmpdir(), "icf-test-"));
+  const dir = makeTemp("icf-test-");
   for (const p of [".claude/skills", "shared", "config"]) cpSync(join(PROJECT_ROOT, p), join(dir, p), { recursive: true });
   return dir;
 }
@@ -100,7 +100,7 @@ test("validate CLI: exit 0 for valid, 1 for invalid, 2 for usage", () => {
 });
 
 test("append-history: appends with an intact chain and refuses other files", () => {
-  const root = mkdtempSync(join(tmpdir(), "icf-hist-"));
+  const root = makeTemp("icf-hist-");
   try {
     const file = "memory/content/production-history.md";
     append(file, "2026-11-24-travel-mug-commute | full | approved", { root });
@@ -115,7 +115,7 @@ test("append-history: appends with an intact chain and refuses other files", () 
 });
 
 test("append-history: an edited earlier entry breaks the chain and blocks appends", () => {
-  const root = mkdtempSync(join(tmpdir(), "icf-hist-"));
+  const root = makeTemp("icf-hist-");
   try {
     const file = "memory/skills/skill-improvement-history.md";
     append(file, "viral-hook-writer 0.1.0 → 0.2.0 proposed", { root });
@@ -128,7 +128,7 @@ test("append-history: an edited earlier entry breaks the chain and blocks append
 });
 
 test("append-history: a deleted earlier entry is detected", () => {
-  const root = mkdtempSync(join(tmpdir(), "icf-hist-"));
+  const root = makeTemp("icf-hist-");
   try {
     const file = "memory/experiments/experiment-history.md";
     for (const x of ["a", "b", "c"]) append(file, `entry ${x}`, { root });

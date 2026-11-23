@@ -16,3 +16,9 @@ Decisions are added, never rewritten. Later decisions supersede earlier ones exp
   "direct phone number" capability and overlap each other.
 - **Detail:** `research/2026-11-23-creamstack-reel-ideas.md`.
 - **Status:** awaiting owner choice.
+
+## 2026-11-23: Owner chose idea 4 first (supersedes "awaiting owner choice" above)
+- **Run:** run-001, `content/2026-11-23-creamstack-post-engagers`.
+- **Strategy:** saves · tutorial · MOFU · founders/agency owners + SDRs · "a competitor's busy post is a public
+  list of interested people".
+- **Hook:** H01 (curiosity gap). A/B candidate: H07 (result first).

@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "skill": "viral-hook-writer",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-23-creamstack-post-engagers",
+    "created_at": "2026-11-23T18:10:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-23-creamstack-post-engagers/04-strategy.json",
+      "memory/hooks/hook-playbook.md",
+      "memory/hooks/hook-library.md",
+      "memory/brand/brand-voice.md",
+      "memory/products/creamstack.md",
+      "shared/rubrics/hook-rubric.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Scores are ai_interpretation; no account data exists to validate them",
+      "All post/comment visuals must use a demo post or blurred names and photos"
+    ]
+  },
+  "result": {
+    "hooks": [
+      {
+        "id": "H01",
+        "spoken": "Your competitor already found your next customers. They're sitting in the comments.",
+        "on_screen_text": "Your competitor's comments are your lead list",
+        "visual": "Thumb scrolls a busy LinkedIn post (demo post, names blurred), then a fast zoom into the comment section",
+        "pattern": "curiosity_gap",
+        "claims": [],
+        "scores": {
+          "curiosity": { "score": 5, "reason": "Opens a clear question: how do I reach those commenters?" },
+          "clarity": { "score": 5, "reason": "One idea, understood on mute from the text alone" },
+          "relevance": { "score": 5, "reason": "Speaks to the prospecting pain directly and the Reel answers it" },
+          "specificity": { "score": 4, "reason": "Concrete place (comment section), no number" },
+          "emotion": { "score": 4, "reason": "Unfair-advantage curiosity matches the strategy" },
+          "audience_connection": { "score": 4, "reason": "Anyone selling B2B has a competitor posting on LinkedIn" },
+          "first_3s": { "score": 5, "reason": "Motion, text and line all land in under 2 seconds" }
+        },
+        "total": 32,
+        "rejected": false
+      },
+      {
+        "id": "H02",
+        "spoken": "Stop cold-messaging strangers. Message the people already talking about your topic.",
+        "on_screen_text": "Stop messaging strangers",
+        "visual": "A long list of random names swiped away, cut to an active comment thread",
+        "pattern": "problem_agitation",
+        "claims": [],
+        "scores": {
+          "curiosity": { "score": 4, "reason": "Implies a better target without naming it yet" },
+          "clarity": { "score": 5, "reason": "Instantly clear instruction" },
+          "relevance": { "score": 5, "reason": "Cold outreach fatigue is the core pain" },
+          "specificity": { "score": 3, "reason": "'Your topic' is a little general" },
+          "emotion": { "score": 4, "reason": "Relief from a disliked task" },
+          "audience_connection": { "score": 4, "reason": "Most sellers have sent ignored cold messages" },
+          "first_3s": { "score": 4, "reason": "Strong text; visual is a common trope" }
+        },
+        "total": 29,
+        "rejected": false
+      },
+      {
+        "id": "H03",
+        "spoken": "Here's how to turn one LinkedIn post into a list of warm prospects.",
+        "on_screen_text": "1 LinkedIn post → a warm prospect list",
+        "visual": "Post URL pasted into Creamstack; the prospect list starts filling in",
+        "pattern": "tutorial",
+        "claims": [{ "text": "Creamstack can enrich prospects from a LinkedIn post URL", "fact_ids": ["F-CS-005"] }],
+        "scores": {
+          "curiosity": { "score": 4, "reason": "Promises a transformation the viewer wants to see" },
+          "clarity": { "score": 5, "reason": "Input → output is obvious" },
+          "relevance": { "score": 5, "reason": "Exactly the method the Reel teaches" },
+          "specificity": { "score": 4, "reason": "One post, one list" },
+          "emotion": { "score": 3, "reason": "Useful more than emotional" },
+          "audience_connection": { "score": 4, "reason": "Clear for anyone prospecting on LinkedIn" },
+          "first_3s": { "score": 4, "reason": "Tool appears in frame one, which reads slightly ad-like" }
+        },
+        "total": 29,
+        "rejected": false
+      },
+      {
+        "id": "H04",
+        "spoken": "POV: you stopped buying lead lists and started reading comment sections.",
+        "on_screen_text": "POV: you started reading comment sections",
+        "visual": "Person at a laptop smiles while scrolling comments",
+        "pattern": "pov",
+        "claims": [],
+        "scores": {
+          "curiosity": { "score": 3, "reason": "Mild; the payoff is guessable" },
+          "clarity": { "score": 3, "reason": "Needs a second to connect comments with leads" },
+          "relevance": { "score": 4, "reason": "On topic" },
+          "specificity": { "score": 3, "reason": "No concrete detail" },
+          "emotion": { "score": 3, "reason": "Low tension" },
+          "audience_connection": { "score": 4, "reason": "Relatable for people who have bought lists" },
+          "first_3s": { "score": 3, "reason": "Static visual" }
+        },
+        "total": 23,
+        "rejected": false
+      },
+      {
+        "id": "H05",
+        "spoken": "Everyone posts on LinkedIn to get leads. The smart move is reading other people's comments.",
+        "on_screen_text": "Don't post for leads. Read comments.",
+        "visual": "Split screen: someone typing a post vs someone scrolling a comment thread",
+        "pattern": "contrarian",
+        "claims": [],
+        "scores": {
+          "curiosity": { "score": 4, "reason": "Contradicts common advice" },
+          "clarity": { "score": 4, "reason": "Split screen takes a moment" },
+          "relevance": { "score": 4, "reason": "Relevant, though it slightly dismisses posting" },
+          "specificity": { "score": 3, "reason": "General" },
+          "emotion": { "score": 4, "reason": "Contrarian energy" },
+          "audience_connection": { "score": 3, "reason": "Might put off people who like posting" },
+          "first_3s": { "score": 3, "reason": "Split screen is busy for 3 seconds" }
+        },
+        "total": 25,
+        "rejected": false
+      },
+      {
+        "id": "H06",
+        "spoken": "Who commented on your competitor's last post? That's your prospect list.",
+        "on_screen_text": "Who commented on your competitor's last post?",
+        "visual": "Cursor hovers over a comment count on a demo post",
+        "pattern": "question",
+        "claims": [],
+        "scores": {
+          "curiosity": { "score": 4, "reason": "Viewer thinks of a real competitor" },
+          "clarity": { "score": 4, "reason": "Clear once the second line lands" },
+          "relevance": { "score": 5, "reason": "Direct" },
+          "specificity": { "score": 4, "reason": "'Last post' makes it concrete" },
+          "emotion": { "score": 3, "reason": "Moderate" },
+          "audience_connection": { "score": 4, "reason": "Personal question" },
+          "first_3s": { "score": 4, "reason": "Text-led; visual is small motion" }
+        },
+        "total": 28,
+        "rejected": false
+      },
+      {
+        "id": "H07",
+        "spoken": "This whole list came from one LinkedIn post.",
+        "on_screen_text": "This list came from ONE LinkedIn post",
+        "visual": "Open on an enriched prospect list with names, roles and companies (demo data), then pull back to show the post URL it came from",
+        "pattern": "result_first",
+        "claims": [
+          { "text": "Prospects enriched from a LinkedIn post URL", "fact_ids": ["F-CS-005"] },
+          { "text": "Enriched rows show name, role and company", "fact_ids": ["F-CS-004"] }
+        ],
+        "scores": {
+          "curiosity": { "score": 4, "reason": "'How?' is the natural reaction" },
+          "clarity": { "score": 5, "reason": "Result is visible immediately" },
+          "relevance": { "score": 5, "reason": "The exact outcome viewers want" },
+          "specificity": { "score": 5, "reason": "Real rows on screen (demo)" },
+          "emotion": { "score": 3, "reason": "Impressive more than emotional" },
+          "audience_connection": { "score": 4, "reason": "Clear for prospectors" },
+          "first_3s": { "score": 5, "reason": "Result in frame one" }
+        },
+        "total": 31,
+        "rejected": false
+      },
+      {
+        "id": "H08",
+        "spoken": "The best lead database is free and public: LinkedIn comments.",
+        "on_screen_text": "The best lead database is free",
+        "visual": "Comment section with a 'FREE' stamp",
+        "pattern": "bold_statement",
+        "claims": [],
+        "scores": {
+          "curiosity": { "score": 4, "reason": "Provocative" },
+          "clarity": { "score": 5, "reason": "Simple" },
+          "relevance": { "score": 4, "reason": "On topic" },
+          "specificity": { "score": 3, "reason": "General" },
+          "emotion": { "score": 4, "reason": "Excitement" },
+          "audience_connection": { "score": 3, "reason": "Generic" },
+          "first_3s": { "score": 4, "reason": "Bold text lands fast" }
+        },
+        "total": 27,
+        "rejected": true,
+        "reject_reason": "Misleading: implies the method is free, but enrichment in Creamstack uses paid credits (F-CS-014, F-CS-016)"
+      }
+    ],
+    "ranking": ["H01", "H07", "H02", "H03", "H06", "H05", "H04"],
+    "recommended": "H01",
+    "ab_pair": { "hooks": ["H01", "H07"], "variable": "hook type: curiosity line over the comment section (H01) vs result-first list (H07); same script after 3 s" }
+  }
+}

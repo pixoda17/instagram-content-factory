@@ -27,3 +27,6 @@ content/**/frames/
 *.m4a
 *.wav
 *.mp3
+
+# Test scratch folders
+.tmp/

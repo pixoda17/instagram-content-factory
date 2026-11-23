@@ -2,7 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { cpSync, mkdtempSync, readFileSync, writeFileSync, rmSync } from "node:fs";
-import { tmpdir } from "node:os";
+import { makeTemp } from "./helpers.mjs";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
 import { checkMemory } from "../tools/check-memory.mjs";
@@ -10,7 +10,7 @@ import { loadFacts, checkCitations, citedFactIds } from "../tools/lib/memory.mjs
 import { PROJECT_ROOT, readJson } from "../tools/lib/schemas.mjs";
 
 const tempMemory = () => {
-  const dir = mkdtempSync(join(tmpdir(), "icf-mem-"));
+  const dir = makeTemp("icf-mem-");
   cpSync(join(PROJECT_ROOT, "memory"), join(dir, "memory"), { recursive: true });
   return dir;
 };
@@ -76,7 +76,7 @@ test("citedFactIds finds ids at any depth", () => {
 });
 
 test("validate CLI blocks a hook that cites an unverified Creamstack claim", () => {
-  const dir = mkdtempSync(join(tmpdir(), "icf-val-"));
+  const dir = makeTemp("icf-val-");
   try {
     const fx = readJson(join(PROJECT_ROOT, ".claude/skills/viral-hook-writer/evaluations/fixtures/valid-output.json"));
     const run = (ids) => {

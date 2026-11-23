@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "skill": "humanizer",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-23-creamstack-post-engagers",
+    "created_at": "2026-11-23T18:20:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-23-creamstack-post-engagers/06-script.json",
+      "memory/brand/brand-voice.md",
+      "memory/brand/marketing-guidelines.md",
+      ".claude/skills/humanizer/references/ai-tells.md"
+    ],
+    "missing_inputs": [],
+    "warnings": ["Brand voice is the proposed working voice; owner voice samples still missing"]
+  },
+  "result": {
+    "kind": "script",
+    "original": "Your competitor already found your next customers. They're sitting in the comments. First, find a busy post in your niche. Paste the post link into Creamstack. It pulls in the people who engaged, with their role and company. Keep the decision-makers. Founders, heads of sales, whoever signs. Then message them about the post they engaged with. Not a pitch. Creamstack's AI helps you personalise each first line. Save this for your next prospecting day.",
+    "revised": "Your competitor already found your next customers. They're sitting in the comments. First, find a busy post in your niche. Paste the post link into Creamstack. It pulls in the people who engaged, with their role and company. Keep the decision-makers. Founders, heads of sales, whoever signs. Then message them about that post. Not a pitch. Let Creamstack's AI draft the first line, then make it yours. Save this for your next prospecting day.",
+    "edits": [
+      {
+        "before": "Then message them about the post they engaged with.",
+        "after": "Then message them about that post.",
+        "reason": "repetition"
+      },
+      {
+        "before": "Creamstack's AI helps you personalise each first line.",
+        "after": "Let Creamstack's AI draft the first line, then make it yours.",
+        "reason": "unnatural_rhythm"
+      }
+    ],
+    "meaning_preserved": true,
+    "new_claims_added": false
+  }
+}

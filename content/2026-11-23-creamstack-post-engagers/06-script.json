@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-23-creamstack-post-engagers",
+    "created_at": "2026-11-23T18:15:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-23-creamstack-post-engagers/04-strategy.json",
+      "content/2026-11-23-creamstack-post-engagers/05-hooks.json",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md",
+      "memory/scripts/script-library.md",
+      "shared/rubrics/script-rubric.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Beat 3 says 'the people who engaged': confirm whether Past Engagers covers commenters only or also reactions",
+      "Beat 4 has the viewer pick decision-makers by role manually; no in-app seniority filter for engagers is claimed",
+      "All LinkedIn post, name and photo visuals: demo data or blurred"
+    ]
+  },
+  "result": {
+    "title": "Your competitor's comments are your lead list",
+    "hook_id": "H01",
+    "target_duration_s": 30,
+    "estimated_duration_s": 29.5,
+    "word_count": 74,
+    "main_message": "A popular post in your niche is a public list of people who care about your topic, and Creamstack turns it into prospects you can reach with a relevant message.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "Your competitor already found your next customers. They're sitting in the comments.",
+        "on_screen_text": "Your competitor's comments are your lead list",
+        "visual_ref": "Thumb scrolls a busy LinkedIn post (demo post, names blurred), fast zoom into the comment section",
+        "est_seconds": 4
+      },
+      {
+        "n": 2,
+        "purpose": "context",
+        "voiceover": "First, find a busy post in your niche.",
+        "on_screen_text": "Step 1: find a busy post in your niche",
+        "visual_ref": "LinkedIn feed search, cursor lands on a demo post with a high comment count",
+        "est_seconds": 3
+      },
+      {
+        "n": 3,
+        "purpose": "product",
+        "voiceover": "Paste the post link into Creamstack. It pulls in the people who engaged, with their role and company.",
+        "on_screen_text": "Step 2: paste the post URL into Creamstack",
+        "visual_ref": "Screen recording: copy post URL, paste into Creamstack enrichment, list fills with name / designation / company columns (demo data)",
+        "est_seconds": 7
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "Keep the decision-makers. Founders, heads of sales, whoever signs.",
+        "on_screen_text": "Step 3: keep the decision-makers",
+        "visual_ref": "Cursor ticks rows whose designation reads Founder / Head of Sales; other rows fade",
+        "est_seconds": 4
+      },
+      {
+        "n": 5,
+        "purpose": "value",
+        "voiceover": "Then message them about that post. Not a pitch. Let Creamstack's AI draft the first line, then make it yours.",
+        "on_screen_text": "Step 4: open with the post, not a pitch",
+        "visual_ref": "Message composer: first line references the post topic, AI suggestion appears and is edited by hand",
+        "est_seconds": 8
+      },
+      {
+        "n": 6,
+        "purpose": "cta",
+        "voiceover": "Save this for your next prospecting day.",
+        "on_screen_text": "Save this for your next prospecting day",
+        "visual_ref": "Clean end card with the four steps listed and the Creamstack logo",
+        "est_seconds": 3.5
+      }
+    ],
+    "product_integration": "Creamstack appears at step 2 as the tool that does the slow part (turning a post into enriched prospects) and again at step 4 for personalising the first line. The method is taught first; the tool is named where it saves time.",
+    "benefits": [
+      { "text": "Turn a LinkedIn post URL into a list of the people who engaged", "fact_ids": ["F-CS-003", "F-CS-005"] },
+      { "text": "Each prospect comes with role and company", "fact_ids": ["F-CS-004"] },
+      { "text": "AI help to personalise the first line of each message", "fact_ids": ["F-CS-008", "F-CS-012"] }
+    ],
+    "claims": [
+      { "text": "Paste the post link into Creamstack. It pulls in the people who engaged", "fact_ids": ["F-CS-003", "F-CS-005"] },
+      { "text": "with their role and company", "fact_ids": ["F-CS-004"] },
+      { "text": "Let Creamstack's AI draft the first line", "fact_ids": ["F-CS-008", "F-CS-012"] }
+    ],
+    "cta": { "text": "Save this for your next prospecting day", "objective": "saves" },
+    "originality_checked": true,
+    "self_scores": {
+      "hook_delivery": { "score": 5, "reason": "Hook H01 lands in beat 1; the method starts at 4 s" },
+      "structure": { "score": 4, "reason": "Hook, four clear steps, CTA; no proof beat because no verified results exist yet" },
+      "single_message": { "score": 5, "reason": "One method, repeatable in a sentence" },
+      "product_integration": { "score": 4, "reason": "Natural at steps 2 and 4; logo only on the end card" },
+      "benefit_clarity": { "score": 4, "reason": "Benefits are practical and cited; no outcome numbers used (none verified)" },
+      "visual_ability": { "score": 5, "reason": "Every beat is a screen action or on-screen step" },
+      "pacing": { "score": 4, "reason": "74 words in ~29.5 s; beat 5 is the densest" },
+      "voice_match": { "score": 4, "reason": "Practitioner tone, plain words; pending owner voice samples" },
+      "cta": { "score": 5, "reason": "Save matches the objective and a step-by-step Reel" }
+    }
+  }
+}

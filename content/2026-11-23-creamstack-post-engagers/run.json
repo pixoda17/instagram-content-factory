@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "skill": "content-factory",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-23-creamstack-post-engagers",
+    "created_at": "2026-11-23T18:30:00+05:30",
+    "status": "ok",
+    "inputs_used": ["memory/INDEX.md", "config/factory.config.json", "research/2026-11-23-creamstack-reel-ideas.md"],
+    "missing_inputs": ["Owner review of the script", "Screen recording of the post-URL flow with demo data (needed for S7/S8)"],
+    "warnings": ["Script is not approved for publishing; script-only workflow ends before S7"]
+  },
+  "result": {
+    "workflow": "script-only",
+    "product_slug": "creamstack",
+    "package_dir": "content/2026-11-23-creamstack-post-engagers",
+    "stages": [
+      { "id": "S1", "name": "Product knowledge", "required": true, "status": "passed", "skills": ["product-intelligence"], "output_files": ["content/2026-11-23-creamstack-post-engagers/01-product.json"], "validated": true, "notes": "Reused memory/products/creamstack.md" },
+      { "id": "S4", "name": "Content strategy", "required": true, "status": "passed", "skills": ["going-viral"], "output_files": ["content/2026-11-23-creamstack-post-engagers/04-strategy.json"], "validated": true, "notes": "Objective saves; tutorial; MOFU" },
+      { "id": "S5", "name": "Hook generation", "required": true, "status": "passed", "skills": ["viral-hook-writer"], "output_files": ["content/2026-11-23-creamstack-post-engagers/05-hooks.json"], "validated": true, "notes": "8 hooks, H08 rejected (implied 'free'); recommended H01, A/B alternative H07" },
+      { "id": "S6", "name": "Script writing", "required": true, "status": "passed", "skills": ["reel-scripter", "humanizer", "claims-guard"], "output_files": ["content/2026-11-23-creamstack-post-engagers/06-script.json", "content/2026-11-23-creamstack-post-engagers/06b-humanized.json", "content/2026-11-23-creamstack-post-engagers/06c-claims.json", "content/2026-11-23-creamstack-post-engagers/script.md"], "validated": true, "notes": "74 words, ~29.5 s; 2 humanizer edits; claims-guard pass (5 claims supported)" }
+    ],
+    "approval": { "status": "none" },
+    "next_action": "Owner reviews script.md; then S7 storyboard once a demo screen recording exists",
+    "open_questions": [
+      "Does Past Engagers include reactions, or comments only?",
+      "Can the AI icebreaker reference the specific post the prospect engaged with?",
+      "Who records the voiceover?"
+    ]
+  }
+}

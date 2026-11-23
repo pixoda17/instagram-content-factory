@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "skill": "product-intelligence",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-23-creamstack-post-engagers",
+    "created_at": "2026-11-23T18:00:00+05:30",
+    "status": "ok",
+    "inputs_used": ["memory/products/creamstack.md"],
+    "missing_inputs": ["screen recording of the post-URL / Past Engagers flow with demo data"],
+    "warnings": ["Reused existing product memory (no new owner files this run)"]
+  },
+  "result": {
+    "product": { "slug": "creamstack", "name": "Creamstack", "code": "CS" },
+    "facts": [
+      { "id": "F-CS-003", "field": "feature", "statement": "Four ways to find and enrich prospects: LinkedIn Search, Domain Enrichment, Past Engagers, People Prompt Search", "status": "verified", "source": "WEB https://www.creamstack.io/ (accessed 2026-11-23)" },
+      { "id": "F-CS-004", "field": "feature", "statement": "Lead enrichment returns name, designation, company, email, phone, website and LinkedIn", "status": "verified", "source": "VSL pages/Video.jsx:379-380" },
+      { "id": "F-CS-005", "field": "feature", "statement": "Enrichment can start from a LinkedIn profile, Prompt Search, a website, or a LinkedIn post URL", "status": "verified", "source": "VSL pages/Video.jsx:432-433" },
+      { "id": "F-CS-007", "field": "feature", "statement": "Multi-channel drip sequences across LinkedIn and email with conditions", "status": "verified", "source": "WEB https://www.creamstack.io/ (accessed 2026-11-23)" },
+      { "id": "F-CS-008", "field": "feature", "statement": "AI personalization writes 1:1 icebreakers based on a prospect's recent posts, company funding and tech stack", "status": "verified", "source": "WEB https://www.creamstack.io/ (accessed 2026-11-23)" },
+      { "id": "F-CS-013", "field": "feature", "statement": "Lead enrichment works without connecting a LinkedIn account", "status": "verified", "source": "VSL FAQ" },
+      { "id": "F-CS-014", "field": "price", "statement": "5-day trial: ₹500, 150 enrichment credits, all features included", "status": "verified", "source": "VSL pages (trial plan)" }
+    ],
+    "assets": { "images": [], "videos": [] },
+    "restrictions": [
+      "Never show a real person's phone number, email, profile or comment readable on screen; demo data or blur",
+      "Do not use needs_evidence statistics (F-CS-021 to F-CS-029)",
+      "Say 'people who engaged with the post' rather than 'scrape'"
+    ],
+    "open_questions": [
+      "Does Past Engagers return commenters only, or likers/reposters too?",
+      "Can the engager list be filtered by role/seniority inside Creamstack, or does the user pick decision-makers manually?"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "skill": "going-viral",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-23-creamstack-post-engagers",
+    "created_at": "2026-11-23T18:05:00+05:30",
+    "status": "partial",
+    "inputs_used": [
+      "memory/brand/brand-profile.md",
+      "memory/brand/target-audience.md",
+      "memory/products/creamstack.md",
+      "memory/analytics/performance-insights.md",
+      "memory/strategies/strategy-history.md",
+      "research/2026-11-23-creamstack-reel-ideas.md"
+    ],
+    "missing_inputs": [
+      "No account analytics yet; hypotheses are untested",
+      "Screen recording of the post-URL / Past Engagers flow (demo data) needed to produce the format"
+    ],
+    "warnings": ["Target segment and geography not yet confirmed by owner; using founders/agency owners as working segment"]
+  },
+  "result": {
+    "objective": "saves",
+    "audience": {
+      "segment": "Founders and agency owners in B2B who do their own prospecting, plus SDRs/BDMs",
+      "pain_or_desire": "Tired of cold lists of strangers; want prospects who have already shown interest in the topic they sell"
+    },
+    "audience_emotion": "Aha / unfair-advantage curiosity: 'my competitor's audience is visible and reachable'",
+    "content_angle": "A competitor's popular LinkedIn post is a public list of people who care about your topic. Turn the post into enriched, relevant prospects and open with a message about that post.",
+    "format": "tutorial",
+    "funnel_stage": "mofu",
+    "hypotheses": {
+      "shareability": { "text": "Moderate: sales peers may send it to teammates ('try this'), but some may keep the tactic to themselves", "label": "ai_interpretation" },
+      "save": { "text": "High: a concrete step-by-step method viewers will want to repeat later", "label": "ai_interpretation" },
+      "comment": { "text": "Likely questions: 'which tool?', 'is this allowed on LinkedIn?' — needs an approved answer ready", "label": "ai_interpretation" },
+      "follower_conversion": { "text": "Moderate if the account promises more prospecting methods in a series", "label": "ai_interpretation" }
+    },
+    "evidence": [
+      "memory/products/creamstack.md#F-CS-003",
+      "memory/products/creamstack.md#F-CS-005",
+      "memory/products/creamstack.md#F-CS-008",
+      "research/2026-11-23-creamstack-reel-ideas.md (idea 4 ranked first: fully supported by verified features)"
+    ],
+    "ideas": [],
+    "risks": [
+      "Commenters' names, photos and comments must be demo data or blurred (marketing-guidelines rule 1)",
+      "Wording: 'people who engaged with the post', not 'scrape' (rule 3)",
+      "Message must model relevant outreach that references the post, not spam (rule 4)",
+      "Do not name or show a real competitor's brand/post without care; use a generic or demo post"
+    ],
+    "no_virality_guarantee": true
+  }
+}
