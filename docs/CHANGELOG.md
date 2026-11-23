@@ -1,5 +1,16 @@
 # Project changelog
 
+## 0.5.0 — 2026-11-23 — Phase 3: AI Brain
+- Created the `memory/` tree (brand, products, competitors, hooks, scripts, strategies, analytics) and `INDEX.md`.
+- Added Creamstack product memory: 30 fact-ID'd entries (20 verified, 10 needing evidence), from the live website
+  (rendered in the browser) and the owner's VSL source.
+- Added brand, voice, audience and marketing guidelines, with privacy and LinkedIn-terms cautions proposed for owner
+  confirmation.
+- Added the review of the owner's four Reel ideas: `research/2026-11-23-creamstack-reel-ideas.md`.
+- Added `tools/check-memory.mjs` and `tools/lib/memory.mjs`. `validate.mjs` now enforces fact citations
+  (`--no-facts` to skip).
+- Added 7 tests (33 total).
+
 ## 0.4.0 — 2026-11-23 — Phase 2: Claude foundation
 - Architecture changed to Claude-only (BLUEPRINT rev. 4, approved by owner 2026-11-23). Rev. 3 is archived at
   `docs/archive/BLUEPRINT-rev3-saas.md`.

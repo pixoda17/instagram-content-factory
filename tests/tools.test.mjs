@@ -89,8 +89,8 @@ test("config: zero budget locks paid services and live publishing", () => {
 test("validate CLI: exit 0 for valid, 1 for invalid, 2 for usage", () => {
   const fx = join(PROJECT_ROOT, ".claude/skills/claims-guard/evaluations/fixtures");
   const run = (...a) => spawnSync(process.execPath, [join(PROJECT_ROOT, "tools/validate.mjs"), ...a], { encoding: "utf8" });
-  assert.equal(run("claims-guard", join(fx, "valid-output.json")).status, 0);
-  const bad = run("claims-guard", join(fx, "invalid-output-unsupported-but-pass.json"));
+  assert.equal(run("claims-guard", join(fx, "valid-output.json"), "--no-facts").status, 0);
+  const bad = run("claims-guard", join(fx, "invalid-output-unsupported-but-pass.json"), "--no-facts");
   assert.equal(bad.status, 1);
   assert.match(bad.stderr, /INVALID/);
   assert.equal(run("claims-guard", join(fx, "valid-input.json"), "--input").status, 0);

@@ -1,0 +1,18 @@
+---
+updated: 2026-11-23
+---
+# Strategy history
+
+Decisions are added, never rewritten. Later decisions supersede earlier ones explicitly.
+
+## 2026-11-23: Creamstack initial idea batch (proposed, awaiting owner decision)
+- **Input:** four owner ideas (owner-chat:2026-11-23).
+- **Proposed order:**
+  1. Competitor post engagers (idea 4).
+  2. LinkedIn relationships (idea 3).
+  3. Direct numbers (idea 1, blocked on F-CS-027).
+  4. Email vs phone (idea 2, merge or re-angle).
+- **Rationale:** ideas 4 and 3 are fully backed by verified features. Ideas 1 and 2 depend on an unconfirmed
+  "direct phone number" capability and overlap each other.
+- **Detail:** `research/2026-11-23-creamstack-reel-ideas.md`.
+- **Status:** awaiting owner choice.

@@ -22,9 +22,15 @@ Design: [BLUEPRINT.md §7](BLUEPRINT.md#7-the-ai-brain-markdown-memory). The `me
 - Fact IDs (`F-<CODE>-NNN`) are defined in `shared/schemas/common.schema.json`. Scripts, captions and
   claims-guard must cite them.
 
-## Phase 3 adds
+## Phase 3 (done 2026-11-23)
 
-- `memory/INDEX.md` and the full tree (brand, products, competitors, hooks, scripts, strategies, analytics,
-  experiments, content, skills, runs).
-- File templates with **Verified facts / Observations / Interpretations / Open questions** sections.
-- `product-intelligence` ingest of your first product.
+- `memory/INDEX.md` and the full tree. Each file has **Verified facts / Observations / Interpretations /
+  Open questions** sections. The append-only logs are created on their first entry.
+- First product: **Creamstack** (`memory/products/creamstack.md`):
+  - 20 verified facts from the live website and the owner's VSL source;
+  - 10 claims that need evidence (site statistics, "GDPR Compliant", and "direct phone numbers").
+- Fact line format:
+  `- **F-CS-NNN** · <field> · <verified|needs_evidence|rejected|superseded> · <statement> — source: <source>`.
+- `tools/check-memory.mjs` checks the structure, fact lines, IDs and history chains.
+- `tools/validate.mjs` now rejects outputs that cite unknown facts, or cite non-verified facts (except
+  claims-guard, which reports on them).

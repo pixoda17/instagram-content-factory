@@ -5,6 +5,7 @@
       "Bash(node tools/validate.mjs:*)",
       "Bash(node tools/check-skills.mjs:*)",
       "Bash(node tools/append-history.mjs:*)",
+      "Bash(node tools/check-memory.mjs:*)",
       "Bash(node --test:*)",
       "Bash(pnpm test:*)"
     ],

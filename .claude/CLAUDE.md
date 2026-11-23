@@ -71,6 +71,9 @@ and none may be added without the owner's approval.
   `node tools/append-history.mjs <file> "<entry>"`.
 - Memory: read `memory/INDEX.md` first, then only the files the current skill lists. Keep verified facts,
   observations and interpretations in separate sections. Supersede entries; don't delete them.
+  After editing memory, run `node tools/check-memory.mjs`.
+- Current product: Creamstack (`memory/products/creamstack.md`). Never show real people's contact data on
+  screen. Never use the `needs_evidence` statistics. See `memory/brand/marketing-guidelines.md`.
 - Skill versions: active skills live in `.claude/skills/`; proposals in `skills-lab/`. Never edit an active
   skill's behaviour without the `skill-evolution` approval flow. `node tools/check-skills.mjs` must pass.
 - Media tools (FFmpeg, whisper.cpp, Piper) live in `.tools/` on D: (C: is full). If a tool is missing,
