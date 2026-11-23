@@ -1,0 +1,63 @@
+{
+  "brand": "Creamstack",
+  "source": "Owner-supplied official logo (2026-11-23); pixel-identical to creamstack.io/12.png and the local VSL asset; symbol = VSL public/33.png (identical to the logo's left 279x237 px)",
+  "logo": {
+    "file": "products/creamstack/brand/creamstack-logo.png",
+    "sha256": "a13d4f0b67279b156e0ee0fdb771881d4e47bd6e30a615efce85968ae848504a",
+    "size": [
+      1990,
+      237
+    ],
+    "background": "transparent"
+  },
+  "symbol": {
+    "file": "products/creamstack/brand/creamstack-symbol.png",
+    "sha256": "b97f696c1ad002b06c798539fb679e65504c33b82371f05ac470dcf3b49970cf",
+    "size": [
+      279,
+      237
+    ],
+    "background": "transparent"
+  },
+  "colours": {
+    "blue": {
+      "hex": "#74B7FF",
+      "source": "logo pixels (exact)"
+    },
+    "pink": {
+      "hex": "#FF9AA3",
+      "source": "logo pixels (exact)"
+    },
+    "yellow": {
+      "hex": "#FFD971",
+      "source": "logo pixels (exact)"
+    },
+    "ink": {
+      "hex": "#0F172A",
+      "source": "creamstack.io h1 colour rgb(15,23,42)"
+    },
+    "body": {
+      "hex": "#334155",
+      "source": "creamstack.io body colour rgb(51,65,85)"
+    },
+    "blue_text": {
+      "hex": "#0062CC",
+      "source": "DERIVED: brand blue hue at 40 percent lightness, for readable text on white (contrast 5.8:1)"
+    }
+  },
+  "contrast_checks": {
+    "ink_on_white": 17.9,
+    "brand_blue_on_white": 2.1,
+    "ink_on_brand_blue": 8.5,
+    "blue_text_on_white": 5.8
+  },
+  "typography": {
+    "website_headings": "Satoshi (Fontshare) 700/900",
+    "website_body": "DM Sans (Google Fonts)",
+    "in_reel_now": "Segoe UI Bold: listed in creamstack.io's own font fallback stack; brand fonts not installed (download needs owner approval)"
+  },
+  "notes": [
+    "The logo wordmark reads 'CreamStack' (capital S); site copy and approved scripts use 'Creamstack'. Owner to confirm the preferred spelling for on-screen text. Approved narration/subtitles unchanged.",
+    "Logo is only scaled uniformly; never redrawn, recoloured or distorted."
+  ]
+}

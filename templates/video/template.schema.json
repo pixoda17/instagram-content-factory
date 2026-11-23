@@ -203,6 +203,12 @@
         },
         "recap": {
           "type": "boolean"
+        },
+        "symbol": {
+          "type": [
+            "string",
+            "null"
+          ]
         }
       }
     },
@@ -405,6 +411,24 @@
           "type": "string"
         },
         "accent_text": {
+          "type": "string"
+        },
+        "accents": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "maxItems": 6,
+          "description": "Decorative accent cycle (e.g. the brand colours) for card bars and step badges"
+        },
+        "button": {
+          "type": "string"
+        },
+        "button_text": {
+          "type": "string"
+        },
+        "badge_text": {
           "type": "string"
         }
       }

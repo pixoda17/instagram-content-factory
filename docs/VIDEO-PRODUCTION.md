@@ -159,6 +159,35 @@ V2 result: PASS on every check (`content/2026-11-23-creamstack-v2-warmest-leads/
 
 Both include a readable `accent_text` colour for emphasised words. Pick one with `--template`.
 
+## Creamstack brand (2026-11-23)
+
+The brand kit is in `products/creamstack/brand/` (`brand-kit.json`):
+- **Logo:** the official logo, pixel-identical to creamstack.io/12.png.
+- **Symbol:** the official symbol (`33.png` from the VSL project), identical to the logo's left 279×237 px.
+- **Exact logo colours:** blue #74B7FF, pink #FF9AA3, yellow #FFD971.
+- **From the website's CSS:** ink #0F172A and body #334155.
+- **Derived:** #0062CC for readable blue text (5.8:1 on white).
+
+`templates/video/creamstack.json` builds on it:
+- white and light-blue gradients;
+- card bars and step badges that cycle through the logo colours;
+- brand-blue progress bar and Save button;
+- the logo in the opening (`kinetic_text` with `"brand": "logo"`) and above the CTA.
+
+The logo is only ever scaled uniformly; each use is recorded in the render report.
+
+**Brand check:** `node tools/brand-check.mjs <render-report.json>` checks:
+- the kit files are unchanged;
+- the logo appears in the opening and the CTA;
+- proportions are preserved (≤ 0.5%);
+- the exact logo colours appear in rendered frames;
+- the progress bar is brand blue.
+
+**Open items (warnings):**
+- The site uses **Satoshi** (headings) and **DM Sans** (body). Neither is installed, so the Reel uses Segoe UI from
+  the site's own fallback stack. Downloading the brand fonts needs owner approval.
+- The logo reads "CreamStack" while the copy says "Creamstack". The owner needs to decide.
+
 ## Deliverables per Reel (checked by `check-package.mjs`)
 
 | Deliverable | File | Must be true |

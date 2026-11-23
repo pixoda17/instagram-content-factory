@@ -14,7 +14,8 @@
       "Bash(node tools/check-package.mjs:*)",
       "Bash(node tools/retime.mjs:*)",
       "Bash(node tools/assets.mjs:*)",
-      "Bash(node tools/sound-design.mjs:*)"
+      "Bash(node tools/sound-design.mjs:*)",
+      "Bash(node tools/brand-check.mjs:*)"
     ],
     "deny": [
       "Read(./.env)",

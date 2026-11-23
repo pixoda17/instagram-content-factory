@@ -1,7 +1,7 @@
 // Subtitles synced to the recorded voice: alignment, mobile readability, voice preservation, templates.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { writeFileSync, readFileSync, rmSync, existsSync } from "node:fs";
+import { writeFileSync, readFileSync, rmSync, existsSync, mkdirSync, copyFileSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { join, relative, sep } from "node:path";
@@ -146,7 +146,20 @@ test("templates: default is neutral and valid; brand templates need a brand kit"
   const tpl = loadTemplate("default");
   assert.equal(tpl.brand_specific, false);
   assert.equal(tpl.end_card.logo, null);
-  assert.throws(() => loadTemplate("creamstack"), /template not found/);
+  // The brand kit now exists (owner supplied it 2026-11-23), so the brand template loads. A brand template whose kit
+  // file is missing must still be refused.
+  assert.equal(loadTemplate("creamstack").brand_specific, true);
+  assert.throws(() => loadTemplate("no-such-brand"), /template not found/);
+  const root = makeTemp("icf-tpl-");
+  try {
+    mkdirSync(join(root, "templates", "video"), { recursive: true });
+    mkdirSync(join(root, "shared", "schemas"), { recursive: true });
+    copyFileSync(join(PROJECT_ROOT, "templates/video/template.schema.json"), join(root, "templates/video/template.schema.json"));
+    copyFileSync(join(PROJECT_ROOT, "shared/schemas/common.schema.json"), join(root, "shared/schemas/common.schema.json"));
+    const t = readJson(join(PROJECT_ROOT, "templates/video/creamstack.json"));
+    writeFileSync(join(root, "templates/video/brandless.json"), JSON.stringify({ ...t, name: "brandless", brand_kit_source: "products/missing/brand-kit.json" }));
+    assert.throws(() => loadTemplate("brandless", root), /brand kit not found/);
+  } finally { rmSync(root, { recursive: true, force: true }); }
   assert.throws(() => loadTemplate("../config"), /invalid template name/);
 });
 

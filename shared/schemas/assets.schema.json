@@ -237,6 +237,13 @@
                     "items": {
                       "type": "string"
                     }
+                  },
+                  "brand": {
+                    "enum": [
+                      "logo",
+                      "symbol"
+                    ],
+                    "description": "kinetic_text: reveal the official logo or symbol above the text (brand template only)"
                   }
                 }
               }

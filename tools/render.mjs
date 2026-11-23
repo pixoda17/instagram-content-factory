@@ -260,7 +260,7 @@ export function render(storyboardPath, { mode = "final", outDir = null, template
       const a = animationScene(ffmpeg, work, { sceneN: sc.n, anim: entry.animation, tpl, len, words: sceneWords });
       inputs.push(...a.inputs);
       g.push(...a.graph);
-      report.scenes.push({ n: sc.n, kind, animation: entry.animation.type, illustrative: a.illustrative, asset: null, duration_s: sc.duration_s });
+      report.scenes.push({ n: sc.n, kind, animation: entry.animation.type, illustrative: a.illustrative, logos: a.logos, asset: null, duration_s: sc.duration_s });
     } else if (sc.visual_type === "text_card") {
       kind = "text_card";
       inputs.push("-f", "lavfi", "-i", gradient(len));

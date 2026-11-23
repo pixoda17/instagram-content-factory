@@ -1,0 +1,63 @@
+{
+  "video": "content/2026-11-23-creamstack-v2-warmest-leads/output/previews/preview-2026-11-23_12-22-53.mp4",
+  "template": "creamstack",
+  "verdict": "pass_with_warnings",
+  "checks": [
+    {
+      "check": "brand_template",
+      "result": "pass",
+      "value": "creamstack (kit: products/creamstack/brand/brand-kit.json)"
+    },
+    {
+      "check": "logo_file_unchanged",
+      "result": "pass",
+      "value": "products/creamstack/brand/creamstack-logo.png"
+    },
+    {
+      "check": "symbol_file_unchanged",
+      "result": "pass",
+      "value": "products/creamstack/brand/creamstack-symbol.png"
+    },
+    {
+      "check": "logo_in_opening",
+      "result": "pass",
+      "value": "logo 520x62"
+    },
+    {
+      "check": "logo_in_cta",
+      "result": "pass",
+      "value": "logo 640x76"
+    },
+    {
+      "check": "logo_proportions",
+      "result": "pass",
+      "value": "max aspect-ratio deviation 0.29% across 2 use(s) (limit 0.5%); scaled uniformly, not redrawn"
+    },
+    {
+      "check": "logo_colours_opening",
+      "result": "pass",
+      "value": "blue 1226 px, pink 537 px, yellow 294 px at 1.20 s (exact logo colours, ±14 per channel)"
+    },
+    {
+      "check": "logo_colours_cta",
+      "result": "pass",
+      "value": "blue 50533 px, pink 855 px, yellow 451 px at 26.94 s (exact logo colours, ±14 per channel)"
+    },
+    {
+      "check": "progress_bar_brand_blue",
+      "result": "pass",
+      "value": "1600 brand-blue px in the bar region"
+    },
+    {
+      "check": "typography",
+      "result": "warn",
+      "value": "site uses Satoshi (Fontshare) 700/900 / DM Sans (Google Fonts); Reel uses Segoe UI Bold: listed in creamstack.io's own font fallback stack; brand fonts not installed (download needs owner approval)"
+    },
+    {
+      "check": "wordmark_spelling",
+      "result": "warn",
+      "value": "logo reads 'CreamStack'; on-screen copy uses 'Creamstack' (owner to confirm)"
+    }
+  ],
+  "checked_at": "2026-11-23T12:23:07.395Z"
+}

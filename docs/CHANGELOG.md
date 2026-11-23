@@ -1,5 +1,16 @@
 # Project changelog
 
+## 0.12.0 — 2026-11-23 — Creamstack brand kit and branded Bright preview
+- Brand kit from the owner's official logo:
+  - exact colours sampled from its pixels;
+  - logo and symbol verified pixel-identical to the website and VSL assets;
+  - typography read from the website (Satoshi / DM Sans).
+- New `creamstack` brand template. Animations use the official logo in the opening and the CTA (uniform scaling
+  only) and cycle the logo colours.
+- New `tools/brand-check.mjs` (measured brand consistency).
+- Branded V2 Bright preview + QA report. Narration, subtitles and sound mix are unchanged.
+- 83 tests.
+
 ## 0.11.0 — 2026-11-23 — Reel V2 voice, sound design and previews
 - `ai_voice.py`: per-line delivery (`EN[rate=..]:`, limited to ±12%) and `PAUSE:` lines; words are unchanged.
 - V2 auditions (6 voices/variants, identical script) + report. Recommendation: keep en-IN-PrabhatNeural.

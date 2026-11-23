@@ -2,9 +2,16 @@
 // Types: kinetic_text, ui_mockup, dashboard_cards, workflow, counter, brand_reveal, cta.
 // Rules: every visible text comes from the approved script/overlays or a verified product fact (validateAnimation);
 // conceptual UI (mockups, cards, diagrams) always carries an "Illustrative" label; counters need a verified fact.
-import { writeFileSync, existsSync } from "node:fs";
-import { join } from "node:path";
+import { writeFileSync, existsSync, readFileSync } from "node:fs";
+import { join, resolve } from "node:path";
 import { runOrThrow } from "./ffmpeg.mjs";
+import { PROJECT_ROOT } from "./schemas.mjs";
+
+/** Width/height from a PNG header. */
+export function pngSize(file) {
+  const b = readFileSync(file);
+  return [b.readUInt32BE(16), b.readUInt32BE(20)];
+}
 
 export const ANIMATION_TYPES = ["kinetic_text", "ui_mockup", "dashboard_cards", "workflow", "counter", "brand_reveal", "cta"];
 export const ILLUSTRATIVE_TYPES = ["ui_mockup", "dashboard_cards", "workflow"];
@@ -108,11 +115,31 @@ export function animationScene(ffmpeg, work, { sceneN, anim, tpl, len, words = [
     texts.push(`drawtext=fontfile=font.ttf:textfile=${file}:fontsize=${size}:fontcolor=${colour}:line_spacing=12:text_align=C:x=${x}:y='${y}+${rise}*(1-${smooth(t0, 0.4)})':alpha='${ease(t0, 0.3)}'` +
       (box ? `:box=1:boxcolor=${box}:boxborderw=22` : ""));
   };
+  // Official brand artwork (template end_card.logo / .symbol): only ever scaled UNIFORMLY (height from the original
+  // aspect ratio); never redrawn, recoloured or cropped. Every use is recorded for the brand check.
+  const logos = [];
+  const brandImage = (key, width) => {
+    const src = tpl.end_card?.[key];
+    if (!src) return null;
+    const abs = resolve(PROJECT_ROOT, src);
+    if (!existsSync(abs)) return null;
+    const [sw, sh] = pngSize(abs);
+    const out = `${id(key)}_${width}.png`;
+    runOrThrow(ffmpeg, ["-v", "error", "-y", "-i", abs, "-vf", `scale=${width}:-1:flags=lanczos`, out], { cwd: work });
+    const [w, h] = pngSize(join(work, out));
+    logos.push({ kind: key, source: src, source_size: [sw, sh], size: [w, h], aspect_error: Math.abs(w / h - sw / sh) / (sw / sh) });
+    return { file: out, w, h };
+  };
+  const accent = (i) => (P.accents?.length ? P.accents[i % P.accents.length] : P.accent);
   // Placed below the animated content and above the subtitle area so it is never covered.
   const illustrative = () => text(`${id("illus")}.txt`, "Illustrative", { size: 30, colour: P.muted, y: 1262, t0: 0.3, rise: 0, box: P.label_box });
 
   switch (anim.type) {
     case "kinetic_text": {
+      if (anim.brand) { // opening brand reveal: official logo/symbol fades in above the kinetic lines
+        const img = brandImage(anim.brand === "symbol" ? "symbol" : "logo", anim.brand === "symbol" ? 170 : 520);
+        if (img) addLayer(img.file, { x: Math.round((W - img.w) / 2), y: 300, t0: 0.12, rise: 24 });
+      }
       // Lines appear when their first word is spoken (voice timings) or evenly if no timings exist.
       const source = (anim.lines?.length ? anim.lines : wrapLines(words.map((w) => w.text).join(" ") || anim.text || "", 16));
       const n = source.length;
@@ -155,7 +182,7 @@ export function animationScene(ffmpeg, work, { sceneN, anim, tpl, len, words = [
       const ch = 170, gap = 40, top = Math.max(520, Math.round((H - items.length * (ch + gap)) / 2) - 60);
       items.forEach((it, i) => {
         const lines = wrapLines(it, 24).join("\n");
-        const png = cardPng(ffmpeg, work, id(`card${i}`), { w: 820, h: ch, fill: P.card, r: 30, bars: [{ x: 0, y: 0, w: 14, h: ch, colour: P.accent }], texts: [{ text: lines, size: 46, colour: P.card_text, center: true }] });
+        const png = cardPng(ffmpeg, work, id(`card${i}`), { w: 820, h: ch, fill: P.card, r: 30, bars: [{ x: 0, y: 0, w: 14, h: ch, colour: accent(i) }], texts: [{ text: lines, size: 46, colour: P.card_text, center: true }] });
         addLayer(png, { x: (W - 820) / 2 + (i % 2 ? 40 : -40), y: top + i * (ch + gap), t0: 0.1 + i * 0.35, rise: 70, fromX: i % 2 ? 120 : -120, float: 6, period: 2.6 + i * 0.4 });
       });
       illustrative();
@@ -167,8 +194,8 @@ export function animationScene(ffmpeg, work, { sceneN, anim, tpl, len, words = [
       items.forEach((it, i) => {
         const png = cardPng(ffmpeg, work, id(`step${i}`), {
           w: 860, h: bh, fill: P.card, r: 26,
-          bars: [{ x: 26, y: 35, w: 70, h: 70, colour: P.accent }],
-          texts: [{ text: String(i + 1), size: 44, colour: "white", x: 61 - 12, y: 44 }, { text: wrapLines(it, 26).join("\n"), size: 40, colour: P.card_text, x: 130, y: "(h-text_h)/2" }],
+          bars: [{ x: 26, y: 35, w: 70, h: 70, colour: accent(i) }],
+          texts: [{ text: String(i + 1), size: 44, colour: P.badge_text ?? "white", x: 61 - 12, y: 44 }, { text: wrapLines(it, 26).join("\n"), size: 40, colour: P.card_text, x: 130, y: "(h-text_h)/2" }],
         });
         const t0 = 0.1 + i * 0.5;
         addLayer(png, { x: (W - 860) / 2, y: top + i * (bh + gap), t0, rise: 50 });
@@ -190,6 +217,12 @@ export function animationScene(ffmpeg, work, { sceneN, anim, tpl, len, words = [
       break;
     }
     case "brand_reveal": {
+      const logo = brandImage("logo", 760);
+      if (logo) {
+        addLayer(logo.file, { x: Math.round((W - logo.w) / 2), y: 800, t0: 0.1, rise: 50 });
+        if (anim.caption) text(`${id("cap")}.txt`, wrapLines(anim.caption, 26).join("\n"), { size: 48, colour: P.muted, y: 980, t0: 0.6 });
+        break;
+      }
       const name = anim.text ?? "Creamstack";
       const bar = cardPng(ffmpeg, work, id("bar"), { w: 520, h: 14, r: 7, fill: P.accent });
       text(`${id("brand")}.txt`, name, { size: 130, y: 820, t0: 0.1, rise: 60 });
@@ -200,16 +233,20 @@ export function animationScene(ffmpeg, work, { sceneN, anim, tpl, len, words = [
     }
     case "cta": {
       const lines = anim.lines?.length ? anim.lines : wrapLines(anim.text, 16);
-      if (anim.title) { // brand wordmark above the call to action
-        text(`${id("brandmark")}.txt`, anim.title, { size: 72, colour: P.text, y: 520, t0: 0.05, rise: 30 });
-        addLayer(cardPng(ffmpeg, work, id("brandbar"), { w: 300, h: 10, r: 5, fill: P.accent }), { x: (W - 300) / 2, y: 622, t0: 0.3, rise: 0, fromX: -200 });
+      if (anim.title) { // brand above the call to action: the official logo when available, never an invented wordmark
+        const logo = brandImage("logo", 640);
+        if (logo) addLayer(logo.file, { x: Math.round((W - logo.w) / 2), y: 520, t0: 0.05, rise: 30 });
+        else {
+          text(`${id("brandmark")}.txt`, anim.title, { size: 72, colour: P.text, y: 520, t0: 0.05, rise: 30 });
+          addLayer(cardPng(ffmpeg, work, id("brandbar"), { w: 300, h: 10, r: 5, fill: P.accent }), { x: (W - 300) / 2, y: 622, t0: 0.3, rise: 0, fromX: -200 });
+        }
       }
       lines.forEach((ln, i) => text(`${id(`cta${i}`)}.txt`, ln, { size: 96, y: 700 + i * 120, t0: 0.1 + i * 0.15 }));
-      const pill = cardPng(ffmpeg, work, id("pill"), { w: 420, h: 110, r: 55, fill: P.accent, texts: [{ text: anim.button ?? "Save", size: 52, colour: "white" }] });
+      const pill = cardPng(ffmpeg, work, id("pill"), { w: 420, h: 110, r: 55, fill: P.button ?? P.accent, texts: [{ text: anim.button ?? "Save", size: 52, colour: P.button_text ?? "white" }] });
       addLayer(pill, { x: (W - 420) / 2, y: 760 + lines.length * 120, t0: 0.5 + lines.length * 0.15, rise: 60, float: 8, period: 1.4 });
       break;
     }
   }
   g.push(`[${cur}]${texts.length ? texts.join(",") + "," : ""}format=yuv420p[base]`);
-  return { inputs, graph: g, illustrative: ILLUSTRATIVE_TYPES.includes(anim.type) };
+  return { inputs, graph: g, illustrative: ILLUSTRATIVE_TYPES.includes(anim.type), logos };
 }
