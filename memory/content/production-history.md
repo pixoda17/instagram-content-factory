@@ -8,3 +8,4 @@ Append-only. Written only by `node tools/append-history.mjs`. Each line is chain
 - 2026-11-23T09:57:52.501Z | run-001 | real-footage pipeline ready | final render blocked: scenes 1-7 recordings + voice missing (assets-checklist.md) | animatic preserved <!-- chain:ed4f7b33137a -->
 - 2026-11-23T10:13:58.540Z | run-001 | AI voice (edge-tts en-IN-PrabhatNeural) 35.96 s | subtitles 12 cues synced (onset <= 0.034 s) | scenes re-timed to voice | preview only; final blocked on recordings <!-- chain:6abee9999807 -->
 - 2026-11-23T12:10:50.456Z | run V2 (2026-11-23-creamstack-v2-warmest-leads) | hook #11 | Prabhat tuned delivery 28.67 s | 6 animation scenes | original SFX + music, audio QA PASS | previews default+bright | NOT approved, not final <!-- chain:aabfa8c5fa81 -->
+- 2026-11-23T12:17:38.792Z | run V2 | owner chose BRIGHT preview | caption package + claims pass | check-package incomplete (no final render/audit/QA yet; brand kit missing) <!-- chain:a8c780559c6c -->

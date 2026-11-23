@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "skill": "caption-hashtags",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-23-creamstack-v2-warmest-leads",
+    "created_at": "2026-11-23T23:30:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-23-creamstack-v2-warmest-leads/06-script.json",
+      "memory/brand/brand-voice.md",
+      "memory/brand/marketing-guidelines.md",
+      "memory/products/creamstack.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Hook #12 excluded by the owner; not used here",
+      "Voice is AI-generated: consider Instagram's AI label if prompted when posting",
+      "Hashtags chosen for relevance only; no reach data for this account yet"
+    ]
+  },
+  "result": {
+    "captions": [
+      {
+        "variant": "A",
+        "text": "The warmest leads on LinkedIn aren't in search. They're in the comments.\n\n1. Find a busy post in your niche\n2. Paste the post link into Creamstack to see who engaged, with role and company\n3. Keep the decision-makers\n4. Open with the post, not a pitch\n\nSave this for your next prospecting day.",
+        "cta": "Save this for your next prospecting day"
+      },
+      {
+        "variant": "B",
+        "text": "Search gives you strangers. Comments give you people who already care about the topic.\n\nPaste the post link into Creamstack to see who engaged, with role and company. Keep the decision-makers, open with the post instead of a pitch, and let Creamstack's AI help with the first line.\n\nSave this for your next prospecting day.",
+        "cta": "Save this for your next prospecting day"
+      },
+      {
+        "variant": "C",
+        "text": "Stop starting with strangers.\n\nThe people commenting on posts in your niche have already told you what they care about. That's your warmest list.\n\nPaste the post link into Creamstack → see who engaged → keep the decision-makers → open with the post.\n\nSave this for your next prospecting day.",
+        "cta": "Save this for your next prospecting day"
+      }
+    ],
+    "hashtags": {
+      "broad": ["#b2bsales", "#leadgeneration", "#salestips"],
+      "niche": ["#prospecting", "#outboundsales", "#salesprospecting", "#linkedintips", "#warmleads"],
+      "brand": ["#creamstack"]
+    },
+    "first_comment": "Which niche would you try this in first?",
+    "cover_title": "Warm leads are in the comments",
+    "alt_text": "Animated video with large text: the warmest leads on LinkedIn aren't in search, they're in the comments. Illustrative cards, an illustrative app window with Name, Role and Company columns, a three-step workflow, and a Save button.",
+    "claims": [
+      { "text": "Paste the post link into Creamstack to see who engaged", "fact_ids": ["F-CS-003", "F-CS-005"] },
+      { "text": "with role and company", "fact_ids": ["F-CS-004"] },
+      { "text": "let Creamstack's AI help with the first line", "fact_ids": ["F-CS-008", "F-CS-012"] }
+    ]
+  }
+}

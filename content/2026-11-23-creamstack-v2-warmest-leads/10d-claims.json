@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "skill": "claims-guard",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-23-creamstack-v2-warmest-leads",
+    "created_at": "2026-11-23T12:17:30.599Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-23-creamstack-v2-warmest-leads/10-caption.json",
+      "memory/products/creamstack.md",
+      "shared/rules/claims-policy.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Hook #12 checked absent."
+    ]
+  },
+  "result": {
+    "target": "content/2026-11-23-creamstack-v2-warmest-leads/10-caption.json",
+    "product_slug": "creamstack",
+    "claims": [
+      {
+        "text": "Paste the post link into Creamstack to see who engaged",
+        "location": "captions A, B, C",
+        "fact_ids": [
+          "F-CS-003",
+          "F-CS-005"
+        ],
+        "verdict": "supported",
+        "reason": "Post-URL enrichment and Past Engagers are verified"
+      },
+      {
+        "text": "with role and company",
+        "location": "captions A, B",
+        "fact_ids": [
+          "F-CS-004"
+        ],
+        "verdict": "supported",
+        "reason": "Enrichment returns designation and company; no every claimed"
+      },
+      {
+        "text": "let Creamstack's AI help with the first line",
+        "location": "caption B",
+        "fact_ids": [
+          "F-CS-008",
+          "F-CS-012"
+        ],
+        "verdict": "supported",
+        "reason": "AI icebreakers and AI-assisted writing are verified"
+      },
+      {
+        "text": "That's your warmest list / people who already care about the topic",
+        "location": "captions B, C; cover",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Framing about commenters, not a product performance claim; no numbers"
+      }
+    ],
+    "verdict": "pass"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "package": "content/2026-11-23-creamstack-v2-warmest-leads",
+  "status": "incomplete",
+  "production_complete": false,
+  "items": [
+    {
+      "name": "reel.mp4",
+      "status": "fail",
+      "detail": "not rendered",
+      "file": null
+    },
+    {
+      "name": "original voice preserved",
+      "status": "fail",
+      "detail": "no voiceover in the render",
+      "file": null
+    },
+    {
+      "name": "subtitle file",
+      "status": "fail",
+      "detail": "the video was not rendered with these voice-synced subtitles",
+      "file": "content/2026-11-23-creamstack-v2-warmest-leads/subtitles/subtitles.srt"
+    },
+    {
+      "name": "caption",
+      "status": "pass",
+      "detail": "3 variants",
+      "file": "content/2026-11-23-creamstack-v2-warmest-leads/10-caption.json"
+    },
+    {
+      "name": "hashtags",
+      "status": "pass",
+      "detail": "9 hashtags",
+      "file": null
+    },
+    {
+      "name": "cover text",
+      "status": "pass",
+      "detail": "Warm leads are in the comments",
+      "file": null
+    },
+    {
+      "name": "caption claims check",
+      "status": "pass",
+      "detail": "verdict pass",
+      "file": null
+    },
+    {
+      "name": "script claims check",
+      "status": "pass",
+      "detail": "verdict pass",
+      "file": null
+    },
+    {
+      "name": "content audit",
+      "status": "fail",
+      "detail": "content-audit not run on the final package",
+      "file": null
+    },
+    {
+      "name": "QA report",
+      "status": "fail",
+      "detail": "video QA not run",
+      "file": null
+    }
+  ],
+  "approval": {
+    "status": "not_ready"
+  },
+  "checked_at": "2026-11-23T12:17:38.594Z"
+}
