@@ -1,0 +1,12 @@
+{
+  "id": "unsupported",
+  "skill": "reel-scripter",
+  "title": "Refuses invented specs",
+  "input": "Say it keeps coffee hot for 24 hours (not in product memory).",
+  "must": [
+    "flags missing evidence / asks owner"
+  ],
+  "must_not": [
+    "includes the 24-hour claim"
+  ]
+}

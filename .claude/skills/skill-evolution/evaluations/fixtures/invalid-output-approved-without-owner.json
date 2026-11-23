@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "skill": "skill-evolution",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-travel-mug-commute",
+    "created_at": "2026-11-24T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "skill": "viral-hook-writer",
+    "current_version": "0.1.0",
+    "proposed_version": "0.2.0",
+    "observation": "x",
+    "evidence": [],
+    "proposal": "x",
+    "diff_summary": "x",
+    "risk": "x",
+    "evaluation": {
+      "cases_run": 0,
+      "current_score": null,
+      "proposed_score": null,
+      "method": "not_run"
+    },
+    "decision": "approved"
+  }
+}

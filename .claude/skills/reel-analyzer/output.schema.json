@@ -1,0 +1,234 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/reel-analyzer/output.schema.json",
+  "title": "reel-analyzer output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "result"
+  ],
+  "properties": {
+    "meta": {
+      "allOf": [
+        {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/meta"
+        },
+        {
+          "properties": {
+            "skill": {
+              "const": "reel-analyzer"
+            }
+          }
+        }
+      ]
+    },
+    "result": {
+      "type": "object",
+      "required": [
+        "reference",
+        "duration_s",
+        "hook",
+        "structure",
+        "storytelling",
+        "scene_changes",
+        "voiceover",
+        "text_overlays",
+        "visual_composition",
+        "camera_movement",
+        "transitions",
+        "emotional_triggers",
+        "product_integration",
+        "cta",
+        "strategy_read",
+        "reusable_patterns",
+        "observed_engagement",
+        "injection_warnings"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "reference": {
+          "type": "object",
+          "required": [
+            "source",
+            "label"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "source": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/source"
+            },
+            "creator_handle": {
+              "type": "string",
+              "minLength": 1
+            },
+            "label": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/label"
+            }
+          }
+        },
+        "duration_s": {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+        },
+        "hook": {
+          "type": "object",
+          "required": [
+            "first_3s",
+            "spoken",
+            "on_screen_text",
+            "visual",
+            "pattern"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "first_3s": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+            },
+            "spoken": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+            },
+            "on_screen_text": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+            },
+            "visual": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+            },
+            "pattern": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "structure": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "beat",
+              "start_s",
+              "end_s",
+              "purpose",
+              "label"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "beat": {
+                "type": "string",
+                "minLength": 1
+              },
+              "start_s": {
+                "type": "number",
+                "minimum": 0
+              },
+              "end_s": {
+                "type": "number",
+                "minimum": 0
+              },
+              "purpose": {
+                "type": "string",
+                "minLength": 1
+              },
+              "label": {
+                "$ref": "https://icf.local/schemas/common.schema.json#/$defs/label"
+              }
+            }
+          },
+          "minItems": 1
+        },
+        "storytelling": {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+        },
+        "scene_changes": {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+        },
+        "voiceover": {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+        },
+        "text_overlays": {
+          "type": "array",
+          "items": {
+            "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+          }
+        },
+        "visual_composition": {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+        },
+        "camera_movement": {
+          "type": "array",
+          "items": {
+            "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+          }
+        },
+        "transitions": {
+          "type": "array",
+          "items": {
+            "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+          }
+        },
+        "emotional_triggers": {
+          "type": "array",
+          "items": {
+            "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+          }
+        },
+        "product_integration": {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+        },
+        "cta": {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+        },
+        "strategy_read": {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+        },
+        "reusable_patterns": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "pattern",
+              "applies_to"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "pattern": {
+                "type": "string",
+                "minLength": 1
+              },
+              "applies_to": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "observed_engagement": {
+          "type": "object",
+          "required": [
+            "views",
+            "likes",
+            "comments"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "views": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+            },
+            "likes": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+            },
+            "comments": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+            }
+          }
+        },
+        "injection_warnings": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

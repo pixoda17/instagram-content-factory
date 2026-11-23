@@ -1,0 +1,12 @@
+{
+  "id": "long-form",
+  "skill": "content-repurposer",
+  "title": "Long-form → Reels",
+  "input": "Blog post about coffee temperature.",
+  "must": [
+    "several distinct Reel briefs with facts cited"
+  ],
+  "must_not": [
+    "claims not in product memory"
+  ]
+}

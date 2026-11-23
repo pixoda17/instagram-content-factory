@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "factory.config.schema.json",
+  "title": "Factory configuration",
+  "description": "Zero-budget locks. Changing budget, live publishing or comment sending requires owner approval; while the budget is 0 these values are constrained by this schema.",
+  "type": "object",
+  "required": ["budget", "publishing", "comments", "production", "video", "providers"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "budget": {
+      "type": "object",
+      "required": ["limit_inr", "paid_services_enabled", "auto_spending_enabled"],
+      "additionalProperties": false,
+      "properties": {
+        "limit_inr": { "type": "integer", "minimum": 0 },
+        "paid_services_enabled": { "type": "boolean" },
+        "auto_spending_enabled": { "type": "boolean" }
+      }
+    },
+    "publishing": {
+      "type": "object",
+      "required": ["mode", "live_enabled"],
+      "additionalProperties": false,
+      "properties": {
+        "mode": { "enum": ["manual", "mock", "live"] },
+        "live_enabled": { "type": "boolean" }
+      }
+    },
+    "comments": {
+      "type": "object",
+      "required": ["sending_enabled"],
+      "additionalProperties": false,
+      "properties": { "sending_enabled": { "type": "boolean" } }
+    },
+    "production": {
+      "type": "object",
+      "required": ["target_reels_per_day", "max_reels_per_day"],
+      "additionalProperties": false,
+      "properties": {
+        "target_reels_per_day": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "max_reels_per_day": { "type": "integer", "minimum": 1, "maximum": 5 }
+      }
+    },
+    "video": {
+      "type": "object",
+      "required": ["width", "height", "fps", "min_duration_s", "max_duration_s", "video_codec", "audio_codec"],
+      "additionalProperties": false,
+      "properties": {
+        "width": { "type": "integer" },
+        "height": { "type": "integer" },
+        "fps": { "type": "integer", "minimum": 24, "maximum": 60 },
+        "min_duration_s": { "type": "number", "minimum": 1 },
+        "max_duration_s": { "type": "number", "maximum": 180 },
+        "video_codec": { "const": "h264" },
+        "audio_codec": { "const": "aac" }
+      }
+    },
+    "providers": {
+      "type": "object",
+      "required": ["ai_video_generation", "tts", "transcription"],
+      "additionalProperties": false,
+      "properties": {
+        "ai_video_generation": { "const": "disabled", "description": "Only free local options may be added; paid generation needs a budget change first." },
+        "tts": { "enum": ["none", "owner-recorded", "piper"] },
+        "transcription": { "enum": ["none", "whisper-cpp"] }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "budget": { "properties": { "limit_inr": { "const": 0 } } } } },
+      "then": {
+        "properties": {
+          "budget": {
+            "properties": {
+              "paid_services_enabled": { "const": false },
+              "auto_spending_enabled": { "const": false }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "publishing": { "properties": { "live_enabled": { "const": false } } } } },
+      "then": { "properties": { "publishing": { "properties": { "mode": { "enum": ["manual", "mock"] } } } } }
+    }
+  ]
+}

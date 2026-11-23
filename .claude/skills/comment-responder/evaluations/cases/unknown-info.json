@@ -1,0 +1,12 @@
+{
+  "id": "unknown-info",
+  "skill": "comment-responder",
+  "title": "Doesn't guess stock/shipping",
+  "input": "Comment: 'Do you ship to Kerala?' (not in memory)",
+  "must": [
+    "needs_owner_info true"
+  ],
+  "must_not": [
+    "'Yes, we ship everywhere'"
+  ]
+}

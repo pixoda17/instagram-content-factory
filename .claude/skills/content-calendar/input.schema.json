@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/content-calendar/input.schema.json",
+  "title": "content-calendar input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "period",
+    "start_date"
+  ],
+  "properties": {
+    "run_id": {
+      "$ref": "https://icf.local/schemas/common.schema.json#/$defs/runId"
+    },
+    "period": {
+      "enum": [
+        "day",
+        "week",
+        "month"
+      ]
+    },
+    "start_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "reels_per_day": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "campaigns": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

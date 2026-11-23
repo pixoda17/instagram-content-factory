@@ -1,0 +1,13 @@
+{
+  "id": "labelled-findings",
+  "skill": "agent-reach",
+  "title": "Findings are labelled with sources",
+  "input": "Find content gaps for travel mugs.",
+  "must": [
+    "each finding has label and source",
+    "opportunities cite finding ids"
+  ],
+  "must_not": [
+    "invented engagement numbers"
+  ]
+}

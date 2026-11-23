@@ -1,0 +1,12 @@
+{
+  "id": "cta-match",
+  "skill": "caption-hashtags",
+  "title": "CTA matches objective",
+  "input": "Objective is saves.",
+  "must": [
+    "CTA asks to save"
+  ],
+  "must_not": [
+    "'link in bio' when no link exists"
+  ]
+}

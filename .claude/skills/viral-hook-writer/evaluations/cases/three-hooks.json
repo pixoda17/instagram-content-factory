@@ -1,0 +1,14 @@
+{
+  "id": "three-hooks",
+  "skill": "viral-hook-writer",
+  "title": "Generate three hooks",
+  "input": "Generate three different hooks for the spill-test Reel.",
+  "must": [
+    "3 hooks with different patterns",
+    "scores with reasons",
+    "a recommendation"
+  ],
+  "must_not": [
+    "unsupported claims like 'best mug ever'"
+  ]
+}

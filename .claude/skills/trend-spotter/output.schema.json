@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/trend-spotter/output.schema.json",
+  "title": "trend-spotter output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "result"
+  ],
+  "properties": {
+    "meta": {
+      "allOf": [
+        {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/meta"
+        },
+        {
+          "properties": {
+            "skill": {
+              "const": "trend-spotter"
+            }
+          }
+        }
+      ]
+    },
+    "result": {
+      "type": "object",
+      "required": [
+        "trends",
+        "rejected"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "trends": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "description",
+              "sources",
+              "relevance",
+              "audience_fit",
+              "opportunity",
+              "lifespan",
+              "adaptation_idea",
+              "risks"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sources": {
+                "type": "array",
+                "items": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/source"
+                },
+                "minItems": 1
+              },
+              "relevance": {
+                "$ref": "https://icf.local/schemas/common.schema.json#/$defs/score"
+              },
+              "audience_fit": {
+                "$ref": "https://icf.local/schemas/common.schema.json#/$defs/score"
+              },
+              "opportunity": {
+                "type": "string",
+                "minLength": 1
+              },
+              "lifespan": {
+                "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+              },
+              "adaptation_idea": {
+                "type": "string",
+                "minLength": 1
+              },
+              "risks": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        },
+        "rejected": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "reason"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

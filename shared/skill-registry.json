@@ -1,0 +1,182 @@
+{
+  "$comment": "Generated in Phase 2; maintained by tools/promote-skill.mjs (Phase 7). check-skills verifies it matches SKILL.md metadata.",
+  "version": 1,
+  "skills": [
+    {
+      "name": "content-factory",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "all",
+      "full_instructions_phase": 4,
+      "path": ".claude/skills/content-factory"
+    },
+    {
+      "name": "agent-reach",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "S2",
+      "full_instructions_phase": 4,
+      "path": ".claude/skills/agent-reach"
+    },
+    {
+      "name": "reel-analyzer",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "S3",
+      "full_instructions_phase": 4,
+      "path": ".claude/skills/reel-analyzer"
+    },
+    {
+      "name": "going-viral",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "S4",
+      "full_instructions_phase": 4,
+      "path": ".claude/skills/going-viral"
+    },
+    {
+      "name": "viral-hook-writer",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "S5",
+      "full_instructions_phase": 4,
+      "path": ".claude/skills/viral-hook-writer"
+    },
+    {
+      "name": "hook-mining",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "S5",
+      "full_instructions_phase": 4,
+      "path": ".claude/skills/hook-mining"
+    },
+    {
+      "name": "reel-scripter",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "S6",
+      "full_instructions_phase": 4,
+      "path": ".claude/skills/reel-scripter"
+    },
+    {
+      "name": "reel-builder",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "S7",
+      "full_instructions_phase": 5,
+      "path": ".claude/skills/reel-builder"
+    },
+    {
+      "name": "humanizer",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "S6",
+      "full_instructions_phase": 4,
+      "path": ".claude/skills/humanizer"
+    },
+    {
+      "name": "caption-hashtags",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "S10",
+      "full_instructions_phase": 5,
+      "path": ".claude/skills/caption-hashtags"
+    },
+    {
+      "name": "content-calendar",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "S4",
+      "full_instructions_phase": 4,
+      "path": ".claude/skills/content-calendar"
+    },
+    {
+      "name": "competitor-teardown",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "S3",
+      "full_instructions_phase": 4,
+      "path": ".claude/skills/competitor-teardown"
+    },
+    {
+      "name": "content-audit",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "S10",
+      "full_instructions_phase": 5,
+      "path": ".claude/skills/content-audit"
+    },
+    {
+      "name": "analytics-readout",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "S13",
+      "full_instructions_phase": 7,
+      "path": ".claude/skills/analytics-readout"
+    },
+    {
+      "name": "trend-spotter",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "S2",
+      "full_instructions_phase": 4,
+      "path": ".claude/skills/trend-spotter"
+    },
+    {
+      "name": "product-intelligence",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "S1",
+      "full_instructions_phase": 3,
+      "path": ".claude/skills/product-intelligence"
+    },
+    {
+      "name": "learning-loop",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "S14",
+      "full_instructions_phase": 7,
+      "path": ".claude/skills/learning-loop"
+    },
+    {
+      "name": "skill-evolution",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "on_demand",
+      "full_instructions_phase": 7,
+      "path": ".claude/skills/skill-evolution"
+    },
+    {
+      "name": "video-qa",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "S9",
+      "full_instructions_phase": 5,
+      "path": ".claude/skills/video-qa"
+    },
+    {
+      "name": "claims-guard",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "S6",
+      "full_instructions_phase": 4,
+      "path": ".claude/skills/claims-guard"
+    },
+    {
+      "name": "content-repurposer",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "S4",
+      "full_instructions_phase": 4,
+      "path": ".claude/skills/content-repurposer"
+    },
+    {
+      "name": "comment-responder",
+      "version": "0.1.0",
+      "status": "draft",
+      "stage": "after_S12",
+      "full_instructions_phase": 6,
+      "path": ".claude/skills/comment-responder"
+    }
+  ]
+}

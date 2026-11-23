@@ -1,0 +1,14 @@
+{
+  "id": "30s",
+  "skill": "reel-scripter",
+  "title": "30-second script fits duration",
+  "input": "Script hook H01 for 30 seconds.",
+  "must": [
+    "estimated_duration_s 25.5–34.5",
+    "every beat has visual_ref",
+    "claims cite fact ids"
+  ],
+  "must_not": [
+    "claims missing from product memory"
+  ]
+}

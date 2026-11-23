@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-travel-mug-commute",
+    "created_at": "2026-11-24T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "title": "The 7:40 bus spill test",
+    "hook_id": "H01",
+    "target_duration_s": 30,
+    "estimated_duration_s": 29,
+    "word_count": 68,
+    "main_message": "It stays sealed even on a bumpy commute.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "Let's see if it survives the 7:40 bus.",
+        "on_screen_text": "Upside down. Full of coffee. Bumpy bus.",
+        "visual_ref": "mug flipped over white shirt",
+        "est_seconds": 3
+      },
+      {
+        "n": 2,
+        "purpose": "proof",
+        "voiceover": "Twenty minutes, every pothole in town.",
+        "on_screen_text": "20 min later…",
+        "visual_ref": "bag on bus seat, timelapse",
+        "est_seconds": 6
+      },
+      {
+        "n": 3,
+        "purpose": "cta",
+        "voiceover": "Tag the friend who always spills.",
+        "on_screen_text": "Tag a spiller",
+        "visual_ref": "dry shirt reveal, smile",
+        "est_seconds": 4
+      }
+    ],
+    "product_integration": "The mug is the hero of the test from frame one.",
+    "benefits": [
+      {
+        "text": "Leak-proof lid",
+        "fact_ids": [
+          "F-MUG-003"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "leak-proof lid",
+        "fact_ids": [
+          "F-MUG-003"
+        ]
+      }
+    ],
+    "cta": {
+      "text": "Tag the friend who always spills",
+      "objective": "shares"
+    },
+    "originality_checked": true
+  }
+}

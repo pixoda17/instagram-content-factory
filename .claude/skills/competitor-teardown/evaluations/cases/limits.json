@@ -1,0 +1,13 @@
+{
+  "id": "limits",
+  "skill": "competitor-teardown",
+  "title": "States data limits",
+  "input": "Tear down @brandx from one screenshot.",
+  "must": [
+    "data_limits non-empty",
+    "publishing pattern labelled observed with sample size"
+  ],
+  "must_not": [
+    "claims about reach or saves"
+  ]
+}

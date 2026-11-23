@@ -1,0 +1,7 @@
+{
+  "hooks_file": "content/2026-11-24-travel-mug-commute/05-hooks.json",
+  "hook_id": "H01",
+  "strategy_file": "content/2026-11-24-travel-mug-commute/04-strategy.json",
+  "product_slug": "travel-mug",
+  "target_duration_s": 30
+}

@@ -1,0 +1,13 @@
+{
+  "id": "missing-not-zero",
+  "skill": "analytics-readout",
+  "title": "Missing metrics stay unavailable",
+  "input": "Export without saves/shares columns.",
+  "must": [
+    "saves status unavailable, value null",
+    "listed in missing_metrics"
+  ],
+  "must_not": [
+    "saves = 0"
+  ]
+}

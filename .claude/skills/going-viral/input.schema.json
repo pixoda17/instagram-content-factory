@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/going-viral/input.schema.json",
+  "title": "going-viral input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "product_slug"
+  ],
+  "properties": {
+    "run_id": {
+      "$ref": "https://icf.local/schemas/common.schema.json#/$defs/runId"
+    },
+    "product_slug": {
+      "type": "string",
+      "minLength": 1
+    },
+    "objective_hint": {
+      "type": "string",
+      "minLength": 1
+    },
+    "audience_hint": {
+      "type": "string",
+      "minLength": 1
+    },
+    "idea_count": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 10
+    },
+    "research_files": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Project-relative file path"
+      }
+    },
+    "teardown_files": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Project-relative file path"
+      }
+    },
+    "insights_file": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Project-relative file path"
+    }
+  }
+}

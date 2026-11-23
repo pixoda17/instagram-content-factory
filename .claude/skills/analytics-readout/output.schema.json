@@ -1,0 +1,285 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/analytics-readout/output.schema.json",
+  "title": "analytics-readout output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "result"
+  ],
+  "properties": {
+    "meta": {
+      "allOf": [
+        {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/meta"
+        },
+        {
+          "properties": {
+            "skill": {
+              "const": "analytics-readout"
+            }
+          }
+        }
+      ]
+    },
+    "result": {
+      "type": "object",
+      "required": [
+        "data_sources",
+        "posts_analysed",
+        "baseline",
+        "posts",
+        "findings",
+        "strong",
+        "weak",
+        "insufficient_data",
+        "missing_metrics"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "data_sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "file",
+              "exported_on",
+              "origin"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "file": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Project-relative file path"
+              },
+              "exported_on": {
+                "type": "string",
+                "format": "date"
+              },
+              "origin": {
+                "enum": [
+                  "instagram_export",
+                  "meta_business_suite_export",
+                  "manual_entry",
+                  "ig_api"
+                ]
+              }
+            }
+          }
+        },
+        "posts_analysed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "baseline": {
+          "type": "object",
+          "required": [
+            "basis_posts",
+            "median"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "basis_posts": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "median": {
+              "type": "object",
+              "required": [
+                "views",
+                "reach",
+                "likes",
+                "comments",
+                "shares",
+                "saves",
+                "avg_watch_time_s",
+                "total_watch_time_s",
+                "follows",
+                "profile_visits"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "views": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                },
+                "reach": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                },
+                "likes": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                },
+                "comments": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                },
+                "shares": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                },
+                "saves": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                },
+                "avg_watch_time_s": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                },
+                "total_watch_time_s": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                },
+                "follows": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                },
+                "profile_visits": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                }
+              }
+            }
+          }
+        },
+        "posts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "post_ref",
+              "published_at",
+              "hook_category",
+              "format",
+              "duration_s",
+              "metrics"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "post_ref": {
+                "type": "string",
+                "minLength": 1
+              },
+              "published_at": {
+                "type": "string",
+                "format": "date"
+              },
+              "hook_category": {
+                "type": "string",
+                "minLength": 1
+              },
+              "format": {
+                "type": "string",
+                "minLength": 1
+              },
+              "duration_s": {
+                "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+              },
+              "metrics": {
+                "type": "object",
+                "required": [
+                  "views",
+                  "reach",
+                  "likes",
+                  "comments",
+                  "shares",
+                  "saves",
+                  "avg_watch_time_s",
+                  "total_watch_time_s",
+                  "follows",
+                  "profile_visits"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "views": {
+                    "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                  },
+                  "reach": {
+                    "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                  },
+                  "likes": {
+                    "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                  },
+                  "comments": {
+                    "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                  },
+                  "shares": {
+                    "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                  },
+                  "saves": {
+                    "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                  },
+                  "avg_watch_time_s": {
+                    "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                  },
+                  "total_watch_time_s": {
+                    "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                  },
+                  "follows": {
+                    "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                  },
+                  "profile_visits": {
+                    "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "findings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "finding",
+              "evidence",
+              "sample_size",
+              "confidence"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "finding": {
+                "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "sample_size": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "confidence": {
+                "enum": [
+                  "low",
+                  "medium",
+                  "high"
+                ]
+              }
+            }
+          }
+        },
+        "strong": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "weak": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "insufficient_data": {
+          "type": "boolean"
+        },
+        "missing_metrics": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

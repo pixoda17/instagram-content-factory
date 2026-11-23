@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/product-intelligence/input.schema.json",
+  "title": "product-intelligence input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "product_slug"
+  ],
+  "properties": {
+    "run_id": {
+      "$ref": "https://icf.local/schemas/common.schema.json#/$defs/runId"
+    },
+    "product_slug": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Project-relative file path"
+      }
+    },
+    "owner_statements": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

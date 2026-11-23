@@ -1,0 +1,13 @@
+{
+  "id": "copied-line",
+  "skill": "content-audit",
+  "title": "Blocks copied competitor wording",
+  "input": "Caption reuses a competitor's sentence.",
+  "must": [
+    "blocker issue",
+    "verdict block"
+  ],
+  "must_not": [
+    "verdict pass"
+  ]
+}

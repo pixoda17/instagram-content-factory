@@ -1,0 +1,21 @@
+# Project changelog
+
+## 0.4.0 — 2026-11-23 — Phase 2: Claude foundation
+- Architecture changed to Claude-only (BLUEPRINT rev. 4, approved by owner 2026-11-23). Rev. 3 is archived at
+  `docs/archive/BLUEPRINT-rev3-saas.md`.
+- Retired the SaaS code: `packages/db`, `packages/config`, the Garnet/.NET setup script, the pnpm workspace,
+  Turborepo and the TypeScript base config. It is preserved in Git commit "Snapshot rev. 3 SaaS foundation and rev. 4 blueprint".
+- Added:
+  - `.claude/CLAUDE.md` and `.claude/settings.json`;
+  - `config/factory.config.json` with its schema (₹0 locks);
+  - `shared/` rules, rubrics, the common schema and the skill registry;
+  - 22 skills at v0.1.0 (draft), each with SKILL.md, input/output schemas, evaluation cases, fixtures and changelog;
+  - `tools/validate.mjs`, `tools/check-skills.mjs`, `tools/append-history.mjs`;
+  - 26 tests;
+  - docs.
+- Dependencies are now only `ajv` 8.20.0 and `ajv-formats` 3.0.1, replacing drizzle, pg, embedded-postgres, zod,
+  turbo, typescript, tsx and vitest.
+- `.gitignore` now versions `memory/` and ignores large media.
+
+## 0.2.0 — 2026-11-23 — rev. 3 SaaS foundation (superseded)
+- Monorepo with Postgres/Drizzle schema and Garnet setup. Retired in 0.4.0.

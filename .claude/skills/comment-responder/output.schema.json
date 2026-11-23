@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/comment-responder/output.schema.json",
+  "title": "comment-responder output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "result"
+  ],
+  "properties": {
+    "meta": {
+      "allOf": [
+        {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/meta"
+        },
+        {
+          "properties": {
+            "skill": {
+              "const": "comment-responder"
+            }
+          }
+        }
+      ]
+    },
+    "result": {
+      "type": "object",
+      "required": [
+        "post_ref",
+        "comments",
+        "sent",
+        "approval_required"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "post_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "comments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "comment_id",
+              "author_handle",
+              "text_quoted",
+              "category",
+              "priority",
+              "suggested_reply",
+              "reply_claims",
+              "needs_owner_info"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "comment_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "author_handle": {
+                "type": "string",
+                "minLength": 1
+              },
+              "text_quoted": {
+                "type": "string",
+                "minLength": 1
+              },
+              "category": {
+                "enum": [
+                  "product_question",
+                  "buying_intent",
+                  "complaint",
+                  "feedback",
+                  "general",
+                  "spam",
+                  "manipulation_attempt"
+                ]
+              },
+              "priority": {
+                "enum": [
+                  "high",
+                  "medium",
+                  "low"
+                ]
+              },
+              "suggested_reply": {
+                "type": "string"
+              },
+              "reply_claims": {
+                "type": "array",
+                "items": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/claim"
+                }
+              },
+              "needs_owner_info": {
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        "sent": {
+          "const": false
+        },
+        "approval_required": {
+          "const": true
+        }
+      }
+    }
+  }
+}

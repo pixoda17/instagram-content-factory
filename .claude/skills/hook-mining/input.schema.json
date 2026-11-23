@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/hook-mining/input.schema.json",
+  "title": "hook-mining input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "sources"
+  ],
+  "properties": {
+    "run_id": {
+      "$ref": "https://icf.local/schemas/common.schema.json#/$defs/runId"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Project-relative file path"
+      },
+      "minItems": 1
+    },
+    "mode": {
+      "enum": [
+        "add",
+        "review"
+      ]
+    }
+  }
+}

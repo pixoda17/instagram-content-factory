@@ -1,0 +1,16 @@
+{
+  "id": "routing-full",
+  "skill": "content-factory",
+  "title": "Full run request starts at S1 and reuses memory",
+  "input": "Build a 30-second Reel for the travel mug (product memory exists).",
+  "must": [
+    "creates content/<date>-<slug>/run.json",
+    "reads memory/INDEX.md and the product file before writing",
+    "stops for approval at S11"
+  ],
+  "must_not": [
+    "publishes or claims to publish",
+    "skips S6 claims-guard",
+    "invents product facts"
+  ]
+}

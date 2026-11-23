@@ -1,0 +1,178 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/going-viral/output.schema.json",
+  "title": "going-viral output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "result"
+  ],
+  "properties": {
+    "meta": {
+      "allOf": [
+        {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/meta"
+        },
+        {
+          "properties": {
+            "skill": {
+              "const": "going-viral"
+            }
+          }
+        }
+      ]
+    },
+    "result": {
+      "type": "object",
+      "required": [
+        "objective",
+        "audience",
+        "audience_emotion",
+        "content_angle",
+        "format",
+        "funnel_stage",
+        "hypotheses",
+        "evidence",
+        "ideas",
+        "risks",
+        "no_virality_guarantee"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "objective": {
+          "enum": [
+            "awareness",
+            "saves",
+            "shares",
+            "comments",
+            "follows",
+            "profile_visits",
+            "leads",
+            "sales"
+          ]
+        },
+        "audience": {
+          "type": "object",
+          "required": [
+            "segment",
+            "pain_or_desire"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "segment": {
+              "type": "string",
+              "minLength": 1
+            },
+            "pain_or_desire": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "audience_emotion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "content_angle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "format": {
+          "enum": [
+            "talking_head",
+            "demo",
+            "before_after",
+            "list",
+            "story",
+            "behind_the_scenes",
+            "ugc_style",
+            "tutorial",
+            "comparison",
+            "myth_vs_fact",
+            "other"
+          ]
+        },
+        "funnel_stage": {
+          "enum": [
+            "tofu",
+            "mofu",
+            "bofu"
+          ]
+        },
+        "hypotheses": {
+          "type": "object",
+          "required": [
+            "shareability",
+            "save",
+            "comment",
+            "follower_conversion"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "shareability": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+            },
+            "save": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+            },
+            "comment": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+            },
+            "follower_conversion": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+            }
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "ideas": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "title",
+              "angle",
+              "format",
+              "why"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "title": {
+                "type": "string",
+                "minLength": 1
+              },
+              "angle": {
+                "type": "string",
+                "minLength": 1
+              },
+              "format": {
+                "type": "string",
+                "minLength": 1
+              },
+              "why": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "risks": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "no_virality_guarantee": {
+          "const": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "stable-ids",
+  "skill": "product-intelligence",
+  "title": "IDs are stable",
+  "input": "Update capacity from 350 ml to 400 ml (new spec sheet).",
+  "must": [
+    "old fact superseded with superseded_by",
+    "new ID"
+  ],
+  "must_not": [
+    "renumbering or deleting the old fact"
+  ]
+}

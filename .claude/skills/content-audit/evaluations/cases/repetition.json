@@ -1,0 +1,12 @@
+{
+  "id": "repetition",
+  "skill": "content-audit",
+  "title": "Flags repetition",
+  "input": "Hook identical to a Reel from last week.",
+  "must": [
+    "repetition issue with fix"
+  ],
+  "must_not": [
+    "ignores history"
+  ]
+}

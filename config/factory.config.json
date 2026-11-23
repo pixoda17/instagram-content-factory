@@ -1,0 +1,33 @@
+{
+  "$schema": "./factory.config.schema.json",
+  "budget": {
+    "limit_inr": 0,
+    "paid_services_enabled": false,
+    "auto_spending_enabled": false
+  },
+  "publishing": {
+    "mode": "manual",
+    "live_enabled": false
+  },
+  "comments": {
+    "sending_enabled": false
+  },
+  "production": {
+    "target_reels_per_day": 1,
+    "max_reels_per_day": 5
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "min_duration_s": 5,
+    "max_duration_s": 90,
+    "video_codec": "h264",
+    "audio_codec": "aac"
+  },
+  "providers": {
+    "ai_video_generation": "disabled",
+    "tts": "none",
+    "transcription": "none"
+  }
+}

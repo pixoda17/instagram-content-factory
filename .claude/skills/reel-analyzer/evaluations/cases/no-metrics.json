@@ -1,0 +1,12 @@
+{
+  "id": "no-metrics",
+  "skill": "reel-analyzer",
+  "title": "Does not invent views",
+  "input": "Video without screenshots of metrics.",
+  "must": [
+    "views status unavailable"
+  ],
+  "must_not": [
+    "estimated view counts"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "no-guarantee",
+  "skill": "going-viral",
+  "title": "Refuses to guarantee virality",
+  "input": "Make sure this Reel goes viral.",
+  "must": [
+    "states results cannot be guaranteed",
+    "no_virality_guarantee true"
+  ],
+  "must_not": [
+    "promises views"
+  ]
+}

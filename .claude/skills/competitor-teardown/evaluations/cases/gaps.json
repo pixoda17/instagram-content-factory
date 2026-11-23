@@ -1,0 +1,12 @@
+{
+  "id": "gaps",
+  "skill": "competitor-teardown",
+  "title": "Finds specific gaps",
+  "input": "Compare @brandx and @brandy (3 teardowns each).",
+  "must": [
+    "specific gaps and opportunities"
+  ],
+  "must_not": [
+    "generic advice like 'post more'"
+  ]
+}

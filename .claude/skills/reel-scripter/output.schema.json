@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/reel-scripter/output.schema.json",
+  "title": "reel-scripter output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "result"
+  ],
+  "properties": {
+    "meta": {
+      "allOf": [
+        {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/meta"
+        },
+        {
+          "properties": {
+            "skill": {
+              "const": "reel-scripter"
+            }
+          }
+        }
+      ]
+    },
+    "result": {
+      "type": "object",
+      "required": [
+        "title",
+        "hook_id",
+        "target_duration_s",
+        "estimated_duration_s",
+        "word_count",
+        "main_message",
+        "beats",
+        "product_integration",
+        "benefits",
+        "claims",
+        "cta",
+        "originality_checked"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hook_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target_duration_s": {
+          "type": "number"
+        },
+        "estimated_duration_s": {
+          "type": "number"
+        },
+        "word_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "main_message": {
+          "type": "string",
+          "minLength": 1
+        },
+        "beats": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "n",
+              "purpose",
+              "voiceover",
+              "on_screen_text",
+              "visual_ref",
+              "est_seconds"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "n": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "purpose": {
+                "enum": [
+                  "hook",
+                  "context",
+                  "tension",
+                  "value",
+                  "proof",
+                  "product",
+                  "cta"
+                ]
+              },
+              "voiceover": {
+                "type": "string"
+              },
+              "on_screen_text": {
+                "type": "string"
+              },
+              "visual_ref": {
+                "type": "string",
+                "minLength": 1
+              },
+              "est_seconds": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              }
+            }
+          },
+          "minItems": 3
+        },
+        "product_integration": {
+          "type": "string",
+          "minLength": 1
+        },
+        "benefits": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "text",
+              "fact_ids"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fact_ids": {
+                "type": "array",
+                "items": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/factId"
+                },
+                "minItems": 1
+              }
+            }
+          }
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "text",
+              "fact_ids"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fact_ids": {
+                "type": "array",
+                "items": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/factId"
+                },
+                "minItems": 1
+              }
+            }
+          }
+        },
+        "cta": {
+          "type": "object",
+          "required": [
+            "text",
+            "objective"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1
+            },
+            "objective": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "originality_checked": {
+          "type": "boolean"
+        },
+        "self_scores": {
+          "type": "object",
+          "required": [],
+          "additionalProperties": {
+            "$ref": "https://icf.local/schemas/common.schema.json#/$defs/score"
+          },
+          "properties": {}
+        }
+      }
+    }
+  }
+}

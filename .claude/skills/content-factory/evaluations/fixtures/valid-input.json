@@ -1,0 +1,6 @@
+{
+  "request": "Build a 30-second Reel for the travel mug",
+  "workflow": "full",
+  "product_slug": "travel-mug",
+  "target_duration_s": 30
+}

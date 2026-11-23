@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/comment-responder/input.schema.json",
+  "title": "comment-responder input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "post_ref"
+  ],
+  "properties": {
+    "run_id": {
+      "$ref": "https://icf.local/schemas/common.schema.json#/$defs/runId"
+    },
+    "comments_file": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Project-relative file path"
+    },
+    "comments_text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "post_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "product_slug": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "anyOf": [
+    {
+      "required": [
+        "comments_file"
+      ]
+    },
+    {
+      "required": [
+        "comments_text"
+      ]
+    }
+  ]
+}

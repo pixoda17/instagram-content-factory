@@ -1,0 +1,193 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/learning-loop/output.schema.json",
+  "title": "learning-loop output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "result"
+  ],
+  "properties": {
+    "meta": {
+      "allOf": [
+        {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/meta"
+        },
+        {
+          "properties": {
+            "skill": {
+              "const": "learning-loop"
+            }
+          }
+        }
+      ]
+    },
+    "result": {
+      "type": "object",
+      "required": [
+        "evidence_base",
+        "patterns",
+        "recommendations",
+        "skill_change_proposals",
+        "insufficient_data"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "evidence_base": {
+          "type": "object",
+          "required": [
+            "posts",
+            "experiments"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "posts": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "experiments": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "patterns": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "pattern",
+              "evidence",
+              "sample_size",
+              "effect",
+              "confidence"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "pattern": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1
+              },
+              "sample_size": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "effect": {
+                "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+              },
+              "confidence": {
+                "enum": [
+                  "low",
+                  "medium",
+                  "high"
+                ]
+              }
+            }
+          }
+        },
+        "recommendations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "change",
+              "target",
+              "expected",
+              "test_plan"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "change": {
+                "type": "string",
+                "minLength": 1
+              },
+              "target": {
+                "enum": [
+                  "strategy",
+                  "hooks",
+                  "scripts",
+                  "format",
+                  "calendar",
+                  "video",
+                  "skill"
+                ]
+              },
+              "expected": {
+                "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+              },
+              "test_plan": {
+                "type": "object",
+                "required": [
+                  "variable",
+                  "control",
+                  "variant",
+                  "min_posts_each"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "variable": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "control": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "variant": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "min_posts_each": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "skill_change_proposals": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "skill",
+              "reason",
+              "evidence"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "skill": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        },
+        "insufficient_data": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/viral-hook-writer/input.schema.json",
+  "title": "viral-hook-writer input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [],
+  "properties": {
+    "run_id": {
+      "$ref": "https://icf.local/schemas/common.schema.json#/$defs/runId"
+    },
+    "strategy_file": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Project-relative file path"
+    },
+    "topic": {
+      "type": "string",
+      "minLength": 1
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20
+    },
+    "patterns": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "anyOf": [
+    {
+      "required": [
+        "strategy_file"
+      ]
+    },
+    {
+      "required": [
+        "topic"
+      ]
+    }
+  ]
+}

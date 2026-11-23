@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/caption-hashtags/output.schema.json",
+  "title": "caption-hashtags output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "result"
+  ],
+  "properties": {
+    "meta": {
+      "allOf": [
+        {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/meta"
+        },
+        {
+          "properties": {
+            "skill": {
+              "const": "caption-hashtags"
+            }
+          }
+        }
+      ]
+    },
+    "result": {
+      "type": "object",
+      "required": [
+        "captions",
+        "hashtags",
+        "first_comment",
+        "cover_title",
+        "alt_text",
+        "claims"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "captions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "variant",
+              "text",
+              "cta"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "variant": {
+                "enum": [
+                  "A",
+                  "B",
+                  "C"
+                ]
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2200
+              },
+              "cta": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "hashtags": {
+          "type": "object",
+          "required": [
+            "broad",
+            "niche",
+            "brand"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "broad": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^#[^\\s#]+$"
+              }
+            },
+            "niche": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^#[^\\s#]+$"
+              }
+            },
+            "brand": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^#[^\\s#]+$"
+              }
+            }
+          }
+        },
+        "first_comment": {
+          "type": "string"
+        },
+        "cover_title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "alt_text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "https://icf.local/schemas/common.schema.json#/$defs/claim"
+          }
+        }
+      }
+    }
+  }
+}

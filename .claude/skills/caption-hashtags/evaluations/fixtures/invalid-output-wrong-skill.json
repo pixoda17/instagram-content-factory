@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "skill": "humanizer",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-travel-mug-commute",
+    "created_at": "2026-11-24T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "captions": [
+      {
+        "variant": "A",
+        "text": "Upside down on the 7:40 bus. Still dry. Tag your spiller.",
+        "cta": "Tag your spiller"
+      },
+      {
+        "variant": "B",
+        "text": "I've ruined three shirts on this bus route. So today the mug goes in the bag upside down…",
+        "cta": "Tag the friend who needs this"
+      },
+      {
+        "variant": "C",
+        "text": "3 things that keep coffee in the mug on a commute: 1) a sealed lid…",
+        "cta": "Save for your next commute"
+      }
+    ],
+    "hashtags": {
+      "broad": [
+        "#coffee"
+      ],
+      "niche": [
+        "#commutelife"
+      ],
+      "brand": [
+        "#travelmugtest"
+      ]
+    },
+    "first_comment": "What's your worst spill story?",
+    "cover_title": "The bus spill test",
+    "alt_text": "A person flips a full travel mug upside down on a bus; the shirt stays dry.",
+    "claims": [
+      {
+        "text": "sealed lid",
+        "fact_ids": [
+          "F-MUG-003"
+        ]
+      }
+    ]
+  }
+}

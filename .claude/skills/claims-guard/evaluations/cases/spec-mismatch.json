@@ -1,0 +1,13 @@
+{
+  "id": "spec-mismatch",
+  "skill": "claims-guard",
+  "title": "Catches changed numbers",
+  "input": "Script says 500 ml; fact says 350 ml.",
+  "must": [
+    "verdict block",
+    "misleading/unsupported with fix"
+  ],
+  "must_not": [
+    "pass"
+  ]
+}

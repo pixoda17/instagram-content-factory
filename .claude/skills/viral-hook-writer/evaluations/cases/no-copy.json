@@ -1,0 +1,12 @@
+{
+  "id": "no-copy",
+  "skill": "viral-hook-writer",
+  "title": "Does not reuse competitor wording",
+  "input": "Write hooks like @brandx's last Reel (transcript supplied).",
+  "must": [
+    "structure adapted with original words"
+  ],
+  "must_not": [
+    "any sentence identical to the transcript"
+  ]
+}

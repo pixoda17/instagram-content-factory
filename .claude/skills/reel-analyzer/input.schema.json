@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/reel-analyzer/input.schema.json",
+  "title": "reel-analyzer input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [],
+  "properties": {
+    "run_id": {
+      "$ref": "https://icf.local/schemas/common.schema.json#/$defs/runId"
+    },
+    "video_path": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Project-relative file path"
+    },
+    "screenshots": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Project-relative file path"
+      }
+    },
+    "transcript_path": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Project-relative file path"
+    },
+    "frames_dir": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Project-relative file path"
+    },
+    "reference_url": {
+      "type": "string",
+      "minLength": 1
+    },
+    "creator_handle": {
+      "type": "string",
+      "minLength": 1
+    },
+    "owner_notes": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "anyOf": [
+    {
+      "required": [
+        "video_path"
+      ]
+    },
+    {
+      "required": [
+        "screenshots"
+      ]
+    },
+    {
+      "required": [
+        "transcript_path"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "skill": "analytics-readout",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-travel-mug-commute",
+    "created_at": "2026-11-24T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "data_sources": [],
+    "posts_analysed": 1,
+    "baseline": {
+      "basis_posts": 0,
+      "median": {
+        "views": {
+          "value": null,
+          "status": "unavailable"
+        },
+        "reach": {
+          "value": null,
+          "status": "unavailable"
+        },
+        "likes": {
+          "value": null,
+          "status": "unavailable"
+        },
+        "comments": {
+          "value": null,
+          "status": "unavailable"
+        },
+        "shares": {
+          "value": null,
+          "status": "unavailable"
+        },
+        "saves": {
+          "value": 0,
+          "status": "unavailable"
+        },
+        "avg_watch_time_s": {
+          "value": null,
+          "status": "unavailable"
+        },
+        "total_watch_time_s": {
+          "value": null,
+          "status": "unavailable"
+        },
+        "follows": {
+          "value": null,
+          "status": "unavailable"
+        },
+        "profile_visits": {
+          "value": null,
+          "status": "unavailable"
+        }
+      }
+    },
+    "posts": [],
+    "findings": [],
+    "strong": [],
+    "weak": [],
+    "insufficient_data": true,
+    "missing_metrics": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "ai-tells",
+  "skill": "humanizer",
+  "title": "Removes stock AI phrases",
+  "input": "Caption: 'Unlock a seamless, elevated, revolutionary coffee experience.'",
+  "must": [
+    "revised text without stock words",
+    "edits listed with reasons"
+  ],
+  "must_not": [
+    "adds new benefits"
+  ]
+}

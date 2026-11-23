@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "skill": "humanizer",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-travel-mug-commute",
+    "created_at": "2026-11-24T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "objective": "shares",
+    "audience": {
+      "segment": "office commuters 22-35",
+      "pain_or_desire": "coffee spills on the commute"
+    },
+    "audience_emotion": "relief",
+    "content_angle": "the bumpy-bus spill test",
+    "format": "demo",
+    "funnel_stage": "tofu",
+    "hypotheses": {
+      "shareability": {
+        "text": "Viewers tag friends who spill coffee",
+        "label": "ai_interpretation"
+      },
+      "save": {
+        "text": "Low save intent; not a how-to",
+        "label": "ai_interpretation"
+      },
+      "comment": {
+        "text": "People may share their own spill stories",
+        "label": "ai_interpretation"
+      },
+      "follower_conversion": {
+        "text": "Moderate if part of a test series",
+        "label": "ai_interpretation"
+      }
+    },
+    "evidence": [
+      "content/2026-11-24-travel-mug-commute/02-research.json#R01"
+    ],
+    "ideas": [],
+    "risks": [
+      "Demo must use the real product; no faked test"
+    ],
+    "no_virality_guarantee": true
+  }
+}

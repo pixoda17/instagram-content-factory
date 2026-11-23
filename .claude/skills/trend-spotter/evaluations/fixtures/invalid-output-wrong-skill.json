@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "skill": "humanizer",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-travel-mug-commute",
+    "created_at": "2026-11-24T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "trends": [
+      {
+        "name": "Real-world durability tests",
+        "description": "Creators stress-testing everyday products",
+        "sources": [
+          "https://example.com/article (accessed 2026-11-23)"
+        ],
+        "relevance": {
+          "score": 5,
+          "reason": "fits the rubric criterion"
+        },
+        "audience_fit": {
+          "score": 4,
+          "reason": "fits the rubric criterion"
+        },
+        "opportunity": "Commute spill test series",
+        "lifespan": {
+          "text": "Not stated by sources",
+          "label": "missing"
+        },
+        "adaptation_idea": "Weekly 'commute torture test' with a different obstacle",
+        "risks": []
+      }
+    ],
+    "rejected": []
+  }
+}

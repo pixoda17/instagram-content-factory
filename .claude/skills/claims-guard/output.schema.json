@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/claims-guard/output.schema.json",
+  "title": "claims-guard output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "result"
+  ],
+  "properties": {
+    "meta": {
+      "allOf": [
+        {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/meta"
+        },
+        {
+          "properties": {
+            "skill": {
+              "const": "claims-guard"
+            }
+          }
+        }
+      ]
+    },
+    "result": {
+      "type": "object",
+      "required": [
+        "target",
+        "product_slug",
+        "claims",
+        "verdict"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "target": {
+          "type": "string",
+          "minLength": 1
+        },
+        "product_slug": {
+          "type": "string",
+          "minLength": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "text",
+              "location",
+              "fact_ids",
+              "verdict",
+              "reason"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "location": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fact_ids": {
+                "type": "array",
+                "items": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/factId"
+                }
+              },
+              "verdict": {
+                "enum": [
+                  "supported",
+                  "unsupported",
+                  "needs_evidence",
+                  "misleading",
+                  "exaggerated",
+                  "restricted"
+                ]
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fix": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "verdict": {
+          "enum": [
+            "pass",
+            "block"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "claims": {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "verdict": {
+                      "not": {
+                        "const": "supported"
+                      }
+                    }
+                  },
+                  "required": [
+                    "verdict"
+                  ]
+                }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "verdict": {
+                "const": "block"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

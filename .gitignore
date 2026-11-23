@@ -1,21 +1,29 @@
 node_modules/
-dist/
-.turbo/
-coverage/
-*.tsbuildinfo
+*.log
 
-# local secrets — never commit
+# Local secrets: never commit. Claude is also denied read access in .claude/settings.json.
 .env
 .env.*
 !.env.example
 
-# local runtime data (database files, queue data, uploaded/rendered media)
-.data/
-
-# downloaded local tools (Garnet, portable .NET runtime) — reproducible via `pnpm setup:tools`
+# Portable local binaries (FFmpeg, whisper.cpp, Piper), re-downloadable with pinned hashes.
 .tools/
 
-# exported AI Brain Markdown (regenerated from the database)
-memory/
+# Personal Claude Code instructions.
+CLAUDE.local.md
+.claude/settings.local.json
 
-*.log
+# Large media is not versioned by default. Hashes are recorded in each content/<run>/run.json.
+# memory/ IS versioned: it is the AI Brain's source of truth.
+products/**/images/
+products/**/videos/
+competitors/**/reels/
+competitors/**/screenshots/
+content/**/assets/
+content/**/output/
+content/**/frames/
+*.mp4
+*.mov
+*.m4a
+*.wav
+*.mp3

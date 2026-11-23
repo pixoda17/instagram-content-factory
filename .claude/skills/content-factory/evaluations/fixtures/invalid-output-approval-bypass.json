@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "skill": "content-factory",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-travel-mug-commute",
+    "created_at": "2026-11-24T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "workflow": "full",
+    "package_dir": "content/2026-11-24-x",
+    "stages": [
+      {
+        "id": "S11",
+        "name": "Approval",
+        "required": true,
+        "status": "passed",
+        "skills": [],
+        "output_files": [],
+        "validated": true
+      }
+    ],
+    "approval": {
+      "status": "none"
+    },
+    "next_action": "publish",
+    "open_questions": []
+  }
+}

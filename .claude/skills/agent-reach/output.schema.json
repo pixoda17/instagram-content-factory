@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/agent-reach/output.schema.json",
+  "title": "agent-reach output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "result"
+  ],
+  "properties": {
+    "meta": {
+      "allOf": [
+        {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/meta"
+        },
+        {
+          "properties": {
+            "skill": {
+              "const": "agent-reach"
+            }
+          }
+        }
+      ]
+    },
+    "result": {
+      "type": "object",
+      "required": [
+        "topic",
+        "questions",
+        "findings",
+        "opportunities",
+        "competitor_candidates",
+        "blocked_sources",
+        "missing"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "topic": {
+          "type": "string",
+          "minLength": 1
+        },
+        "questions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "findings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "finding",
+              "source_type"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^R[0-9]{2,}$"
+              },
+              "finding": {
+                "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+              },
+              "source_type": {
+                "enum": [
+                  "web_search",
+                  "web_fetch",
+                  "owner_file",
+                  "owner_chat",
+                  "ig_api"
+                ]
+              }
+            }
+          },
+          "minItems": 1
+        },
+        "opportunities": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "idea",
+              "audience",
+              "why",
+              "evidence"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "idea": {
+                "type": "string",
+                "minLength": 1
+              },
+              "audience": {
+                "type": "string",
+                "minLength": 1
+              },
+              "why": {
+                "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "^R[0-9]{2,}$"
+                },
+                "minItems": 1
+              }
+            }
+          }
+        },
+        "competitor_candidates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "handle",
+              "reason",
+              "label"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "handle": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              },
+              "label": {
+                "$ref": "https://icf.local/schemas/common.schema.json#/$defs/label"
+              }
+            }
+          }
+        },
+        "blocked_sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "source",
+              "reason"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "source": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "missing": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

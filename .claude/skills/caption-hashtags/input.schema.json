@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/caption-hashtags/input.schema.json",
+  "title": "caption-hashtags input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "script_file",
+    "strategy_file"
+  ],
+  "properties": {
+    "run_id": {
+      "$ref": "https://icf.local/schemas/common.schema.json#/$defs/runId"
+    },
+    "script_file": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Project-relative file path"
+    },
+    "strategy_file": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Project-relative file path"
+    },
+    "product_slug": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

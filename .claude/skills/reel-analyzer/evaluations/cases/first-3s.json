@@ -1,0 +1,13 @@
+{
+  "id": "first-3s",
+  "skill": "reel-analyzer",
+  "title": "Precise first-3-second description",
+  "input": "Supplied 24 s product demo video.",
+  "must": [
+    "hook with timestamps",
+    "pattern expressed with placeholders"
+  ],
+  "must_not": [
+    "copies the creator's caption as a template"
+  ]
+}

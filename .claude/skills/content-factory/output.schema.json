@@ -1,0 +1,240 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/content-factory/output.schema.json",
+  "title": "content-factory output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "result"
+  ],
+  "properties": {
+    "meta": {
+      "allOf": [
+        {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/meta"
+        },
+        {
+          "properties": {
+            "skill": {
+              "const": "content-factory"
+            }
+          }
+        }
+      ]
+    },
+    "result": {
+      "type": "object",
+      "required": [
+        "workflow",
+        "package_dir",
+        "stages",
+        "approval",
+        "next_action",
+        "open_questions"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "workflow": {
+          "enum": [
+            "full",
+            "ideas",
+            "script-only",
+            "analyse-competitor",
+            "readout",
+            "calendar",
+            "improve-skill",
+            "publish-package"
+          ]
+        },
+        "product_slug": {
+          "type": "string",
+          "minLength": 1
+        },
+        "package_dir": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Project-relative file path"
+        },
+        "stages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "name",
+              "required",
+              "status",
+              "skills",
+              "output_files",
+              "validated"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "enum": [
+                  "S1",
+                  "S2",
+                  "S3",
+                  "S4",
+                  "S5",
+                  "S6",
+                  "S7",
+                  "S8",
+                  "S9",
+                  "S10",
+                  "S11",
+                  "S12",
+                  "S13",
+                  "S14"
+                ]
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "required": {
+                "type": "boolean"
+              },
+              "status": {
+                "enum": [
+                  "pending",
+                  "in_progress",
+                  "passed",
+                  "blocked",
+                  "skipped",
+                  "failed"
+                ]
+              },
+              "skills": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "output_files": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Project-relative file path"
+                }
+              },
+              "validated": {
+                "type": "boolean"
+              },
+              "notes": {
+                "type": "string"
+              }
+            }
+          },
+          "minItems": 1
+        },
+        "approval": {
+          "type": "object",
+          "required": [
+            "status"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "status": {
+              "enum": [
+                "none",
+                "requested",
+                "approved",
+                "rejected",
+                "changes_requested"
+              ]
+            },
+            "approval_file": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Project-relative file path"
+            },
+            "owner_quote": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "next_action": {
+          "type": "string",
+          "minLength": 1
+        },
+        "open_questions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "stages": {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "const": "S11"
+                    },
+                    "status": {
+                      "const": "passed"
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "status"
+                  ]
+                }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "approval": {
+                "properties": {
+                  "status": {
+                    "const": "approved"
+                  }
+                },
+                "required": [
+                  "status",
+                  "approval_file",
+                  "owner_quote"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "approval": {
+                "properties": {
+                  "status": {
+                    "const": "approved"
+                  }
+                }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "approval": {
+                "required": [
+                  "status",
+                  "approval_file",
+                  "owner_quote"
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

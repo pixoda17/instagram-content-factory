@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "skill": "humanizer",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-travel-mug-commute",
+    "created_at": "2026-11-24T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "kind": "caption",
+    "original": "Elevate your commute with this game-changing mug!",
+    "revised": "Coffee that stays in the mug, even on the 7:40 bus.",
+    "edits": [
+      {
+        "before": "Elevate your commute with this game-changing mug!",
+        "after": "Coffee that stays in the mug, even on the 7:40 bus.",
+        "reason": "ai_phrase"
+      }
+    ],
+    "meaning_preserved": true,
+    "new_claims_added": false
+  }
+}

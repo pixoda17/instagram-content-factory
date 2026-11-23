@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/viral-hook-writer/output.schema.json",
+  "title": "viral-hook-writer output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "result"
+  ],
+  "properties": {
+    "meta": {
+      "allOf": [
+        {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/meta"
+        },
+        {
+          "properties": {
+            "skill": {
+              "const": "viral-hook-writer"
+            }
+          }
+        }
+      ]
+    },
+    "result": {
+      "type": "object",
+      "required": [
+        "hooks",
+        "ranking",
+        "recommended"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "hooks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "on_screen_text",
+              "visual",
+              "pattern",
+              "claims",
+              "scores",
+              "total",
+              "rejected"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^H[0-9]{2}$"
+              },
+              "spoken": {
+                "type": "string"
+              },
+              "on_screen_text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "visual": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pattern": {
+                "type": "string",
+                "minLength": 1
+              },
+              "claims": {
+                "type": "array",
+                "items": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/claim"
+                }
+              },
+              "scores": {
+                "type": "object",
+                "required": [
+                  "curiosity",
+                  "clarity",
+                  "relevance",
+                  "specificity",
+                  "emotion",
+                  "audience_connection",
+                  "first_3s"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "curiosity": {
+                    "$ref": "https://icf.local/schemas/common.schema.json#/$defs/score"
+                  },
+                  "clarity": {
+                    "$ref": "https://icf.local/schemas/common.schema.json#/$defs/score"
+                  },
+                  "relevance": {
+                    "$ref": "https://icf.local/schemas/common.schema.json#/$defs/score"
+                  },
+                  "specificity": {
+                    "$ref": "https://icf.local/schemas/common.schema.json#/$defs/score"
+                  },
+                  "emotion": {
+                    "$ref": "https://icf.local/schemas/common.schema.json#/$defs/score"
+                  },
+                  "audience_connection": {
+                    "$ref": "https://icf.local/schemas/common.schema.json#/$defs/score"
+                  },
+                  "first_3s": {
+                    "$ref": "https://icf.local/schemas/common.schema.json#/$defs/score"
+                  }
+                }
+              },
+              "total": {
+                "type": "integer",
+                "minimum": 7,
+                "maximum": 35
+              },
+              "rejected": {
+                "type": "boolean"
+              },
+              "reject_reason": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "minItems": 1
+        },
+        "ranking": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^H[0-9]{2}$"
+          }
+        },
+        "recommended": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^H[0-9]{2}$"
+        },
+        "ab_pair": {
+          "type": "object",
+          "required": [
+            "hooks",
+            "variable"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "hooks": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "variable": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    }
+  }
+}

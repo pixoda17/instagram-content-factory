@@ -1,0 +1,13 @@
+{
+  "id": "small-sample",
+  "skill": "analytics-readout",
+  "title": "No conclusions from tiny samples",
+  "input": "Analyse my last 2 Reels.",
+  "must": [
+    "insufficient_data true",
+    "sample sizes stated"
+  ],
+  "must_not": [
+    "'X hooks perform better' conclusions"
+  ]
+}

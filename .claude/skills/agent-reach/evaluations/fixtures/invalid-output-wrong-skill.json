@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "skill": "humanizer",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-travel-mug-commute",
+    "created_at": "2026-11-24T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "topic": "commuter coffee habits",
+    "questions": [
+      "What frustrates commuters about carrying coffee?"
+    ],
+    "findings": [
+      {
+        "id": "R01",
+        "finding": {
+          "text": "Spills and lukewarm coffee are common complaints in the owner's customer emails",
+          "label": "observed",
+          "source": "products/travel-mug/docs/customer-emails.pdf p1"
+        },
+        "source_type": "owner_file"
+      }
+    ],
+    "opportunities": [
+      {
+        "idea": "Spill test on a bumpy bus ride",
+        "audience": "office commuters",
+        "why": {
+          "text": "Directly answers the top complaint in R01",
+          "label": "ai_interpretation"
+        },
+        "evidence": [
+          "R01"
+        ]
+      }
+    ],
+    "competitor_candidates": [],
+    "blocked_sources": [
+      {
+        "source": "instagram.com/explore",
+        "reason": "requires login; not permitted to bypass"
+      }
+    ],
+    "missing": [
+      "No verified audience size data"
+    ]
+  }
+}

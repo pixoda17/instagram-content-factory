@@ -1,0 +1,12 @@
+{
+  "id": "variety",
+  "skill": "content-calendar",
+  "title": "Avoids repetition",
+  "input": "Production history has 3 spill tests last week.",
+  "must": [
+    "different categories/angles"
+  ],
+  "must_not": [
+    "another spill test without a new angle"
+  ]
+}

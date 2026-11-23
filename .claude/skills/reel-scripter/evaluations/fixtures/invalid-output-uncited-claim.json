@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-travel-mug-commute",
+    "created_at": "2026-11-24T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "title": "x",
+    "hook_id": "H01",
+    "target_duration_s": 30,
+    "estimated_duration_s": 30,
+    "word_count": 10,
+    "main_message": "x",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "",
+        "on_screen_text": "",
+        "visual_ref": "x",
+        "est_seconds": 1
+      },
+      {
+        "n": 2,
+        "purpose": "value",
+        "voiceover": "",
+        "on_screen_text": "",
+        "visual_ref": "x",
+        "est_seconds": 1
+      },
+      {
+        "n": 3,
+        "purpose": "cta",
+        "voiceover": "",
+        "on_screen_text": "",
+        "visual_ref": "x",
+        "est_seconds": 1
+      }
+    ],
+    "product_integration": "x",
+    "benefits": [
+      {
+        "text": "keeps coffee hot for 24 hours",
+        "fact_ids": []
+      }
+    ],
+    "claims": [],
+    "cta": {
+      "text": "x",
+      "objective": "x"
+    },
+    "originality_checked": true
+  }
+}

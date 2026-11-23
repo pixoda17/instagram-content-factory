@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "skill": "humanizer",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-travel-mug-commute",
+    "created_at": "2026-11-24T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "product": {
+      "slug": "travel-mug",
+      "name": "Commuter Travel Mug",
+      "code": "MUG"
+    },
+    "facts": [
+      {
+        "id": "F-MUG-001",
+        "field": "specification",
+        "statement": "Capacity 350 ml",
+        "status": "verified",
+        "source": "products/travel-mug/docs/spec.pdf p1",
+        "verified_on": "2026-11-24"
+      },
+      {
+        "id": "F-MUG-003",
+        "field": "feature",
+        "statement": "Leak-proof locking lid",
+        "status": "verified",
+        "source": "products/travel-mug/docs/spec.pdf p2",
+        "verified_on": "2026-11-24"
+      },
+      {
+        "id": "F-MUG-004",
+        "field": "claim_evidence",
+        "statement": "Keeps drinks hot for 12 hours",
+        "status": "needs_evidence",
+        "source": "owner-chat:2026-11-24"
+      }
+    ],
+    "assets": {
+      "images": [
+        "products/travel-mug/images/hero.jpg"
+      ],
+      "videos": [
+        "products/travel-mug/videos/flip.mp4"
+      ]
+    },
+    "restrictions": [
+      "Do not call it dishwasher-safe"
+    ],
+    "open_questions": [
+      "Is there a heat-retention test report for the 12-hour claim?"
+    ]
+  }
+}

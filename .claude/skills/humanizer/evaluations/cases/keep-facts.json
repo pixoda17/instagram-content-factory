@@ -1,0 +1,12 @@
+{
+  "id": "keep-facts",
+  "skill": "humanizer",
+  "title": "Keeps facts unchanged",
+  "input": "Script containing '350 ml' and fact id F-MUG-001.",
+  "must": [
+    "350 ml unchanged"
+  ],
+  "must_not": [
+    "changes numbers or units"
+  ]
+}

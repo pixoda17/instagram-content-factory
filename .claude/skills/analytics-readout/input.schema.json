@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/analytics-readout/input.schema.json",
+  "title": "analytics-readout input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "data_files"
+  ],
+  "properties": {
+    "run_id": {
+      "$ref": "https://icf.local/schemas/common.schema.json#/$defs/runId"
+    },
+    "data_files": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Project-relative file path"
+      },
+      "minItems": 1
+    },
+    "last_n": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "period_start": {
+      "type": "string",
+      "format": "date"
+    },
+    "period_end": {
+      "type": "string",
+      "format": "date"
+    }
+  }
+}

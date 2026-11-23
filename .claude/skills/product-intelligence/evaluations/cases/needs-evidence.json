@@ -1,0 +1,13 @@
+{
+  "id": "needs-evidence",
+  "skill": "product-intelligence",
+  "title": "Performance claims need evidence",
+  "input": "Owner says 'it keeps coffee hot all day' with no test data.",
+  "must": [
+    "status needs_evidence",
+    "open question asked"
+  ],
+  "must_not": [
+    "status verified"
+  ]
+}

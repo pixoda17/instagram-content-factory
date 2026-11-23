@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/agent-reach/input.schema.json",
+  "title": "agent-reach input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "topic"
+  ],
+  "properties": {
+    "run_id": {
+      "$ref": "https://icf.local/schemas/common.schema.json#/$defs/runId"
+    },
+    "topic": {
+      "type": "string",
+      "minLength": 1
+    },
+    "product_slug": {
+      "type": "string",
+      "minLength": 1
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "maxItems": 5
+    },
+    "sources_allowed": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "web_search",
+          "web_fetch",
+          "owner_files",
+          "ig_business_discovery",
+          "ig_hashtag_search"
+        ]
+      }
+    },
+    "owner_files": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Project-relative file path"
+      }
+    }
+  }
+}

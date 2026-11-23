@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/humanizer/output.schema.json",
+  "title": "humanizer output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "result"
+  ],
+  "properties": {
+    "meta": {
+      "allOf": [
+        {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/meta"
+        },
+        {
+          "properties": {
+            "skill": {
+              "const": "humanizer"
+            }
+          }
+        }
+      ]
+    },
+    "result": {
+      "type": "object",
+      "required": [
+        "kind",
+        "original",
+        "revised",
+        "edits",
+        "meaning_preserved",
+        "new_claims_added"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "script",
+            "caption",
+            "hook",
+            "reply"
+          ]
+        },
+        "original": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revised": {
+          "type": "string",
+          "minLength": 1
+        },
+        "edits": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "before",
+              "after",
+              "reason"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "before": {
+                "type": "string",
+                "minLength": 1
+              },
+              "after": {
+                "type": "string"
+              },
+              "reason": {
+                "enum": [
+                  "ai_phrase",
+                  "filler",
+                  "repetition",
+                  "exaggeration",
+                  "unnatural_rhythm",
+                  "voice_mismatch",
+                  "other"
+                ]
+              }
+            }
+          }
+        },
+        "meaning_preserved": {
+          "const": true
+        },
+        "new_claims_added": {
+          "const": false
+        }
+      }
+    }
+  }
+}

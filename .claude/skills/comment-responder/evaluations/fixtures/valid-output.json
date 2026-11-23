@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "skill": "comment-responder",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-travel-mug-commute",
+    "created_at": "2026-11-24T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "post_ref": "2026-11-24-travel-mug-commute",
+    "comments": [
+      {
+        "comment_id": "c1",
+        "author_handle": "ana",
+        "text_quoted": "does it fit car cup holders?",
+        "category": "product_question",
+        "priority": "high",
+        "suggested_reply": "Good question! Let me check the base size and get back to you.",
+        "reply_claims": [],
+        "needs_owner_info": true
+      }
+    ],
+    "sent": false,
+    "approval_required": true
+  }
+}

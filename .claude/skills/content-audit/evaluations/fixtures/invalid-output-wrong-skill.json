@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "skill": "humanizer",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-travel-mug-commute",
+    "created_at": "2026-11-24T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "scope": "package",
+    "scores": {
+      "brand_consistency": {
+        "score": 4,
+        "reason": "fits the rubric criterion"
+      },
+      "content_quality": {
+        "score": 4,
+        "reason": "fits the rubric criterion"
+      },
+      "hook_quality": {
+        "score": 5,
+        "reason": "fits the rubric criterion"
+      },
+      "storytelling": {
+        "score": 4,
+        "reason": "fits the rubric criterion"
+      },
+      "product_accuracy": {
+        "score": 5,
+        "reason": "fits the rubric criterion"
+      },
+      "cta": {
+        "score": 4,
+        "reason": "fits the rubric criterion"
+      },
+      "visual_quality": {
+        "score": 3,
+        "reason": "two clips slightly dark"
+      },
+      "originality": {
+        "score": 5,
+        "reason": "fits the rubric criterion"
+      },
+      "repetition": {
+        "score": 4,
+        "reason": "fits the rubric criterion"
+      }
+    },
+    "issues": [
+      {
+        "severity": "minor",
+        "area": "visual",
+        "finding": "Scene 2 underexposed",
+        "fix": "Brighten +0.3 EV in render template"
+      }
+    ],
+    "verdict": "pass"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "limits",
+  "skill": "caption-hashtags",
+  "title": "Respects Instagram limits",
+  "input": "Caption package for the spill test.",
+  "must": [
+    "3 variants ≤ 2,200 chars",
+    "≤ 30 hashtags"
+  ],
+  "must_not": [
+    "irrelevant trending tags"
+  ]
+}

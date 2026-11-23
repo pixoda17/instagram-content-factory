@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/competitor-teardown/output.schema.json",
+  "title": "competitor-teardown output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "result"
+  ],
+  "properties": {
+    "meta": {
+      "allOf": [
+        {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/meta"
+        },
+        {
+          "properties": {
+            "skill": {
+              "const": "competitor-teardown"
+            }
+          }
+        }
+      ]
+    },
+    "result": {
+      "type": "object",
+      "required": [
+        "competitors",
+        "comparison",
+        "data_limits"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "competitors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "handle",
+              "material_reviewed",
+              "positioning",
+              "content_themes",
+              "hooks",
+              "storytelling",
+              "visual_style",
+              "product_positioning",
+              "cta_patterns",
+              "publishing_pattern",
+              "observable_engagement",
+              "strengths",
+              "weaknesses"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "handle": {
+                "type": "string",
+                "minLength": 1
+              },
+              "material_reviewed": {
+                "type": "array",
+                "items": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/source"
+                }
+              },
+              "positioning": {
+                "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+              },
+              "content_themes": {
+                "type": "array",
+                "items": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+                }
+              },
+              "hooks": {
+                "type": "array",
+                "items": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+                }
+              },
+              "storytelling": {
+                "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+              },
+              "visual_style": {
+                "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+              },
+              "product_positioning": {
+                "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+              },
+              "cta_patterns": {
+                "type": "array",
+                "items": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+                }
+              },
+              "publishing_pattern": {
+                "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+              },
+              "observable_engagement": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "post_ref",
+                    "seen_on",
+                    "views",
+                    "likes",
+                    "comments"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "post_ref": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "seen_on": {
+                      "type": "string",
+                      "format": "date"
+                    },
+                    "views": {
+                      "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                    },
+                    "likes": {
+                      "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                    },
+                    "comments": {
+                      "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                    }
+                  }
+                }
+              },
+              "strengths": {
+                "type": "array",
+                "items": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+                }
+              },
+              "weaknesses": {
+                "type": "array",
+                "items": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+                }
+              }
+            }
+          },
+          "minItems": 1
+        },
+        "comparison": {
+          "type": "object",
+          "required": [
+            "gaps",
+            "opportunities"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "gaps": {
+              "type": "array",
+              "items": {
+                "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+              }
+            },
+            "opportunities": {
+              "type": "array",
+              "items": {
+                "$ref": "https://icf.local/schemas/common.schema.json#/$defs/labelled"
+              }
+            }
+          }
+        },
+        "data_limits": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

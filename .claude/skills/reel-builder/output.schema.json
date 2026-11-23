@@ -1,0 +1,274 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/reel-builder/output.schema.json",
+  "title": "reel-builder output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "result"
+  ],
+  "properties": {
+    "meta": {
+      "allOf": [
+        {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/meta"
+        },
+        {
+          "properties": {
+            "skill": {
+              "const": "reel-builder"
+            }
+          }
+        }
+      ]
+    },
+    "result": {
+      "type": "object",
+      "required": [
+        "format",
+        "total_duration_s",
+        "audio",
+        "scenes",
+        "shots_to_film",
+        "ai_generated_footage"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "type": "object",
+          "required": [
+            "width",
+            "height",
+            "fps"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "width": {
+              "const": 1080
+            },
+            "height": {
+              "const": 1920
+            },
+            "fps": {
+              "type": "integer",
+              "minimum": 24,
+              "maximum": 60
+            }
+          }
+        },
+        "total_duration_s": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "audio": {
+          "type": "object",
+          "required": [
+            "voiceover",
+            "music",
+            "ducking"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "voiceover": {
+              "type": "object",
+              "required": [
+                "mode"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "mode": {
+                  "enum": [
+                    "none",
+                    "owner_recorded",
+                    "tts"
+                  ]
+                },
+                "file": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Project-relative file path"
+                }
+              }
+            },
+            "music": {
+              "type": "object",
+              "required": [],
+              "additionalProperties": false,
+              "properties": {
+                "file": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Project-relative file path"
+                },
+                "note": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "ducking": {
+              "type": "boolean"
+            }
+          }
+        },
+        "scenes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "n",
+              "beat_ref",
+              "duration_s",
+              "visual_type",
+              "asset",
+              "subject",
+              "camera_angle",
+              "camera_movement",
+              "background",
+              "action",
+              "text_overlay",
+              "voiceover",
+              "transition_out",
+              "sfx"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "n": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "beat_ref": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "duration_s": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "visual_type": {
+                "enum": [
+                  "product_image",
+                  "product_video",
+                  "owner_footage_to_film",
+                  "b_roll_to_film",
+                  "text_card",
+                  "screen_recording"
+                ]
+              },
+              "asset": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "subject": {
+                "type": "string",
+                "minLength": 1
+              },
+              "camera_angle": {
+                "type": "string",
+                "minLength": 1
+              },
+              "camera_movement": {
+                "enum": [
+                  "static",
+                  "zoom_in",
+                  "zoom_out",
+                  "pan_left",
+                  "pan_right",
+                  "tilt_up",
+                  "tilt_down",
+                  "push_in",
+                  "pull_out",
+                  "handheld",
+                  "orbit"
+                ]
+              },
+              "background": {
+                "type": "string",
+                "minLength": 1
+              },
+              "action": {
+                "type": "string",
+                "minLength": 1
+              },
+              "text_overlay": {
+                "type": "object",
+                "required": [
+                  "text",
+                  "position",
+                  "style"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  },
+                  "position": {
+                    "enum": [
+                      "top",
+                      "center",
+                      "bottom"
+                    ]
+                  },
+                  "style": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "voiceover": {
+                "type": "string"
+              },
+              "transition_out": {
+                "enum": [
+                  "cut",
+                  "crossfade",
+                  "slide_left",
+                  "slide_up",
+                  "zoom",
+                  "whip",
+                  "none"
+                ]
+              },
+              "sfx": {
+                "type": "string"
+              }
+            }
+          },
+          "minItems": 1
+        },
+        "shots_to_film": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "scene",
+              "description",
+              "why"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "scene": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1
+              },
+              "why": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "ai_generated_footage": {
+          "const": false
+        }
+      }
+    }
+  }
+}

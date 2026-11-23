@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "skill": "content-audit",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-travel-mug-commute",
+    "created_at": "2026-11-24T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "scope": "package",
+    "scores": {
+      "brand_consistency": {
+        "score": 1,
+        "reason": "xxx"
+      },
+      "content_quality": {
+        "score": 1,
+        "reason": "xxx"
+      },
+      "hook_quality": {
+        "score": 1,
+        "reason": "xxx"
+      },
+      "storytelling": {
+        "score": 1,
+        "reason": "xxx"
+      },
+      "product_accuracy": {
+        "score": 1,
+        "reason": "xxx"
+      },
+      "cta": {
+        "score": 1,
+        "reason": "xxx"
+      },
+      "visual_quality": {
+        "score": 1,
+        "reason": "xxx"
+      },
+      "originality": {
+        "score": 1,
+        "reason": "xxx"
+      },
+      "repetition": {
+        "score": 1,
+        "reason": "xxx"
+      }
+    },
+    "issues": [
+      {
+        "severity": "blocker",
+        "area": "originality",
+        "finding": "caption copied",
+        "fix": "rewrite"
+      }
+    ],
+    "verdict": "pass"
+  }
+}

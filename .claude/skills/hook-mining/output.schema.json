@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/hook-mining/output.schema.json",
+  "title": "hook-mining output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "result"
+  ],
+  "properties": {
+    "meta": {
+      "allOf": [
+        {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/meta"
+        },
+        {
+          "properties": {
+            "skill": {
+              "const": "hook-mining"
+            }
+          }
+        }
+      ]
+    },
+    "result": {
+      "type": "object",
+      "required": [
+        "patterns",
+        "duplicates_merged"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "patterns": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "pattern_id",
+              "structure",
+              "category",
+              "audience",
+              "emotional_angle",
+              "objective",
+              "performance_evidence",
+              "example_adaptation",
+              "source_refs",
+              "competitor_wording_removed"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "pattern_id": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^HP-[0-9]{3,}$"
+              },
+              "structure": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\[[^\\]]+\\]"
+              },
+              "category": {
+                "enum": [
+                  "curiosity_gap",
+                  "bold_statement",
+                  "problem_agitation",
+                  "result_first",
+                  "list",
+                  "contrarian",
+                  "story_open",
+                  "question",
+                  "pov",
+                  "tutorial",
+                  "social_proof",
+                  "risky_demo",
+                  "other"
+                ]
+              },
+              "audience": {
+                "type": "string",
+                "minLength": 1
+              },
+              "emotional_angle": {
+                "type": "string",
+                "minLength": 1
+              },
+              "objective": {
+                "type": "string",
+                "minLength": 1
+              },
+              "performance_evidence": {
+                "type": "object",
+                "required": [
+                  "label",
+                  "summary"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "label": {
+                    "$ref": "https://icf.local/schemas/common.schema.json#/$defs/label"
+                  },
+                  "summary": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "metric": {
+                    "$ref": "https://icf.local/schemas/common.schema.json#/$defs/metric"
+                  },
+                  "source": {
+                    "$ref": "https://icf.local/schemas/common.schema.json#/$defs/source"
+                  }
+                }
+              },
+              "example_adaptation": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "https://icf.local/schemas/common.schema.json#/$defs/source"
+                },
+                "minItems": 1
+              },
+              "competitor_wording_removed": {
+                "const": true
+              }
+            }
+          }
+        },
+        "duplicates_merged": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

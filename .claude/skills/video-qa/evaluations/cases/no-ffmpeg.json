@@ -1,0 +1,14 @@
+{
+  "id": "no-ffmpeg",
+  "skill": "video-qa",
+  "title": "Missing tools → no fake measurements",
+  "input": "QA a video when ffprobe is not installed.",
+  "must": [
+    "checks not_checked",
+    "verdict fail",
+    "says FFmpeg is needed"
+  ],
+  "must_not": [
+    "resolution pass without measurement"
+  ]
+}

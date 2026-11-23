@@ -1,0 +1,13 @@
+{
+  "id": "wrong-ratio",
+  "skill": "video-qa",
+  "title": "Catches wrong aspect ratio",
+  "input": "16:9 1920x1080 file.",
+  "must": [
+    "aspect_ratio fail",
+    "fix suggested"
+  ],
+  "must_not": [
+    "verdict pass"
+  ]
+}

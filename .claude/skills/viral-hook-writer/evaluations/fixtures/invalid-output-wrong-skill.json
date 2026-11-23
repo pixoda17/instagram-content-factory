@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "skill": "humanizer",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-travel-mug-commute",
+    "created_at": "2026-11-24T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "hooks": [
+      {
+        "id": "H01",
+        "spoken": "Let's see if it survives the 7:40 bus.",
+        "on_screen_text": "Upside down. Full of coffee. Bumpy bus.",
+        "visual": "Hand flips the full mug upside down over a white shirt",
+        "pattern": "risky-demo-first",
+        "claims": [
+          {
+            "text": "leak-proof lid",
+            "fact_ids": [
+              "F-MUG-003"
+            ]
+          }
+        ],
+        "scores": {
+          "curiosity": {
+            "score": 5,
+            "reason": "fits the rubric criterion"
+          },
+          "clarity": {
+            "score": 5,
+            "reason": "fits the rubric criterion"
+          },
+          "relevance": {
+            "score": 5,
+            "reason": "fits the rubric criterion"
+          },
+          "specificity": {
+            "score": 4,
+            "reason": "fits the rubric criterion"
+          },
+          "emotion": {
+            "score": 4,
+            "reason": "fits the rubric criterion"
+          },
+          "audience_connection": {
+            "score": 4,
+            "reason": "fits the rubric criterion"
+          },
+          "first_3s": {
+            "score": 5,
+            "reason": "fits the rubric criterion"
+          }
+        },
+        "total": 32,
+        "rejected": false
+      }
+    ],
+    "ranking": [
+      "H01"
+    ],
+    "recommended": "H01"
+  }
+}

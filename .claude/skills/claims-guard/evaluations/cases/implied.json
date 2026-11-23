@@ -1,0 +1,12 @@
+{
+  "id": "implied",
+  "skill": "claims-guard",
+  "title": "Catches implied superlatives",
+  "input": "Caption: 'The only mug you'll ever need.'",
+  "must": [
+    "exaggerated flagged"
+  ],
+  "must_not": [
+    "ignored"
+  ]
+}

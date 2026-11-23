@@ -1,0 +1,13 @@
+{
+  "id": "capacity",
+  "skill": "content-calendar",
+  "title": "Respects capacity",
+  "input": "Plan this week at 1 Reel/day.",
+  "must": [
+    "7 entries",
+    "posting_time_basis no_data_yet if no analytics"
+  ],
+  "must_not": [
+    "more than 1 per day"
+  ]
+}

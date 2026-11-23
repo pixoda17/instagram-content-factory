@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/video-qa/output.schema.json",
+  "title": "video-qa output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "result"
+  ],
+  "properties": {
+    "meta": {
+      "allOf": [
+        {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/meta"
+        },
+        {
+          "properties": {
+            "skill": {
+              "const": "video-qa"
+            }
+          }
+        }
+      ]
+    },
+    "result": {
+      "type": "object",
+      "required": [
+        "video_path",
+        "checks",
+        "verdict",
+        "fixes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "video_path": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Project-relative file path"
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "checks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "check",
+              "result",
+              "method"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "check": {
+                "enum": [
+                  "resolution",
+                  "aspect_ratio",
+                  "frame_rate",
+                  "duration",
+                  "codecs",
+                  "audio_present",
+                  "loudness",
+                  "black_frames",
+                  "frozen_frames",
+                  "silence",
+                  "subtitles",
+                  "text_readability",
+                  "safe_zones",
+                  "scene_consistency",
+                  "brand_consistency",
+                  "export_integrity"
+                ]
+              },
+              "result": {
+                "enum": [
+                  "pass",
+                  "warn",
+                  "fail",
+                  "not_checked"
+                ]
+              },
+              "value": {
+                "type": "string"
+              },
+              "method": {
+                "enum": [
+                  "probe",
+                  "visual",
+                  "manual"
+                ]
+              }
+            }
+          },
+          "minItems": 1
+        },
+        "verdict": {
+          "enum": [
+            "pass",
+            "pass_with_warnings",
+            "fail"
+          ]
+        },
+        "fixes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "verdict": {
+                "enum": [
+                  "pass",
+                  "pass_with_warnings"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "checks": {
+                "not": {
+                  "contains": {
+                    "type": "object",
+                    "properties": {
+                      "result": {
+                        "enum": [
+                          "fail",
+                          "not_checked"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "result"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

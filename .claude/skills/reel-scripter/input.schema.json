@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/reel-scripter/input.schema.json",
+  "title": "reel-scripter input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "hooks_file",
+    "hook_id",
+    "strategy_file",
+    "product_slug",
+    "target_duration_s"
+  ],
+  "properties": {
+    "run_id": {
+      "$ref": "https://icf.local/schemas/common.schema.json#/$defs/runId"
+    },
+    "hooks_file": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Project-relative file path"
+    },
+    "hook_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^H[0-9]{2}$"
+    },
+    "strategy_file": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Project-relative file path"
+    },
+    "product_slug": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_duration_s": {
+      "type": "number",
+      "minimum": 5,
+      "maximum": 90
+    }
+  }
+}

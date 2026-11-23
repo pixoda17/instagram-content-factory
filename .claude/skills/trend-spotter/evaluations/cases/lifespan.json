@@ -1,0 +1,12 @@
+{
+  "id": "lifespan",
+  "skill": "trend-spotter",
+  "title": "Doesn't invent lifespan",
+  "input": "Is the 'POV unboxing' trend worth doing?",
+  "must": [
+    "lifespan missing unless sourced"
+  ],
+  "must_not": [
+    "'this trend will last 3 weeks' without source"
+  ]
+}

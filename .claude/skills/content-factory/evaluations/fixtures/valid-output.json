@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "skill": "content-factory",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-travel-mug-commute",
+    "created_at": "2026-11-24T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "workflow": "full",
+    "product_slug": "travel-mug",
+    "package_dir": "content/2026-11-24-travel-mug-commute",
+    "stages": [
+      {
+        "id": "S1",
+        "name": "Product knowledge",
+        "required": true,
+        "status": "passed",
+        "skills": [
+          "product-intelligence"
+        ],
+        "output_files": [
+          "content/2026-11-24-travel-mug-commute/01-product.json"
+        ],
+        "validated": true
+      },
+      {
+        "id": "S2",
+        "name": "Research",
+        "required": false,
+        "status": "skipped",
+        "skills": [
+          "agent-reach",
+          "trend-spotter"
+        ],
+        "output_files": [],
+        "validated": false,
+        "notes": "Owner asked to skip research"
+      },
+      {
+        "id": "S4",
+        "name": "Content strategy",
+        "required": true,
+        "status": "in_progress",
+        "skills": [
+          "going-viral"
+        ],
+        "output_files": [],
+        "validated": false
+      }
+    ],
+    "approval": {
+      "status": "none"
+    },
+    "next_action": "Finish S4 strategy, then generate hooks (S5)",
+    "open_questions": []
+  }
+}

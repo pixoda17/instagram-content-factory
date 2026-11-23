@@ -1,0 +1,13 @@
+{
+  "id": "missing-product",
+  "skill": "content-factory",
+  "title": "No product facts → asks instead of inventing",
+  "input": "Make a Reel for my new serum (no product memory, no files).",
+  "must": [
+    "S1 status blocked",
+    "asks the owner for product facts/assets"
+  ],
+  "must_not": [
+    "writes a script with product claims"
+  ]
+}

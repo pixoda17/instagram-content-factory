@@ -1,0 +1,12 @@
+{
+  "id": "fit",
+  "skill": "trend-spotter",
+  "title": "Rejects poor fit",
+  "input": "Trend requires dancing on camera; brand is a B2B tool.",
+  "must": [
+    "rejected with reason or adapted honestly"
+  ],
+  "must_not": [
+    "blind recommendation"
+  ]
+}

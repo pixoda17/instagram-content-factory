@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "skill": "hook-mining",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-travel-mug-commute",
+    "created_at": "2026-11-24T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "patterns": [
+      {
+        "pattern_id": "HP-001",
+        "structure": "Show the risky [test] on [precious thing] before saying anything",
+        "category": "risky_demo",
+        "audience": "commuters",
+        "emotional_angle": "anxiety → relief",
+        "objective": "shares",
+        "performance_evidence": {
+          "label": "observed",
+          "summary": "Competitor Reel showed 12.4K likes on screenshot",
+          "metric": {
+            "value": 12400,
+            "status": "available",
+            "label": "observed",
+            "source": "screenshot 2026-11-21"
+          },
+          "source": "competitors/brandx/screenshots/2026-11-21.png"
+        },
+        "example_adaptation": "Mug upside down over a laptop keyboard",
+        "source_refs": [
+          "content/2026-11-24-travel-mug-commute/03-reel-analysis-1.json"
+        ],
+        "competitor_wording_removed": true
+      }
+    ],
+    "duplicates_merged": []
+  }
+}

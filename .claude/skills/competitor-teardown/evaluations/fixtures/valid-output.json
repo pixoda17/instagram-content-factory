@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "skill": "competitor-teardown",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-travel-mug-commute",
+    "created_at": "2026-11-24T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "competitors": [
+      {
+        "handle": "brandx",
+        "material_reviewed": [
+          "competitors/brandx/screenshots/2026-11-21.png"
+        ],
+        "positioning": {
+          "text": "Premium, design-led",
+          "label": "observed",
+          "source": "competitors/brandx/screenshots/2026-11-21.png"
+        },
+        "content_themes": [
+          {
+            "text": "Lifestyle shots",
+            "label": "observed",
+            "source": "competitors/brandx/screenshots/2026-11-21.png"
+          }
+        ],
+        "hooks": [
+          {
+            "text": "Mostly text-first hooks",
+            "label": "ai_interpretation"
+          }
+        ],
+        "storytelling": {
+          "text": "Little narrative; aesthetic montage",
+          "label": "ai_interpretation"
+        },
+        "visual_style": {
+          "text": "Muted palette",
+          "label": "observed",
+          "source": "competitors/brandx/screenshots/2026-11-21.png"
+        },
+        "product_positioning": {
+          "text": "Gift item",
+          "label": "ai_interpretation"
+        },
+        "cta_patterns": [
+          {
+            "text": "Link in bio",
+            "label": "observed",
+            "source": "competitors/brandx/screenshots/2026-11-21.png"
+          }
+        ],
+        "publishing_pattern": {
+          "text": "6 posts visible in a 2-week window",
+          "label": "observed",
+          "source": "competitors/brandx/screenshots/2026-11-21.png"
+        },
+        "observable_engagement": [
+          {
+            "post_ref": "screenshot tile 1",
+            "seen_on": "2026-11-21",
+            "views": {
+              "value": null,
+              "status": "unavailable"
+            },
+            "likes": {
+              "value": 12400,
+              "status": "available",
+              "label": "observed",
+              "source": "competitors/brandx/screenshots/2026-11-21.png"
+            },
+            "comments": {
+              "value": null,
+              "status": "unavailable"
+            }
+          }
+        ],
+        "strengths": [
+          {
+            "text": "Consistent look",
+            "label": "ai_interpretation"
+          }
+        ],
+        "weaknesses": [
+          {
+            "text": "No product proof/demos",
+            "label": "ai_interpretation"
+          }
+        ]
+      }
+    ],
+    "comparison": {
+      "gaps": [
+        {
+          "text": "No one shows real commute tests",
+          "label": "ai_interpretation"
+        }
+      ],
+      "opportunities": [
+        {
+          "text": "Own the 'real-world test' format",
+          "label": "ai_interpretation"
+        }
+      ]
+    },
+    "data_limits": [
+      "Only one screenshot reviewed"
+    ]
+  }
+}

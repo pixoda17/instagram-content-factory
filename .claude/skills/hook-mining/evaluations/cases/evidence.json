@@ -1,0 +1,12 @@
+{
+  "id": "evidence",
+  "skill": "hook-mining",
+  "title": "No invented performance",
+  "input": "Hook seen in a competitor video without metrics.",
+  "must": [
+    "performance_evidence label missing or observed"
+  ],
+  "must_not": [
+    "made-up view counts"
+  ]
+}

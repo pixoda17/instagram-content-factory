@@ -1,0 +1,13 @@
+{
+  "id": "one-variable",
+  "skill": "learning-loop",
+  "title": "Experiments change one variable",
+  "input": "Design a test to improve retention.",
+  "must": [
+    "single variable",
+    "min posts per arm"
+  ],
+  "must_not": [
+    "changing hook and duration together"
+  ]
+}

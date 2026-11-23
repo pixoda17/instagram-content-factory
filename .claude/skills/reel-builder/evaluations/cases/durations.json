@@ -1,0 +1,13 @@
+{
+  "id": "durations",
+  "skill": "reel-builder",
+  "title": "Scene durations match the script",
+  "input": "Storyboard the 30 s spill-test script with 3 supplied clips.",
+  "must": [
+    "sum of durations ≈ total_duration_s",
+    "missing visuals listed in shots_to_film"
+  ],
+  "must_not": [
+    "invented asset paths"
+  ]
+}

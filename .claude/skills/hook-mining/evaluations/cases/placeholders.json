@@ -1,0 +1,13 @@
+{
+  "id": "placeholders",
+  "skill": "hook-mining",
+  "title": "Patterns use placeholders",
+  "input": "Mine hooks from three supplied teardowns.",
+  "must": [
+    "every structure contains [placeholders]",
+    "source refs"
+  ],
+  "must_not": [
+    "full competitor sentences"
+  ]
+}

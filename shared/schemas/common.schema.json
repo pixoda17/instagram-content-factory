@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/schemas/common.schema.json",
+  "title": "Shared definitions for all skill inputs and outputs",
+  "$defs": {
+    "label": {
+      "description": "Honesty label (shared/rules/honesty-labels.md).",
+      "enum": ["verified", "observed", "estimated", "ai_interpretation", "missing"]
+    },
+    "source": {
+      "description": "Where a piece of information came from: file path (with page/timestamp), URL with access date, or 'owner-chat:<date>'.",
+      "type": "string",
+      "minLength": 3
+    },
+    "labelled": {
+      "description": "A labelled finding. Non-missing findings need a source unless they are AI interpretations.",
+      "type": "object",
+      "required": ["text", "label"],
+      "additionalProperties": false,
+      "properties": {
+        "text": { "type": "string", "minLength": 1 },
+        "label": { "$ref": "#/$defs/label" },
+        "source": { "$ref": "#/$defs/source" },
+        "confidence": { "enum": ["low", "medium", "high"] }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "label": { "enum": ["verified", "observed", "estimated"] } } },
+          "then": { "required": ["source"] }
+        }
+      ]
+    },
+    "metric": {
+      "description": "A metric value. Unavailable metrics are null, never 0.",
+      "type": "object",
+      "required": ["value", "status"],
+      "additionalProperties": false,
+      "properties": {
+        "value": { "type": ["number", "null"] },
+        "status": { "enum": ["available", "unavailable", "estimated"] },
+        "label": { "$ref": "#/$defs/label" },
+        "source": { "$ref": "#/$defs/source" },
+        "as_of": { "type": "string", "format": "date" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "status": { "const": "unavailable" } } },
+          "then": { "properties": { "value": { "type": "null" } } },
+          "else": { "properties": { "value": { "type": "number" } }, "required": ["source"] }
+        }
+      ]
+    },
+    "factId": {
+      "description": "Reference to a verified fact in memory/products/*.md, e.g. F-PRD-007.",
+      "type": "string",
+      "pattern": "^F-[A-Z0-9]{2,12}-[0-9]{3,}$"
+    },
+    "claim": {
+      "type": "object",
+      "required": ["text", "fact_ids"],
+      "additionalProperties": false,
+      "properties": {
+        "text": { "type": "string", "minLength": 1 },
+        "fact_ids": { "type": "array", "items": { "$ref": "#/$defs/factId" } }
+      }
+    },
+    "score": {
+      "description": "Rubric score 1-5 with a short reason.",
+      "type": "object",
+      "required": ["score", "reason"],
+      "additionalProperties": false,
+      "properties": {
+        "score": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "reason": { "type": "string", "minLength": 3 }
+      }
+    },
+    "runId": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}-[a-z0-9-]+$"
+    },
+    "meta": {
+      "description": "Envelope present on every skill output.",
+      "type": "object",
+      "required": ["skill", "skill_version", "created_at", "status"],
+      "additionalProperties": false,
+      "properties": {
+        "skill": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "skill_version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+        "run_id": { "$ref": "#/$defs/runId" },
+        "created_at": { "type": "string", "format": "date-time" },
+        "status": {
+          "description": "ok = usable; partial = usable with gaps listed in missing_inputs; blocked = must not proceed.",
+          "enum": ["ok", "partial", "blocked"]
+        },
+        "inputs_used": { "type": "array", "items": { "type": "string" } },
+        "missing_inputs": { "type": "array", "items": { "type": "string" } },
+        "warnings": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

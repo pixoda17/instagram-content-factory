@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "skill": "reel-analyzer",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-travel-mug-commute",
+    "created_at": "2026-11-24T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "reference": {
+      "source": "competitors/brandx/reels/2026-11-20.mp4",
+      "creator_handle": "brandx",
+      "label": "observed"
+    },
+    "duration_s": {
+      "value": 24.5,
+      "status": "available",
+      "label": "observed",
+      "source": "ffprobe of supplied file"
+    },
+    "hook": {
+      "first_3s": {
+        "text": "Mug tipped upside down over a laptop at 0.0–1.2 s",
+        "label": "observed",
+        "source": "frames 0000-0036"
+      },
+      "spoken": {
+        "text": "No voiceover in first 3 s",
+        "label": "observed",
+        "source": "transcript"
+      },
+      "on_screen_text": {
+        "text": "Large text: a dare to the viewer",
+        "label": "observed",
+        "source": "frame 0010"
+      },
+      "visual": {
+        "text": "Close-up, handheld, high contrast",
+        "label": "observed",
+        "source": "frames 0000-0090"
+      },
+      "pattern": "risky-demo-first"
+    },
+    "structure": [
+      {
+        "beat": "hook",
+        "start_s": 0,
+        "end_s": 1.2,
+        "purpose": "shock demo",
+        "label": "observed"
+      }
+    ],
+    "storytelling": {
+      "text": "Problem-solution with the proof shown first",
+      "label": "ai_interpretation"
+    },
+    "scene_changes": {
+      "value": 11,
+      "status": "estimated",
+      "label": "estimated",
+      "source": "scene detection threshold 0.3"
+    },
+    "voiceover": {
+      "text": "Casual male VO from 3 s",
+      "label": "observed",
+      "source": "transcript"
+    },
+    "text_overlays": [
+      {
+        "text": "Captions burned in, bottom third",
+        "label": "observed",
+        "source": "frames"
+      }
+    ],
+    "visual_composition": {
+      "text": "Product centred, shallow depth of field",
+      "label": "observed",
+      "source": "frames"
+    },
+    "camera_movement": [
+      {
+        "text": "Handheld push-in",
+        "label": "observed",
+        "source": "frames 0000-0036"
+      }
+    ],
+    "transitions": [
+      {
+        "text": "Hard cuts on beat",
+        "label": "observed",
+        "source": "frames"
+      }
+    ],
+    "emotional_triggers": [
+      {
+        "text": "Anxiety → relief",
+        "label": "ai_interpretation"
+      }
+    ],
+    "product_integration": {
+      "text": "Product is the hero from frame one",
+      "label": "observed",
+      "source": "frames"
+    },
+    "cta": {
+      "text": "'Link in bio' end card",
+      "label": "observed",
+      "source": "frame 0700"
+    },
+    "strategy_read": {
+      "text": "Optimised for shares via a risky demo",
+      "label": "ai_interpretation"
+    },
+    "reusable_patterns": [
+      {
+        "pattern": "Show the risky [test] before explaining anything",
+        "applies_to": "durability demos"
+      }
+    ],
+    "observed_engagement": {
+      "views": {
+        "value": null,
+        "status": "unavailable"
+      },
+      "likes": {
+        "value": 12400,
+        "status": "available",
+        "label": "observed",
+        "source": "screenshot 2026-11-21"
+      },
+      "comments": {
+        "value": null,
+        "status": "unavailable"
+      }
+    },
+    "injection_warnings": []
+  }
+}

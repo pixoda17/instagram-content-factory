@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "skill": "learning-loop",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-travel-mug-commute",
+    "created_at": "2026-11-24T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "evidence_base": {
+      "posts": 2,
+      "experiments": 0
+    },
+    "patterns": [],
+    "recommendations": [
+      {
+        "change": "Test spoken vs text-only hook on the next 6 demo Reels",
+        "target": "hooks",
+        "expected": {
+          "text": "Unknown; spoken hooks may improve retention",
+          "label": "ai_interpretation"
+        },
+        "test_plan": {
+          "variable": "hook delivery",
+          "control": "text-only",
+          "variant": "spoken + text",
+          "min_posts_each": 3
+        }
+      }
+    ],
+    "skill_change_proposals": [],
+    "insufficient_data": true
+  }
+}

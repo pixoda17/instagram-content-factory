@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "skill": "claims-guard",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-travel-mug-commute",
+    "created_at": "2026-11-24T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "target": "x",
+    "product_slug": "travel-mug",
+    "claims": [
+      {
+        "text": "hot for 24 hours",
+        "location": "beat 2",
+        "fact_ids": [],
+        "verdict": "unsupported",
+        "reason": "no fact"
+      }
+    ],
+    "verdict": "pass"
+  }
+}

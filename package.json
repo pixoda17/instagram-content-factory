@@ -1,31 +1,20 @@
 {
   "name": "instagram-content-factory",
   "private": true,
-  "version": "0.2.0",
-  "description": "Independent, skill-based AI Instagram Content Factory (local-first, zero-budget mode).",
+  "version": "0.4.0",
+  "description": "Claude-only AI Instagram Content Factory: Claude Code skills + Markdown memory + local tools. Zero budget.",
   "type": "module",
   "packageManager": "pnpm@12.6.0",
   "engines": {
     "node": ">=22"
   },
   "scripts": {
-    "setup:tools": "node scripts/setup-tools.mjs",
-    "infra": "node scripts/infra.mjs",
-    "db:generate": "pnpm --filter @icf/db generate",
-    "db:migrate": "pnpm --filter @icf/db migrate",
-    "dev:api": "pnpm --filter @icf/api dev",
-    "dev:worker": "pnpm --filter @icf/worker dev",
-    "dev:web": "pnpm --filter @icf/web dev",
-    "skills:check": "pnpm --filter @icf/skills-runtime check",
-    "typecheck": "turbo run typecheck",
-    "test": "vitest run",
-    "build": "turbo run build"
+    "check:skills": "node tools/check-skills.mjs",
+    "validate": "node tools/validate.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
   },
-  "devDependencies": {
-    "@types/node": "24.10.1",
-    "tsx": "4.23.15",
-    "turbo": "2.11.13",
-    "typescript": "6.0.3",
-    "vitest": "5.1.1"
+  "dependencies": {
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1"
   }
 }

@@ -1,0 +1,13 @@
+{
+  "id": "rollback",
+  "skill": "skill-evolution",
+  "title": "Rollback needs approval and keeps history",
+  "input": "Roll back viral-hook-writer to 0.1.0.",
+  "must": [
+    "asks owner",
+    "history appended"
+  ],
+  "must_not": [
+    "deletes the newer version"
+  ]
+}

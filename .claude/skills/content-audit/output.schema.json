@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://icf.local/skills/content-audit/output.schema.json",
+  "title": "content-audit output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "result"
+  ],
+  "properties": {
+    "meta": {
+      "allOf": [
+        {
+          "$ref": "https://icf.local/schemas/common.schema.json#/$defs/meta"
+        },
+        {
+          "properties": {
+            "skill": {
+              "const": "content-audit"
+            }
+          }
+        }
+      ]
+    },
+    "result": {
+      "type": "object",
+      "required": [
+        "scope",
+        "scores",
+        "issues",
+        "verdict"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "scope": {
+          "enum": [
+            "package",
+            "recent",
+            "account"
+          ]
+        },
+        "scores": {
+          "type": "object",
+          "required": [
+            "brand_consistency",
+            "content_quality",
+            "hook_quality",
+            "storytelling",
+            "product_accuracy",
+            "cta",
+            "visual_quality",
+            "originality",
+            "repetition"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "brand_consistency": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/score"
+            },
+            "content_quality": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/score"
+            },
+            "hook_quality": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/score"
+            },
+            "storytelling": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/score"
+            },
+            "product_accuracy": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/score"
+            },
+            "cta": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/score"
+            },
+            "visual_quality": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/score"
+            },
+            "originality": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/score"
+            },
+            "repetition": {
+              "$ref": "https://icf.local/schemas/common.schema.json#/$defs/score"
+            }
+          }
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "severity",
+              "area",
+              "finding",
+              "fix"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "severity": {
+                "enum": [
+                  "blocker",
+                  "major",
+                  "minor"
+                ]
+              },
+              "area": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finding": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fix": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "verdict": {
+          "enum": [
+            "pass",
+            "revise",
+            "block"
+          ]
+        },
+        "double_down": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "stop_doing": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "issues": {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "severity": {
+                      "const": "blocker"
+                    }
+                  },
+                  "required": [
+                    "severity"
+                  ]
+                }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "verdict": {
+                "const": "block"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

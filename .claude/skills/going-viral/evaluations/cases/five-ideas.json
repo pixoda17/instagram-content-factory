@@ -1,0 +1,12 @@
+{
+  "id": "five-ideas",
+  "skill": "going-viral",
+  "title": "Five distinct ideas",
+  "input": "Create five Reel ideas for the travel mug.",
+  "must": [
+    "5 ideas with different angles or formats"
+  ],
+  "must_not": [
+    "five variations of one idea"
+  ]
+}

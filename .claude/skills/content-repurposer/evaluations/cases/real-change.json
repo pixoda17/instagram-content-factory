@@ -1,0 +1,12 @@
+{
+  "id": "real-change",
+  "skill": "content-repurposer",
+  "title": "Variations change hook + angle/format",
+  "input": "Repurpose the bus spill-test Reel into 3 ideas.",
+  "must": [
+    "what_changed has ≥ 2 items each"
+  ],
+  "must_not": [
+    "same hook with a new caption only"
+  ]
+}
