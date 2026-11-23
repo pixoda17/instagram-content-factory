@@ -1,5 +1,13 @@
 # Project changelog
 
+## 0.13.0 — 2026-11-23 — Brand fonts
+- Downloaded DM Sans (Bold, Medium; OFL 1.1; checksums verified against GitHub) and Satoshi (Fontshare zip; ITF
+  FFL 2.0) into `.tools/fonts/` on D: (git-ignored). Sources, licences and hashes are in `tools/fonts.lock.json`.
+- Templates gained typeface roles. The `creamstack` template uses DM Sans Bold for headlines/hook/CTA and Satoshi
+  Bold for supporting text and UI labels. Files are used as-is, with no conversion.
+- The typography brand check now verifies the fonts used, their hashes and licences.
+- New Bright preview with brand fonts + QA. Narration, subtitles and sound are byte-identical. 84 tests.
+
 ## 0.12.0 — 2026-11-23 — Creamstack brand kit and branded Bright preview
 - Brand kit from the owner's official logo:
   - exact colours sampled from its pixels;

@@ -1,0 +1,26 @@
+{
+  "_note": "Brand fonts approved by the owner 2026-11-23. Files live in .tools/fonts (git-ignored). Satoshi must NOT be committed, shared or converted (ITF FFL 2.0). Re-download from the sources below and compare the SHA-256 values.",
+  "dm-sans": {
+    "licence": "SIL Open Font License 1.1 (commercial use, embedding, redistribution allowed)",
+    "licence_file": ".tools/fonts/dm-sans/OFL.txt",
+    "source": "https://github.com/googlefonts/dm-fonts (Sans/Exports), upstream of Google Fonts; OFL.txt from https://github.com/google/fonts/tree/main/ofl/dmsans",
+    "verification": "git blob SHA-1 matched the GitHub API for each file at download",
+    "files": {
+      "DMSans-Bold.ttf": "9d801f8a966a9860a9fd2921a54362a7d7058c7821e2cafc7f75ed055884a034",
+      "DMSans-Medium.ttf": "4f6a909db85e054e53cd180fe781cfe048416cdd87f7365ac2871c8d646a9033",
+      "OFL.txt": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+    }
+  },
+  "satoshi": {
+    "licence": "ITF Free Font License (FFL) 2.0, 17 Aug 2026: free personal + commercial use in any media incl. video, social media and digital advertising; no redistribution, no modification/subsetting/format conversion, no supplying the files to third parties",
+    "licence_file": ".tools/fonts/satoshi/Satoshi_Complete/License/FFL.txt",
+    "source": "https://api.fontshare.com/v2/fonts/download/satoshi (Fontshare, Indian Type Foundry)",
+    "download_sha256": "cf462b77843af90371505651b2bfb3d1bd587e7831dd6c17d417d69d176beb30",
+    "verification": "trust on first use (Fontshare publishes no checksum)",
+    "files": {
+      "Satoshi-Bold.otf": "50e4f9b7c1864c50761d729d6001bfac708c80457fa6fc41559a8ab1bd2573ff",
+      "Satoshi-Medium.otf": "93330866d109f6b2e298748958ec6fa4010cacef586783f281a0b268cab7fc6e",
+      "FFL.txt": "145e7fe2429a3336ba215c070ef722000e01348a3e1baaa127e871bb5012f554"
+    }
+  }
+}

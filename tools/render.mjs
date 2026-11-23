@@ -87,13 +87,13 @@ function cameraFilter(w, h, plan, L) {
 }
 
 /** Animated drawtext (fade + rise) for an overlay box. */
-function textFilter(file, fontSize, y, tpl, { delay = null, colour = null, box = true } = {}) {
+function textFilter(file, fontSize, y, tpl, { delay = null, colour = null, box = true, font = null } = {}) {
   const ov = tpl.overlay, an = tpl.text_animation;
   const d = delay ?? an.delay_s, T = an.duration_s;
   const p = `min(1,max(0,(t-${d})/${T}))`;
   const alpha = an.enabled ? `:alpha='${p}'` : "";
   const yy = an.enabled ? `'${y}+${an.rise_px}*(1-${p})'` : `'${y}'`;
-  return `drawtext=fontfile=font.ttf:textfile=${file}:fontsize=${fontSize}:fontcolor=${colour ?? ov.font_colour}:line_spacing=${ov.line_spacing}` +
+  return `drawtext=fontfile=${font ?? tpl.runtime?.fontUi ?? "font.ttf"}:textfile=${file}:fontsize=${fontSize}:fontcolor=${colour ?? ov.font_colour}:line_spacing=${ov.line_spacing}` +
     (box ? `:box=1:boxcolor=${ov.box_colour}:boxborderw=${ov.box_border}` : "") + `:text_align=C:x=(w-text_w)/2:y=${yy}${alpha}`;
 }
 
@@ -176,8 +176,19 @@ export function render(storyboardPath, { mode = "final", outDir = null, template
   const font = tpl.fonts.candidates.find((p) => existsSync(p));
   if (!font) throw new Error(`template ${tpl.name}: none of its fonts exist on this machine`);
   copyFileSync(font, join(work, "font.ttf"));
+  // Typeface roles (brand templates): headline font for hooks/CTA, supporting font for labels/cards/overlays.
+  // Files are copied as-is (no conversion) and recorded with their hashes in the render report.
+  const fontRole = (role) => {
+    const f = tpl.fonts[role] ? resolve(PROJECT_ROOT, tpl.fonts[role]) : null;
+    if (tpl.fonts[role] && !existsSync(f)) throw new Error(`template ${tpl.name}: ${role} font not found: ${tpl.fonts[role]} (see tools/fonts.lock.json)`);
+    const name = `font-${role}${f ? extname(f).toLowerCase() : ".ttf"}`;
+    copyFileSync(f ?? font, join(work, name));
+    return { name, file: rel(f ?? font), sha256: sha256(f ?? font) };
+  };
+  const fonts = { headline: fontRole("headline"), supporting: fontRole("supporting") };
+  tpl.runtime = { fontHead: fonts.headline.name, fontUi: fonts.supporting.name };
   const enc = ["-c:v", "libx264", "-preset", fast ? "veryfast" : "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-r", String(FPS)];
-  const report = { mode, storyboard: rel(sbFile), template: tpl.name, brand_specific_template: tpl.brand_specific, scenes: [], placeholders: [], warnings: [], ai_generated_footage: false };
+  const report = { mode, storyboard: rel(sbFile), template: tpl.name, brand_specific_template: tpl.brand_specific, fonts, scenes: [], placeholders: [], warnings: [], ai_generated_footage: false };
   const fr = tpl.layouts.framed;
   const gradient = (len) => `gradients=s=${W}x${H}:c0=${fr.background.c0}:c1=${fr.background.c1}:x0=0:y0=0:x1=${W}:y1=${H}:speed=0.004:d=${len}:r=${FPS}`;
 
@@ -275,7 +286,7 @@ export function render(storyboardPath, { mode = "final", outDir = null, template
       const ph = tpl.placeholder;
       inputs.push("-f", "lavfi", "-i", `color=c=${ph.background}:s=${W}x${H}:r=${FPS}:d=${len}`);
       writeFileSync(join(work, `ph${sc.n}.txt`), `PLACEHOLDER ${sc.n}: ${sc.visual_type.replace(/_/g, " ")}\n${wrap(sc.subject, 34)}`);
-      g.push(`[0:v]drawtext=fontfile=font.ttf:textfile=ph${sc.n}.txt:fontsize=${ph.font_size}:fontcolor=${ph.font_colour}:line_spacing=8:text_align=C:x=(w-text_w)/2:y=${ph.y}[base]`);
+      g.push(`[0:v]drawtext=fontfile=${tpl.runtime.fontUi}:textfile=ph${sc.n}.txt:fontsize=${ph.font_size}:fontcolor=${ph.font_colour}:line_spacing=8:text_align=C:x=(w-text_w)/2:y=${ph.y}[base]`);
       report.scenes.push({ n: sc.n, kind, asset: null, duration_s: sc.duration_s });
     }
 
@@ -289,7 +300,7 @@ export function render(storyboardPath, { mode = "final", outDir = null, template
       });
       if (sc.text_overlay?.text) {
         writeFileSync(join(work, `ov${sc.n}.txt`), wrap(sc.text_overlay.text, 22));
-        texts.push(textFilter(`ov${sc.n}.txt`, 64, String(560 + steps.length * 120 + 60), tpl, { delay: 0.25 + steps.length * 0.18 }));
+        texts.push(textFilter(`ov${sc.n}.txt`, 64, String(560 + steps.length * 120 + 60), tpl, { delay: 0.25 + steps.length * 0.18, font: tpl.runtime.fontHead }));
       }
     } else if (sc.text_overlay?.text && !(kind === "animation" && ["kinetic_text", "cta", "brand_reveal", "counter"].includes(entry.animation.type))) {
       // (Text-led animations already show the words; other scenes animate their overlay in.)

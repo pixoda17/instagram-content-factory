@@ -54,7 +54,8 @@
   "typography": {
     "website_headings": "Satoshi (Fontshare) 700/900",
     "website_body": "DM Sans (Google Fonts)",
-    "in_reel_now": "Segoe UI Bold: listed in creamstack.io's own font fallback stack; brand fonts not installed (download needs owner approval)"
+    "in_reel_now": "DM Sans Bold for headlines/hooks/CTA; Satoshi Bold for supporting text and UI labels (owner instruction 2026-11-23); subtitles keep their approved style (Segoe UI)",
+    "fonts_lock": "tools/fonts.lock.json"
   },
   "notes": [
     "The logo wordmark reads 'CreamStack' (capital S); site copy and approved scripts use 'Creamstack'. Owner to confirm the preferred spelling for on-screen text. Approved narration/subtitles unchanged.",

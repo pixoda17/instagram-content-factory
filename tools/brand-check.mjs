@@ -72,7 +72,23 @@ export function brandCheck(reportPath) {
   const bar = countColour(mid, hex(kit.colours.blue.hex), 14, { x0: 0, y0: 0, x1: 200, y1: 8 });
   add("progress_bar_brand_blue", bar >= 400 ? "pass" : "warn", `${bar} brand-blue px in the bar region`);
   // Open items.
-  add("typography", "warn", `site uses ${kit.typography.website_headings} / ${kit.typography.website_body}; Reel uses ${kit.typography.in_reel_now}`);
+  // Typography: the render must have used the brand template's fonts, unchanged since download, with licences present.
+  const lockPath = resolve(PROJECT_ROOT, "tools/fonts.lock.json");
+  const lock = existsSync(lockPath) ? readJson(lockPath) : null;
+  const locked = lock ? Object.values(lock).filter((v) => v && v.files).flatMap((v) => Object.entries(v.files).map(([f, h]) => ({ f, h, licence: v.licence_file }))) : [];
+  const fontProblems = [];
+  for (const role of ["headline", "supporting"]) {
+    const used = report.fonts?.[role];
+    const want = tpl.fonts[role];
+    if (!want) { fontProblems.push(`template has no ${role} font`); continue; }
+    if (!used || used.file !== want) { fontProblems.push(`${role}: render used ${used?.file ?? "nothing"}, template wants ${want}`); continue; }
+    const entry = locked.find((l) => want.endsWith(l.f));
+    if (!entry) fontProblems.push(`${role}: ${want} not in tools/fonts.lock.json`);
+    else if (entry.h !== used.sha256) fontProblems.push(`${role}: file hash differs from the lock`);
+    else if (!existsSync(resolve(PROJECT_ROOT, entry.licence))) fontProblems.push(`${role}: licence file missing`);
+  }
+  add("typography", fontProblems.length ? "fail" : "pass", fontProblems.length ? fontProblems.join("; ")
+    : `headlines ${report.fonts.headline.file.split("/").pop()}, supporting ${report.fonts.supporting.file.split("/").pop()} (hashes match tools/fonts.lock.json; licences present). Subtitles keep their approved style.`);
   add("wordmark_spelling", "warn", "logo reads 'CreamStack'; on-screen copy uses 'Creamstack' (owner to confirm)");
   const verdict = checks.some((c) => c.result === "fail") ? "fail" : checks.some((c) => c.result === "warn") ? "pass_with_warnings" : "pass";
   return { video: report.output, template: report.template, verdict, checks, checked_at: new Date().toISOString() };

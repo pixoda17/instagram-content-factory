@@ -8,7 +8,9 @@
       "C:/Windows/Fonts/segoeuib.ttf",
       "C:/Windows/Fonts/arialbd.ttf",
       "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-    ]
+    ],
+    "headline": ".tools/fonts/dm-sans/DMSans-Bold.ttf",
+    "supporting": ".tools/fonts/satoshi/Satoshi_Complete/Fonts/OTF/Satoshi-Bold.otf"
   },
   "overlay": {
     "box_colour": "white@0.88",

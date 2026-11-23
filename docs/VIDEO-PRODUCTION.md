@@ -183,10 +183,25 @@ The logo is only ever scaled uniformly; each use is recorded in the render repor
 - the exact logo colours appear in rendered frames;
 - the progress bar is brand blue.
 
-**Open items (warnings):**
-- The site uses **Satoshi** (headings) and **DM Sans** (body). Neither is installed, so the Reel uses Segoe UI from
-  the site's own fallback stack. Downloading the brand fonts needs owner approval.
-- The logo reads "CreamStack" while the copy says "Creamstack". The owner needs to decide.
+**Brand fonts** (owner-approved 2026-11-23; `tools/fonts.lock.json`). Files are in `.tools/fonts/` on D:,
+git-ignored.
+
+| Font | Role in the Reel | Source | Licence |
+|---|---|---|---|
+| DM Sans Bold | Headlines, hook, CTA (template `fonts.headline`) | googlefonts/dm-fonts (Google Fonts upstream); git checksums verified | SIL OFL 1.1 |
+| Satoshi Bold | Supporting text, UI labels, cards, overlays (`fonts.supporting`) | Fontshare (Indian Type Foundry) official download | ITF FFL 2.0 |
+
+Satoshi licence conditions:
+- Commercial use in video, social media and digital ads is allowed.
+- The files must not be redistributed, committed, converted or given to third parties. A test fails if any font
+  file is tracked by git.
+
+On rendering:
+- Text is rendered into the frames, so the video looks identical on every device; no font travels with the MP4.
+- Subtitles keep their approved style.
+- The brand check verifies the render used these exact files (hashes) and that both licences are present.
+
+**Open item:** the logo reads "CreamStack" while the copy says "Creamstack". The owner needs to decide.
 
 ## Deliverables per Reel (checked by `check-package.mjs`)
 

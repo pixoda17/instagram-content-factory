@@ -3,7 +3,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
+import { spawnSync } from "node:child_process";
 import { join } from "node:path";
 import { PROJECT_ROOT, readJson } from "../tools/lib/schemas.mjs";
 import { loadTemplate } from "../tools/lib/template.mjs";
@@ -43,4 +44,22 @@ test("colour counter finds exact colours only within tolerance", () => {
   for (let i = 0; i < 500; i++) buf.set([0x74, 0xb7, 0xff], i * 3);
   assert.equal(countColour(buf, [0x74, 0xb7, 0xff]), 500);
   assert.equal(countColour(buf, [0xff, 0x9a, 0xa3]), 0);
+});
+
+test("brand fonts: locked hashes and licences; Satoshi never committed; template roles set", () => {
+  const lock = readJson(join(PROJECT_ROOT, "tools/fonts.lock.json"));
+  assert.match(lock["dm-sans"].licence, /SIL Open Font License 1\.1/);
+  assert.match(lock.satoshi.licence, /ITF Free Font License/);
+  const t = loadTemplate("creamstack");
+  assert.match(t.fonts.headline, /DMSans-Bold\.ttf$/);
+  assert.match(t.fonts.supporting, /Satoshi-Bold\.otf$/);
+  for (const [fam, base] of [["dm-sans", ".tools/fonts/dm-sans/"], ["satoshi", ".tools/fonts/satoshi/Satoshi_Complete/Fonts/OTF/"]]) {
+    for (const [f, h] of Object.entries(lock[fam].files)) {
+      if (!/\.(ttf|otf)$/.test(f)) continue;
+      const p = join(PROJECT_ROOT, base + f);
+      if (existsSync(p)) assert.equal(sha(base + f), h, f); // fonts live in git-ignored .tools/; checked when present
+    }
+  }
+  const tracked = spawnSync("git", ["ls-files", ".tools", "*.otf", "*.ttf"], { cwd: PROJECT_ROOT, encoding: "utf8" });
+  assert.equal(tracked.stdout.trim(), "", "no font files may be committed (Satoshi licence forbids redistribution)");
 });

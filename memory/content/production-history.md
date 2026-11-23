@@ -10,3 +10,4 @@ Append-only. Written only by `node tools/append-history.mjs`. Each line is chain
 - 2026-11-23T12:10:50.456Z | run V2 (2026-11-23-creamstack-v2-warmest-leads) | hook #11 | Prabhat tuned delivery 28.67 s | 6 animation scenes | original SFX + music, audio QA PASS | previews default+bright | NOT approved, not final <!-- chain:aabfa8c5fa81 -->
 - 2026-11-23T12:17:38.792Z | run V2 | owner chose BRIGHT preview | caption package + claims pass | check-package incomplete (no final render/audit/QA yet; brand kit missing) <!-- chain:a8c780559c6c -->
 - 2026-11-23T12:29:13.111Z | run V2 | brand kit applied (official logo, exact colours) | creamstack template preview | brand check PASS with warnings (fonts, spelling) | NOT approved <!-- chain:bb28a160c50a -->
+- 2026-11-23T12:35:49.674Z | run V2 | brand fonts (DM Sans headlines, Satoshi supporting) | typography check PASS | new Bright preview + QA | NOT approved <!-- chain:afa425be6ff1 -->

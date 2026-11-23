@@ -50,6 +50,14 @@
             "type": "string"
           },
           "minItems": 1
+        },
+        "headline": {
+          "type": "string",
+          "description": "Font file for headlines, hooks and the CTA"
+        },
+        "supporting": {
+          "type": "string",
+          "description": "Font file for supporting text, UI labels, cards and overlays"
         }
       }
     },
