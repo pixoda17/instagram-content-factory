@@ -6,7 +6,7 @@
     "created_at": "2026-11-23T18:30:00+05:30",
     "status": "ok",
     "inputs_used": ["memory/INDEX.md", "config/factory.config.json", "research/2026-11-23-creamstack-reel-ideas.md"],
-    "missing_inputs": ["Owner review of the script", "Screen recording of the post-URL flow with demo data (needed for S7/S8)"],
+    "missing_inputs": ["Screen recordings listed in shot-list.md (demo data)", "Creamstack logo, brand colours and fonts", "Voiceover recording or a decision to go text/subtitles only"],
     "warnings": ["Script approved by owner; video not produced; publishing approval (S11) still required"]
   },
   "result": {
