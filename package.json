@@ -1,0 +1,31 @@
+{
+  "name": "instagram-content-factory",
+  "private": true,
+  "version": "0.2.0",
+  "description": "Independent, skill-based AI Instagram Content Factory (local-first, zero-budget mode).",
+  "type": "module",
+  "packageManager": "pnpm@12.6.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup:tools": "node scripts/setup-tools.mjs",
+    "infra": "node scripts/infra.mjs",
+    "db:generate": "pnpm --filter @icf/db generate",
+    "db:migrate": "pnpm --filter @icf/db migrate",
+    "dev:api": "pnpm --filter @icf/api dev",
+    "dev:worker": "pnpm --filter @icf/worker dev",
+    "dev:web": "pnpm --filter @icf/web dev",
+    "skills:check": "pnpm --filter @icf/skills-runtime check",
+    "typecheck": "turbo run typecheck",
+    "test": "vitest run",
+    "build": "turbo run build"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "tsx": "4.23.15",
+    "turbo": "2.11.13",
+    "typescript": "6.0.3",
+    "vitest": "5.1.1"
+  }
+}

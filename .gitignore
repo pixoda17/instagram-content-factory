@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.turbo/
+coverage/
+*.tsbuildinfo
+
+# local secrets — never commit
+.env
+.env.*
+!.env.example
+
+# local runtime data (database files, queue data, uploaded/rendered media)
+.data/
+
+# downloaded local tools (Garnet, portable .NET runtime) — reproducible via `pnpm setup:tools`
+.tools/
+
+# exported AI Brain Markdown (regenerated from the database)
+memory/
+
+*.log
