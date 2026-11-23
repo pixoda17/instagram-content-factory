@@ -30,7 +30,30 @@ export function similar(a, b) {
  * @returns {{ words: {text,start,end,matched:boolean}[], coverage:number, extra:string[] }}
  */
 export function alignScript(scriptWords, heard) {
-  const S = scriptWords.map(norm), Hn = heard.map((h) => norm(h.word));
+  // Script words may be strings or { text, beat }. Hyphenated words ("decision-makers") are matched part by part,
+  // because recognisers usually return them as separate words.
+  const items = scriptWords.map((w) => (typeof w === "string" ? { text: w } : w));
+  const owner = [];
+  const S = [];
+  items.forEach((it, i) => {
+    const parts = it.text.split(/[-–—]/).map(norm).filter(Boolean);
+    for (const p of parts.length ? parts : [norm(it.text)]) { S.push(p); owner.push(i); }
+  });
+  // Recognisers may also return a hyphenated word joined ("decisionmakers"): split such tokens into the parts,
+  // sharing the token's time in proportion to the parts' lengths.
+  const joined = new Map();
+  for (const it of items) {
+    const parts = it.text.split(/[-–—]/).map(norm).filter(Boolean);
+    if (parts.length > 1) joined.set(parts.join(""), parts);
+  }
+  heard = heard.flatMap((h) => {
+    const parts = joined.get(norm(h.word));
+    if (!parts) return [h];
+    const total = parts.join("").length;
+    let t = h.start;
+    return parts.map((p) => { const d = ((h.end - h.start) * p.length) / total; const o = { word: p, start: t, end: t + d }; t += d; return o; });
+  });
+  const Hn = heard.map((h) => norm(h.word));
   const n = S.length, m = Hn.length;
   const score = Array.from({ length: n + 1 }, () => new Float64Array(m + 1));
   const back = Array.from({ length: n + 1 }, () => new Uint8Array(m + 1)); // 1 diag, 2 up (skip script), 3 left (skip heard)
@@ -54,10 +77,15 @@ export function alignScript(scriptWords, heard) {
     else if (b === 2) i--;
     else { extra.unshift(heard[j - 1].word); j--; }
   }
-  // Timing: matched words use the voice timestamps; unmatched words are interpolated between neighbours.
-  const words = scriptWords.map((text, i) => (match[i] >= 0
-    ? { text, start: heard[match[i]].start, end: heard[match[i]].end, matched: true }
-    : { text, start: null, end: null, matched: false }));
+  // Timing: matched words use the voice timestamps (first..last matched part); unmatched words are interpolated.
+  const words = items.map((it) => ({ ...it, start: null, end: null, matched: false }));
+  match.forEach((j, k) => {
+    if (j < 0) return;
+    const w = words[owner[k]];
+    w.start = w.matched ? Math.min(w.start, heard[j].start) : heard[j].start;
+    w.end = w.matched ? Math.max(w.end, heard[j].end) : heard[j].end;
+    w.matched = true;
+  });
   for (let i = 0; i < words.length; i++) {
     if (words[i].matched) continue;
     let p = i - 1; while (p >= 0 && !words[p].matched) p--;
@@ -69,10 +97,15 @@ export function alignScript(scriptWords, heard) {
     words[i].end = t0 + ((t1 - t0) * k) / slots;
   }
   const matched = words.filter((w) => w.matched).length;
-  return { words, coverage: n ? matched / n : 0, extra };
+  return { words, coverage: words.length ? matched / words.length : 0, extra };
 }
 
 /** Split the approved script into words, keeping punctuation attached (for display). */
 export function scriptToWords(script) {
   return script.result.beats.flatMap((b) => String(b.voiceover ?? "").split(/\s+/).filter(Boolean));
+}
+
+/** Like scriptToWords, with the beat number of each word (used to re-time scenes to the voice). */
+export function scriptToBeatWords(script) {
+  return script.result.beats.flatMap((b, i) => String(b.voiceover ?? "").split(/\s+/).filter(Boolean).map((text) => ({ text, beat: b.n ?? i + 1 })));
 }

@@ -66,6 +66,20 @@ function motion(move, frames) {
   }
 }
 
+/**
+ * Two-pass EBU R128 normalisation to about -14 LUFS: measure the voice first, then apply a linear gain
+ * (single-pass loudnorm undershoots on speech with pauses and squeezes dynamics). Reads the voice file only.
+ */
+export function loudnormTwoPass(ffmpeg, voiceFile, target = { I: -14, TP: -1.5, LRA: 11 }) {
+  const base = `loudnorm=I=${target.I}:TP=${target.TP}:LRA=${target.LRA}`;
+  const log = runOrThrow(ffmpeg, ["-hide_banner", "-nostats", "-i", voiceFile, "-af", `${base}:print_format=json`, "-f", "null", "-"]).stderr;
+  const json = log.slice(log.lastIndexOf("{"), log.lastIndexOf("}") + 1);
+  let m;
+  try { m = JSON.parse(json); } catch { return base; }
+  if (!Number.isFinite(Number(m.input_i)) || Number(m.input_i) < -70) return base; // silent input: nothing to measure
+  return `${base}:measured_I=${m.input_i}:measured_TP=${m.input_tp}:measured_LRA=${m.input_lra}:measured_thresh=${m.input_thresh}:offset=${m.target_offset}:linear=true`;
+}
+
 /** Script-timed words (each scene's voiceover spread evenly over the scene). Previews only. */
 export function scriptTimedWords(scenes) {
   let t = 0;
@@ -198,7 +212,11 @@ export function render(storyboardPath, { outDir = null, template = "default", su
   if (audio.voiceover?.mode !== "none" && !hasVo) report.warnings.push("voiceover planned but no voiceover file found: rendered without voice");
   if (audio.music?.file && !hasMusic) report.warnings.push(`music file not found: ${audio.music.file}`);
   let aLabel;
-  if (hasVo) { audioInputs.push("-i", voFile); parts.push(`[${n}:a]loudnorm=I=-14:TP=-1.5:LRA=11,apad[vo]`); aLabel = "vo"; }
+  if (hasVo) {
+    audioInputs.push("-i", voFile);
+    parts.push(`[${n}:a]${loudnormTwoPass(ffmpeg, voFile)},apad[vo]`);
+    aLabel = "vo";
+  }
   if (hasMusic) {
     const mi = n + (hasVo ? 1 : 0);
     audioInputs.push("-stream_loop", "-1", "-i", musicFile);
@@ -235,7 +253,7 @@ export function render(storyboardPath, { outDir = null, template = "default", su
     voiceover = { file: rel(voFile), sha256: voHashBefore, unchanged: true };
   }
   Object.assign(report, {
-    output: rel(outFile), output_sha256: sha256(outFile), cover: rel(cover), kind: name, total_duration_s: total,
+    output: rel(outFile), output_sha256: sha256(outFile), cover: rel(cover), kind: name, total_duration_s: Math.round(total * 1000) / 1000,
     subtitles, voiceover, music: hasMusic ? rel(musicFile) : null, rendered_at: new Date().toISOString(),
   });
   writeFileSync(join(out, "render-report.json"), JSON.stringify(report, null, 2) + "\n");
@@ -251,7 +269,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   try {
     if (!sb) throw new Error("usage: node tools/render.mjs <storyboard.json> [--template <name>] [--subtitles-file <ass>] [--preview-subtitles] [--out-dir <dir>] [--fast]");
     const r = render(sb, { outDir: get("--out-dir"), template: get("--template") ?? "default", subtitlesFile: get("--subtitles-file"), previewSubtitles: args.includes("--preview-subtitles"), fast: args.includes("--fast") });
-    console.log(`RENDERED ${r.output} (${r.kind}, ${r.total_duration_s} s, template ${r.template})`);
+    console.log(`RENDERED ${r.output} (${r.kind}, ${r.total_duration_s.toFixed(2)} s, template ${r.template})`);
     if (r.placeholders.length) console.log(`  placeholders for scenes: ${r.placeholders.join(", ")} (timing preview only, not a finished Reel)`);
     if (r.voiceover) console.log(`  voiceover preserved: ${r.voiceover.file} (sha256 unchanged)`);
     for (const w of r.warnings) console.log(`  warning: ${w}`);

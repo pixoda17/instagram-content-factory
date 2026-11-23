@@ -2,6 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { writeFileSync, readFileSync, rmSync, existsSync } from "node:fs";
+import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { join, relative, sep } from "node:path";
 import { makeTemp } from "./helpers.mjs";
@@ -181,5 +182,92 @@ test("render: voice-synced subtitles are burned in and the original voice file i
     writeFileSync(join(dir, "words2.json"), JSON.stringify({ source: "whisper.cpp", voice_file: "other.wav", voice_sha256: "b".repeat(64), words }));
     build(join(dir, "script.json"), join(dir, "words2.json"), join(dir, "subs2"));
     assert.throws(() => render(join(dir, "storyboard.json"), { subtitlesFile: join(dir, "subs2", "subtitles.ass"), fast: true }), /different voice recording/);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+// ---- Added after installing whisper.cpp (2026-11-23) ----
+import { retime } from "../tools/retime.mjs";
+import { loudnormTwoPass } from "../tools/render.mjs";
+import { findWhisper, transcribe } from "../tools/subtitles.mjs";
+import { scriptToBeatWords } from "../tools/lib/align.mjs";
+
+test("alignment: hyphenated script words match two recognised words", () => {
+  const r = alignScript(["Keep", "the", "decision-makers."], [
+    { word: "keep", start: 0, end: 0.2 }, { word: "the", start: 0.2, end: 0.3 }, { word: "decision", start: 0.3, end: 0.7 }, { word: "makers", start: 0.7, end: 1.1 },
+  ]);
+  assert.equal(r.coverage, 1);
+  assert.deepEqual(r.extra, []);
+  assert.equal(r.words[2].start, 0.3);
+  assert.equal(r.words[2].end, 1.1);
+});
+
+test("independent sync check: cues are compared with speech onsets measured in the recording", { skip: ffmpeg ? false : "FFmpeg not installed" }, () => {
+  const dir = makeTemp("icf-sub-");
+  try {
+    // Three "phrases" (tone bursts) starting at 0.5 s, 2.0 s and 3.5 s, silence in between.
+    const vo = join(dir, "bursts.wav");
+    runOrThrow(ffmpeg, ["-v", "error", "-f", "lavfi", "-i",
+      "aevalsrc='0.3*sin(2*PI*300*t)*(between(t,0.5,1.5)+between(t,2.0,3.0)+between(t,3.5,4.5))':s=48000:d=5", vo]);
+    const words = [{ text: "One.", start: 0.5, end: 1.5 }, { text: "Two.", start: 2.0, end: 3.0 }, { text: "Three.", start: 3.5, end: 4.5 }];
+    const write = (cues, name) => {
+      writeFileSync(join(dir, `${name}.srt`), toSrt(cues));
+      writeFileSync(join(dir, `${name}.json`), JSON.stringify({ source: "voice-aligned", voice_file: relp(vo), words }));
+      return check(join(dir, `${name}.srt`), { metaFile: join(dir, `${name}.json`) });
+    };
+    const good = write([{ start: 0.5, end: 1.6, text: "One." }, { start: 2.0, end: 3.1, text: "Two." }, { start: 3.5, end: 4.6, text: "Three." }], "good");
+    assert.notEqual(good.result, "fail", good.problems.join("\n"));
+    assert.equal(good.stats.onset_cues_checked, 3);
+    assert.ok(good.stats.max_onset_offset_s <= 0.2, `offset ${good.stats.max_onset_offset_s}`);
+    const early = write([{ start: 0.5, end: 1.6, text: "One." }, { start: 1.6, end: 3.1, text: "Two." }, { start: 3.5, end: 4.6, text: "Three." }], "early");
+    assert.equal(early.result, "fail");
+    assert.ok(early.problems.some((p) => p.includes("before the speaker starts")), early.problems.join("\n"));
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test("retime: scenes follow the spoken beats; multi-scene beats keep their proportions", () => {
+  const sb = structuredClone(readJson(join(PROJECT_ROOT, "content/2026-11-23-creamstack-post-engagers/storyboard.json")));
+  const W = scriptToBeatWords(SCRIPT);
+  // Simulated voice: 0.4 s per word, 0.5 s pause between beats.
+  let t = 0.2, last = W[0].beat;
+  const words = W.map((w) => { if (w.beat !== last) { t += 0.5; last = w.beat; } const o = { ...w, start: t, end: t + 0.35, matched: true }; t += 0.4; return o; });
+  const r = retime(sb, { source: "voice-aligned", words });
+  const firstOf = (b) => words.find((w) => w.beat === b).start;
+  let clock = 0;
+  for (const s of r.storyboard.result.scenes) {
+    const beatScenes = r.storyboard.result.scenes.filter((x) => x.beat_ref === s.beat_ref);
+    if (beatScenes[0] === s && s.beat_ref > 1) assert.ok(Math.abs(clock - firstOf(s.beat_ref)) < 0.02, `beat ${s.beat_ref} starts at ${clock}`);
+    clock += s.duration_s;
+  }
+  assert.ok(Math.abs(r.total - (words.at(-1).end + 0.8)) < 0.02);
+  const s3 = r.storyboard.result.scenes.find((s) => s.n === 3), s4 = r.storyboard.result.scenes.find((s) => s.n === 4);
+  assert.ok(Math.abs(s3.duration_s - s4.duration_s) <= 0.01, "equal original durations stay equal");
+  assert.throws(() => retime(sb, { source: "script-timing", words }), /not voice-aligned/);
+});
+
+test("two-pass loudness: measured values are applied as a linear gain", { skip: ffmpeg ? false : "FFmpeg not installed" }, () => {
+  const dir = makeTemp("icf-sub-");
+  try {
+    const vo = join(dir, "v.wav");
+    runOrThrow(ffmpeg, ["-v", "error", "-f", "lavfi", "-i", "sine=frequency=220:duration=3", "-af", "volume=0.1", vo]);
+    const f = loudnormTwoPass(ffmpeg, vo);
+    assert.match(f, /measured_I=-?[\d.]+:.*linear=true/);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+const whisperReady = findWhisper().bin && findWhisper().model && ffmpeg;
+test("whisper.cpp: real transcription of synthetic speech gives word timings; the original file is untouched", { skip: whisperReady ? false : "whisper.cpp or model not installed" }, () => {
+  const dir = makeTemp("icf-whisper-");
+  try {
+    // A short spoken phrase from the Windows speech synthesizer (offline). Skipped elsewhere.
+    const vo = join(dir, "phrase.wav");
+    const ps = spawnSync("powershell.exe", ["-NoProfile", "-NonInteractive", "-Command",
+      `Add-Type -AssemblyName System.Speech; $s = New-Object System.Speech.Synthesis.SpeechSynthesizer; $s.SetOutputToWaveFile('${vo}'); $s.Speak('Save this for your next prospecting day.'); $s.Dispose()`], { encoding: "utf8" });
+    if (ps.status !== 0 || !existsSync(vo)) return; // no speech synthesizer available: nothing to test with
+    const before = sha(vo);
+    const out = transcribe(vo, join(dir, "words.json"));
+    assert.equal(sha(vo), before);
+    const heard = out.words.map((w) => norm(w.word)).join(" ");
+    assert.match(heard, /save this for your next prospecting day/);
+    assert.ok(out.words.every((w, i) => w.end >= w.start && (i === 0 || w.start >= out.words[i - 1].start - 0.01)));
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });

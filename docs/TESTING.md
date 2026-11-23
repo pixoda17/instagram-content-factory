@@ -55,7 +55,7 @@ Totals: **41/41 automated tests pass** (video tests skip automatically if FFmpeg
 
 | Requirement | Result | Evidence (`tests/subtitles.test.mjs`, `tests/package.test.mjs`) |
 |---|---|---|
-| Subtitles sync with the recorded voice | **Pass (simulated timings)** | Alignment uses the voice's word times; cues start within 0.15 s of the spoken word; out-of-sync, script-timed or unknown-source subtitles fail. **Not yet run on a real recording**: needs whisper.cpp (awaiting approval) and your voice file |
+| Subtitles sync with the recorded voice | **Pass (test voice)** | whisper.cpp installed (owner approved). On an offline Windows-synthesised reading of the script: 98.6% match, 12 cues, all within 0.152 s of the speech onsets FFmpeg measured independently in the recording. Tests: real transcription, tone-burst onset test (cue in silence fails), hyphenated words. **Still to do with the owner's real voice** |
 | Subtitle text = approved script | **Pass** | A recording matching < 85% of the script is refused (no unreviewed words get published) |
 | Original voice preserved | **Pass** | Render hashes the voice file before and after; the gate re-checks it; a changed byte is detected |
 | Mobile readability | **Pass** | ≤ 2 lines × 32 chars, ≥ 0.8 s, ≤ 20 cps (25 fails), no overlaps, inside video length |
@@ -64,7 +64,10 @@ Totals: **41/41 automated tests pass** (video tests skip automatically if FFmpeg
 | Caption package alongside the video | **Pass** | Gate requires caption, hashtags, cover text, both claims checks and content audit |
 | Approval before publishing | **Pass** | Approval needs the owner's quote and file hashes; editing the caption afterwards invalidates it |
 
-Totals: **55/55 automated tests pass.**
+| Scenes follow the voice | **Pass** | `retime.mjs` sets each beat's scenes to when that line is spoken (tested) |
+| Loudness | **Pass with caveat** | Two-pass linear normalisation (no limiter). A peaky recording may land around −18 LUFS: QA warns, it does not fail |
+
+Totals: **60/60 automated tests pass, none skipped.**
 
 ## Manual routing checklist (new session)
 

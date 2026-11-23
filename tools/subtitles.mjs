@@ -14,7 +14,7 @@ import { join, resolve, relative, sep, dirname } from "node:path";
 import { pathToFileURL } from "node:url";
 import { requireBin, runOrThrow, run, findBin } from "./lib/ffmpeg.mjs";
 import { PROJECT_ROOT, readJson } from "./lib/schemas.mjs";
-import { alignScript, scriptToWords } from "./lib/align.mjs";
+import { alignScript, scriptToBeatWords } from "./lib/align.mjs";
 import { buildCues, toSrt, toAss, parseSrt, checkCues, DEFAULT_RULES } from "./lib/subtitles.mjs";
 import { loadTemplate } from "./lib/template.mjs";
 
@@ -24,17 +24,18 @@ const sha256 = (p) => createHash("sha256").update(readFileSync(p)).digest("hex")
 
 export function findWhisper(root = PROJECT_ROOT) {
   const dir = join(root, ".tools", "whisper", "bin");
+  // Prefer whisper-cli: in current releases main.exe is a deprecated stub that only prints a notice and exits.
   const names = process.platform === "win32" ? ["whisper-cli.exe", "main.exe"] : ["whisper-cli", "main"];
-  const walk = (d) => {
+  const walk = (d, name) => {
     if (!existsSync(d)) return null;
     for (const e of readdirSync(d, { withFileTypes: true })) {
       const p = join(d, e.name);
-      if (e.isDirectory()) { const r = walk(p); if (r) return r; }
-      else if (names.includes(e.name)) return p;
+      if (e.isDirectory()) { const r = walk(p, name); if (r) return r; }
+      else if (e.name === name) return p;
     }
     return null;
   };
-  const bin = walk(dir);
+  const bin = names.map((n) => walk(dir, n)).find(Boolean) ?? null;
   const model = join(root, ".tools", "whisper", "models", "ggml-base.en.bin");
   return { bin, model: existsSync(model) ? model : null };
 }
@@ -76,7 +77,7 @@ export function build(scriptFile, wordsFile, outDir, templateName = "default") {
   const rules = { ...DEFAULT_RULES, ...tpl.subtitles.rules };
   const script = readJson(resolve(scriptFile));
   const heard = readJson(resolve(wordsFile));
-  const { words, coverage, extra } = alignScript(scriptToWords(script), heard.words);
+  const { words, coverage, extra } = alignScript(scriptToBeatWords(script), heard.words);
   const meta = {
     source: "voice-aligned",
     script: rel(resolve(scriptFile)), words_file: rel(resolve(wordsFile)),
@@ -108,7 +109,51 @@ export function check(srtFile, { metaFile = null, video = null, templateName = "
     const ffprobe = requireBin("ffprobe");
     videoDuration = Number(runOrThrow(ffprobe, ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", resolve(video)]).stdout.trim());
   }
-  return checkCues(cues, { rules, videoDuration, words: meta?.words ?? null, source: meta?.source ?? "unknown" });
+  const r = checkCues(cues, { rules, videoDuration, words: meta?.words ?? null, source: meta?.source ?? "unknown" });
+  // Independent sync check: compare cue starts with speech onsets measured in the voice recording itself.
+  const voice = meta?.voice_file ? resolve(PROJECT_ROOT, meta.voice_file) : null;
+  if (voice && existsSync(voice)) {
+    const { onsets, silences } = speechActivity(voice);
+    let maxOffset = 0, checked = 0, maxEarly = 0;
+    cues.forEach((c) => {
+      // Early: the cue appears while the speaker is still silent.
+      const inSilence = silences.find((s) => c.start >= s.start && c.start < s.end);
+      if (inSilence) maxEarly = Math.max(maxEarly, inSilence.end - c.start);
+      // Offset: distance to the nearest measured speech onset, for cues that have one nearby.
+      const nearest = onsets.reduce((b, t) => (Math.abs(t - c.start) < Math.abs(b - c.start) ? t : b), Infinity);
+      if (Number.isFinite(nearest) && Math.abs(nearest - c.start) <= ONSET_WINDOW_S) {
+        maxOffset = Math.max(maxOffset, Math.abs(nearest - c.start));
+        checked++;
+      }
+    });
+    r.stats.onset_cues_checked = checked;
+    r.stats.max_onset_offset_s = checked ? Math.round(maxOffset * 1000) / 1000 : null;
+    r.stats.max_early_s = Math.round(maxEarly * 1000) / 1000;
+    const fail = (m) => { r.problems.push(`fail: ${m}`); r.result = "fail"; };
+    const warn = (m) => { r.problems.push(`warn: ${m}`); if (r.result === "pass") r.result = "warn"; };
+    if (maxEarly > ONSET_FAIL_S) fail(`a cue appears ${maxEarly.toFixed(2)} s before the speaker starts (measured in the recording)`);
+    if (checked && maxOffset > ONSET_FAIL_S) fail(`a cue starts ${maxOffset.toFixed(2)} s from the measured speech onset (max ${ONSET_FAIL_S})`);
+    else if (checked && maxOffset > ONSET_WARN_S) warn(`a cue starts ${maxOffset.toFixed(2)} s from the measured speech onset`);
+    if (!checked) warn("no measured speech onsets near any cue; independent sync could not be confirmed");
+  } else if (meta?.voice_file) {
+    r.problems.push("warn: voice recording not found; independent onset check skipped");
+    if (r.result === "pass") r.result = "warn";
+  }
+  return r;
+}
+
+const ONSET_WARN_S = 0.2, ONSET_FAIL_S = 0.35, ONSET_WINDOW_S = 0.6;
+
+/** Silences and speech onsets (s) measured with FFmpeg silencedetect on the voice file (independent of whisper). */
+export function speechActivity(voiceFile) {
+  const ffmpeg = requireBin("ffmpeg");
+  const log = run(ffmpeg, ["-hide_banner", "-nostats", "-i", voiceFile, "-af", "silencedetect=n=-35dB:d=0.15", "-f", "null", "-"]).stderr;
+  const starts = [...log.matchAll(/silence_start: (-?[\d.]+)/g)].map((m) => Math.max(0, Number(m[1])));
+  const ends = [...log.matchAll(/silence_end: ([\d.]+)/g)].map((m) => Number(m[1]));
+  const silences = starts.map((s, i) => ({ start: s, end: ends[i] ?? Infinity }));
+  const onsets = ends.filter(Number.isFinite);
+  if (!starts.length || starts[0] > 0.05) onsets.unshift(0); // recording starts with speech
+  return { onsets: onsets.sort((a, b) => a - b), silences };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
@@ -127,7 +172,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     } else if (cmd === "check") {
       if (!file) throw new Error("usage: check <subtitles.srt> [--meta <subtitles.json>] [--video <mp4>]");
       const r = check(file, { metaFile: get("--meta"), video: get("--video"), templateName: get("--template") ?? "default" });
-      console.log(`${r.result.toUpperCase()} subtitles (${r.stats.cues} cues${r.stats.max_sync_offset_s !== null ? `, max sync offset ${r.stats.max_sync_offset_s.toFixed(3)} s` : ""})`);
+      console.log(`${r.result.toUpperCase()} subtitles (${r.stats.cues} cues${r.stats.max_sync_offset_s !== null ? `, max offset to aligned words ${r.stats.max_sync_offset_s.toFixed(3)} s` : ""}${r.stats.max_onset_offset_s != null ? `, max offset to measured speech onsets ${r.stats.max_onset_offset_s.toFixed(3)} s over ${r.stats.onset_cues_checked} cues, max early ${r.stats.max_early_s.toFixed(3)} s` : ""})`);
       for (const p of r.problems) console.log(`  ${p}`);
       process.exit(r.result === "fail" ? 1 : 0);
     } else throw new Error("usage: node tools/subtitles.mjs <transcribe|build|check> …");

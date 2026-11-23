@@ -1,5 +1,14 @@
 # Project changelog
 
+## 0.7.1 — 2026-11-23 — whisper.cpp installed; sync verified on real audio
+- Installed whisper.cpp b5454 and `ggml-base.en` (owner approved), with SHA-256 verified and pinned; 164 MB on D:.
+- Fixed: the binary finder picked the deprecated `main.exe` stub; it now prefers `whisper-cli.exe`.
+- Alignment now handles hyphenated words, both split and joined.
+- Added an independent sync check against speech onsets that FFmpeg measures in the voice file.
+- Added `tools/retime.mjs`, which fits scene durations to the spoken beats.
+- Voice loudness is now normalised in two passes (linear, natural dynamics).
+- 60 tests, none skipped.
+
 ## 0.7.0 — 2026-11-23 — Phase 5 (part 2): voice-synced subtitles, templates, package gate
 - `tools/subtitles.mjs` (transcribe / build / check):
   - subtitle text comes from the approved script, timing from the recorded voice via whisper.cpp;
