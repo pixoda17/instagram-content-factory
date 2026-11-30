@@ -1,0 +1,74 @@
+{
+  "source": "whisper.cpp",
+  "model": "ggml-base.en",
+  "voice_file": "research/voice-auditions/dan-starter-test-2026-11-27/test.wav",
+  "voice_sha256": "498e73aa58354cdd855d37fe19dab5ebd1d641e9b5985a37bffac558f96cd11d",
+  "created_at": "2026-11-27T07:10:06.940Z",
+  "words": [
+    {
+      "word": "Quick",
+      "start": 0.15,
+      "end": 0.43
+    },
+    {
+      "word": "check",
+      "start": 0.43,
+      "end": 0.86
+    },
+    {
+      "word": "before",
+      "start": 0.86,
+      "end": 1.39
+    },
+    {
+      "word": "we",
+      "start": 1.39,
+      "end": 1.54
+    },
+    {
+      "word": "start.",
+      "start": 1.54,
+      "end": 2.2
+    },
+    {
+      "word": "This",
+      "start": 2.2,
+      "end": 2.47
+    },
+    {
+      "word": "is",
+      "start": 2.47,
+      "end": 2.6
+    },
+    {
+      "word": "Dan,",
+      "start": 2.6,
+      "end": 3.09
+    },
+    {
+      "word": "recording",
+      "start": 3.09,
+      "end": 3.58
+    },
+    {
+      "word": "for",
+      "start": 3.58,
+      "end": 3.76
+    },
+    {
+      "word": "CreamStacks",
+      "start": 3.76,
+      "end": 4.53
+    },
+    {
+      "word": "10-Day",
+      "start": 4.53,
+      "end": 5.13
+    },
+    {
+      "word": "Campaign.",
+      "start": 5.13,
+      "end": 5.92
+    }
+  ]
+}

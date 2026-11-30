@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-07-monday-15-minute-research",
+    "created_at": "2026-11-26T10:40:39.148Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved)."
+    ]
+  },
+  "result": {
+    "title": "A 15-minute Monday research routine",
+    "hook_id": "CAL-2026-12-07-B",
+    "target_duration_s": 35,
+    "estimated_duration_s": 35,
+    "word_count": 80,
+    "main_message": "For each one, look for something that changed: a new hire, a new leader, a post, a launch, or news. Write one line about it. That line becomes your opener, and it's true. It shows you did the work, and that's hard to fake.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "Do this 15-minute check before Monday's outreach.",
+        "on_screen_text": "15 minutes before Monday's outreach",
+        "visual_ref": "2D: A 15-minute timer ring starts",
+        "est_seconds": 3.4
+      },
+      {
+        "n": 2,
+        "purpose": "context",
+        "voiceover": "Pick your ten target accounts for the week. Open each company's page, and the profile of the person you plan to contact.",
+        "on_screen_text": "Your 10 accounts",
+        "visual_ref": "2D: Ten company cards (placeholders) line up",
+        "est_seconds": 9.4
+      },
+      {
+        "n": 3,
+        "purpose": "value",
+        "voiceover": "For each one, look for something that changed: a new hire, a new leader, a post, a launch, or news.",
+        "on_screen_text": "New hire · New leader · Post · Launch · News",
+        "visual_ref": "2D: Icons pop beside some of the cards",
+        "est_seconds": 8.6
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "Write one line about it. That line becomes your opener, and it's true. It shows you did the work, and that's hard to fake.",
+        "on_screen_text": "One true line = your opener",
+        "visual_ref": "2D: A line types into an email opener",
+        "est_seconds": 10.2
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "Save this, and try it next Monday.",
+        "on_screen_text": "Save & try it Monday",
+        "visual_ref": "2D: Save icon; logo end card",
+        "est_seconds": 3.4
+      }
+    ],
+    "product_integration": "No product mention in the voiceover; Creamstack logo on the end card only (educational Reel).",
+    "benefits": [],
+    "claims": [],
+    "cta": {
+      "text": "Save this, and try it next Monday.",
+      "objective": "saves"
+    },
+    "originality_checked": true
+  }
+}

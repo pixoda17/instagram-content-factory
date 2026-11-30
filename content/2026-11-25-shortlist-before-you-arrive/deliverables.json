@@ -1,0 +1,71 @@
+{
+  "package": "content/2026-11-25-shortlist-before-you-arrive",
+  "status": "ready_for_approval",
+  "production_complete": true,
+  "items": [
+    {
+      "name": "reel.mp4",
+      "status": "pass",
+      "detail": "34.08 s, template studio ShortlistReel",
+      "file": "content/2026-11-25-shortlist-before-you-arrive/output/reel.mp4"
+    },
+    {
+      "name": "original voice preserved",
+      "status": "pass",
+      "detail": "content/2026-11-25-shortlist-before-you-arrive/assets/voice-ai.wav unchanged (sha256 5e5da20ce9f5…)",
+      "file": "content/2026-11-25-shortlist-before-you-arrive/assets/voice-ai.wav"
+    },
+    {
+      "name": "subtitle file",
+      "status": "pass",
+      "detail": "13 cues, warn, max sync offset 0.000 s",
+      "file": "content/2026-11-25-shortlist-before-you-arrive/subtitles/subtitles.srt"
+    },
+    {
+      "name": "caption",
+      "status": "pass",
+      "detail": "3 variants",
+      "file": "content/2026-11-25-shortlist-before-you-arrive/10-caption.json"
+    },
+    {
+      "name": "hashtags",
+      "status": "pass",
+      "detail": "9 hashtags",
+      "file": null
+    },
+    {
+      "name": "cover text",
+      "status": "pass",
+      "detail": "The shortlist is already written",
+      "file": null
+    },
+    {
+      "name": "caption claims check",
+      "status": "pass",
+      "detail": "verdict pass",
+      "file": null
+    },
+    {
+      "name": "script claims check",
+      "status": "pass",
+      "detail": "verdict pass",
+      "file": null
+    },
+    {
+      "name": "content audit",
+      "status": "pass",
+      "detail": "verdict pass",
+      "file": null
+    },
+    {
+      "name": "QA report",
+      "status": "pass",
+      "detail": "verdict pass_with_warnings",
+      "file": "content/2026-11-25-shortlist-before-you-arrive/qa-report.json"
+    }
+  ],
+  "approval": {
+    "status": "awaiting_owner_approval"
+  },
+  "checked_at": "2026-11-25T07:03:15.701Z"
+}

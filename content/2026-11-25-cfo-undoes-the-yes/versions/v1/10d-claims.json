@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "skill": "claims-guard",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-25-cfo-undoes-the-yes",
+    "created_at": "2026-11-25T11:02:28.399Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-25-cfo-undoes-the-yes/10-caption.json",
+      "memory/products/creamstack.md",
+      "shared/rules/claims-policy.md",
+      "https://sell.g2.com/2026-buyer-behavior-report"
+    ],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "target": "content/2026-11-25-cfo-undoes-the-yes/10-caption.json",
+    "product_slug": "creamstack",
+    "verdict": "pass",
+    "claims": [
+      {
+        "text": "49% of buyers said their CFO reversed a deal the team had already approved in the last 12 months",
+        "location": "captions A, B, C",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "G2 report wording; share of buyers"
+      },
+      {
+        "text": "Finance involvement jumped from 31% to 46% in a single year",
+        "location": "captions A, B, C",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "G2 report wording"
+      },
+      {
+        "text": "The yes you celebrate might not be the final yes / A champion's yes isn't the finish line",
+        "location": "captions A, B",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Interpretation; no number; hedged"
+      },
+      {
+        "text": "Creamstack helps you find decision-makers by seniority",
+        "location": "caption B",
+        "fact_ids": [
+          "F-CS-003"
+        ],
+        "verdict": "supported",
+        "reason": "People Prompt Search seniority filter"
+      },
+      {
+        "text": "then reach them on LinkedIn and email",
+        "location": "caption B",
+        "fact_ids": [
+          "F-CS-002",
+          "F-CS-007"
+        ],
+        "verdict": "supported",
+        "reason": "LinkedIn + email outreach"
+      },
+      {
+        "text": "Map who signs off; reach them early; cost, risk, payback",
+        "location": "caption C",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Advice; no claim"
+      },
+      {
+        "text": "The CFO undid the yes",
+        "location": "cover title",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Headline of the illustrative scenario; no number"
+      }
+    ]
+  }
+}

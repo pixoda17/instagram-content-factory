@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "skill": "claims-guard",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-08-cmos-write-for-ai-readers",
+    "created_at": "2026-11-27T05:02:19.658Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-12-08-cmos-write-for-ai-readers/06-script.json",
+      "memory/products/creamstack.md",
+      "research/2026-11-26-campaign-trend-research.md"
+    ],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "target": "content/2026-12-08-cmos-write-for-ai-readers/06-script.json",
+    "product_slug": "creamstack",
+    "claims": [
+      {
+        "text": "61% of CMOs have adapted content strategies to improve machine readability and visibility in AI-driven experiences",
+        "location": "voiceover + on-screen",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Third-party statistic, verified: Gartner survey of 408 senior marketing leaders (Jul-Aug 2026), press release Nov 9, 2026. Numbers match the source exactly; source shown on screen."
+      }
+    ],
+    "verdict": "pass"
+  }
+}

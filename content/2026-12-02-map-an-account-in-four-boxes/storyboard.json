@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "skill": "reel-builder",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-02-map-an-account-in-four-boxes",
+    "created_at": "2026-11-26T11:05:48.820Z",
+    "status": "partial",
+    "inputs_used": [
+      "content/2026-12-02-map-an-account-in-four-boxes/06-script.json (approved, hash checked)",
+      "memory/brand/marketing-guidelines.md",
+      "templates/video/creamstack-editorial.json",
+      "tools/motion (2D engine components)"
+    ],
+    "missing_inputs": [
+      "ElevenLabs voiceover under a paid plan with commercial rights (Dan, approved sample delivery)"
+    ],
+    "warnings": [
+      "Provisional timing at 2.3 words/s (approved Dan sample pace); scenes are re-timed to the real narration before render.",
+      "Animation-first: no footage, no screen recordings, no 3D."
+    ]
+  },
+  "result": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "total_duration_s": 33.27,
+    "audio": {
+      "voiceover": {
+        "mode": "tts"
+      },
+      "music": {
+        "note": "Original in-project music bed (tools/sound-design.mjs), ducked under the voice"
+      },
+      "ducking": true
+    },
+    "scenes": [
+      {
+        "n": 1,
+        "beat_ref": 1,
+        "duration_s": 3.54,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "A pen draws a 2×2 grid on a clean canvas",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Warm paper with subtle grain",
+        "action": "A pen draws a 2×2 grid on a clean canvas",
+        "text_overlay": {
+          "text": "Draw this before your next call",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Draw this before your next sales call.",
+        "transition_out": "slide_up",
+        "sfx": "whoosh in, soft slam on the key word"
+      },
+      {
+        "n": 2,
+        "beat_ref": 2,
+        "duration_s": 6.59,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Box outlines glow one after another",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Warm paper with subtle grain",
+        "action": "Box outlines glow one after another",
+        "text_overlay": {
+          "text": "4 boxes = 4 people",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Four boxes. Each one is a person you need to know at the account.",
+        "transition_out": "slide_left",
+        "sfx": "soft pops"
+      },
+      {
+        "n": 3,
+        "beat_ref": 3,
+        "duration_s": 11.37,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Each box gets an icon and label as it's named",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Warm paper with subtle grain",
+        "action": "Each box gets an icon and label as it's named; placeholder name bars, no real names",
+        "text_overlay": {
+          "text": "User · Champion · Budget owner · Blocker",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "The user, who works with it every day. The champion, who wants it. The budget owner, who pays. And the blocker, who can say no.",
+        "transition_out": "whip",
+        "sfx": "pop per chip / card"
+      },
+      {
+        "n": 4,
+        "beat_ref": 4,
+        "duration_s": 5.72,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "One box stays empty and pulses with a speech-bubble icon",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Warm paper with subtle grain",
+        "action": "One box stays empty and pulses with a speech-bubble icon",
+        "text_overlay": {
+          "text": "Empty box = next conversation",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "If a box is empty, that's your next conversation, not a guess.",
+        "transition_out": "crossfade",
+        "sfx": "pop per chip / card"
+      },
+      {
+        "n": 5,
+        "beat_ref": 5,
+        "duration_s": 6.05,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Save icon",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "zoom_out",
+        "background": "Warm paper with subtle grain",
+        "action": "Save icon; logo end card",
+        "text_overlay": {
+          "text": "Save & fill it in",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Save this and fill it in for your biggest deal.",
+        "transition_out": "none",
+        "sfx": "click on Save / Follow, brand reveal"
+      }
+    ],
+    "shots_to_film": [],
+    "ai_generated_footage": false
+  }
+}

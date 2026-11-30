@@ -21,7 +21,16 @@
       "Read(./.env)",
       "Read(./.env.local)",
       "Read(./.env.production)",
-      "Bash(node tools/publish-live.mjs:*)"
+      "Bash(node tools/publish-live.mjs:*)",
+      "Read(./.env.*)",
+      "Bash(node tools/publish/publisher.mjs run-slot:*)",
+      "Bash(node tools/publish/publisher.mjs verify:*)",
+      "Bash(node tools/publish/publisher.mjs check-token:*)",
+      "Bash(node tools/publish/publisher.mjs insights:*)",
+      "Bash(node tools/publish/publisher.mjs reset:*)",
+      "Bash(node --env-file:*)",
+      "Bash(node tools/publish/meta-auth.mjs:*)",
+      "Bash(node --env-file=.env:*)"
     ]
   }
 }

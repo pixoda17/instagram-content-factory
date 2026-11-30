@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-09-is-ai-wrong-about-your-brand",
+    "created_at": "2026-11-27T05:02:19.658Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved).",
+      "Third-party statistic (verified): Gartner survey of 408 senior marketing leaders (Jul-Aug 2026), press release Nov 9, 2026: 42% of CMOs report they have taken steps to monitor and correct misinformation about their brands in AI-generated output. Source line shown on screen."
+    ]
+  },
+  "result": {
+    "title": "Is AI wrong about your brand?",
+    "hook_id": "CAL-2026-12-09-A",
+    "target_duration_s": 35,
+    "estimated_duration_s": 40.6,
+    "word_count": 94,
+    "main_message": "Try it this week: ask a few AI assistants what your company does, who it's for and what it costs. Note anything wrong, then fix the source: your website, your profiles, your listings.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "Ask an AI assistant about your company. Are you sure it gets the facts right?",
+        "on_screen_text": "Does AI get your facts right?",
+        "visual_ref": "2D: Illustrative chat bubble about 'your company' with a question mark",
+        "est_seconds": 6.6
+      },
+      {
+        "n": 2,
+        "purpose": "proof",
+        "voiceover": "In Gartner's survey of 408 marketing leaders, 42% of CMOs said they've taken steps to monitor and correct misinformation about their brand in AI answers.",
+        "on_screen_text": "42% of CMOs monitor AI misinformation about their brand",
+        "visual_ref": "2D: Kinetic 42%; source line: Gartner, Nov 2026",
+        "est_seconds": 10.6
+      },
+      {
+        "n": 3,
+        "purpose": "context",
+        "voiceover": "That leaves most CMOs who haven't reported doing it yet.",
+        "on_screen_text": "Most haven't yet",
+        "visual_ref": "2D: The remaining part of the ring pulses",
+        "est_seconds": 4.6
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "Try it this week: ask a few AI assistants what your company does, who it's for and what it costs. Note anything wrong, then fix the source: your website, your profiles, your listings.",
+        "on_screen_text": "Ask · Note what's wrong · Fix the source",
+        "visual_ref": "2D: Three steps; cards for website, profile, listing get checks",
+        "est_seconds": 13.8
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "Tell us in the comments: what did the AI get wrong?",
+        "on_screen_text": "What did the AI get wrong? Comment",
+        "visual_ref": "2D: Comment icon; logo end card",
+        "est_seconds": 5
+      }
+    ],
+    "product_integration": "No product mention in the voiceover; Creamstack logo on the end card only (educational Reel).",
+    "benefits": [],
+    "claims": [],
+    "cta": {
+      "text": "Tell us in the comments: what did the AI get wrong?",
+      "objective": "comments"
+    },
+    "originality_checked": true
+  }
+}

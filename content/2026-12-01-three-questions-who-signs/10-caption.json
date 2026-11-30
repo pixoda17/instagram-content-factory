@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "skill": "caption-hashtags",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-01-three-questions-who-signs",
+    "created_at": "2026-11-27T09:09:01.071Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-12-01-three-questions-who-signs/06-script.json (owner-approved)",
+      "content/2026-12-01-three-questions-who-signs/06c-claims.json",
+      "memory/brand/brand-voice.md",
+      "memory/products/creamstack.md"
+    ],
+    "missing_inputs": [
+      "04-strategy.json (concept from the campaign calendar)"
+    ],
+    "warnings": [
+      "All caption text is the approved script wording; no new claims",
+      "Voice is AI-generated (ElevenLabs Dan): use Instagram's AI label if prompted",
+      "Hashtags chosen for relevance only; no reach data for this account yet"
+    ]
+  },
+  "result": {
+    "captions": [
+      {
+        "variant": "A",
+        "text": "The person replying to your email often isn't the one who signs.\n\nOne: who else will be involved in this decision? Two: who owns the budget for it? Three: what could stop this from going ahead?\n\nSave this for your next discovery call.",
+        "cta": "Save this for your next discovery call."
+      },
+      {
+        "variant": "B",
+        "text": "The person replying to your email often isn't the one who signs.\n\nBefore you pitch, find out who actually decides. Three questions help. One: who else will be involved in this decision? Two: who owns the budget for it? Three: what could stop this from going ahead? Their answers give you names, the money, and the real objections, before they surprise you.\n\nSave this for your next discovery call.",
+        "cta": "Save this for your next discovery call."
+      },
+      {
+        "variant": "C",
+        "text": "3 questions to find who signs off:\n\n→ One: who else will be involved in this decision?\n→ Two: who owns the budget for it?\n→ Three: what could stop this from going ahead?\n→ Their answers give you names, the money, and the real objections, before they surprise you.\n\nSave this for your next discovery call.",
+        "cta": "Save this for your next discovery call."
+      }
+    ],
+    "hashtags": {
+      "broad": [
+        "#b2bsales",
+        "#salestips",
+        "#leadgeneration"
+      ],
+      "niche": [
+        "#salesprospecting",
+        "#outboundsales",
+        "#prospectingtips",
+        "#salesstrategy"
+      ],
+      "brand": [
+        "#creamstack"
+      ]
+    },
+    "first_comment": "What would you add?",
+    "cover_title": "3 questions to find who signs",
+    "alt_text": "Flat 2D animated video: Email reply card from 'Contact'; a pen hovers over a different, greyed-out card; Three blank cards drop in, numbered; Each card flips to its question in turn; Answers turn into three icons: people, coin, warning sign; Save icon; logo end card; the Creamstack logo and a call-to-action button.",
+    "claims": []
+  }
+}

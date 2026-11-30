@@ -11,7 +11,7 @@ import { PROJECT_ROOT, readJson } from "../tools/lib/schemas.mjs";
 import { build } from "../tools/subtitles.mjs";
 import { render } from "../tools/render.mjs";
 import { probe } from "../tools/probe-video.mjs";
-import { checkPackage, approvalHashes, toMarkdown } from "../tools/check-package.mjs";
+import { checkPackage, approvalHashes, toMarkdown, animationReport } from "../tools/check-package.mjs";
 
 const ffmpeg = findBin("ffmpeg");
 const RUN = join(PROJECT_ROOT, "content/2026-11-23-creamstack-post-engagers");
@@ -100,4 +100,20 @@ test("package gate: only a fully checked package can be approved, and later chan
     writeFileSync(vo, Buffer.concat([readFileSync(vo), Buffer.from([0])]));
     assert.equal(checkPackage(pkg).items.find((i) => i.name === "original voice preserved").status, "fail");
   } finally { rmSync(pkg, { recursive: true, force: true }); }
+});
+
+test("animation renderer reports: only final ones count, normalised for the gate", () => {
+  const files = {
+    "output/reel-studio-report.json": { mode: "preview", output_sha256: "a".repeat(64), duration_s: 10 },
+    "output/reel-motion-report.json": { mode: "final", output_sha256: "b".repeat(64), duration_s: 12, template: "editorial",
+      voice: { file: "content/x/assets/voice-ai.wav", sha256: "c".repeat(64) }, captions: { source: "voice-aligned", subtitles: "content/x/subtitles/subtitles.json" } },
+  };
+  const r = animationReport("unused", (f) => files[f] ?? null);
+  assert.equal(r.source_report, "output/reel-motion-report.json", "preview studio report ignored");
+  assert.equal(r.kind, "reel");
+  assert.deepEqual(r.placeholders, []);
+  assert.equal(r.output_sha256, "b".repeat(64));
+  assert.equal(r.voiceover.sha256, "c".repeat(64));
+  assert.equal(r.subtitles.file, "content/x/subtitles/subtitles.json");
+  assert.equal(animationReport("unused", () => null), null);
 });

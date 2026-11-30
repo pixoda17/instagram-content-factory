@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "skill": "caption-hashtags",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-25-shortlist-before-you-arrive",
+    "created_at": "2026-11-25T15:30:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-25-shortlist-before-you-arrive/06-script.json",
+      "content/2026-11-25-shortlist-before-you-arrive/06c-claims.json",
+      "memory/brand/brand-voice.md",
+      "memory/brand/marketing-guidelines.md",
+      "memory/products/creamstack.md"
+    ],
+    "missing_inputs": [
+      "04-strategy.json (concept chosen from research/2026-11-25-reel-ideas.md instead)"
+    ],
+    "warnings": [
+      "Statistics are 6sense's, quoted with the source in every variant",
+      "Voice is AI-generated: consider Instagram's AI label if prompted when posting",
+      "Hashtags chosen for relevance only; no reach data for this account yet"
+    ]
+  },
+  "result": {
+    "captions": [
+      {
+        "variant": "A",
+        "text": "Most buyers have a favourite before they ever talk to you.\n\n6sense's 2026 B2B Buyer Experience Report: on an average ten-month journey, buyers don't contact sellers until month six. The early favourite wins 82% of deals, and 92% of winners were on the day-one shortlist.\n\nSo your first message isn't the start of their search. It's the test.\n\nSave this for your next campaign.",
+        "cta": "Save this for your next campaign"
+      },
+      {
+        "variant": "B",
+        "text": "By month six of a ten-month buying journey, most of the decision is already made.\n\nThat's from 6sense's 2026 B2B Buyer Experience Report: the favourite picked before any seller conversation wins 82% of deals.\n\nWhat you can control: reach the right people early, and open with something they've actually shared. Creamstack helps you find decision-makers and write first lines from their recent posts.\n\nSave this for your next campaign.",
+        "cta": "Save this for your next campaign"
+      },
+      {
+        "variant": "C",
+        "text": "The shortlist is written before you arrive.\n\n→ Buyers contact sellers around month six of ten\n→ The early favourite wins 82% of deals\n→ 92% of winners were on the day-one shortlist\n(Source: 6sense, 2026 B2B Buyer Experience Report)\n\nReach the right people early. Make the first line about them.\n\nSave this for your next campaign.",
+        "cta": "Save this for your next campaign"
+      }
+    ],
+    "hashtags": {
+      "broad": [
+        "#b2bsales",
+        "#salestips",
+        "#b2bmarketing"
+      ],
+      "niche": [
+        "#prospecting",
+        "#outboundsales",
+        "#buyerjourney",
+        "#salesresearch",
+        "#coldoutreach"
+      ],
+      "brand": [
+        "#creamstack"
+      ]
+    },
+    "first_comment": "Source: 6sense, 2026 B2B Buyer Experience Report (findings published November 2026). When do your buyers usually reach out first?",
+    "cover_title": "The shortlist is already written",
+    "alt_text": "Animated 3D video: a shortlist card stamped 'favourite', a ten-month timeline with a seller pin dropping on month six, large 82% and 92% numbers with the 6sense source, a message card landing on the shortlist, an illustrative Creamstack app on a laptop, and a Save button.",
+    "claims": [
+      {
+        "text": "Creamstack helps you find decision-makers",
+        "fact_ids": [
+          "F-CS-003"
+        ]
+      },
+      {
+        "text": "write first lines from their recent posts",
+        "fact_ids": [
+          "F-CS-008"
+        ]
+      }
+    ]
+  }
+}

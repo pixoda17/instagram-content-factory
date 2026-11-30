@@ -1,0 +1,201 @@
+{
+  "engine": "tools/motion/engine.js (Canvas 2D in headless browser)",
+  "browser": "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
+  "spec": "content/2026-12-04-reach-a-second-contact-politely/motion/reel.json",
+  "template": "creamstack-editorial",
+  "output": "content/2026-12-04-reach-a-second-contact-politely/motion/previews/motion-2026-11-27-05_05-13.mp4",
+  "output_sha256": "bda2fe6aed021c59cdb816862f0009db7c7e920df433ffcb5c28e98fa6237391",
+  "frames": 1115,
+  "fps": 30,
+  "duration_s": 37.167,
+  "render_seconds": 277,
+  "fonts": {
+    "caption": {
+      "file": ".tools/fonts/dm-sans/DMSans-Medium.ttf",
+      "sha256": "4f6a909db85e054e53cd180fe781cfe048416cdd87f7365ac2871c8d646a9033",
+      "family": "icf-caption",
+      "browser_status": "loaded",
+      "document_fonts_check": true,
+      "proof": {
+        "width": 1108.88,
+        "fallback_width": 1143.59,
+        "differs": true
+      }
+    },
+    "head": {
+      "file": ".tools/fonts/dm-sans/DMSans-Bold.ttf",
+      "sha256": "9d801f8a966a9860a9fd2921a54362a7d7058c7821e2cafc7f75ed055884a034",
+      "family": "icf-head",
+      "browser_status": "loaded",
+      "document_fonts_check": true,
+      "proof": {
+        "width": 1132.8,
+        "fallback_width": 1143.59,
+        "differs": true
+      }
+    },
+    "emph": {
+      "file": ".tools/fonts/satoshi/Satoshi_Complete/Fonts/OTF/Satoshi-BoldItalic.otf",
+      "sha256": "b7ae114a1ac1850676e4c89e83ecc4e784409c4044b27622ae042912cc13b864",
+      "family": "icf-emph",
+      "browser_status": "loaded",
+      "document_fonts_check": true,
+      "proof": {
+        "width": 1058.08,
+        "fallback_width": 1143.59,
+        "differs": true
+      }
+    },
+    "ui": {
+      "file": ".tools/fonts/satoshi/Satoshi_Complete/Fonts/OTF/Satoshi-Bold.otf",
+      "sha256": "50e4f9b7c1864c50761d729d6001bfac708c80457fa6fc41559a8ab1bd2573ff",
+      "family": "icf-ui",
+      "browser_status": "loaded",
+      "document_fonts_check": true,
+      "proof": {
+        "width": 1079.04,
+        "fallback_width": 1143.59,
+        "differs": true
+      }
+    },
+    "body": {
+      "file": ".tools/fonts/satoshi/Satoshi_Complete/Fonts/OTF/Satoshi-Medium.otf",
+      "sha256": "93330866d109f6b2e298748958ec6fa4010cacef586783f281a0b268cab7fc6e",
+      "family": "icf-body",
+      "browser_status": "loaded",
+      "document_fonts_check": true,
+      "proof": {
+        "width": 1048.56,
+        "fallback_width": 1143.59,
+        "differs": true
+      }
+    },
+    "label": {
+      "file": ".tools/fonts/satoshi/Satoshi_Complete/Fonts/OTF/Satoshi-Bold.otf",
+      "sha256": "50e4f9b7c1864c50761d729d6001bfac708c80457fa6fc41559a8ab1bd2573ff",
+      "family": "icf-label",
+      "browser_status": "loaded",
+      "document_fonts_check": true,
+      "proof": {
+        "width": 1079.04,
+        "fallback_width": 1143.59,
+        "differs": true
+      }
+    }
+  },
+  "logos": {
+    "files": {
+      "logo": {
+        "file": "products/creamstack/brand/creamstack-logo.png",
+        "sha256": "a13d4f0b67279b156e0ee0fdb771881d4e47bd6e30a615efce85968ae848504a"
+      },
+      "symbol": {
+        "file": "products/creamstack/brand/creamstack-symbol.png",
+        "sha256": "b97f696c1ad002b06c798539fb679e65504c33b82371f05ac470dcf3b49970cf"
+      }
+    },
+    "uses": [
+      "logo:360x42.87",
+      "logo:620x73.84"
+    ],
+    "scaling": "uniform (width only; height from the original aspect ratio)"
+  },
+  "captions": {
+    "source": "none (silent preview)",
+    "words": 0,
+    "subtitles": null
+  },
+  "audio": null,
+  "events": [
+    {
+      "t": -0.33,
+      "kind": "reveal",
+      "scene": 1,
+      "component": "logo"
+    },
+    {
+      "t": 3.29,
+      "kind": "draw",
+      "scene": 1,
+      "component": "connector"
+    },
+    {
+      "t": 5.42,
+      "kind": "whoosh",
+      "scene": 1,
+      "component": "transition:lens"
+    },
+    {
+      "t": 14.18,
+      "kind": "whoosh",
+      "scene": 2,
+      "component": "transition:wipe"
+    },
+    {
+      "t": 16.03,
+      "kind": "draw",
+      "scene": 3,
+      "component": "connector"
+    },
+    {
+      "t": 18.64,
+      "kind": "pop",
+      "scene": 3,
+      "component": "bubble"
+    },
+    {
+      "t": 23.38,
+      "kind": "whoosh",
+      "scene": 3,
+      "component": "transition:wipe"
+    },
+    {
+      "t": 26.97,
+      "kind": "pop",
+      "scene": 4,
+      "component": "card"
+    },
+    {
+      "t": 30.02,
+      "kind": "pop",
+      "scene": 4,
+      "component": "card"
+    },
+    {
+      "t": 30.32,
+      "kind": "draw",
+      "scene": 4,
+      "component": "connector"
+    },
+    {
+      "t": 30.45,
+      "kind": "whoosh",
+      "scene": 4,
+      "component": "transition:fade"
+    },
+    {
+      "t": 30.8,
+      "kind": "reveal",
+      "scene": 5,
+      "component": "logo"
+    },
+    {
+      "t": 30.95,
+      "kind": "pop",
+      "scene": 5,
+      "component": "button"
+    },
+    {
+      "t": 32,
+      "kind": "click",
+      "scene": 5,
+      "component": "button"
+    }
+  ],
+  "text_check": "pass",
+  "ai_generated_footage": false,
+  "rendered_at": "2026-11-27T05:09:52.341Z",
+  "mode": "preview",
+  "previous_version": null,
+  "voice": null
+}

@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-09-one-pager-your-champion-can-forward",
+    "created_at": "2026-11-27T05:02:19.658Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved)."
+    ]
+  },
+  "result": {
+    "title": "A one-pager your champion can forward",
+    "hook_id": "CAL-2026-12-09-B",
+    "target_duration_s": 35,
+    "estimated_duration_s": 33,
+    "word_count": 75,
+    "main_message": "So send one page they can forward: the problem in their words, the outcome, the cost, the risk, and one piece of proof. Keep it short enough to read in two minutes, and write it for the people you haven't met.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "Your champion needs to sell you when you're not in the room.",
+        "on_screen_text": "Selling when you're not in the room",
+        "visual_ref": "2D: A closed meeting-room door; your card waits outside",
+        "est_seconds": 5.4
+      },
+      {
+        "n": 2,
+        "purpose": "context",
+        "voiceover": "After your call, they explain your offer to their boss, finance and the team, from memory.",
+        "on_screen_text": "From memory",
+        "visual_ref": "2D: Champion card with fading speech bubbles toward three cards",
+        "est_seconds": 7
+      },
+      {
+        "n": 3,
+        "purpose": "value",
+        "voiceover": "So send one page they can forward: the problem in their words, the outcome, the cost, the risk, and one piece of proof.",
+        "on_screen_text": "Problem · Outcome · Cost · Risk · Proof",
+        "visual_ref": "2D: A single page assembles block by block",
+        "est_seconds": 9.8
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "Keep it short enough to read in two minutes, and write it for the people you haven't met.",
+        "on_screen_text": "Two minutes to read",
+        "visual_ref": "2D: A clock icon next to the page; the page slides through the door",
+        "est_seconds": 7.8
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "Save this for your next deal.",
+        "on_screen_text": "Save for your next deal",
+        "visual_ref": "2D: Save icon; logo end card",
+        "est_seconds": 3
+      }
+    ],
+    "product_integration": "No product mention in the voiceover; Creamstack logo on the end card only (educational Reel).",
+    "benefits": [],
+    "claims": [],
+    "cta": {
+      "text": "Save this for your next deal.",
+      "objective": "saves"
+    },
+    "originality_checked": true
+  }
+}

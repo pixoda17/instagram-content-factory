@@ -1,0 +1,543 @@
+{
+  "source": "voice-aligned",
+  "script": "content/2026-12-01-no-decision-is-the-rival/06-script.json",
+  "words_file": "content/2026-12-01-no-decision-is-the-rival/assets/voice-words.json",
+  "voice_file": "content/2026-12-01-no-decision-is-the-rival/assets/voice-elevenlabs.wav",
+  "voice_sha256": "94a210222dc37fc47fc77c41bc6f37cae93802e0a83824be2eb70d41642a4c4a",
+  "timing_source": "whisper.cpp",
+  "coverage": 1,
+  "extra_words_heard": [],
+  "template": "default",
+  "rules": {
+    "max_chars_per_line": 32,
+    "max_lines": 2,
+    "min_duration_s": 0.8,
+    "max_cps_warn": 20,
+    "max_cps_fail": 25,
+    "sync_tolerance_s": 0.15,
+    "tail_s": 0.25
+  },
+  "created_at": "2026-11-27T09:03:37.819Z",
+  "words": [
+    {
+      "text": "Your",
+      "beat": 1,
+      "start": 0.1,
+      "end": 0.24,
+      "matched": true
+    },
+    {
+      "text": "biggest",
+      "beat": 1,
+      "start": 0.24,
+      "end": 0.66,
+      "matched": true
+    },
+    {
+      "text": "competitor",
+      "beat": 1,
+      "start": 0.66,
+      "end": 1.28,
+      "matched": true
+    },
+    {
+      "text": "isn't",
+      "beat": 1,
+      "start": 1.28,
+      "end": 1.57,
+      "matched": true
+    },
+    {
+      "text": "another",
+      "beat": 1,
+      "start": 1.57,
+      "end": 1.97,
+      "matched": true
+    },
+    {
+      "text": "company.",
+      "beat": 1,
+      "start": 1.97,
+      "end": 2.64,
+      "matched": true
+    },
+    {
+      "text": "It's",
+      "beat": 1,
+      "start": 2.744,
+      "end": 3.08,
+      "matched": true
+    },
+    {
+      "text": "\"let's",
+      "beat": 1,
+      "start": 3.08,
+      "end": 3.63,
+      "matched": true
+    },
+    {
+      "text": "not",
+      "beat": 1,
+      "start": 3.63,
+      "end": 3.96,
+      "matched": true
+    },
+    {
+      "text": "decide",
+      "beat": 1,
+      "start": 3.96,
+      "end": 4.61,
+      "matched": true
+    },
+    {
+      "text": "yet\".",
+      "beat": 1,
+      "start": 5.11,
+      "end": 5.19,
+      "matched": true
+    },
+    {
+      "text": "In",
+      "beat": 2,
+      "start": 5.11,
+      "end": 5.19,
+      "matched": true
+    },
+    {
+      "text": "VML's",
+      "beat": 2,
+      "start": 5.12,
+      "end": 5.52,
+      "matched": true
+    },
+    {
+      "text": "2026",
+      "beat": 2,
+      "start": 5.52,
+      "end": 6.5,
+      "matched": true
+    },
+    {
+      "text": "survey",
+      "beat": 2,
+      "start": 6.5,
+      "end": 7.04,
+      "matched": true
+    },
+    {
+      "text": "of",
+      "beat": 2,
+      "start": 7.04,
+      "end": 7.27,
+      "matched": true
+    },
+    {
+      "text": "750",
+      "beat": 2,
+      "start": 7.27,
+      "end": 8.35,
+      "matched": true
+    },
+    {
+      "text": "B2B",
+      "beat": 2,
+      "start": 8.35,
+      "end": 8.87,
+      "matched": true
+    },
+    {
+      "text": "buyers,",
+      "beat": 2,
+      "start": 8.87,
+      "end": 9.6,
+      "matched": true
+    },
+    {
+      "text": "38%",
+      "beat": 2,
+      "start": 9.602,
+      "end": 10.21,
+      "matched": true
+    },
+    {
+      "text": "of",
+      "beat": 2,
+      "start": 10.21,
+      "end": 10.4,
+      "matched": true
+    },
+    {
+      "text": "major",
+      "beat": 2,
+      "start": 10.4,
+      "end": 10.78,
+      "matched": true
+    },
+    {
+      "text": "buying",
+      "beat": 2,
+      "start": 10.78,
+      "end": 11.29,
+      "matched": true
+    },
+    {
+      "text": "projects",
+      "beat": 2,
+      "start": 11.29,
+      "end": 12,
+      "matched": true
+    },
+    {
+      "text": "ended",
+      "beat": 2,
+      "start": 12,
+      "end": 12.38,
+      "matched": true
+    },
+    {
+      "text": "with",
+      "beat": 2,
+      "start": 12.38,
+      "end": 12.68,
+      "matched": true
+    },
+    {
+      "text": "no",
+      "beat": 2,
+      "start": 12.68,
+      "end": 12.99,
+      "matched": true
+    },
+    {
+      "text": "decision",
+      "beat": 2,
+      "start": 12.99,
+      "end": 13.44,
+      "matched": true
+    },
+    {
+      "text": "at",
+      "beat": 2,
+      "start": 13.44,
+      "end": 13.59,
+      "matched": true
+    },
+    {
+      "text": "all.",
+      "beat": 2,
+      "start": 13.59,
+      "end": 14.08,
+      "matched": true
+    },
+    {
+      "text": "The",
+      "beat": 3,
+      "start": 14.303,
+      "end": 14.383,
+      "matched": true
+    },
+    {
+      "text": "top",
+      "beat": 3,
+      "start": 14.303,
+      "end": 14.52,
+      "matched": true
+    },
+    {
+      "text": "reasons?",
+      "beat": 3,
+      "start": 14.52,
+      "end": 15.28,
+      "matched": true
+    },
+    {
+      "text": "Worries",
+      "beat": 3,
+      "start": 15.442,
+      "end": 15.77,
+      "matched": true
+    },
+    {
+      "text": "about",
+      "beat": 3,
+      "start": 15.77,
+      "end": 16.12,
+      "matched": true
+    },
+    {
+      "text": "risk",
+      "beat": 3,
+      "start": 16.12,
+      "end": 16.39,
+      "matched": true
+    },
+    {
+      "text": "and",
+      "beat": 3,
+      "start": 16.39,
+      "end": 16.82,
+      "matched": true
+    },
+    {
+      "text": "compliance,",
+      "beat": 3,
+      "start": 16.82,
+      "end": 17.36,
+      "matched": true
+    },
+    {
+      "text": "then",
+      "beat": 3,
+      "start": 17.478,
+      "end": 17.66,
+      "matched": true
+    },
+    {
+      "text": "doubts",
+      "beat": 3,
+      "start": 17.66,
+      "end": 18.17,
+      "matched": true
+    },
+    {
+      "text": "about",
+      "beat": 3,
+      "start": 18.17,
+      "end": 18.48,
+      "matched": true
+    },
+    {
+      "text": "budget",
+      "beat": 3,
+      "start": 18.48,
+      "end": 18.93,
+      "matched": true
+    },
+    {
+      "text": "and",
+      "beat": 3,
+      "start": 18.93,
+      "end": 19.15,
+      "matched": true
+    },
+    {
+      "text": "return.",
+      "beat": 3,
+      "start": 19.15,
+      "end": 19.84,
+      "matched": true
+    },
+    {
+      "text": "So",
+      "beat": 4,
+      "start": 20.027,
+      "end": 20.107,
+      "matched": true
+    },
+    {
+      "text": "don't",
+      "beat": 4,
+      "start": 20.027,
+      "end": 20.27,
+      "matched": true
+    },
+    {
+      "text": "just",
+      "beat": 4,
+      "start": 20.27,
+      "end": 20.5,
+      "matched": true
+    },
+    {
+      "text": "prove",
+      "beat": 4,
+      "start": 20.5,
+      "end": 20.8,
+      "matched": true
+    },
+    {
+      "text": "you're",
+      "beat": 4,
+      "start": 20.8,
+      "end": 21.15,
+      "matched": true
+    },
+    {
+      "text": "better.",
+      "beat": 4,
+      "start": 21.15,
+      "end": 21.76,
+      "matched": true
+    },
+    {
+      "text": "Make",
+      "beat": 4,
+      "start": 21.872,
+      "end": 22.06,
+      "matched": true
+    },
+    {
+      "text": "choosing",
+      "beat": 4,
+      "start": 22.06,
+      "end": 22.67,
+      "matched": true
+    },
+    {
+      "text": "you",
+      "beat": 4,
+      "start": 22.67,
+      "end": 22.9,
+      "matched": true
+    },
+    {
+      "text": "feel",
+      "beat": 4,
+      "start": 22.9,
+      "end": 23.2,
+      "matched": true
+    },
+    {
+      "text": "safe:",
+      "beat": 4,
+      "start": 23.2,
+      "end": 23.76,
+      "matched": true
+    },
+    {
+      "text": "how",
+      "beat": 4,
+      "start": 23.942,
+      "end": 24,
+      "matched": true
+    },
+    {
+      "text": "it",
+      "beat": 4,
+      "start": 24,
+      "end": 24.19,
+      "matched": true
+    },
+    {
+      "text": "works,",
+      "beat": 4,
+      "start": 24.19,
+      "end": 24.72,
+      "matched": true
+    },
+    {
+      "text": "what",
+      "beat": 4,
+      "start": 24.72,
+      "end": 25.09,
+      "matched": true
+    },
+    {
+      "text": "it",
+      "beat": 4,
+      "start": 25.09,
+      "end": 25.27,
+      "matched": true
+    },
+    {
+      "text": "costs,",
+      "beat": 4,
+      "start": 25.27,
+      "end": 25.76,
+      "matched": true
+    },
+    {
+      "text": "and",
+      "beat": 4,
+      "start": 25.76,
+      "end": 25.94,
+      "matched": true
+    },
+    {
+      "text": "what",
+      "beat": 4,
+      "start": 25.94,
+      "end": 26.19,
+      "matched": true
+    },
+    {
+      "text": "happens",
+      "beat": 4,
+      "start": 26.19,
+      "end": 26.62,
+      "matched": true
+    },
+    {
+      "text": "if",
+      "beat": 4,
+      "start": 26.62,
+      "end": 26.74,
+      "matched": true
+    },
+    {
+      "text": "something",
+      "beat": 4,
+      "start": 26.74,
+      "end": 27.3,
+      "matched": true
+    },
+    {
+      "text": "goes",
+      "beat": 4,
+      "start": 27.3,
+      "end": 27.55,
+      "matched": true
+    },
+    {
+      "text": "wrong.",
+      "beat": 4,
+      "start": 27.55,
+      "end": 28.08,
+      "matched": true
+    },
+    {
+      "text": "Save",
+      "beat": 5,
+      "start": 28.201,
+      "end": 28.38,
+      "matched": true
+    },
+    {
+      "text": "this",
+      "beat": 5,
+      "start": 28.38,
+      "end": 28.69,
+      "matched": true
+    },
+    {
+      "text": "for",
+      "beat": 5,
+      "start": 28.69,
+      "end": 28.89,
+      "matched": true
+    },
+    {
+      "text": "your",
+      "beat": 5,
+      "start": 28.89,
+      "end": 29.17,
+      "matched": true
+    },
+    {
+      "text": "next",
+      "beat": 5,
+      "start": 29.17,
+      "end": 29.46,
+      "matched": true
+    },
+    {
+      "text": "proposal.",
+      "beat": 5,
+      "start": 29.46,
+      "end": 30.08,
+      "matched": true
+    }
+  ],
+  "status": "ok",
+  "cues": 11
+}

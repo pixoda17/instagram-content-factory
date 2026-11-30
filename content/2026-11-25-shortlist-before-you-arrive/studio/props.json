@@ -1,0 +1,496 @@
+{
+  "words": [
+    {
+      "text": "By",
+      "start": 0.31,
+      "end": 0.497
+    },
+    {
+      "text": "the",
+      "start": 0.51,
+      "end": 0.598
+    },
+    {
+      "text": "time",
+      "start": 0.61,
+      "end": 0.872
+    },
+    {
+      "text": "a",
+      "start": 0.885,
+      "end": 0.948
+    },
+    {
+      "text": "buyer",
+      "start": 0.96,
+      "end": 1.248
+    },
+    {
+      "text": "talks",
+      "start": 1.26,
+      "end": 1.56
+    },
+    {
+      "text": "to",
+      "start": 1.573,
+      "end": 1.672
+    },
+    {
+      "text": "you,",
+      "start": 1.685,
+      "end": 1.86
+    },
+    {
+      "text": "they've",
+      "start": 2.085,
+      "end": 2.235
+    },
+    {
+      "text": "usually",
+      "start": 2.248,
+      "end": 2.585
+    },
+    {
+      "text": "already",
+      "start": 2.598,
+      "end": 2.985
+    },
+    {
+      "text": "picked",
+      "start": 2.998,
+      "end": 3.235
+    },
+    {
+      "text": "a",
+      "start": 3.248,
+      "end": 3.285
+    },
+    {
+      "text": "favourite.",
+      "start": 3.297,
+      "end": 3.897
+    },
+    {
+      "text": "New",
+      "start": 4.271,
+      "end": 4.559
+    },
+    {
+      "text": "research",
+      "start": 4.571,
+      "end": 5.084
+    },
+    {
+      "text": "from",
+      "start": 5.096,
+      "end": 5.259
+    },
+    {
+      "text": "6sense:",
+      "start": 5.271,
+      "end": 5.984
+    },
+    {
+      "text": "on",
+      "start": 6.171,
+      "end": 6.309
+    },
+    {
+      "text": "an",
+      "start": 6.321,
+      "end": 6.409
+    },
+    {
+      "text": "average",
+      "start": 6.421,
+      "end": 6.809
+    },
+    {
+      "text": "ten-month",
+      "start": 6.821,
+      "end": 7.284
+    },
+    {
+      "text": "journey,",
+      "start": 7.296,
+      "end": 7.684
+    },
+    {
+      "text": "buyers",
+      "start": 7.834,
+      "end": 8.121
+    },
+    {
+      "text": "don't",
+      "start": 8.134,
+      "end": 8.359
+    },
+    {
+      "text": "contact",
+      "start": 8.371,
+      "end": 8.834
+    },
+    {
+      "text": "sellers",
+      "start": 8.846,
+      "end": 9.209
+    },
+    {
+      "text": "until",
+      "start": 9.221,
+      "end": 9.534
+    },
+    {
+      "text": "month",
+      "start": 9.546,
+      "end": 9.821
+    },
+    {
+      "text": "six.",
+      "start": 9.834,
+      "end": 10.271
+    },
+    {
+      "text": "That",
+      "start": 10.647,
+      "end": 10.909
+    },
+    {
+      "text": "early",
+      "start": 10.922,
+      "end": 11.159
+    },
+    {
+      "text": "favourite",
+      "start": 11.172,
+      "end": 11.622
+    },
+    {
+      "text": "wins",
+      "start": 11.634,
+      "end": 11.959
+    },
+    {
+      "text": "82%",
+      "start": 11.972,
+      "end": 12.884
+    },
+    {
+      "text": "of",
+      "start": 12.897,
+      "end": 13.009
+    },
+    {
+      "text": "deals.",
+      "start": 13.022,
+      "end": 13.647
+    },
+    {
+      "text": "And",
+      "start": 14.509,
+      "end": 14.734
+    },
+    {
+      "text": "92%",
+      "start": 14.747,
+      "end": 15.672
+    },
+    {
+      "text": "of",
+      "start": 15.684,
+      "end": 15.772
+    },
+    {
+      "text": "winners",
+      "start": 15.784,
+      "end": 16.159
+    },
+    {
+      "text": "were",
+      "start": 16.172,
+      "end": 16.359
+    },
+    {
+      "text": "on",
+      "start": 16.372,
+      "end": 16.484
+    },
+    {
+      "text": "the",
+      "start": 16.497,
+      "end": 16.584
+    },
+    {
+      "text": "day-one",
+      "start": 16.597,
+      "end": 17.034
+    },
+    {
+      "text": "shortlist.",
+      "start": 17.047,
+      "end": 17.734
+    },
+    {
+      "text": "So",
+      "start": 18.109,
+      "end": 18.372
+    },
+    {
+      "text": "outreach",
+      "start": 18.384,
+      "end": 18.834
+    },
+    {
+      "text": "isn't",
+      "start": 18.847,
+      "end": 19.097
+    },
+    {
+      "text": "where",
+      "start": 19.109,
+      "end": 19.234
+    },
+    {
+      "text": "their",
+      "start": 19.247,
+      "end": 19.434
+    },
+    {
+      "text": "search",
+      "start": 19.447,
+      "end": 19.797
+    },
+    {
+      "text": "starts.",
+      "start": 19.809,
+      "end": 20.409
+    },
+    {
+      "text": "It's",
+      "start": 21.272,
+      "end": 21.497
+    },
+    {
+      "text": "where",
+      "start": 21.509,
+      "end": 21.672
+    },
+    {
+      "text": "you're",
+      "start": 21.684,
+      "end": 21.909
+    },
+    {
+      "text": "tested.",
+      "start": 21.922,
+      "end": 22.472
+    },
+    {
+      "text": "Reach",
+      "start": 22.855,
+      "end": 23.18
+    },
+    {
+      "text": "the",
+      "start": 23.193,
+      "end": 23.293
+    },
+    {
+      "text": "right",
+      "start": 23.305,
+      "end": 23.555
+    },
+    {
+      "text": "people",
+      "start": 23.568,
+      "end": 23.905
+    },
+    {
+      "text": "early,",
+      "start": 23.918,
+      "end": 24.23
+    },
+    {
+      "text": "with",
+      "start": 24.393,
+      "end": 24.53
+    },
+    {
+      "text": "messages",
+      "start": 24.543,
+      "end": 25.018
+    },
+    {
+      "text": "built",
+      "start": 25.03,
+      "end": 25.33
+    },
+    {
+      "text": "on",
+      "start": 25.343,
+      "end": 25.443
+    },
+    {
+      "text": "what",
+      "start": 25.455,
+      "end": 25.618
+    },
+    {
+      "text": "they've",
+      "start": 25.63,
+      "end": 25.83
+    },
+    {
+      "text": "shared.",
+      "start": 25.843,
+      "end": 26.33
+    },
+    {
+      "text": "Creamstack",
+      "start": 26.725,
+      "end": 27.4
+    },
+    {
+      "text": "helps",
+      "start": 27.413,
+      "end": 27.675
+    },
+    {
+      "text": "you",
+      "start": 27.688,
+      "end": 27.788
+    },
+    {
+      "text": "find",
+      "start": 27.8,
+      "end": 28.113
+    },
+    {
+      "text": "decision-makers",
+      "start": 28.125,
+      "end": 28.888
+    },
+    {
+      "text": "and",
+      "start": 28.9,
+      "end": 29.038
+    },
+    {
+      "text": "write",
+      "start": 29.05,
+      "end": 29.3
+    },
+    {
+      "text": "first",
+      "start": 29.313,
+      "end": 29.663
+    },
+    {
+      "text": "lines",
+      "start": 29.675,
+      "end": 30.013
+    },
+    {
+      "text": "from",
+      "start": 30.025,
+      "end": 30.175
+    },
+    {
+      "text": "their",
+      "start": 30.188,
+      "end": 30.3
+    },
+    {
+      "text": "recent",
+      "start": 30.313,
+      "end": 30.738
+    },
+    {
+      "text": "posts.",
+      "start": 30.75,
+      "end": 31.338
+    },
+    {
+      "text": "Save",
+      "start": 31.714,
+      "end": 32.114
+    },
+    {
+      "text": "this",
+      "start": 32.126,
+      "end": 32.289
+    },
+    {
+      "text": "for",
+      "start": 32.301,
+      "end": 32.376
+    },
+    {
+      "text": "your",
+      "start": 32.389,
+      "end": 32.564
+    },
+    {
+      "text": "next",
+      "start": 32.576,
+      "end": 32.889
+    },
+    {
+      "text": "campaign.",
+      "start": 32.901,
+      "end": 33.576
+    }
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 4.21
+    },
+    {
+      "n": 2,
+      "start": 4.21,
+      "end": 10.59
+    },
+    {
+      "n": 3,
+      "start": 10.59,
+      "end": 18.05
+    },
+    {
+      "n": 4,
+      "start": 18.05,
+      "end": 22.8
+    },
+    {
+      "n": 5,
+      "start": 22.8,
+      "end": 26.67
+    },
+    {
+      "n": 6,
+      "start": 26.67,
+      "end": 31.66
+    },
+    {
+      "n": 7,
+      "start": 31.66,
+      "end": 34.08
+    }
+  ],
+  "keys": {
+    "favourite": 3.2470000000000003,
+    "journey": 7.296,
+    "month": 9.546,
+    "six": 9.834,
+    "p82": 11.972,
+    "p92": 14.747,
+    "dayone": 16.597,
+    "outreach": 18.384,
+    "tested": 21.922,
+    "people": 23.568,
+    "shared": 25.843,
+    "save": 31.714
+  },
+  "duration": 34.08
+}

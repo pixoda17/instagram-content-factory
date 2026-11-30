@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "skill": "video-qa",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-01-no-decision-is-the-rival",
+    "created_at": "2026-11-27T09:22:22.724Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-12-01-no-decision-is-the-rival/output/reel.mp4",
+      "content/2026-12-01-no-decision-is-the-rival/output/reel-motion-report.json",
+      ".tmp/qa-motion-2026-12-01-no-decision-is-the-rival.json",
+      "content/2026-12-01-no-decision-is-the-rival/storyboard.json",
+      "content/2026-12-01-no-decision-is-the-rival/subtitles/subtitles.srt",
+      "content/2026-12-01-no-decision-is-the-rival/output/qa/contact-sheet.png"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "VML figures are reported (secondary coverage); on-screen and caption source say 'as reported'",
+      "AI-generated voice (ElevenLabs Dan): use Instagram's AI label"
+    ]
+  },
+  "result": {
+    "video_path": "content/2026-12-01-no-decision-is-the-rival/output/reel.mp4",
+    "sha256": "f1a0bdfd3add898a7de92519550214dcab4d3d26c42465adda01b47d0923a19b",
+    "checks": [
+      {
+        "check": "resolution",
+        "result": "pass",
+        "value": "1080x1920",
+        "method": "probe"
+      },
+      {
+        "check": "aspect_ratio",
+        "result": "pass",
+        "value": "0.5625 (9:16 = 0.5625)",
+        "method": "probe"
+      },
+      {
+        "check": "frame_rate",
+        "result": "pass",
+        "value": "30.000 fps",
+        "method": "probe"
+      },
+      {
+        "check": "duration",
+        "result": "pass",
+        "value": "31.37 s",
+        "method": "probe"
+      },
+      {
+        "check": "codecs",
+        "result": "pass",
+        "value": "h264/yuv420p + aac, faststart",
+        "method": "probe"
+      },
+      {
+        "check": "audio_present",
+        "result": "pass",
+        "value": "audio present",
+        "method": "probe"
+      },
+      {
+        "check": "loudness",
+        "result": "pass",
+        "value": "-14.4 LUFS, peak -1.3 dBFS",
+        "method": "probe"
+      },
+      {
+        "check": "black_frames",
+        "result": "pass",
+        "value": "longest 0 s",
+        "method": "probe"
+      },
+      {
+        "check": "frozen_frames",
+        "result": "pass",
+        "value": "longest 0 s (check in visual review if planned)",
+        "method": "probe"
+      },
+      {
+        "check": "export_integrity",
+        "result": "pass",
+        "value": "0 decode error line(s)",
+        "method": "probe"
+      },
+      {
+        "check": "subtitles",
+        "result": "pass",
+        "value": "PASS subtitles (11 cues, max offset to aligned words 0.000 s, max offset to measured speech onsets 0.100 s over 10 cues, max early 0.000 s); text = approved script; narration ElevenLabs Dan (starter plan) 30.08 s, 74 words heard",
+        "method": "probe"
+      },
+      {
+        "check": "text_readability",
+        "result": "pass",
+        "value": "Captions DM Sans in the top zone, 2 lines max; headlines 50-60 px, labels 40-48 px, source line 28 px; spelling matches the approved script",
+        "method": "visual"
+      },
+      {
+        "check": "safe_zones",
+        "result": "pass",
+        "value": "All content inside 90 px side margins; captions not covered by any element; nothing touches the frame edge (contact sheet, every scene at 45% and 90%)",
+        "method": "visual"
+      },
+      {
+        "check": "scene_consistency",
+        "result": "pass",
+        "value": "5 scenes in script order: vendor cards + NO DECISION stamp on 'let's not decide yet'; 38% with shrinking buyer field and VML source; 39%/34% bars on 'risk'/'budget'; shield + three chips on each spoken item; logo + Save. Matches the owner-approved preview layout. Pure 2D.",
+        "method": "visual"
+      },
+      {
+        "check": "brand_consistency",
+        "result": "pass",
+        "value": "Official CreamStack logo at the opening (header) and the end card; blue accent; generic 2D icons only; product UI labelled Illustrative; measured: font_caption pass, font_head pass, font_emph pass, font_ui pass, font_body pass, font_label pass, logo_uniform_scaling pass, logo_file_unchanged pass, symbol_file_unchanged pass, logo_colours_opening pass, logo_colours_cta pass",
+        "method": "visual"
+      }
+    ],
+    "verdict": "pass_with_warnings",
+    "fixes": []
+  }
+}

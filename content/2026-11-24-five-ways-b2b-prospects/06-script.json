@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-five-ways-b2b-prospects",
+    "created_at": "2026-11-24T12:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "owner brief 2026-11-24 (approved 7-part structure)",
+      "memory/brand/brand-voice.md",
+      "memory/brand/marketing-guidelines.md",
+      "docs/creative-direction/content-strategy.md",
+      "memory/products/creamstack.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "New, independent Reel: no V2 script, storyboard or animation reused.",
+      "Educational methods only; no product capability claims in the narration.",
+      "Voice not yet approved: preview voice to be confirmed by the owner."
+    ]
+  },
+  "result": {
+    "title": "5 ways to find better B2B prospects",
+    "hook_id": "OWNER-HOOK-2026-11-24",
+    "target_duration_s": 35,
+    "estimated_duration_s": 36.6,
+    "word_count": 92,
+    "main_message": "Good prospecting starts with a defined target and a few deliberate sources (LinkedIn search, directories, competitor research, communities), and every prospect is checked for relevance before outreach.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "Looking for B2B leads? Stop searching randomly.",
+        "on_screen_text": "Looking for B2B leads? Stop searching randomly.",
+        "visual_ref": "Paper map draws itself; pins appear; a magnifier glides to one opportunity",
+        "est_seconds": 3
+      },
+      {
+        "n": 2,
+        "purpose": "value",
+        "voiceover": "One: define your ideal customer. Industry, company size, location and the decision-maker's role.",
+        "on_screen_text": "1 · Define your ideal customer",
+        "visual_ref": "Broad audience circle narrows ring by ring into an ideal customer profile; four labels animate in",
+        "est_seconds": 5.2
+      },
+      {
+        "n": 3,
+        "purpose": "value",
+        "voiceover": "Two: search LinkedIn by industry, job title and location to find companies and decision-makers.",
+        "on_screen_text": "2 · Search LinkedIn",
+        "visual_ref": "Illustrated search interface; search terms snap into chips; company and profile cards cascade in",
+        "est_seconds": 5.5
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "Three: explore business directories, industry listings and professional associations.",
+        "on_screen_text": "3 · Explore business directories",
+        "visual_ref": "Isometric street of buildings folds into a structured directory of company cards",
+        "est_seconds": 3.7
+      },
+      {
+        "n": 5,
+        "purpose": "value",
+        "voiceover": "Four: research your competitors. Similar companies are opportunities, not proof that anyone wants to buy.",
+        "on_screen_text": "4 · Research competitors",
+        "visual_ref": "Competitor node radiates lines to segments; similar companies gather into dashed prospect clusters; note: opportunity, not proof",
+        "est_seconds": 5.9
+      },
+      {
+        "n": 6,
+        "purpose": "value",
+        "voiceover": "Five: join industry communities. Groups and events show who's active in your market.",
+        "on_screen_text": "5 · Explore industry communities",
+        "visual_ref": "Three illustrated vignettes (event, online group, meet-up); people and company nodes connect into a network",
+        "est_seconds": 5.2
+      },
+      {
+        "n": 7,
+        "purpose": "cta",
+        "voiceover": "Then check every prospect is relevant before you reach out. Better targeting, better conversations. Save this for your next prospecting session.",
+        "on_screen_text": "Better targeting. Better conversations. Start with the right prospects. Save this for your next prospecting session.",
+        "visual_ref": "Camera pulls back: all five paths converge on one map; verification check; official logo; Save button pressed",
+        "est_seconds": 8.1
+      }
+    ],
+    "product_integration": "Brand sign-off only: the official Creamstack logo appears in the opening header and with the final CTA. No product capability is claimed in narration or on screen (the five methods are general prospecting practice).",
+    "benefits": [],
+    "claims": [],
+    "cta": {
+      "text": "Save this for your next prospecting session",
+      "objective": "saves"
+    },
+    "originality_checked": true,
+    "self_scores": {
+      "hook_delivery": {
+        "score": 4,
+        "reason": "Owner's hook, spoken first, with the map metaphor already moving on frame 0"
+      },
+      "structure": {
+        "score": 5,
+        "reason": "Hook → 5 numbered methods → verification takeaway → CTA"
+      },
+      "single_message": {
+        "score": 5,
+        "reason": "Target deliberately, then verify"
+      },
+      "product_integration": {
+        "score": 3,
+        "reason": "Brand presence only, by design (no claims)"
+      },
+      "benefit_clarity": {
+        "score": 4,
+        "reason": "Each method names concrete filters or sources"
+      },
+      "visual_ability": {
+        "score": 5,
+        "reason": "Every beat has its own hero object and composition"
+      },
+      "pacing": {
+        "score": 4,
+        "reason": "92 words ≈ 36.6 s at 2.75 words/s; scene 7 is the longest"
+      },
+      "voice_match": {
+        "score": 4,
+        "reason": "Practitioner tone, plain words, no hype"
+      },
+      "cta": {
+        "score": 5,
+        "reason": "Save matches a checklist-style Reel"
+      }
+    }
+  }
+}

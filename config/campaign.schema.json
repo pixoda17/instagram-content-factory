@@ -1,0 +1,234 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "campaign.schema.json",
+  "title": "Publishing campaign",
+  "description": "Settings for the local scheduled publisher (tools/publish). Live publishing additionally needs publishing.live_enabled=true in factory.config.json, dry_run=false here, no kill-switch file, and the owner's token in the environment.",
+  "type": "object",
+  "required": [
+    "campaign_id",
+    "calendar",
+    "timezone",
+    "utc_offset_minutes",
+    "start_date",
+    "end_date",
+    "slots",
+    "slot_window_minutes",
+    "max_per_day",
+    "dry_run",
+    "require_owner_approval",
+    "default_caption_variant",
+    "voice",
+    "api",
+    "files",
+    "insights",
+    "max_attempts_per_reel"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "campaign_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "calendar": {
+      "type": "string",
+      "minLength": 1
+    },
+    "timezone": {
+      "const": "Asia/Kolkata"
+    },
+    "utc_offset_minutes": {
+      "const": 330
+    },
+    "start_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "end_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "slots": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+      },
+      "minItems": 1,
+      "maxItems": 5
+    },
+    "slot_window_minutes": {
+      "type": "integer",
+      "minimum": 5,
+      "maximum": 60
+    },
+    "max_per_day": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "dry_run": {
+      "type": "boolean"
+    },
+    "require_owner_approval": {
+      "type": "boolean",
+      "description": "true = only packages whose approval.md is valid (check-package status approved). Changing this to false is an approval-policy decision for the owner."
+    },
+    "default_caption_variant": {
+      "enum": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "voice": {
+      "type": "object",
+      "required": [
+        "provider",
+        "voice_id",
+        "voice_name",
+        "model_id",
+        "commercial_licence_required"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "provider": {
+          "const": "ElevenLabs"
+        },
+        "voice_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "voice_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "model_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "commercial_licence_required": {
+          "const": true
+        }
+      }
+    },
+    "api": {
+      "type": "object",
+      "required": [
+        "login_path",
+        "graph_host",
+        "upload_host",
+        "version",
+        "timeout_ms",
+        "status_poll_seconds",
+        "status_poll_max"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "login_path": {
+          "enum": [
+            "unified_login",
+            "facebook_login_for_business"
+          ],
+          "description": "unified_login = Instagram API with Unified Login (system-user token, built on Facebook Login for Business). Both use graph.facebook.com and rupload.facebook.com."
+        },
+        "graph_host": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "upload_host": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^v[0-9]+\\.[0-9]+$"
+        },
+        "timeout_ms": {
+          "type": "integer",
+          "minimum": 1000
+        },
+        "status_poll_seconds": {
+          "type": "number",
+          "minimum": 0
+        },
+        "status_poll_max": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        }
+      }
+    },
+    "files": {
+      "type": "object",
+      "required": [
+        "ledger",
+        "metrics",
+        "kill_switch"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "ledger": {
+          "type": "string"
+        },
+        "metrics": {
+          "type": "string"
+        },
+        "kill_switch": {
+          "type": "string"
+        },
+        "slot_report": {
+          "type": "string"
+        }
+      }
+    },
+    "insights": {
+      "type": "object",
+      "required": [
+        "after_hours",
+        "metrics",
+        "metrics_verified"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "after_hours": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 1
+          }
+        },
+        "metrics": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "metrics_verified": {
+          "type": "boolean"
+        }
+      }
+    },
+    "max_attempts_per_reel": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 3
+    },
+    "content_date_map": {
+      "type": "object",
+      "description": "Publishing date -> the content date in the script hook IDs (CAL-<content date>-<letter>), when a campaign re-dates existing content.",
+      "patternProperties": {
+        "^\\d{4}-\\d{2}-\\d{2}$": {
+          "type": "string",
+          "format": "date"
+        }
+      },
+      "additionalProperties": false
+    },
+    "supersedes": {
+      "type": "string"
+    }
+  }
+}

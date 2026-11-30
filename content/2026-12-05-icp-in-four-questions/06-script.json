@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-05-icp-in-four-questions",
+    "created_at": "2026-11-26T10:40:39.148Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved)."
+    ]
+  },
+  "result": {
+    "title": "Your ICP in four questions",
+    "hook_id": "CAL-2026-12-05-B",
+    "target_duration_s": 35,
+    "estimated_duration_s": 35,
+    "word_count": 80,
+    "main_message": "Answer four questions. Which industry? What size? What problem do they feel right now? And who inside the company feels it most? Write the answers in one sentence, and test your next list against it. If a company doesn't fit the sentence, it doesn't go on the list.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "If your ideal customer is \"any business\", you don't have one.",
+        "on_screen_text": "\"Any business\" isn't a customer",
+        "visual_ref": "2D: A crowd of grey dots labelled 'Any business'",
+        "est_seconds": 5
+      },
+      {
+        "n": 2,
+        "purpose": "context",
+        "voiceover": "A clear ideal customer profile makes every list, every message and every follow-up easier.",
+        "on_screen_text": "Clear ICP → easier lists, messages, follow-ups",
+        "visual_ref": "2D: Three icons light up: list, message, follow-up",
+        "est_seconds": 6.2
+      },
+      {
+        "n": 3,
+        "purpose": "value",
+        "voiceover": "Answer four questions. Which industry? What size? What problem do they feel right now? And who inside the company feels it most?",
+        "on_screen_text": "Industry · Size · Problem · Who feels it",
+        "visual_ref": "2D: Four funnel filters narrow the crowd; dots that pass turn blue",
+        "est_seconds": 9.4
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "Write the answers in one sentence, and test your next list against it. If a company doesn't fit the sentence, it doesn't go on the list.",
+        "on_screen_text": "One sentence. Test every list.",
+        "visual_ref": "2D: A sentence card types itself; a list gets ticks and crosses",
+        "est_seconds": 11
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "Save this, and write your sentence today.",
+        "on_screen_text": "Save & write yours",
+        "visual_ref": "2D: Save icon; logo end card",
+        "est_seconds": 3.4
+      }
+    ],
+    "product_integration": "No product mention in the voiceover; Creamstack logo on the end card only (educational Reel).",
+    "benefits": [],
+    "claims": [],
+    "cta": {
+      "text": "Save this, and write your sentence today.",
+      "objective": "saves"
+    },
+    "originality_checked": true
+  }
+}

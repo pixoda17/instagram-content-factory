@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "skill": "claims-guard",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-07-ai-sped-up-finding-not-buying",
+    "created_at": "2026-11-26T10:40:39.148Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-12-07-ai-sped-up-finding-not-buying/06-script.json",
+      "memory/products/creamstack.md",
+      "research/2026-11-26-campaign-trend-research.md"
+    ],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "target": "content/2026-12-07-ai-sped-up-finding-not-buying/06-script.json",
+    "product_slug": "creamstack",
+    "claims": [
+      {
+        "text": "Evaluation is now the longest stage of the buying journey for 40% of buyers; 'AI compressed discovery, but it did not compress decision-making.'",
+        "location": "voiceover + on-screen",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Third-party statistic, verified: G2 2026 Buyer Behavior Report. Numbers match the source exactly; source shown on screen."
+      }
+    ],
+    "verdict": "pass"
+  }
+}

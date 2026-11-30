@@ -63,6 +63,16 @@ and none may be added without the owner's approval.
 
 - Don't make the owner invoke skills manually. Ask a question only when a required input is missing.
 
+## Vendored skills and the Remotion studio (added 2026-11-25)
+
+- Third-party skills with a `VENDOR.json` (remotion-best-practices, remotion-render, remotion-captions,
+  motion-design-principles, claude-motion-motion-design, claude-motion-review-loop) are reference guidance. These rules
+  and each skill's `project_overrides` take precedence: no `npx` installs, no licence keys, no paid services, captions
+  from `tools/subtitles.mjs`, renders through `studio/scripts/render.mjs`. Never edit vendored files (hash-checked).
+- `studio/` is the Remotion + React Three Fiber module (3D, cards, data viz), used under the Remotion Free License per
+  the owner's statement (`studio/LICENSE-DECISION.md`). The Canvas engine (`tools/motion`) stays the default for 2D
+  editorial explainers; the creative-direction step picks the renderer per topic.
+
 ## Working conventions
 
 - Each Reel is one package folder: `content/<YYYY-MM-DD>-<slug>/` with `run.json` as its state.

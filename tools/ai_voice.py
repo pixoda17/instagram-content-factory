@@ -17,7 +17,7 @@ Voice script format (UTF-8). Each line is one segment; the label picks the voice
     [scene 1]
     EN: Your competitor already found your next customers.
     TA: <Tamil text>
-Lines starting with # are comments. EN -> en-IN-PrabhatNeural, TA -> ta-IN-ValluvarNeural (config/voice.json).
+Lines starting with # are comments. EN and TA voices come from config/voice.json (EN: en-GB-RyanNeural since 2026-11-24; TA: ta-IN-ValluvarNeural).
 Delivery (same voice, same words): EN[rate=+4%,pitch=+2Hz]: text  -> per-line prosody (rate limited to +/-12%);
 PAUSE: 0.3 -> extra pause after the previous line (inside a scene).
 """
@@ -39,6 +39,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config" / "voice.json"
+SANDBOX_CONFIG = None  # set by main() for sandbox auditions only
 LANGS = ("EN", "TA")
 TICKS = 10_000_000  # edge-tts offsets/durations are in 100 ns units
 
@@ -53,7 +54,11 @@ def rel(p: Path) -> str:
 
 
 def load_config() -> dict:
+    # A run folder may carry its own voice-config.json ONLY inside a "sandbox" folder (owner voice auditions on the
+    # full Reel). Production runs always use config/voice.json, whose schema restricts the approved voices.
     cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
+    if SANDBOX_CONFIG is not None:
+        cfg = json.loads(SANDBOX_CONFIG.read_text(encoding="utf-8"))
     for lang in LANGS:
         if lang not in cfg["languages"]:
             raise VoiceError(f"config/voice.json has no voice for {lang}")
@@ -453,6 +458,12 @@ def main(argv: list[str]) -> int:
     try:
         if ROOT not in run_dir.parents:
             raise VoiceError("run directory must be inside the project")
+        global SANDBOX_CONFIG
+        if (run_dir / "voice-config.json").exists():
+            if "sandbox" not in run_dir.parts:
+                raise VoiceError("voice-config.json overrides are only allowed in a sandbox/ folder (production uses config/voice.json)")
+            SANDBOX_CONFIG = run_dir / "voice-config.json"
+            print(f"SANDBOX voice config: {rel(SANDBOX_CONFIG)} (not production)")
         if a.cmd == "prepare":
             print(f"WROTE {rel(cmd_prepare(run_dir, a.lang, a.force))}")
         elif a.cmd == "build":

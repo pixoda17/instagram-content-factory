@@ -1,0 +1,21 @@
+# Voice script for content/2026-11-25-studio-demo. One line per segment; the label picks the voice:
+#   EN = en-GB-RyanNeural, TA = ta-IN-ValluvarNeural
+# EN lines must match the approved storyboard. Tamil lines must be approved by the owner before publishing.
+
+[scene 1]
+EN: Every lead you find should land in one place.
+
+[scene 2]
+EN: Creamstack finds and enriches prospects. Name, role, company and contact details.
+
+[scene 3]
+EN: It runs LinkedIn and email steps in one sequence.
+
+[scene 4]
+EN: Replies from both channels arrive in one inbox.
+
+[scene 5]
+EN: The five-day trial includes all features and one hundred fifty credits.
+
+[scene 6]
+EN: Save this for your next prospecting session.

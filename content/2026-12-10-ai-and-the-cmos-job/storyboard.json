@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "skill": "reel-builder",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-10-ai-and-the-cmos-job",
+    "created_at": "2026-11-27T05:07:35.215Z",
+    "status": "partial",
+    "inputs_used": [
+      "content/2026-12-10-ai-and-the-cmos-job/06-script.json (approved, hash checked)",
+      "memory/brand/marketing-guidelines.md",
+      "templates/video/creamstack-editorial.json",
+      "tools/motion (2D engine components)"
+    ],
+    "missing_inputs": [
+      "ElevenLabs voiceover under a paid plan with commercial rights (Dan, approved sample delivery)"
+    ],
+    "warnings": [
+      "Provisional timing at 2.3 words/s (approved Dan sample pace); scenes are re-timed to the real narration before render.",
+      "Animation-first: no footage, no screen recordings, no 3D."
+    ]
+  },
+  "result": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "total_duration_s": 44.14,
+    "audio": {
+      "voiceover": {
+        "mode": "tts"
+      },
+      "music": {
+        "note": "Original in-project music bed (tools/sound-design.mjs), ducked under the voice"
+      },
+      "ducking": true
+    },
+    "scenes": [
+      {
+        "n": 1,
+        "beat_ref": 1,
+        "duration_s": 8.33,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Job card splits",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Job card splits; a quarter slides to an 'AI' side",
+        "text_overlay": {
+          "text": "91% expect AI to do 25% of the CMO's job",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "91% of executives expect AI to do at least a quarter of the CMO's job within two years.",
+        "transition_out": "zoom",
+        "sfx": "whoosh in, soft slam on the key word"
+      },
+      {
+        "n": 2,
+        "beat_ref": 2,
+        "duration_s": 10.93,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Bar ranges",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Bar ranges; source line: Gartner, Nov 19, 2026",
+        "text_overlay": {
+          "text": "282 executives · 1 in 5 expect 50-74% · Source: Gartner, Nov 19, 2026",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "That's from a Gartner survey of 282 senior executives in September and October. One in five expect AI to take on 50 to 74%.",
+        "transition_out": "whip",
+        "sfx": "pop on the numeral, ticks while it counts"
+      },
+      {
+        "n": 3,
+        "beat_ref": 3,
+        "duration_s": 9.63,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Answer bubble vs a person card holding a check",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Answer bubble vs a person card holding a check",
+        "text_overlay": {
+          "text": "AI has an answer. The CMO owns the outcome.",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "But as Gartner's analyst put it, AI will always have an answer, and the CMO is still accountable for the outcome.",
+        "transition_out": "slide_left",
+        "sfx": "soft pops"
+      },
+      {
+        "n": 4,
+        "beat_ref": 4,
+        "duration_s": 8.33,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Three chips stack on the 'Human' side",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Three chips stack on the 'Human' side",
+        "text_overlay": {
+          "text": "Choose · Check · Own",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "So the job shifts to judgment: choosing the right problems, checking what AI produces, and owning the result.",
+        "transition_out": "crossfade",
+        "sfx": "pop per chip / card"
+      },
+      {
+        "n": 5,
+        "beat_ref": 5,
+        "duration_s": 6.92,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Comment icon",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "zoom_out",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Comment icon; logo end card",
+        "text_overlay": {
+          "text": "What would you hand to AI first? Comment",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Comment: which part of your job would you hand to AI first?",
+        "transition_out": "none",
+        "sfx": "click on Save / Follow, brand reveal"
+      }
+    ],
+    "shots_to_film": [],
+    "ai_generated_footage": false
+  }
+}

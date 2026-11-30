@@ -6,6 +6,7 @@ import { writeFileSync, existsSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { runOrThrow } from "./ffmpeg.mjs";
 import { PROJECT_ROOT } from "./schemas.mjs";
+import { editorialScene } from "./editorial.mjs";
 
 /** Width/height from a PNG header. */
 export function pngSize(file) {
@@ -95,6 +96,10 @@ function wrapLines(text, max) {
  * words: [{text, start}] spoken in this scene, times relative to the scene start (for kinetic typography).
  */
 export function animationScene(ffmpeg, work, { sceneN, anim, tpl, len, words = [] }) {
+  if (tpl.animation.style === "editorial" && anim.type !== "counter" && anim.type !== "brand_reveal") {
+    const e = editorialScene(ffmpeg, work, { sceneN, anim, tpl, len, words });
+    return { ...e, illustrative: ILLUSTRATIVE_TYPES.includes(anim.type) };
+  }
   const P = tpl.animation;
   const inputs = ["-f", "lavfi", "-i", `gradients=s=${W}x${H}:c0=${P.background.c0}:c1=${P.background.c1}:x0=0:y0=0:x1=${W}:y1=${H}:speed=0.006:d=${len}:r=${FPS}`];
   const g = [`[0:v]format=yuv420p[bg0]`];

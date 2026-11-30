@@ -23,7 +23,7 @@
       "required": ["mode", "live_enabled"],
       "additionalProperties": false,
       "properties": {
-        "mode": { "enum": ["manual", "mock", "live"] },
+        "mode": { "enum": ["manual", "mock", "scheduled", "live"], "description": "scheduled = the local publisher (tools/publish) posts the campaign calendar; with live_enabled=false it only dry-runs." },
         "live_enabled": { "type": "boolean" }
       }
     },
@@ -62,7 +62,7 @@
       "additionalProperties": false,
       "properties": {
         "ai_video_generation": { "const": "disabled", "description": "Only free local options may be added; paid generation needs a budget change first." },
-        "tts": { "enum": ["none", "owner-recorded", "piper", "edge-tts"], "description": "Allowed TTS engine. edge-tts = free Microsoft Edge neural voices via the edge-tts package (no key, no cost; unofficial API). Per-Reel choice lives in content/<run>/assets.json." },
+        "tts": { "enum": ["none", "owner-recorded", "piper", "edge-tts", "elevenlabs"], "description": "Allowed TTS engine. edge-tts = free Microsoft Edge neural voices via the edge-tts package (no key, no cost; unofficial API). Per-Reel choice lives in content/<run>/assets.json." },
         "transcription": { "enum": ["none", "whisper-cpp"] }
       }
     }
@@ -83,7 +83,7 @@
     },
     {
       "if": { "properties": { "publishing": { "properties": { "live_enabled": { "const": false } } } } },
-      "then": { "properties": { "publishing": { "properties": { "mode": { "enum": ["manual", "mock"] } } } } }
+      "then": { "properties": { "publishing": { "properties": { "mode": { "enum": ["manual", "mock", "scheduled"] } } } } }
     }
   ]
 }

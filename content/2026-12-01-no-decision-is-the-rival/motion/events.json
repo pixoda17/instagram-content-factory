@@ -1,0 +1,111 @@
+{
+  "mode": "events",
+  "spec": "content/2026-12-01-no-decision-is-the-rival/motion/reel.json",
+  "duration_s": 31.38,
+  "frames": 941,
+  "events": [
+    {
+      "t": -0.33,
+      "kind": "reveal",
+      "scene": 1,
+      "component": "logo"
+    },
+    {
+      "t": 2.74,
+      "kind": "slam",
+      "scene": 1,
+      "component": "stamp"
+    },
+    {
+      "t": 4.69,
+      "kind": "whoosh",
+      "scene": 1,
+      "component": "transition:lens"
+    },
+    {
+      "t": 5.14,
+      "kind": "draw",
+      "scene": 2,
+      "component": "dots"
+    },
+    {
+      "t": 7.27,
+      "kind": "pop",
+      "scene": 2,
+      "component": "tag"
+    },
+    {
+      "t": 9.6,
+      "kind": "slam",
+      "scene": 2,
+      "component": "bigText"
+    },
+    {
+      "t": 13.88,
+      "kind": "whoosh",
+      "scene": 2,
+      "component": "transition:wipe"
+    },
+    {
+      "t": 16.12,
+      "kind": "tick",
+      "scene": 3,
+      "component": "progress"
+    },
+    {
+      "t": 18.48,
+      "kind": "tick",
+      "scene": 3,
+      "component": "progress"
+    },
+    {
+      "t": 19.61,
+      "kind": "whoosh",
+      "scene": 3,
+      "component": "transition:wipe"
+    },
+    {
+      "t": 23.94,
+      "kind": "pop",
+      "scene": 4,
+      "component": "tag"
+    },
+    {
+      "t": 25.27,
+      "kind": "pop",
+      "scene": 4,
+      "component": "tag"
+    },
+    {
+      "t": 26.19,
+      "kind": "pop",
+      "scene": 4,
+      "component": "tag"
+    },
+    {
+      "t": 27.83,
+      "kind": "whoosh",
+      "scene": 4,
+      "component": "transition:fade"
+    },
+    {
+      "t": 28.18,
+      "kind": "reveal",
+      "scene": 5,
+      "component": "logo"
+    },
+    {
+      "t": 28.33,
+      "kind": "pop",
+      "scene": 5,
+      "component": "button"
+    },
+    {
+      "t": 29.38,
+      "kind": "click",
+      "scene": 5,
+      "component": "button"
+    }
+  ],
+  "computed_at": "2026-11-27T09:06:56.130Z"
+}

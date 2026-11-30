@@ -6,8 +6,8 @@
     "auto_spending_enabled": false
   },
   "publishing": {
-    "mode": "manual",
-    "live_enabled": false
+    "mode": "scheduled",
+    "live_enabled": true
   },
   "comments": {
     "sending_enabled": false

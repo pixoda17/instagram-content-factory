@@ -4,6 +4,7 @@
 // Exit 0 when everything passes, 1 otherwise.
 import { pathToFileURL } from "node:url";
 import { readdirSync, readFileSync, existsSync, statSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { join, dirname, resolve } from "node:path";
 import { createAjv, readJson, skillDir, skillValidator, formatErrors, validateConfig, PROJECT_ROOT } from "./lib/schemas.mjs";
 
@@ -38,14 +39,44 @@ function scalar(v) {
   return v;
 }
 
+/** Vendored skill: VENDOR.json fields, licence file, SKILL.md name, file hashes unchanged, no executable scripts. */
+export function checkVendored(dir, name) {
+  const out = [];
+  let v;
+  try { v = JSON.parse(readFileSync(join(dir, "VENDOR.json"), "utf8")); } catch { return ["VENDOR.json unreadable"]; }
+  for (const k of ["name", "source_repo", "source_path", "commit", "licence", "licence_file", "files", "project_overrides"]) if (v[k] === undefined) out.push(`VENDOR.json missing "${k}"`);
+  if (v.name !== name) out.push(`VENDOR.json name "${v.name}" ≠ folder`);
+  if (!/^[0-9a-f]{7,40}$/.test(v.commit ?? "")) out.push("commit is not a git hash");
+  if (!existsSync(join(dir, v.licence_file ?? "-"))) out.push("licence file missing");
+  const md = existsSync(join(dir, "SKILL.md")) ? readFileSync(join(dir, "SKILL.md"), "utf8") : null;
+  if (!md) out.push("SKILL.md missing");
+  else if ((md.match(/^name:\s*(\S+)/m) ?? [])[1] !== name) out.push("SKILL.md name does not match folder");
+  const listed = new Set(Object.keys(v.files ?? {}));
+  const walk = (d, pre = "") => readdirSync(d).flatMap((f) => statSync(join(d, f)).isDirectory() ? walk(join(d, f), pre + f + "/") : [pre + f]);
+  for (const f of walk(dir)) {
+    if (f === "VENDOR.json") continue;
+    if (!listed.has(f)) { out.push(`unlisted file ${f}`); continue; }
+    if (createHash("sha256").update(readFileSync(join(dir, f))).digest("hex") !== v.files[f]) out.push(`${f} changed since vendoring`);
+    if (/\.(sh|ps1|bat|cmd|exe|js|mjs|cjs|py)$/i.test(f)) out.push(`executable script ${f} is not allowed in a vendored skill`);
+  }
+  for (const f of listed) if (!existsSync(join(dir, f))) out.push(`listed file ${f} missing`);
+  return out;
+}
+
 export function checkSkills(root = PROJECT_ROOT) {
   const problems = [];
   const p = (skill, msg) => problems.push(`${skill}: ${msg}`);
   const ajv = createAjv(root);
 
   const skillsRoot = join(root, ".claude", "skills");
-  const dirs = existsSync(skillsRoot) ? readdirSync(skillsRoot).filter((d) => statSync(join(skillsRoot, d)).isDirectory()) : [];
+  const all = existsSync(skillsRoot) ? readdirSync(skillsRoot).filter((d) => statSync(join(skillsRoot, d)).isDirectory()) : [];
+  // Vendored third-party skills carry VENDOR.json and are validated separately (pinned source, licence, file hashes).
+  const vendored = all.filter((d) => existsSync(join(skillsRoot, d, "VENDOR.json")));
+  const dirs = all.filter((d) => !vendored.includes(d));
   if (dirs.length !== EXPECTED_SKILL_COUNT) problems.push(`skills: expected ${EXPECTED_SKILL_COUNT} skill folders, found ${dirs.length}`);
+  for (const name of vendored) problems.push(...checkVendored(join(skillsRoot, name), name).map((m) => `${name} (vendored): ${m}`));
+  const coreNames = new Set(dirs);
+  for (const name of vendored) if (coreNames.has(name)) problems.push(`${name}: vendored skill shadows a core skill`);
 
   const registryPath = join(root, "shared", "skill-registry.json");
   const registry = existsSync(registryPath) ? readJson(registryPath) : { skills: [] };

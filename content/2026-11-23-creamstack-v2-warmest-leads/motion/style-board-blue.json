@@ -1,0 +1,334 @@
+{
+  "template": "creamstack-editorial",
+  "storyboard": "content/2026-11-23-creamstack-v2-warmest-leads/sandbox/voice-brian/storyboard.json",
+  "subtitles": "content/2026-11-23-creamstack-v2-warmest-leads/sandbox/voice-brian/subtitles/subtitles.json",
+  "from": 0,
+  "duration": 1.6,
+  "captions": false,
+  "$comment": "STYLE BOARD (blue) for Phase 2 direction — not a Reel. Text from the approved V2 script / generic UI words.",
+  "theme": {
+    "accent": "#2F7FD8",
+    "accentText": "#0062CC",
+    "named": {
+      "accent": "#2F7FD8"
+    }
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 1.6,
+      "header": {
+        "left": "// warmest leads"
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "The warmest leads",
+          "role": "head",
+          "size": 104,
+          "x": 90,
+          "y": 470,
+          "t0": 0,
+          "sfx": false
+        },
+        {
+          "type": "label",
+          "text": "aren't in search.",
+          "role": "caption",
+          "size": 72,
+          "x": 90,
+          "y": 570,
+          "colour": "ink",
+          "t0": 0.05,
+          "sfx": false
+        },
+        {
+          "type": "label",
+          "text": "They're in the comments.",
+          "role": "emph",
+          "size": 80,
+          "x": 90,
+          "y": 670,
+          "colour": "#0062CC",
+          "t0": 0.1,
+          "sfx": false
+        },
+        {
+          "type": "label",
+          "text": "Paste the post link into Creamstack",
+          "role": "ui",
+          "size": 44,
+          "x": 90,
+          "y": 790,
+          "t0": 0.15,
+          "sfx": false
+        },
+        {
+          "type": "label",
+          "text": "see who engaged, with role and company",
+          "role": "body",
+          "size": 36,
+          "x": 90,
+          "y": 850,
+          "colour": "#857E76",
+          "t0": 0.2,
+          "sfx": false
+        },
+        {
+          "type": "strike",
+          "x1": 90,
+          "y1": 960,
+          "x2": 990,
+          "y2": 960,
+          "lw": 10,
+          "colour": "accent",
+          "t0": 0.2,
+          "dur": 0.4,
+          "sfx": false
+        },
+        {
+          "type": "character",
+          "x": 150,
+          "y": 1040,
+          "r": 40,
+          "seed": 3,
+          "shirt": "pink",
+          "t0": 0.3,
+          "body": false
+        },
+        {
+          "type": "bubble",
+          "x": 215,
+          "y": 985,
+          "w": 330,
+          "h": 96,
+          "icon": "heart",
+          "iconColour": "pink",
+          "t0": 0.35,
+          "seed": 31
+        },
+        {
+          "type": "tag",
+          "text": "Role",
+          "x": 590,
+          "y": 1005,
+          "size": 34,
+          "fill": "blue",
+          "colour": "ink",
+          "t0": 0.4
+        },
+        {
+          "type": "tag",
+          "text": "Company",
+          "x": 735,
+          "y": 1005,
+          "size": 34,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 0.45
+        },
+        {
+          "type": "card",
+          "x": 90,
+          "y": 1150,
+          "w": 96,
+          "h": 96,
+          "r": 20,
+          "fill": "paper",
+          "t0": 0.05,
+          "enter": "pop",
+          "dur": 0.3,
+          "shadow": 8,
+          "lw": 4,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 204,
+          "y": 1150,
+          "w": 96,
+          "h": 96,
+          "r": 20,
+          "fill": "ink",
+          "t0": 0.08,
+          "enter": "pop",
+          "dur": 0.3,
+          "shadow": 8,
+          "lw": 4,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 318,
+          "y": 1150,
+          "w": 96,
+          "h": 96,
+          "r": 20,
+          "fill": "#857E76",
+          "t0": 0.11,
+          "enter": "pop",
+          "dur": 0.3,
+          "shadow": 8,
+          "lw": 4,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 432,
+          "y": 1150,
+          "w": 96,
+          "h": 96,
+          "r": 20,
+          "fill": "accent",
+          "t0": 0.14,
+          "enter": "pop",
+          "dur": 0.3,
+          "shadow": 8,
+          "lw": 4,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 546,
+          "y": 1150,
+          "w": 96,
+          "h": 96,
+          "r": 20,
+          "fill": "blue",
+          "t0": 0.16999999999999998,
+          "enter": "pop",
+          "dur": 0.3,
+          "shadow": 8,
+          "lw": 4,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 660,
+          "y": 1150,
+          "w": 96,
+          "h": 96,
+          "r": 20,
+          "fill": "pink",
+          "t0": 0.2,
+          "enter": "pop",
+          "dur": 0.3,
+          "shadow": 8,
+          "lw": 4,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 774,
+          "y": 1150,
+          "w": 96,
+          "h": 96,
+          "r": 20,
+          "fill": "yellow",
+          "t0": 0.22999999999999998,
+          "enter": "pop",
+          "dur": 0.3,
+          "shadow": 8,
+          "lw": 4,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 888,
+          "y": 1150,
+          "w": 96,
+          "h": 96,
+          "r": 20,
+          "fill": "blush",
+          "t0": 0.26,
+          "enter": "pop",
+          "dur": 0.3,
+          "shadow": 8,
+          "lw": 4,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 90,
+          "y": 1300,
+          "w": 560,
+          "h": 230,
+          "t0": 0.3,
+          "enter": "rise",
+          "header": "ink",
+          "headerH": 64,
+          "dots": true,
+          "image": "symbol",
+          "imageX": 130,
+          "imageW": 38,
+          "imageY": 13,
+          "title": "Creamstack",
+          "titleX": 180,
+          "titleY": 44,
+          "titleSize": 30,
+          "titleColour": "#FFFFFF",
+          "seed": 61,
+          "children": [
+            {
+              "type": "progress",
+              "x": 30,
+              "y": 100,
+              "w": 440,
+              "h": 22,
+              "t0": 0.4,
+              "fill": 0.6,
+              "done": true,
+              "sfx": false
+            },
+            {
+              "type": "character",
+              "x": 70,
+              "y": 175,
+              "r": 34,
+              "body": false,
+              "seed": 9,
+              "t0": 0.5
+            }
+          ],
+          "lines": [
+            {
+              "x": 120,
+              "y": 165,
+              "w": 300,
+              "t": 0.2
+            }
+          ]
+        },
+        {
+          "type": "stamp",
+          "text": "Keep",
+          "x": 840,
+          "y": 1380,
+          "rotate": -10,
+          "size": 70,
+          "t0": 0.55
+        },
+        {
+          "type": "button",
+          "text": "Save",
+          "x": 830,
+          "y": 1495,
+          "size": 44,
+          "w": 280,
+          "fill": "yellow",
+          "t0": 0.5
+        },
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 640,
+          "y": 140,
+          "w": 350,
+          "t0": 0,
+          "dur": 0.3
+        }
+      ]
+    }
+  ]
+}

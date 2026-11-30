@@ -1,0 +1,183 @@
+{
+  "meta": {
+    "skill": "reel-builder",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-five-ways-b2b-prospects",
+    "created_at": "2026-11-24T12:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-24-five-ways-b2b-prospects/06-script.json",
+      "docs/creative-direction/visual-style.md",
+      "templates/motion/creamstack-editorial.json",
+      "products/creamstack/brand/brand-kit.json"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Animation-first (motion engine); no recordings needed.",
+      "All UI is conceptual and labelled Illustrative; no LinkedIn logo or real profiles.",
+      "Durations are estimates; scenes are re-timed to the approved voice."
+    ]
+  },
+  "result": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "total_duration_s": 42.65,
+    "audio": {
+      "voiceover": {
+        "mode": "tts",
+        "file": "content/2026-11-24-five-ways-b2b-prospects/assets/voice-ai.wav"
+      },
+      "music": {
+        "note": "Original music bed generated in-project (tools/sound-design.mjs); no third-party music"
+      },
+      "ducking": true
+    },
+    "scenes": [
+      {
+        "n": 1,
+        "beat_ref": 1,
+        "duration_s": 4.2,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Hand-drawn opportunity map: roads, river, districts; six location pins; magnifier",
+        "camera_angle": "Top-down map, full frame",
+        "camera_movement": "push_in",
+        "background": "Warm paper, dot grid",
+        "action": "Map lines draw on from frame 0; pins drop in a wave; random dashed wander-lines appear then are struck through on 'randomly'; magnifier glides along a curve and stops on one pin, which pulses with a blue target ring",
+        "text_overlay": {
+          "text": "Looking for B2B leads? Stop searching randomly.",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "Looking for B2B leads? Stop searching randomly.",
+        "transition_out": "zoom",
+        "sfx": "paper-scribble ticks on line draws; soft pops on pins; whoosh on the magnifier; impact on the target"
+      },
+      {
+        "n": 2,
+        "beat_ref": 2,
+        "duration_s": 6.71,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Audience circle of tiny faceless people narrowing to one ideal-customer profile",
+        "camera_angle": "Front, centred diagram",
+        "camera_movement": "static",
+        "background": "Paper; header FILTERS 0 → 4",
+        "action": "Big circle full of dots; on 'industry', 'company size', 'location', 'role' a labelled ring tightens and outside dots fade; the last ring becomes a profile card (person + building badge)",
+        "text_overlay": {
+          "text": "Define your ideal customer",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "One: define your ideal customer. Industry, company size, location and the decision-maker's role.",
+        "transition_out": "crossfade",
+        "sfx": "ring-tighten whoosh per filter; tick per label; reveal on the profile card"
+      },
+      {
+        "n": 3,
+        "beat_ref": 3,
+        "duration_s": 5.66,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Illustrated search interface with filter chips and result cards (Illustrative, no LinkedIn logo)",
+        "camera_angle": "Front, window slightly tilted",
+        "camera_movement": "tilt_down",
+        "background": "Paper; header SEARCH",
+        "action": "Profile card from scene 2 rises into the search bar; chips 'Industry', 'Job title', 'Location' snap in on their words; company cards and people cards cascade in alternating; cursor highlights one person card",
+        "text_overlay": {
+          "text": "Search LinkedIn",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "Two: search LinkedIn by industry, job title and location to find companies and decision-makers.",
+        "transition_out": "slide_left",
+        "sfx": "typing ticks; chip snaps; card pops; click"
+      },
+      {
+        "n": 4,
+        "beat_ref": 4,
+        "duration_s": 5.07,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Isometric street of five business buildings becoming a directory",
+        "camera_angle": "Isometric three-quarter view",
+        "camera_movement": "push_in",
+        "background": "Paper with faint street grid",
+        "action": "Buildings rise from the ground plane one by one (brand-colour roofs); on 'directories' each building folds flat into a company card that slides into a tabbed directory binder; tabs read Directories / Listings / Associations",
+        "text_overlay": {
+          "text": "Explore business directories",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "Three: explore business directories, industry listings and professional associations.",
+        "transition_out": "whip",
+        "sfx": "rising blips; paper-fold swishes; binder snap"
+      },
+      {
+        "n": 5,
+        "beat_ref": 5,
+        "duration_s": 6.71,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Competitor research diagram: competitor node, segment nodes, prospect clusters",
+        "camera_angle": "Front, network diagram",
+        "camera_movement": "zoom_out",
+        "background": "Paper; header OPPORTUNITIES",
+        "action": "Competitor building with flag at centre; connectors draw to three segment nodes; similar companies gather into three dashed clusters; a sticky note appears: 'Opportunity, not proof' and a dashed 'verify' outline wraps the clusters",
+        "text_overlay": {
+          "text": "Research competitors",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "Four: research your competitors. Similar companies are opportunities, not proof that anyone wants to buy.",
+        "transition_out": "crossfade",
+        "sfx": "line-draw ticks; cluster pops; soft impact on the note"
+      },
+      {
+        "n": 6,
+        "beat_ref": 6,
+        "duration_s": 5.34,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Three community vignettes (event stage, online group, meet-up table) linked into a network",
+        "camera_angle": "Front, three stacked panels",
+        "camera_movement": "tilt_up",
+        "background": "Paper",
+        "action": "Panels drop in on 'groups' and 'events' (stage with seated heads; chat window with bubbles; table with people); people in each panel light up; connector lines join people to small company nodes across panels",
+        "text_overlay": {
+          "text": "Explore industry communities",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "Five: join industry communities. Groups and events show who's active in your market.",
+        "transition_out": "zoom",
+        "sfx": "crowd murmur-free soft pops; connector ticks"
+      },
+      {
+        "n": 7,
+        "beat_ref": 7,
+        "duration_s": 8.96,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Convergence map with five landmarks, verification check, official logo and Save button",
+        "camera_angle": "Top-down map, pulled back",
+        "camera_movement": "pull_out",
+        "background": "Paper map",
+        "action": "Camera pulls back to the scene-1 map; five landmarks (target, search, building, cluster, community) sit on it; dashed paths converge on one pin, which turns into a check ring on 'check every prospect'; 'Better targeting. Better conversations.' builds; official logo reveals; cursor presses Save",
+        "text_overlay": {
+          "text": "Better targeting. Better conversations. Start with the right prospects. Save this for your next prospecting session.",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "Then check every prospect is relevant before you reach out. Better targeting, better conversations. Save this for your next prospecting session.",
+        "transition_out": "none",
+        "sfx": "path-draw ticks; check chime; reveal; button click"
+      }
+    ],
+    "shots_to_film": [],
+    "ai_generated_footage": false
+  }
+}

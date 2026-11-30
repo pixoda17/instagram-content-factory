@@ -1,0 +1,78 @@
+{
+  "package": "content/2026-12-01-know-the-company-not-the-person",
+  "status": "approved",
+  "production_complete": true,
+  "items": [
+    {
+      "name": "reel.mp4",
+      "status": "pass",
+      "detail": "29.967 s, template motion creamstack-editorial",
+      "file": "content/2026-12-01-know-the-company-not-the-person/output/reel.mp4"
+    },
+    {
+      "name": "original voice preserved",
+      "status": "pass",
+      "detail": "content/2026-12-01-know-the-company-not-the-person/assets/voice-elevenlabs.wav unchanged (sha256 1459e0464112…)",
+      "file": "content/2026-12-01-know-the-company-not-the-person/assets/voice-elevenlabs.wav"
+    },
+    {
+      "name": "subtitle file",
+      "status": "pass",
+      "detail": "12 cues, warn, max sync offset 0.000 s",
+      "file": "content/2026-12-01-know-the-company-not-the-person/subtitles/subtitles.srt"
+    },
+    {
+      "name": "caption",
+      "status": "pass",
+      "detail": "3 variants",
+      "file": "content/2026-12-01-know-the-company-not-the-person/10-caption.json"
+    },
+    {
+      "name": "hashtags",
+      "status": "pass",
+      "detail": "8 hashtags",
+      "file": null
+    },
+    {
+      "name": "cover text",
+      "status": "pass",
+      "detail": "Right company. Wrong person?",
+      "file": null
+    },
+    {
+      "name": "caption claims check",
+      "status": "pass",
+      "detail": "verdict pass",
+      "file": null
+    },
+    {
+      "name": "script claims check",
+      "status": "pass",
+      "detail": "verdict pass",
+      "file": null
+    },
+    {
+      "name": "content audit",
+      "status": "pass",
+      "detail": "verdict pass",
+      "file": null
+    },
+    {
+      "name": "QA report",
+      "status": "pass",
+      "detail": "verdict pass_with_warnings",
+      "file": "content/2026-12-01-know-the-company-not-the-person/qa-report.json"
+    }
+  ],
+  "approval": {
+    "status": "approved",
+    "caption_variant": "C",
+    "owner_quote": "Publish all three Day 1 Reels to the connected Instagram account"
+  },
+  "commercial_voice": {
+    "ok": true,
+    "detail": "Dan - Friendly, Relaxed & Real, starter plan, commercial licence confirmed",
+    "record": "assets/voice-elevenlabs.json"
+  },
+  "checked_at": "2026-11-27T09:46:06.267Z"
+}

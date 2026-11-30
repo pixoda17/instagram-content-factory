@@ -1,0 +1,73 @@
+{
+  "$schema": "./campaign.schema.json",
+  "campaign_id": "campaign-2026-11-27",
+  "supersedes": "campaign-2026-12 (30-day plan, kept for reference)",
+  "calendar": "content/calendar-2026-11-27.json",
+  "timezone": "Asia/Kolkata",
+  "utc_offset_minutes": 330,
+  "start_date": "2026-11-27",
+  "end_date": "2026-12-06",
+  "slots": [
+    "09:00",
+    "13:30",
+    "19:30"
+  ],
+  "slot_window_minutes": 20,
+  "max_per_day": 3,
+  "dry_run": false,
+  "require_owner_approval": true,
+  "default_caption_variant": "C",
+  "voice": {
+    "provider": "ElevenLabs",
+    "voice_id": "XA3P1cj7XJexe6Zq0ATX",
+    "voice_name": "Dan - Friendly, Relaxed & Real",
+    "model_id": "eleven_v4",
+    "commercial_licence_required": true
+  },
+  "api": {
+    "login_path": "unified_login",
+    "graph_host": "https://graph.facebook.com",
+    "upload_host": "https://rupload.facebook.com",
+    "version": "v27.0",
+    "timeout_ms": 60000,
+    "status_poll_seconds": 60,
+    "status_poll_max": 5
+  },
+  "files": {
+    "ledger": "content/campaign-2026-11-27/publish-ledger.jsonl",
+    "metrics": "content/campaign-2026-11-27/metrics.jsonl",
+    "kill_switch": "content/campaign-2026-11-27/KILL",
+    "slot_report": "content/campaign-2026-11-27/slot-report.jsonl"
+  },
+  "insights": {
+    "after_hours": [
+      24,
+      72,
+      168
+    ],
+    "metrics": [
+      "views",
+      "reach",
+      "saved",
+      "shares",
+      "likes",
+      "comments",
+      "total_interactions",
+      "ig_reels_avg_watch_time"
+    ],
+    "metrics_verified": true
+  },
+  "max_attempts_per_reel": 1,
+  "content_date_map": {
+    "2026-11-27": "2026-12-01",
+    "2026-11-28": "2026-12-02",
+    "2026-11-29": "2026-12-03",
+    "2026-11-30": "2026-12-04",
+    "2026-12-01": "2026-12-05",
+    "2026-12-02": "2026-12-06",
+    "2026-12-03": "2026-12-07",
+    "2026-12-04": "2026-12-08",
+    "2026-12-05": "2026-12-09",
+    "2026-12-06": "2026-12-10"
+  }
+}

@@ -1,0 +1,739 @@
+{
+  "$comment": "Week 1 SILENT PREVIEW (2026-12-04-five-tabs-one-lead). Pure 2D Canvas engine. Provisional timing (2.3 words/s); re-time to the Dan narration before any final render. No captions (no voice yet).",
+  "template": "creamstack-editorial",
+  "storyboard": "content/2026-12-04-five-tabs-one-lead/storyboard.json",
+  "subtitles": null,
+  "from": 0,
+  "duration": 36.32,
+  "theme": {
+    "accent": "#2F7FD8",
+    "accentText": "#0062CC",
+    "named": {
+      "accent": "#2F7FD8",
+      "accentText": "#0062CC"
+    }
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 3.98,
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            3.98,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "lens",
+        "dur": 0.6,
+        "x": 540,
+        "y": 1100
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 90,
+          "y": 132,
+          "w": 360,
+          "t0": -0.33,
+          "dur": 0.4,
+          "fixed": true
+        },
+        {
+          "type": "card",
+          "x": 110,
+          "y": 780,
+          "w": 760,
+          "h": 420,
+          "header": "blue",
+          "dots": true,
+          "t0": -0.6,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 40,
+              "y": 120,
+              "w": 280,
+              "h": 22
+            },
+            {
+              "x": 40,
+              "y": 166,
+              "w": 200,
+              "h": 18
+            }
+          ],
+          "sfx": false,
+          "react": {
+            "type": "shake",
+            "t": 3.29,
+            "dur": 0.4,
+            "amp": 6
+          }
+        },
+        {
+          "type": "card",
+          "x": 150,
+          "y": 850,
+          "w": 760,
+          "h": 420,
+          "header": "yellow",
+          "dots": true,
+          "t0": -0.48,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 40,
+              "y": 120,
+              "w": 280,
+              "h": 22
+            },
+            {
+              "x": 40,
+              "y": 166,
+              "w": 200,
+              "h": 18
+            }
+          ],
+          "sfx": false,
+          "react": {
+            "type": "shake",
+            "t": 3.29,
+            "dur": 0.4,
+            "amp": 6
+          }
+        },
+        {
+          "type": "card",
+          "x": 190,
+          "y": 920,
+          "w": 760,
+          "h": 420,
+          "header": "pink",
+          "dots": true,
+          "t0": -0.36,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 40,
+              "y": 120,
+              "w": 280,
+              "h": 22
+            },
+            {
+              "x": 40,
+              "y": 166,
+              "w": 200,
+              "h": 18
+            }
+          ],
+          "sfx": false,
+          "react": {
+            "type": "shake",
+            "t": 3.29,
+            "dur": 0.4,
+            "amp": 6
+          }
+        },
+        {
+          "type": "card",
+          "x": 230,
+          "y": 990,
+          "w": 760,
+          "h": 420,
+          "header": "blue",
+          "dots": true,
+          "t0": -0.24,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 40,
+              "y": 120,
+              "w": 280,
+              "h": 22
+            },
+            {
+              "x": 40,
+              "y": 166,
+              "w": 200,
+              "h": 18
+            }
+          ],
+          "sfx": false,
+          "react": {
+            "type": "shake",
+            "t": 3.29,
+            "dur": 0.4,
+            "amp": 6
+          }
+        },
+        {
+          "type": "card",
+          "x": 270,
+          "y": 1060,
+          "w": 760,
+          "h": 420,
+          "header": "yellow",
+          "dots": true,
+          "t0": -0.12,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 40,
+              "y": 120,
+              "w": 280,
+              "h": 22
+            },
+            {
+              "x": 40,
+              "y": 166,
+              "w": 200,
+              "h": 18
+            }
+          ],
+          "sfx": false,
+          "react": {
+            "type": "shake",
+            "t": 3.29,
+            "dur": 0.4,
+            "amp": 6
+          }
+        },
+        {
+          "type": "bigText",
+          "text": "5",
+          "x": 900,
+          "y": 1650,
+          "size": 160,
+          "t0": 0.25
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "start": 3.98,
+      "end": 12.74,
+      "header": {
+        "left": "// still no email"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            8.76,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "blue"
+      },
+      "components": [
+        {
+          "type": "tag",
+          "text": "LinkedIn",
+          "x": 90,
+          "y": 820,
+          "size": 44,
+          "fill": "blue",
+          "colour": "ink",
+          "t0": 0.25
+        },
+        {
+          "type": "tag",
+          "text": "company",
+          "x": 540,
+          "y": 820,
+          "size": 44,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 1.99
+        },
+        {
+          "type": "tag",
+          "text": "spreadsheet",
+          "x": 90,
+          "y": 950,
+          "size": 44,
+          "fill": "pink",
+          "colour": "ink",
+          "t0": 4.16
+        },
+        {
+          "type": "tag",
+          "text": "notes",
+          "x": 540,
+          "y": 950,
+          "size": 44,
+          "fill": "white",
+          "colour": "ink",
+          "t0": 5.03
+        },
+        {
+          "type": "label",
+          "text": "Email",
+          "x": 90,
+          "y": 1200,
+          "size": 48,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 0.2
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 650,
+          "y": 1190,
+          "w": 600,
+          "h": 70,
+          "r": 35,
+          "fill": "#FFFFFF",
+          "lw": 3,
+          "shadow": 0,
+          "dashed": true,
+          "enter": "fade",
+          "dur": 0.3,
+          "t0": 0.2,
+          "sfx": false,
+          "react": {
+            "type": "pulse",
+            "t": 8.08,
+            "dur": 0.5,
+            "amp": 0.06
+          }
+        },
+        {
+          "type": "label",
+          "text": "Still no email",
+          "x": 90,
+          "y": 1400,
+          "size": 56,
+          "role": "head",
+          "colour": "ink",
+          "t0": 6.34
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "start": 12.74,
+      "end": 21.07,
+      "header": {
+        "left": "// one record"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            8.33,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "yellow"
+      },
+      "components": [
+        {
+          "type": "card",
+          "x": 90,
+          "y": 760,
+          "w": 900,
+          "h": 880,
+          "header": "ink",
+          "dots": true,
+          "t0": -0.1,
+          "dur": 0.45,
+          "lines": [],
+          "title": "One record",
+          "titleSize": 40,
+          "titleColour": "#FFFFFF",
+          "titleX": 130
+        },
+        {
+          "type": "label",
+          "text": "Name",
+          "x": 140,
+          "y": 910,
+          "size": 38,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 3.73
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 700,
+          "y": 897,
+          "w": 340,
+          "h": 34,
+          "r": 17,
+          "fill": "#E9E2D8",
+          "lw": 2,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.25,
+          "t0": 3.73,
+          "sfx": false
+        },
+        {
+          "type": "label",
+          "text": "Designation",
+          "x": 140,
+          "y": 1010,
+          "size": 38,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 4.16
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 700,
+          "y": 997,
+          "w": 340,
+          "h": 34,
+          "r": 17,
+          "fill": "#E9E2D8",
+          "lw": 2,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.25,
+          "t0": 4.16,
+          "sfx": false
+        },
+        {
+          "type": "label",
+          "text": "Company",
+          "x": 140,
+          "y": 1110,
+          "size": 38,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 4.6
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 700,
+          "y": 1097,
+          "w": 340,
+          "h": 34,
+          "r": 17,
+          "fill": "#E9E2D8",
+          "lw": 2,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.25,
+          "t0": 4.6,
+          "sfx": false
+        },
+        {
+          "type": "label",
+          "text": "Email",
+          "x": 140,
+          "y": 1210,
+          "size": 38,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 5.03
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 700,
+          "y": 1197,
+          "w": 340,
+          "h": 34,
+          "r": 17,
+          "fill": "#E9E2D8",
+          "lw": 2,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.25,
+          "t0": 5.03,
+          "sfx": false
+        },
+        {
+          "type": "label",
+          "text": "Phone",
+          "x": 140,
+          "y": 1310,
+          "size": 38,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 5.47
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 700,
+          "y": 1297,
+          "w": 340,
+          "h": 34,
+          "r": 17,
+          "fill": "#E9E2D8",
+          "lw": 2,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.25,
+          "t0": 5.47,
+          "sfx": false
+        },
+        {
+          "type": "label",
+          "text": "Website",
+          "x": 140,
+          "y": 1410,
+          "size": 38,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 5.9
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 700,
+          "y": 1397,
+          "w": 340,
+          "h": 34,
+          "r": 17,
+          "fill": "#E9E2D8",
+          "lw": 2,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.25,
+          "t0": 5.9,
+          "sfx": false
+        },
+        {
+          "type": "label",
+          "text": "LinkedIn",
+          "x": 140,
+          "y": 1510,
+          "size": 38,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 6.77
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 700,
+          "y": 1497,
+          "w": 340,
+          "h": 34,
+          "r": 17,
+          "fill": "#E9E2D8",
+          "lw": 2,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.25,
+          "t0": 6.77,
+          "sfx": false
+        },
+        {
+          "type": "label",
+          "text": "Illustrative",
+          "x": 90,
+          "y": 1690,
+          "size": 28,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 0.3,
+          "sfx": false
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "start": 21.07,
+      "end": 31.14,
+      "header": {
+        "left": "// better messages"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            10.07,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "fade",
+        "dur": 0.5
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "Less switching. Better messages.",
+          "x": 90,
+          "y": 690,
+          "size": 50,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.1
+        },
+        {
+          "type": "card",
+          "x": 90,
+          "y": 820,
+          "w": 420,
+          "h": 520,
+          "header": "ink",
+          "dots": true,
+          "t0": -0.1,
+          "dur": 0.45,
+          "lines": []
+        },
+        {
+          "type": "icon",
+          "name": "composer",
+          "x": 760,
+          "y": 1060,
+          "size": 360,
+          "colour": "blue",
+          "t0": 4.6
+        },
+        {
+          "type": "connector",
+          "from": [
+            510,
+            1060
+          ],
+          "to": [
+            580,
+            1060
+          ],
+          "t0": 4.6
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "start": 31.14,
+      "end": 36.32,
+      "header": {
+        "left": "// link in profile"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            5.18,
+            1,
+            0,
+            -10
+          ]
+        ]
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 230,
+          "y": 760,
+          "w": 620,
+          "t0": 0.1,
+          "dur": 0.6
+        },
+        {
+          "type": "button",
+          "text": "Link in profile",
+          "x": 540,
+          "y": 1090,
+          "size": 56,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 0.25,
+          "pressAt": 1.3
+        },
+        {
+          "type": "cursor",
+          "t0": 0.6,
+          "path": [
+            [
+              0.05,
+              820,
+              1480
+            ],
+            [
+              0.7,
+              575,
+              1110
+            ],
+            [
+              3,
+              575,
+              1110
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -18,6 +18,7 @@ Budget: **₹0**. This is a permanent constraint until the owner changes it in w
 - **Video:** assembled locally with FFmpeg from the owner's own photos and videos, with text, subtitles, motion and optional voice. No paid AI video generation, and AI footage is never claimed.
 - **Instagram:**
   - Publishing is **manual** for now: the factory produces a complete, approved package that the owner uploads.
+  - **Approved architecture change (owner, 2026-11-27):** a local scheduled publisher (`tools/publish/`, plain Node, no AI). It is run only by the owner's own scheduler and token. Claude is denied its live commands. It stays off until the owner enables it. See `docs/PUBLISHER-RUNBOOK.md`.
   - The official Meta API integration is designed but **disabled**. Mock publishing is used for tests.
 
 ---

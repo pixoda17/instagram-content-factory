@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "skill": "humanizer",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-five-ways-b2b-prospects",
+    "created_at": "2026-11-24T12:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-24-five-ways-b2b-prospects/06-script.json",
+      "memory/brand/brand-voice.md",
+      ".claude/skills/humanizer/references/ai-tells.md"
+    ],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "kind": "script",
+    "original": "Owner's approved scene wording (brief 2026-11-24)",
+    "revised": "Looking for B2B leads? Stop searching randomly. One: define your ideal customer. Industry, company size, location and the decision-maker's role. Two: search LinkedIn by industry, job title and location to find companies and decision-makers. Three: explore business directories, industry listings and professional associations. Four: research your competitors. Similar companies are opportunities, not proof that anyone wants to buy. Five: join industry communities. Groups and events show who's active in your market. Then check every prospect is relevant before you reach out. Better targeting, better conversations. Save this for your next prospecting session.",
+    "edits": [
+      {
+        "before": "Looking for B2B leads? Stop searching randomly.",
+        "after": "(unchanged)",
+        "reason": "other"
+      },
+      {
+        "before": "Define your ideal customer (scene description)",
+        "after": "One: define your ideal customer. Industry, company size, location and the decision-maker's role.",
+        "reason": "unnatural_rhythm"
+      },
+      {
+        "before": "Search LinkedIn (scene description)",
+        "after": "Two: search LinkedIn by industry, job title and location to find companies and decision-makers.",
+        "reason": "unnatural_rhythm"
+      },
+      {
+        "before": "Explore business directories (scene description)",
+        "after": "Three: explore business directories, industry listings and professional associations.",
+        "reason": "other"
+      },
+      {
+        "before": "Research competitors (scene description)",
+        "after": "Four: research your competitors. Similar companies are opportunities, not proof that anyone wants to buy.",
+        "reason": "exaggeration"
+      },
+      {
+        "before": "Explore industry communities (scene description)",
+        "after": "Five: join industry communities. Groups and events show who's active in your market.",
+        "reason": "voice_mismatch"
+      },
+      {
+        "before": "Better targeting. Better conversations. Start with the right prospects. / Save this Reel for your next prospecting session.",
+        "after": "Then check every prospect is relevant before you reach out. Better targeting, better conversations. Save this for your next prospecting session.",
+        "reason": "other"
+      }
+    ],
+    "meaning_preserved": true,
+    "new_claims_added": false
+  }
+}

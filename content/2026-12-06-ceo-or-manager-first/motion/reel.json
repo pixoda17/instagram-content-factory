@@ -1,0 +1,409 @@
+{
+  "$comment": "Week 1 SILENT PREVIEW (2026-12-06-ceo-or-manager-first). Pure 2D Canvas engine. Provisional timing (2.3 words/s); re-time to the Dan narration before any final render. No captions (no voice yet).",
+  "template": "creamstack-editorial",
+  "storyboard": "content/2026-12-06-ceo-or-manager-first/storyboard.json",
+  "subtitles": null,
+  "from": 0,
+  "duration": 35.87,
+  "theme": {
+    "accent": "#2F7FD8",
+    "accentText": "#0062CC",
+    "named": {
+      "accent": "#2F7FD8",
+      "accentText": "#0062CC"
+    }
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 3.54,
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            3.54,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "lens",
+        "dur": 0.6,
+        "x": 540,
+        "y": 1100
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 90,
+          "y": 132,
+          "w": 360,
+          "t0": -0.33,
+          "dur": 0.4,
+          "fixed": true
+        },
+        {
+          "type": "icon",
+          "name": "ladder",
+          "x": 540,
+          "y": 1150,
+          "size": 620,
+          "colour": "blue",
+          "t0": -0.5,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 540,
+          "y": 860,
+          "size": 120,
+          "colour": "yellow",
+          "t0": 1.12,
+          "react": {
+            "type": "shake",
+            "t": 2.86,
+            "dur": 0.4,
+            "amp": 8
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "start": 3.54,
+      "end": 11.87,
+      "header": {
+        "left": "// seniors decide"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            8.33,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "blue"
+      },
+      "components": [
+        {
+          "type": "icon",
+          "name": "ladder",
+          "x": 540,
+          "y": 1150,
+          "size": 620,
+          "colour": "blue",
+          "t0": -0.2,
+          "sfx": false
+        },
+        {
+          "type": "tag",
+          "text": "Seniors decide",
+          "x": 90,
+          "y": 700,
+          "size": 44,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 1.99
+        },
+        {
+          "type": "tag",
+          "text": "Teams feel the pain",
+          "x": 90,
+          "y": 1530,
+          "size": 44,
+          "fill": "pink",
+          "colour": "ink",
+          "t0": 6.77
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 540,
+          "y": 900,
+          "size": 100,
+          "colour": "yellow",
+          "t0": 0.25
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 540,
+          "y": 1220,
+          "size": 100,
+          "colour": "pink",
+          "t0": 4.16
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "start": 11.87,
+      "end": 23.67,
+      "header": {
+        "left": "// start high"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            11.8,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "yellow"
+      },
+      "components": [
+        {
+          "type": "icon",
+          "name": "ladder",
+          "x": 540,
+          "y": 1150,
+          "size": 620,
+          "colour": "blue",
+          "t0": -0.2,
+          "sfx": false
+        },
+        {
+          "type": "tag",
+          "text": "Strategic → start high",
+          "x": 90,
+          "y": 690,
+          "size": 44,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 1.12
+        },
+        {
+          "type": "tag",
+          "text": "Daily tool → start with the team lead",
+          "x": 90,
+          "y": 1540,
+          "size": 44,
+          "fill": "pink",
+          "colour": "ink",
+          "t0": 3.29
+        },
+        {
+          "type": "connector",
+          "from": [
+            300,
+            760
+          ],
+          "to": [
+            520,
+            880
+          ],
+          "t0": 1.99
+        },
+        {
+          "type": "connector",
+          "from": [
+            300,
+            1530
+          ],
+          "to": [
+            520,
+            1240
+          ],
+          "t0": 4.16
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "start": 23.67,
+      "end": 29.82,
+      "header": {
+        "left": "// who cares most"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            6.15,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "fade",
+        "dur": 0.5
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "Start with who cares most",
+          "x": 90,
+          "y": 690,
+          "size": 56,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.1
+        },
+        {
+          "type": "icon",
+          "name": "ladder",
+          "x": 540,
+          "y": 1180,
+          "size": 560,
+          "colour": "blue",
+          "t0": -0.2,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 540,
+          "y": 1250,
+          "size": 140,
+          "colour": "pink",
+          "t0": 3.73,
+          "react": {
+            "type": "pulse",
+            "t": 5.47,
+            "dur": 0.5,
+            "amp": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "start": 29.82,
+      "end": 35.87,
+      "header": {
+        "left": "// tell us"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            6.05,
+            1,
+            0,
+            -10
+          ]
+        ]
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 230,
+          "y": 760,
+          "w": 620,
+          "t0": 0.1,
+          "dur": 0.6
+        },
+        {
+          "type": "button",
+          "text": "Comment",
+          "x": 540,
+          "y": 1090,
+          "size": 56,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 0.25,
+          "pressAt": 1.3
+        },
+        {
+          "type": "label",
+          "text": "Who do you reach first?",
+          "x": 540,
+          "y": 1260,
+          "size": 40,
+          "role": "ui",
+          "colour": "ink",
+          "align": "center",
+          "t0": 1.1
+        },
+        {
+          "type": "cursor",
+          "t0": 0.6,
+          "path": [
+            [
+              0.05,
+              820,
+              1480
+            ],
+            [
+              0.7,
+              575,
+              1110
+            ],
+            [
+              3,
+              575,
+              1110
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

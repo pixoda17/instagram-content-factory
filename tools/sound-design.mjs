@@ -170,7 +170,7 @@ export function build(runDir) {
   const pre = join(out, "mix-pre.wav");
   runOrThrow(ffmpeg, ["-v", "error", "-y", "-i", voice, "-i", join(out, "music-bed.wav"), "-i", join(out, "sfx-track.wav"), "-/filter_complex", join(out, "mix-graph.txt"),
     "-map", "[mixpre]", "-ar", String(SR), "-c:a", "pcm_s16le", pre, "-map", "[vostem]", "-c:a", "pcm_s16le", join(out, "stem-voice.wav"), "-map", "[bedstem]", "-c:a", "pcm_s16le", join(out, "stem-bed.wav")]);
-  runOrThrow(ffmpeg, ["-v", "error", "-y", "-i", pre, "-af", loudnormTwoPass(ffmpeg, pre), "-ar", String(SR), "-c:a", "pcm_s16le", join(out, "mix.wav")]);
+  runOrThrow(ffmpeg, ["-v", "error", "-y", "-i", pre, "-af", `${loudnormTwoPass(ffmpeg, pre)},apad,atrim=0:${total.toFixed(3)}`, "-ar", String(SR), "-c:a", "pcm_s16le", join(out, "mix.wav")]);
   if (sha(voice) !== voiceHash) throw new Error("the voice file changed during the mix (it must only be read)");
 
   const plan = { run: rel(pkg), voice_file: rel(voice), voice_sha256: voiceHash, total_s: total, music: { file: rel(join(out, "music-bed.wav")), source: "original, synthesised in this project with FFmpeg (tools/sound-design.mjs musicExpression)", licence: "owned by the project; no third-party material", bpm: 112, progression: "Am-F-C-G", sections: marks },

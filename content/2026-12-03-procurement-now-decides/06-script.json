@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-03-procurement-now-decides",
+    "created_at": "2026-11-26T10:40:39.148Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved).",
+      "Third-party statistic (verified): Forrester, The State of Business Buying 2026 (blog, Jan 21, 2026): Procurement professionals serve as decision-makers more than half the time (53%) in the average business buying cycle. Source line shown on screen."
+    ]
+  },
+  "result": {
+    "title": "Procurement now decides",
+    "hook_id": "CAL-2026-12-03-A",
+    "target_duration_s": 35,
+    "estimated_duration_s": 31.4,
+    "word_count": 71,
+    "main_message": "Bring procurement in early. Ask what they need to approve a new vendor, and send it before they ask.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "Procurement isn't just signing the purchase order anymore.",
+        "on_screen_text": "Procurement ≠ just paperwork",
+        "visual_ref": "2D: A 'Purchase order' card with a stamp; the card flips to read 'Decision-maker'",
+        "est_seconds": 3.8
+      },
+      {
+        "n": 2,
+        "purpose": "proof",
+        "voiceover": "According to Forrester, procurement is now a decision-maker in more than half of business buying cycles. 53%.",
+        "on_screen_text": "Procurement decides in 53% of buying cycles",
+        "visual_ref": "2D: Kinetic 53% fills a semicircle gauge; source line: Forrester, State of Business Buying 2026",
+        "est_seconds": 7.4
+      },
+      {
+        "n": 3,
+        "purpose": "tension",
+        "voiceover": "Most sellers meet them right at the end, when price is the only thing left to argue about.",
+        "on_screen_text": "Met at the end → only price is left",
+        "visual_ref": "2D: Timeline: the procurement card appears at the last step next to a price tag",
+        "est_seconds": 7.8
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "Bring procurement in early. Ask what they need to approve a new vendor, and send it before they ask.",
+        "on_screen_text": "Bring them in early · Ask what they need",
+        "visual_ref": "2D: The procurement card slides to the start of the timeline; a checklist ticks",
+        "est_seconds": 8.2
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "Follow for more on how B2B buying really works.",
+        "on_screen_text": "Follow for more",
+        "visual_ref": "2D: Follow button press; logo end card",
+        "est_seconds": 4.2
+      }
+    ],
+    "product_integration": "No product mention in the voiceover; Creamstack logo on the end card only (educational Reel).",
+    "benefits": [],
+    "claims": [],
+    "cta": {
+      "text": "Follow for more on how B2B buying really works.",
+      "objective": "reach"
+    },
+    "originality_checked": true
+  }
+}

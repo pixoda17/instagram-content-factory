@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-10-no-case-studies-dont-invent-them",
+    "created_at": "2026-11-27T05:02:19.658Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved)."
+    ]
+  },
+  "result": {
+    "title": "No case studies? Don't invent them",
+    "hook_id": "CAL-2026-12-10-B",
+    "target_duration_s": 35,
+    "estimated_duration_s": 31.4,
+    "word_count": 71,
+    "main_message": "Offer a small pilot with a clear goal. Explain exactly how you'll work. Show work you've actually done, even if it's your own. And be open that you're new. 'Here's how we'll prove it' is a promise you can keep.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "No case studies yet? Don't invent them. Do this instead.",
+        "on_screen_text": "No case studies? Don't invent them.",
+        "visual_ref": "2D: A fake quote card gets crossed out",
+        "est_seconds": 4.6
+      },
+      {
+        "n": 2,
+        "purpose": "tension",
+        "voiceover": "Made-up results get found out, and one fake number can cost you the deal.",
+        "on_screen_text": "One fake number can cost the deal",
+        "visual_ref": "2D: A number tag cracks",
+        "est_seconds": 6.2
+      },
+      {
+        "n": 3,
+        "purpose": "value",
+        "voiceover": "Offer a small pilot with a clear goal. Explain exactly how you'll work. Show work you've actually done, even if it's your own.",
+        "on_screen_text": "Pilot · Process · Real work",
+        "visual_ref": "2D: Three honest cards replace the crossed-out one",
+        "est_seconds": 9.8
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "And be open that you're new. 'Here's how we'll prove it' is a promise you can keep.",
+        "on_screen_text": "Here's how we'll prove it",
+        "visual_ref": "2D: A check appears on the pilot card",
+        "est_seconds": 7.4
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "Save this if you're just getting started.",
+        "on_screen_text": "Save if you're starting out",
+        "visual_ref": "2D: Save icon; logo end card",
+        "est_seconds": 3.4
+      }
+    ],
+    "product_integration": "No product mention in the voiceover; Creamstack logo on the end card only (educational Reel).",
+    "benefits": [],
+    "claims": [],
+    "cta": {
+      "text": "Save this if you're just getting started.",
+      "objective": "saves"
+    },
+    "originality_checked": true
+  }
+}

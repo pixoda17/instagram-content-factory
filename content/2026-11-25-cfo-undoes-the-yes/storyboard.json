@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "skill": "reel-builder",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-25-cfo-undoes-the-yes",
+    "created_at": "2026-11-26T10:30:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-25-cfo-undoes-the-yes/06-script.json",
+      "templates/motion/creamstack-editorial.json",
+      "tools/motion/engine.js"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Pure 2D: Canvas 2D motion engine (tools/motion); the isometric component and the 3D studio are not used.",
+      "Voice: ElevenLabs Dan (owner choice 2026-11-25).",
+      "Conceptual UI labelled Illustrative; statistics carry the G2 source on screen.",
+      "Scene durations set from the ElevenLabs narration word timings (whisper.cpp, corrected to measured speech onsets); voice 36.96 s + 0.94 s end hold.",
+      "v2 (owner feedback 2026-11-26): beats 1-5 and the CTA keep the approved ElevenLabs audio; beats 6-7 are a new ElevenLabs take (same voice and model) spliced in at measured silences, loudness-matched (-1.5 dB). Scenes 6-7 replace the old product scene."
+    ]
+  },
+  "result": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "total_duration_s": 46.35,
+    "audio": {
+      "voiceover": {
+        "mode": "tts",
+        "file": "content/2026-11-25-cfo-undoes-the-yes/assets/voice-elevenlabs-v2.wav"
+      },
+      "music": {
+        "note": "Original in-project music bed"
+      },
+      "ducking": true
+    },
+    "scenes": [
+      {
+        "n": 1,
+        "beat_ref": 1,
+        "duration_s": 4.35,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Deal card stamped APPROVED, CFO card overturns it",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Warm paper",
+        "action": "Stamp APPROVED on frame 0; CFO card enters; strike; REVERSED stamp",
+        "text_overlay": {
+          "text": "APPROVED → REVERSED · CFO",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "Your deal got a yes. Then the CFO said no.",
+        "transition_out": "zoom",
+        "sfx": "on animation events"
+      },
+      {
+        "n": 2,
+        "beat_ref": 2,
+        "duration_s": 8.4,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "49% + buyer dot grid",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Warm paper",
+        "action": "Big 49%; half the dots turn accent; source line",
+        "text_overlay": {
+          "text": "49% of buyers: CFO reversed an approved deal · Source: G2 2026 Buyer Behavior Report · 1,038 B2B decision-makers, June 2026",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "G2 surveyed over a thousand B2B buyers this year. 49% said their CFO reversed a deal the team had already approved.",
+        "transition_out": "crossfade",
+        "sfx": "on animation events"
+      },
+      {
+        "n": 3,
+        "beat_ref": 3,
+        "duration_s": 6.7,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Bar chart 31% → 46%",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Warm paper",
+        "action": "Bar 31%, second bar grows to 46%; finance chip joins",
+        "text_overlay": {
+          "text": "Finance involvement 31% → 46% · Source: G2 2026 Buyer Behavior Report · 1,038 B2B decision-makers, June 2026",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "And finance now joins far more decisions: up from 31% to 46% in a single year.",
+        "transition_out": "whip",
+        "sfx": "on animation events"
+      },
+      {
+        "n": 4,
+        "beat_ref": 4,
+        "duration_s": 2.75,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Champion card and finish line",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "pan_right",
+        "background": "Warm paper",
+        "action": "Champion check; the finish line slides to the sign-off card",
+        "text_overlay": {
+          "text": "A champion's yes isn't the finish line",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "So your champion's yes isn't the finish line.",
+        "transition_out": "slide_left",
+        "sfx": "on animation events"
+      },
+      {
+        "n": 5,
+        "beat_ref": 5,
+        "duration_s": 6.4,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Buying-group cards",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Warm paper",
+        "action": "Connectors draw to sign-off; Cost / Risk / Payback chips",
+        "text_overlay": {
+          "text": "Reach sign-off early · Cost · Risk · Payback",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "Reach the people who sign off early, and give finance its own reason to agree: cost, risk, payback.",
+        "transition_out": "zoom",
+        "sfx": "on animation events"
+      },
+      {
+        "n": 6,
+        "beat_ref": 6,
+        "duration_s": 5.05,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Sign-off cards merge into one prospect card; three empty contact slots",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Warm paper",
+        "action": "Prospect card forms; 'only the beginning' tag; three dashed slots draw on under 'the right way to reach them'",
+        "text_overlay": {
+          "text": "Finding the right prospect is only the beginning",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "Finding the right prospect is only the beginning. You also need the right way to reach them.",
+        "transition_out": "crossfade",
+        "sfx": "on animation events"
+      },
+      {
+        "n": 7,
+        "beat_ref": 7,
+        "duration_s": 8.65,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "LinkedIn, Email and Phone cards join into one lead profile",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Warm paper",
+        "action": "LinkedIn card slides in; Email card drops in like a notification; Phone card rings; connectors draw into a lead profile whose fields (Company, Job title, LinkedIn, Email, Phone) fill with placeholder bars and checks",
+        "text_overlay": {
+          "text": "LinkedIn: Find the right decision-makers. · Email: Discover professional email contacts. · Phone: Find available business contact numbers. · Lead profile: Company · Job title · LinkedIn · Email · Phone",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "Creamstack helps you find decision-makers on LinkedIn, plus professional emails and available business phone numbers, in one lead profile.",
+        "transition_out": "crossfade",
+        "sfx": "on animation events"
+      },
+      {
+        "n": 8,
+        "beat_ref": 8,
+        "duration_s": 4.05,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Logo + Save",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "pull_out",
+        "background": "Warm paper",
+        "action": "Logo reveal; Save pressed",
+        "text_overlay": {
+          "text": "Save this before your next deal reaches finance.",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "Save this before your next deal reaches finance.",
+        "transition_out": "none",
+        "sfx": "on animation events"
+      }
+    ],
+    "shots_to_film": [],
+    "ai_generated_footage": false
+  }
+}

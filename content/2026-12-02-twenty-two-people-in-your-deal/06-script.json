@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-02-twenty-two-people-in-your-deal",
+    "created_at": "2026-11-26T10:40:39.148Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved).",
+      "Third-party statistic (verified): Forrester, The State of Business Buying 2026 (blog, Jan 21, 2026): On average, 13 internal stakeholders and nine external participants influence buying decisions (nearly 18,000 buyers). Source line shown on screen."
+    ]
+  },
+  "result": {
+    "title": "22 people influence your deal",
+    "hook_id": "CAL-2026-12-02-A",
+    "target_duration_s": 35,
+    "estimated_duration_s": 34.6,
+    "word_count": 79,
+    "main_message": "Before your next pitch, list who uses it, who pays for it, who could block it, and who advises them from outside.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "Your deal has 22 people in it. You've probably met two.",
+        "on_screen_text": "22 people. You've met 2.",
+        "visual_ref": "2D: Two bright contact cards; twenty dim cards fade in around them",
+        "est_seconds": 5
+      },
+      {
+        "n": 2,
+        "purpose": "proof",
+        "voiceover": "Forrester's research with nearly 18,000 business buyers found that, on average, 13 people inside the company and nine outside it influence a buying decision.",
+        "on_screen_text": "13 inside + 9 outside = 22 influencers",
+        "visual_ref": "2D: Org chart grows node by node: 13 in a 'Company' frame, 9 outside it; source line: Forrester, State of Business Buying 2026",
+        "est_seconds": 10.6
+      },
+      {
+        "n": 3,
+        "purpose": "tension",
+        "voiceover": "If you only talk to one contact, everyone else hears about you second-hand.",
+        "on_screen_text": "Everyone else hears it second-hand",
+        "visual_ref": "2D: A message passes along a chain of cards and gets fainter at each step",
+        "est_seconds": 5.8
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "Before your next pitch, list who uses it, who pays for it, who could block it, and who advises them from outside.",
+        "on_screen_text": "Uses it · Pays for it · Could block it · Advises from outside",
+        "visual_ref": "2D: Four labels attach to nodes in the chart",
+        "est_seconds": 9.4
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "Save this, and map your biggest deal today.",
+        "on_screen_text": "Save it · Map your biggest deal",
+        "visual_ref": "2D: Save icon; logo end card",
+        "est_seconds": 3.8
+      }
+    ],
+    "product_integration": "No product mention in the voiceover; Creamstack logo on the end card only (educational Reel).",
+    "benefits": [],
+    "claims": [],
+    "cta": {
+      "text": "Save this, and map your biggest deal today.",
+      "objective": "shares"
+    },
+    "originality_checked": true
+  }
+}

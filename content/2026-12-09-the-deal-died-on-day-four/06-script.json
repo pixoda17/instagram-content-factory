@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-09-the-deal-died-on-day-four",
+    "created_at": "2026-11-27T05:02:19.658Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved).",
+      "Product UI is illustrative and labelled; contact values are placeholders; no 'direct' phone or 'verified' email wording."
+    ]
+  },
+  "result": {
+    "title": "The deal died on day four",
+    "hook_id": "CAL-2026-12-09-C",
+    "target_duration_s": 35,
+    "estimated_duration_s": 32.6,
+    "word_count": 74,
+    "main_message": "Creamstack runs multi-step sequences across LinkedIn and email, with conditions, so each next step is already planned. You decide the steps once. The sequence keeps going while you focus on the replies.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "The deal didn't die. You forgot to follow up on day four.",
+        "on_screen_text": "It didn't die. Day four was missed.",
+        "visual_ref": "2D: Calendar strip; day 4 lights up red",
+        "est_seconds": 5.4
+      },
+      {
+        "n": 2,
+        "purpose": "tension",
+        "voiceover": "Follow-ups slip when they live in your head or on a sticky note. A busy week is all it takes.",
+        "on_screen_text": "Follow-ups slip",
+        "visual_ref": "2D: Sticky note peels off a card and falls",
+        "est_seconds": 8.6
+      },
+      {
+        "n": 3,
+        "purpose": "product",
+        "voiceover": "Creamstack runs multi-step sequences across LinkedIn and email, with conditions, so each next step is already planned.",
+        "on_screen_text": "Multi-step sequences · LinkedIn + email · conditions",
+        "visual_ref": "2D: Illustrative sequence blocks with a condition diamond; label: Illustrative",
+        "est_seconds": 7.4
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "You decide the steps once. The sequence keeps going while you focus on the replies.",
+        "on_screen_text": "Decide once. Focus on replies.",
+        "visual_ref": "2D: Sequence runs along a timeline; reply bubbles appear",
+        "est_seconds": 6.6
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "See how it works. The link is in our profile.",
+        "on_screen_text": "Link in profile",
+        "visual_ref": "2D: Logo end card",
+        "est_seconds": 4.6
+      }
+    ],
+    "product_integration": "Beat 3: Creamstack runs multi-step sequences across LinkedIn and email, with conditions, so each next step is already planned.",
+    "benefits": [
+      {
+        "text": "Creamstack runs multi-step sequences across LinkedIn and email, with conditions",
+        "fact_ids": [
+          "F-CS-007"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "Creamstack runs multi-step sequences across LinkedIn and email, with conditions",
+        "fact_ids": [
+          "F-CS-007"
+        ]
+      }
+    ],
+    "cta": {
+      "text": "See how it works. The link is in our profile.",
+      "objective": "profile visits"
+    },
+    "originality_checked": true
+  }
+}

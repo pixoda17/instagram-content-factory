@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-04-buyers-choose-what-they-can-defend",
+    "created_at": "2026-11-26T10:40:39.148Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved).",
+      "Third-party statistic (verified): LinkedIn B2B Institute, Buyability research (coverage Nov 19, 2026): At 34%, decision defensibility was the leading driver of extreme confidence. Source line shown on screen."
+    ]
+  },
+  "result": {
+    "title": "Buyers choose what they can defend",
+    "hook_id": "CAL-2026-12-04-A",
+    "target_duration_s": 35,
+    "estimated_duration_s": 41,
+    "word_count": 95,
+    "main_message": "So give them the words: a short case they can forward, with the problem, the risk, the cost, and why you're the safe call.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "Buyers don't always pick the best product. They pick the one they can defend.",
+        "on_screen_text": "Not the best. The most defensible.",
+        "visual_ref": "2D: Two product cards; a shield forms around the second one",
+        "est_seconds": 6.2
+      },
+      {
+        "n": 2,
+        "purpose": "proof",
+        "voiceover": "LinkedIn's B2B Institute found that being able to defend the decision was the top driver of buyers feeling extremely confident, at 34%.",
+        "on_screen_text": "Defensibility: #1 driver of confidence (34%)",
+        "visual_ref": "2D: Ranked bars where 'Defensibility 34%' rises to the top; source line: LinkedIn B2B Institute",
+        "est_seconds": 9.4
+      },
+      {
+        "n": 3,
+        "purpose": "context",
+        "voiceover": "Your champion has to explain the choice to their boss, to finance and to the team, even if things go wrong.",
+        "on_screen_text": "Your champion has to explain it",
+        "visual_ref": "2D: The champion card faces three cards: Boss · Finance · Team",
+        "est_seconds": 9
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "So give them the words: a short case they can forward, with the problem, the risk, the cost, and why you're the safe call.",
+        "on_screen_text": "Problem · Risk · Cost · Why you",
+        "visual_ref": "2D: A one-page card assembles block by block and slides to the champion",
+        "est_seconds": 10.2
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "What do your buyers ask most before they sign? Tell us in the comments.",
+        "on_screen_text": "What do your buyers ask? Comment below",
+        "visual_ref": "2D: Comment bubble icon; logo end card",
+        "est_seconds": 6.2
+      }
+    ],
+    "product_integration": "No product mention in the voiceover; Creamstack logo on the end card only (educational Reel).",
+    "benefits": [],
+    "claims": [],
+    "cta": {
+      "text": "What do your buyers ask most before they sign? Tell us in the comments.",
+      "objective": "comments"
+    },
+    "originality_checked": true
+  }
+}

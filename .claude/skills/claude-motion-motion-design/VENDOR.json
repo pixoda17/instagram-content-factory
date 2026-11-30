@@ -1,0 +1,17 @@
+{
+  "name": "claude-motion-motion-design",
+  "source_repo": "https://github.com/VisualxIntelligence/motion-tools-and-skills",
+  "source_path": "skills/claude-motion/claude-motion-motion-design",
+  "commit": "69eb0c3d362d4740cacf7b619b1bdf40d3c2c752",
+  "vendored_at": "2026-11-25",
+  "licence": "MIT © 2026 whaleyxbt (upstream whaleyxbt/claude-motion @ e627941)",
+  "licence_file": "LICENSE",
+  "files": {
+    "SKILL.md": "55b7e45aa2a0b620520ed3c9e588678a555fe2005ecb1a0c5ed29915c78361e1",
+    "LICENSE": "ca02fba63bfcc89f475a8672dd852a220005a17325fc05d7f2299f5adf7f10a4"
+  },
+  "project_overrides": [
+    "Project rules in .claude/CLAUDE.md take precedence over this skill (₹0 budget, approvals, claims, honesty labels).",
+    "Taste rules apply to both the Remotion studio module and the Canvas motion engine."
+  ]
+}

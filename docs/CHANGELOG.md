@@ -1,4 +1,111 @@
 # Project changelog
+## 0.20.1 — 2026-11-27 — Read-only token verification
+
+- New `tools/publish/check-token.mjs`, used by `publisher.mjs check-token`. It checks:
+  - the token's type, validity and expiry, plus the three required permissions, using `debug_token` with the app access token;
+  - the Instagram account the token can use, from `/me/assigned_instagram_accounts` or, for Page tokens, from the Page's `instagram_business_account`;
+  - whether `IG_USER_ID` matches that account;
+  - the publishing quota.
+- Secrets are redacted from all output. The command no longer needs `IG_USER_ID` beforehand: it prints the correct ID.
+- `.env` was created with empty placeholders only. It is git-ignored.
+- Tests: `tests/check-token.test.mjs` (4).
+## 0.20.0 — 2026-11-27 — 10-day campaign; Unified Login for the publisher (not live)
+
+- **10-day campaign (27 Nov to 6 Dec 2026, 30 Reels):** `content/calendar-2026-11-27.json` and `config/campaign-2026-11-27.json`. A `content_date_map` points each slot at its approved script. The 30-day files are kept.
+- **Nine scripts for days 8–10:** approved, with storyboards.
+- **Publisher:**
+  - a slot report (`report` command) records every slot, and failed slots are reported, never skipped;
+  - critical errors auto-halt the campaign via the KILL file;
+  - a gate refuses videos over 25 Mbps or 300 MB.
+- **Motion renders:** capped at 20 Mbps peak, with 128 kbps AAC, to meet Meta's Reels spec.
+- **Unified Login:**
+  - new `tools/publish/meta-auth.mjs` (`login-url`, `listen`, `exchange`) with a one-time `state` check;
+  - the code is exchanged for a system-user token server to server, then `/me/assigned_instagram_accounts` is read;
+  - `.env` is written, and the secret and token are never printed.
+- `meta-client.mjs`: uploads to `rupload.facebook.com` now send `Authorization: OAuth <token>`, as Meta documents. Added `assignedInstagramAccounts()`.
+- `check-token` now verifies that `IG_USER_ID` is one of the token's assigned accounts.
+- The campaign schema's `login_path` accepts `unified_login`, which the 10-day config uses.
+- `.claude/settings.json`: Claude is also denied `meta-auth.mjs`.
+- Tests: new `tests/meta-auth.test.mjs`, and the publisher tests now cover the slot report, auto-halt and date map. The runbook is rewritten for Unified Login.
+## 0.19.0 — 2026-11-27 — Scheduled Instagram publisher (built, not live)
+
+- New `tools/publish/`:
+  - `publisher.mjs`: status, dry-run, check-token, run-slot, verify and insights;
+  - `eligibility.mjs`;
+  - `ledger.mjs`: hash-chained and idempotent;
+  - `meta-client.mjs`: Facebook Login for Business, resumable upload, token redaction;
+  - `mock-graph.mjs`.
+- Config: new `config/campaign-2026-12.json` and its schema (IST slots 09:00, 13:30 and 19:30; max 3 a day; `dry_run` true; Dan voice lock). `factory.config.schema.json` now allows `mode: "scheduled"` and `tts: "elevenlabs"`. The config values themselves are unchanged.
+- `tools/check-package.mjs`: a new `commercial_voice` result. It reports, separately from the package status, whether the voice is ElevenLabs Dan with a paid plan and a confirmed commercial licence. This keeps the CFO Reel's existing approval intact, while that Reel is correctly blocked from publishing.
+- `.claude/settings.json`: Claude is denied every live publisher command and `node --env-file`.
+- `tools/motion/render-motion.mjs`: silent previews may set `subtitles: null`. Final renders still refuse without voice-aligned captions, and a test covers this.
+- Tests: `tests/publish.test.mjs`, 13 tests run against a local fake Graph API.
+- Docs: `docs/PUBLISHER-RUNBOOK.md`, plus updates to BLUEPRINT and INSTAGRAM-INTEGRATION.
+## 0.18.0 — 2026-11-26 — December campaign preparation (2D)
+
+- 30-day, 90-Reel calendar (`content/calendar-2026-12-01.json`, `memory/content/calendar-2026-12-01.md`), with research in
+  `research/2026-11-26-campaign-trend-research.md`.
+- Week 1: 21 owner-approved scripts and claims checks, plus 21 storyboards (2D), in `content/2026-12-0[1-7]-*/`. The Dan
+  voice sample is approved; it is free-plan test-only audio.
+- `tools/motion/engine.js`: 12 generic 2D icons and shapes (shield, coin, warning, pen, clock, calendar, network,
+  composer, funnel, ladder, table, gate). No third-party logos. All of them are covered by the engine render test.
+- `tools/motion/browser.mjs`: DevTools calls now time out (120 s) and fail when the browser exits or the connection
+  closes. Before this, a browser that stopped answering left `npm test` hanging indefinitely.
+## 0.17.0 — 2026-11-25 — 3D Shortlist Reel; package gate for animation renders
+
+- New run `content/2026-11-25-shortlist-before-you-arrive` (owner-selected concept #1): 3D components in
+  `studio/src/library/shortlist.tsx` (Timeline3D, Extruded3DText, ShortlistCard3D, MessageFlight3D) and
+  `ShortlistReel` composition; final `output/reel.mp4` (34.08 s), caption package, claims, audit, QA.
+- `tools/check-package.mjs` now also accepts final reports from the motion engine (`reel-motion-report.json`) and the
+  studio (`reel-studio-report.json`): same checks (file hash, voice unchanged, voice-aligned captions); previews never count.
+- `ProductScene3D` takes an optional `cardY` (default unchanged).
+
+## 0.16.0 — 2026-11-25 — Remotion studio module (3D), vendored skills
+
+- Reference repos audited (`docs/GITHUB_INTEGRATION_PLAN.md`); Remotion used under the Free License per owner statement.
+- New `studio/` (Remotion + React Three Fiber) with 14 brand components, `studio/scripts/render.mjs` (local Edge,
+  ANGLE, D: temp, font proof, determinism), `tools/studio-reel.mjs` (factory integration), demo Reel run
+  `content/2026-11-25-studio-demo`.
+- 6 vendored skills with VENDOR.json; `check-skills` validates vendored skills (hashes, licence, no scripts).
+- Tests: 101 (new: vendor-skills, studio). Known: production voice occasionally transcribed as "Creme stack" by
+  whisper base.en (≈1 in 3 live runs); "Kreem stack" is an equally clean alternative spoken form if the owner hears it.
+
+## 0.15.0 — 2026-11-24 — Production voice, final motion renders, map components
+
+- **Production EN voice is now en-GB-RyanNeural** (owner choice 2026-11-24). `config/voice.json` + schema (Prabhat stays
+  allowed for earlier runs); audio-only pronunciation: "Creamstack" → "Cream stack", "One:"…"Five:" → softer pauses.
+  The live voice test now reads the configured voices. Note: the `creamstack-ai-voice` skill text still names Prabhat —
+  updating an active skill's text goes through the skill-evolution approval flow.
+- **Motion renderer `--final`**: writes `output/reel.mp4` + `reel-motion-report.json`, versions any existing reel,
+  refuses sandbox voices, captions from a different voice file, missing audio or partial renders (tested).
+- **Engine v2 components:** map (draw-on roads/river/districts), pin (drop + pulse), ring (radius keyframes, dashed),
+  dots (narrowing audience field), shape, isometric building (grow + fold), icons (building, person, people, target,
+  cluster, flag), fixed layer, camera keyframes, lens and fade transitions; all in the live engine test.
+- `sfx-mix.mjs --duration`; spec theme overrides; style board; Phase 1 audit + competitor research; Phase 2 creative
+  direction; new Reel "5 ways to find better B2B prospects" (final render awaiting approval).
+
+## 0.14.0 — 2026-11-24 — Editorial motion-graphics system
+
+- **Reference analysis:** `docs/REFERENCE_STYLE_ANALYSIS.md` (measured scene-by-scene breakdown of the owner's reference
+  Reel, audit of why the FFmpeg renderer looked generic, style-test comparison and remaining gaps). The reference
+  file stays local (git-ignored).
+- **New renderer:** `tools/motion/` — Canvas 2D engine (`engine.js`) drawn in the locally installed Edge/Chrome in
+  headless mode over the DevTools protocol (`browser.mjs`, Node's built-in WebSocket; no packages, downloads or
+  network), frames piped to FFmpeg (`render-motion.mjs`). Components: paper texture + marks, header labels with live
+  values, voice-timed headline captions with emphasis/strike, characters with reactions, cards/windows, bubbles,
+  search field, tags (hanging/swinging), stamps, connectors, progress, cursor, icons, logo reveal, CTA button, big
+  text, groups, stage scale; transitions blinds / diagonal wipe / push / dip. Each has t0, dur, x, y, scale, ease,
+  style. Text is validated against the approved script; minimum text size 28 px; fonts hash-checked and proven loaded.
+- **Sound on animation events:** `tools/motion/sfx-mix.mjs` places the project's own SFX on engine events, ducks the
+  original music bed under the voice, normalises to −14 LUFS.
+- **Template:** `templates/motion/creamstack-editorial.json` (paper, ink, terracotta structure accent, exact logo colours).
+  Satoshi Bold Italic added to `tools/fonts.lock.json` (same verified download).
+- **Also in this round:** voice auditions v3 (`research/voice-auditions/v3/`), sandbox voice builds
+  (`voice-config.json` only inside a `sandbox/` folder), box-free karaoke subtitles option, libass font-selection proof
+  and drawtext font usage in FFmpeg render reports, `creamstack-editorial` FFmpeg template, sound-design mix padded to
+  the exact timeline length. Production voice, script, approved files and earlier previews unchanged.
+- Tests: 90 (new `tests/motion.test.mjs` incl. a live engine test that renders every component).
+
 
 ## 0.13.0 — 2026-11-23 — Brand fonts
 - Downloaded DM Sans (Bold, Medium; OFL 1.1; checksums verified against GitHub) and Satoshi (Fontshare zip; ITF

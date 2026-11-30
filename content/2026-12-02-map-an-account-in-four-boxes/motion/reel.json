@@ -1,0 +1,695 @@
+{
+  "$comment": "Week 1 SILENT PREVIEW (2026-12-02-map-an-account-in-four-boxes). Pure 2D Canvas engine. Provisional timing (2.3 words/s); re-time to the Dan narration before any final render. No captions (no voice yet).",
+  "template": "creamstack-editorial",
+  "storyboard": "content/2026-12-02-map-an-account-in-four-boxes/storyboard.json",
+  "subtitles": null,
+  "from": 0,
+  "duration": 33.27,
+  "theme": {
+    "accent": "#2F7FD8",
+    "accentText": "#0062CC",
+    "named": {
+      "accent": "#2F7FD8",
+      "accentText": "#0062CC"
+    }
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 3.54,
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            3.54,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "lens",
+        "dur": 0.6,
+        "x": 540,
+        "y": 1100
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 90,
+          "y": 132,
+          "w": 360,
+          "t0": -0.33,
+          "dur": 0.4,
+          "fixed": true
+        },
+        {
+          "type": "icon",
+          "name": "pen",
+          "x": 820,
+          "y": 820,
+          "size": 160,
+          "colour": "blue",
+          "t0": -0.4,
+          "sfx": false
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 305,
+          "y": 1090,
+          "w": 430,
+          "h": 380,
+          "r": 18,
+          "fill": "#FFFFFF",
+          "lw": 4,
+          "shadow": 0,
+          "enter": "pop",
+          "dur": 0.35,
+          "t0": 0.25,
+          "sfx": "draw"
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 775,
+          "y": 1090,
+          "w": 430,
+          "h": 380,
+          "r": 18,
+          "fill": "#FFFFFF",
+          "lw": 4,
+          "shadow": 0,
+          "enter": "pop",
+          "dur": 0.35,
+          "t0": 0.43,
+          "sfx": false
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 305,
+          "y": 1510,
+          "w": 430,
+          "h": 380,
+          "r": 18,
+          "fill": "#FFFFFF",
+          "lw": 4,
+          "shadow": 0,
+          "enter": "pop",
+          "dur": 0.35,
+          "t0": 0.61,
+          "sfx": false
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 775,
+          "y": 1510,
+          "w": 430,
+          "h": 380,
+          "r": 18,
+          "fill": "#FFFFFF",
+          "lw": 4,
+          "shadow": 0,
+          "enter": "pop",
+          "dur": 0.35,
+          "t0": 0.79,
+          "sfx": false
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "start": 3.54,
+      "end": 10.13,
+      "header": {
+        "left": "// 4 boxes"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            6.59,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "blue"
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "4 boxes = 4 people",
+          "x": 90,
+          "y": 690,
+          "size": 56,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.1
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 305,
+          "y": 1090,
+          "w": 430,
+          "h": 380,
+          "r": 18,
+          "fill": "#DCEBFF",
+          "lw": 4,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.3,
+          "t0": 0.2,
+          "sfx": false
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 775,
+          "y": 1090,
+          "w": 430,
+          "h": 380,
+          "r": 18,
+          "fill": "#FFF3C9",
+          "lw": 4,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.3,
+          "t0": 0.45,
+          "sfx": false
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 305,
+          "y": 1510,
+          "w": 430,
+          "h": 380,
+          "r": 18,
+          "fill": "#FFE1E4",
+          "lw": 4,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.3,
+          "t0": 0.7,
+          "sfx": false
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 775,
+          "y": 1510,
+          "w": 430,
+          "h": 380,
+          "r": 18,
+          "fill": "#FFFFFF",
+          "lw": 4,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.3,
+          "t0": 0.95,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 305,
+          "y": 1090,
+          "size": 140,
+          "colour": "white",
+          "t0": 2.86
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 775,
+          "y": 1090,
+          "size": 140,
+          "colour": "white",
+          "t0": 2.98
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 305,
+          "y": 1510,
+          "size": 140,
+          "colour": "white",
+          "t0": 3.0999999999999996
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 775,
+          "y": 1510,
+          "size": 140,
+          "colour": "white",
+          "t0": 3.2199999999999998
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "start": 10.13,
+      "end": 21.5,
+      "header": {
+        "left": "// 4 people"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            11.37,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "yellow"
+      },
+      "components": [
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 305,
+          "y": 1090,
+          "w": 430,
+          "h": 380,
+          "r": 18,
+          "fill": "#FFFFFF",
+          "lw": 4,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.2,
+          "t0": -0.3,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 305,
+          "y": 1040,
+          "size": 150,
+          "colour": "blue",
+          "t0": 0.68
+        },
+        {
+          "type": "label",
+          "text": "User",
+          "x": 305,
+          "y": 1190,
+          "size": 42,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 0.68,
+          "align": "center"
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 775,
+          "y": 1090,
+          "w": 430,
+          "h": 380,
+          "r": 18,
+          "fill": "#FFFFFF",
+          "lw": 4,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.2,
+          "t0": -0.3,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "flag",
+          "x": 775,
+          "y": 1040,
+          "size": 150,
+          "colour": "yellow",
+          "t0": 4.16
+        },
+        {
+          "type": "label",
+          "text": "Champion",
+          "x": 775,
+          "y": 1190,
+          "size": 42,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 4.16,
+          "align": "center"
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 305,
+          "y": 1510,
+          "w": 430,
+          "h": 380,
+          "r": 18,
+          "fill": "#FFFFFF",
+          "lw": 4,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.2,
+          "t0": -0.3,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "coin",
+          "x": 305,
+          "y": 1460,
+          "size": 150,
+          "colour": "yellow",
+          "t0": 6.34
+        },
+        {
+          "type": "label",
+          "text": "Budget owner",
+          "x": 305,
+          "y": 1610,
+          "size": 42,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 6.34,
+          "align": "center"
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 775,
+          "y": 1510,
+          "w": 430,
+          "h": 380,
+          "r": 18,
+          "fill": "#FFFFFF",
+          "lw": 4,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.2,
+          "t0": -0.3,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "warning",
+          "x": 775,
+          "y": 1460,
+          "size": 150,
+          "colour": "pink",
+          "t0": 8.95
+        },
+        {
+          "type": "label",
+          "text": "Blocker",
+          "x": 775,
+          "y": 1610,
+          "size": 42,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 8.95,
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "start": 21.5,
+      "end": 27.22,
+      "header": {
+        "left": "// empty box"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            5.72,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "fade",
+        "dur": 0.5
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "Empty box = next conversation",
+          "x": 90,
+          "y": 690,
+          "size": 50,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.1
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 305,
+          "y": 1090,
+          "w": 430,
+          "h": 380,
+          "r": 18,
+          "fill": "#FFFFFF",
+          "lw": 4,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.2,
+          "t0": -0.2,
+          "sfx": false
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 775,
+          "y": 1090,
+          "w": 430,
+          "h": 380,
+          "r": 18,
+          "fill": "#FFFFFF",
+          "lw": 4,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.2,
+          "t0": -0.2,
+          "sfx": false
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 305,
+          "y": 1510,
+          "w": 430,
+          "h": 380,
+          "r": 18,
+          "fill": "#FFFFFF",
+          "lw": 4,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.2,
+          "t0": -0.2,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 305,
+          "y": 1090,
+          "size": 130,
+          "colour": "blue",
+          "t0": -0.2,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "flag",
+          "x": 775,
+          "y": 1090,
+          "size": 130,
+          "colour": "yellow",
+          "t0": -0.2,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "coin",
+          "x": 305,
+          "y": 1510,
+          "size": 130,
+          "colour": "yellow",
+          "t0": -0.2,
+          "sfx": false
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 775,
+          "y": 1510,
+          "w": 430,
+          "h": 380,
+          "r": 18,
+          "fill": "#FFFFFF",
+          "lw": 4,
+          "shadow": 0,
+          "dashed": true,
+          "enter": "fade",
+          "dur": 0.2,
+          "t0": -0.2,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "question",
+          "x": 775,
+          "y": 1510,
+          "size": 150,
+          "colour": "accent",
+          "t0": 1.99,
+          "react": {
+            "type": "pulse",
+            "t": 3.73,
+            "dur": 0.5,
+            "amp": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "start": 27.22,
+      "end": 33.27,
+      "header": {
+        "left": "// save this"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            6.05,
+            1,
+            0,
+            -10
+          ]
+        ]
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 230,
+          "y": 760,
+          "w": 620,
+          "t0": 0.1,
+          "dur": 0.6
+        },
+        {
+          "type": "button",
+          "text": "Save",
+          "x": 540,
+          "y": 1090,
+          "size": 56,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 0.25,
+          "pressAt": 1.3
+        },
+        {
+          "type": "label",
+          "text": "and fill it in for your biggest deal",
+          "x": 540,
+          "y": 1260,
+          "size": 40,
+          "role": "ui",
+          "colour": "ink",
+          "align": "center",
+          "t0": 1.1
+        },
+        {
+          "type": "cursor",
+          "t0": 0.6,
+          "path": [
+            [
+              0.05,
+              820,
+              1480
+            ],
+            [
+              0.7,
+              575,
+              1110
+            ],
+            [
+              3,
+              575,
+              1110
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

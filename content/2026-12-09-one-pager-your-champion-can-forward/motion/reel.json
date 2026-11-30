@@ -1,0 +1,486 @@
+{
+  "$comment": "Week 1 SILENT PREVIEW (2026-12-09-one-pager-your-champion-can-forward). Pure 2D Canvas engine. Provisional timing (2.3 words/s); re-time to the Dan narration before any final render. No captions (no voice yet).",
+  "template": "creamstack-editorial",
+  "storyboard": "content/2026-12-09-one-pager-your-champion-can-forward/storyboard.json",
+  "subtitles": null,
+  "from": 0,
+  "duration": 36.32,
+  "theme": {
+    "accent": "#2F7FD8",
+    "accentText": "#0062CC",
+    "named": {
+      "accent": "#2F7FD8",
+      "accentText": "#0062CC"
+    }
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 5.72,
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            5.72,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "lens",
+        "dur": 0.6,
+        "x": 540,
+        "y": 1100
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 90,
+          "y": 132,
+          "w": 360,
+          "t0": -0.33,
+          "dur": 0.4,
+          "fixed": true
+        },
+        {
+          "type": "icon",
+          "name": "gate",
+          "x": 760,
+          "y": 1050,
+          "size": 360,
+          "colour": "blue",
+          "t0": -0.5,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 300,
+          "y": 1050,
+          "size": 180,
+          "colour": "yellow",
+          "t0": 0.68
+        },
+        {
+          "type": "label",
+          "text": "Selling when you're not in the room",
+          "x": 90,
+          "y": 1450,
+          "size": 46,
+          "role": "head",
+          "colour": "ink",
+          "t0": 5.03
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "start": 5.72,
+      "end": 13.18,
+      "header": {
+        "left": "// from memory"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            7.46,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "blue"
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "From memory",
+          "x": 90,
+          "y": 690,
+          "size": 56,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.1
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 540,
+          "y": 900,
+          "size": 160,
+          "colour": "yellow",
+          "t0": 0
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 240,
+          "y": 1300,
+          "size": 130,
+          "colour": "white",
+          "t0": 4.16
+        },
+        {
+          "type": "connector",
+          "from": [
+            540,
+            980
+          ],
+          "to": [
+            240,
+            1220
+          ],
+          "t0": 4.16,
+          "dashed": true
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 540,
+          "y": 1300,
+          "size": 130,
+          "colour": "white",
+          "t0": 4.6
+        },
+        {
+          "type": "connector",
+          "from": [
+            540,
+            980
+          ],
+          "to": [
+            540,
+            1220
+          ],
+          "t0": 4.6,
+          "dashed": true
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 840,
+          "y": 1300,
+          "size": 130,
+          "colour": "white",
+          "t0": 5.9
+        },
+        {
+          "type": "connector",
+          "from": [
+            540,
+            980
+          ],
+          "to": [
+            840,
+            1220
+          ],
+          "t0": 5.9,
+          "dashed": true
+        },
+        {
+          "type": "label",
+          "text": "from memory",
+          "x": 400,
+          "y": 1500,
+          "size": 40,
+          "role": "ui",
+          "colour": "accentText",
+          "t0": 6.77
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "start": 13.18,
+      "end": 23.68,
+      "header": {
+        "left": "// one page"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            10.5,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "yellow"
+      },
+      "components": [
+        {
+          "type": "card",
+          "x": 240,
+          "y": 760,
+          "w": 600,
+          "h": 820,
+          "header": "ink",
+          "dots": true,
+          "t0": -0.1,
+          "dur": 0.45,
+          "lines": []
+        },
+        {
+          "type": "tag",
+          "text": "Problem",
+          "x": 300,
+          "y": 880,
+          "size": 44,
+          "fill": "blue",
+          "colour": "ink",
+          "t0": 3.73
+        },
+        {
+          "type": "tag",
+          "text": "Outcome",
+          "x": 300,
+          "y": 1000,
+          "size": 44,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 5.9
+        },
+        {
+          "type": "tag",
+          "text": "Cost",
+          "x": 300,
+          "y": 1120,
+          "size": 44,
+          "fill": "pink",
+          "colour": "ink",
+          "t0": 6.77
+        },
+        {
+          "type": "tag",
+          "text": "Risk",
+          "x": 300,
+          "y": 1240,
+          "size": 44,
+          "fill": "white",
+          "colour": "ink",
+          "t0": 7.64
+        },
+        {
+          "type": "tag",
+          "text": "Proof",
+          "x": 300,
+          "y": 1360,
+          "size": 44,
+          "fill": "blue",
+          "colour": "ink",
+          "t0": 9.82
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "start": 23.68,
+      "end": 32.01,
+      "header": {
+        "left": "// two minutes to read"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            8.33,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "fade",
+        "dur": 0.5
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "Two minutes to read",
+          "x": 90,
+          "y": 690,
+          "size": 56,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.1
+        },
+        {
+          "type": "icon",
+          "name": "clock",
+          "x": 280,
+          "y": 1050,
+          "size": 220,
+          "colour": "accent",
+          "t0": 3.29
+        },
+        {
+          "type": "card",
+          "x": 500,
+          "y": 820,
+          "w": 400,
+          "h": 520,
+          "header": "ink",
+          "dots": true,
+          "t0": 0.2,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 40,
+              "y": 110,
+              "w": 300,
+              "h": 20
+            },
+            {
+              "x": 40,
+              "y": 150,
+              "w": 220,
+              "h": 16
+            }
+          ]
+        },
+        {
+          "type": "icon",
+          "name": "gate",
+          "x": 700,
+          "y": 1500,
+          "size": 160,
+          "colour": "blue",
+          "t0": 7.21
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "start": 32.01,
+      "end": 36.32,
+      "header": {
+        "left": "// save this"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            4.31,
+            1,
+            0,
+            -10
+          ]
+        ]
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 230,
+          "y": 760,
+          "w": 620,
+          "t0": 0.1,
+          "dur": 0.6
+        },
+        {
+          "type": "button",
+          "text": "Save",
+          "x": 540,
+          "y": 1090,
+          "size": 56,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 0.25,
+          "pressAt": 1.3
+        },
+        {
+          "type": "label",
+          "text": "for your next deal",
+          "x": 540,
+          "y": 1260,
+          "size": 40,
+          "role": "ui",
+          "colour": "ink",
+          "align": "center",
+          "t0": 1.1
+        },
+        {
+          "type": "cursor",
+          "t0": 0.6,
+          "path": [
+            [
+              0.05,
+              820,
+              1480
+            ],
+            [
+              0.7,
+              575,
+              1110
+            ],
+            [
+              3,
+              575,
+              1110
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

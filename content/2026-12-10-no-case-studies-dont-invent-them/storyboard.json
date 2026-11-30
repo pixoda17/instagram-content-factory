@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "skill": "reel-builder",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-10-no-case-studies-dont-invent-them",
+    "created_at": "2026-11-27T05:07:35.215Z",
+    "status": "partial",
+    "inputs_used": [
+      "content/2026-12-10-no-case-studies-dont-invent-them/06-script.json (approved, hash checked)",
+      "memory/brand/marketing-guidelines.md",
+      "templates/video/creamstack-editorial.json",
+      "tools/motion (2D engine components)"
+    ],
+    "missing_inputs": [
+      "ElevenLabs voiceover under a paid plan with commercial rights (Dan, approved sample delivery)"
+    ],
+    "warnings": [
+      "Provisional timing at 2.3 words/s (approved Dan sample pace); scenes are re-timed to the real narration before render.",
+      "Animation-first: no footage, no screen recordings, no 3D."
+    ]
+  },
+  "result": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "total_duration_s": 34.57,
+    "audio": {
+      "voiceover": {
+        "mode": "tts"
+      },
+      "music": {
+        "note": "Original in-project music bed (tools/sound-design.mjs), ducked under the voice"
+      },
+      "ducking": true
+    },
+    "scenes": [
+      {
+        "n": 1,
+        "beat_ref": 1,
+        "duration_s": 4.85,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "A fake quote card gets crossed out",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Warm paper with subtle grain",
+        "action": "A fake quote card gets crossed out",
+        "text_overlay": {
+          "text": "No case studies? Don't invent them.",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "No case studies yet? Don't invent them. Do this instead.",
+        "transition_out": "slide_up",
+        "sfx": "whoosh in, soft slam on the key word"
+      },
+      {
+        "n": 2,
+        "beat_ref": 2,
+        "duration_s": 6.59,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "A number tag cracks",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "pan_left",
+        "background": "Warm paper with subtle grain",
+        "action": "A number tag cracks",
+        "text_overlay": {
+          "text": "One fake number can cost the deal",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Made-up results get found out, and one fake number can cost you the deal.",
+        "transition_out": "slide_left",
+        "sfx": "low thud"
+      },
+      {
+        "n": 3,
+        "beat_ref": 3,
+        "duration_s": 10.5,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Three honest cards replace the crossed-out one",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Warm paper with subtle grain",
+        "action": "Three honest cards replace the crossed-out one",
+        "text_overlay": {
+          "text": "Pilot · Process · Real work",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Offer a small pilot with a clear goal. Explain exactly how you'll work. Show work you've actually done, even if it's your own.",
+        "transition_out": "whip",
+        "sfx": "pop per chip / card"
+      },
+      {
+        "n": 4,
+        "beat_ref": 4,
+        "duration_s": 7.89,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "A check appears on the pilot card",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Warm paper with subtle grain",
+        "action": "A check appears on the pilot card",
+        "text_overlay": {
+          "text": "Here's how we'll prove it",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "And be open that you're new. 'Here's how we'll prove it' is a promise you can keep.",
+        "transition_out": "crossfade",
+        "sfx": "pop per chip / card"
+      },
+      {
+        "n": 5,
+        "beat_ref": 5,
+        "duration_s": 4.74,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Save icon",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "zoom_out",
+        "background": "Warm paper with subtle grain",
+        "action": "Save icon; logo end card",
+        "text_overlay": {
+          "text": "Save if you're starting out",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Save this if you're just getting started.",
+        "transition_out": "none",
+        "sfx": "click on Save / Follow, brand reveal"
+      }
+    ],
+    "shots_to_film": [],
+    "ai_generated_footage": false
+  }
+}

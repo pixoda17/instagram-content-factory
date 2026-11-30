@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-04-reach-a-second-contact-politely",
+    "created_at": "2026-11-26T10:40:39.148Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved)."
+    ]
+  },
+  "result": {
+    "title": "Reach a second contact politely",
+    "hook_id": "CAL-2026-12-04-B",
+    "target_duration_s": 35,
+    "estimated_duration_s": 33.8,
+    "word_count": 77,
+    "main_message": "Tell your champion first. Something like: \"I'd like to loop in finance, so you don't have to carry this alone.\" Then give the new contact their own reason to care, and keep both conversations consistent.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "Emailing a second person at the account? Don't go behind your champion.",
+        "on_screen_text": "Don't go behind your champion",
+        "visual_ref": "2D: A second contact card appears; a dotted line sneaks around the champion card and turns red",
+        "est_seconds": 5.4
+      },
+      {
+        "n": 2,
+        "purpose": "tension",
+        "voiceover": "If they hear about it from someone else, you can lose the one person who was on your side.",
+        "on_screen_text": "You lose your ally",
+        "visual_ref": "2D: The champion card dims",
+        "est_seconds": 8.2
+      },
+      {
+        "n": 3,
+        "purpose": "value",
+        "voiceover": "Tell your champion first. Something like: \"I'd like to loop in finance, so you don't have to carry this alone.\"",
+        "on_screen_text": "Tell your champion first",
+        "visual_ref": "2D: The line reroutes through the champion card and turns blue; the quoted line types on screen",
+        "est_seconds": 8.6
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "Then give the new contact their own reason to care, and keep both conversations consistent.",
+        "on_screen_text": "Their own reason · One consistent story",
+        "visual_ref": "2D: Two message cards with matching key points highlighted",
+        "est_seconds": 6.6
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "Save this for your next deal with more than one person.",
+        "on_screen_text": "Save it",
+        "visual_ref": "2D: Save icon; logo end card",
+        "est_seconds": 5
+      }
+    ],
+    "product_integration": "No product mention in the voiceover; Creamstack logo on the end card only (educational Reel).",
+    "benefits": [],
+    "claims": [],
+    "cta": {
+      "text": "Save this for your next deal with more than one person.",
+      "objective": "saves"
+    },
+    "originality_checked": true
+  }
+}

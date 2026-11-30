@@ -86,15 +86,40 @@ export function parseSrt(text) {
   });
 }
 
-/** ASS for burn-in, styled from the template's subtitle block. */
-export function toAss(cues, style, { width = 1080, height = 1920 } = {}) {
+/**
+ * Karaoke text for one cue: every word gets {\k<centiseconds>} so it changes from the secondary to the primary
+ * colour exactly when it is spoken. Cue start/end times are unchanged. Returns null if the words don't line up.
+ */
+export function karaokeText(cue, words) {
+  const tokens = cue.text.split(/(\s+)/);
+  const ws = tokens.filter((x) => x.trim());
+  const i0 = words.findIndex((w, i) => Math.abs(w.start - cue.start) < 0.002 && ws.every((x, k) => words[i + k]?.text === x));
+  if (i0 < 0) return null;
+  let at = cue.start, k = 0, out = "";
+  for (const tok of tokens) {
+    if (!tok.trim()) { out += tok.includes("\n") ? "\\N" : " "; continue; }
+    const w = words[i0 + k++];
+    const lead = Math.max(0, Math.round((w.start - at) * 100));
+    const next = words[i0 + k]?.start ?? w.end;
+    const dur = Math.max(1, Math.round((Math.min(next, cue.end) - w.start) * 100));
+    out += (lead ? `{\\k${lead}}` : "") + `{\\k${dur}}` + tok.replace(/[{}]/g, "");
+    at += (lead + dur) / 100;
+  }
+  return out;
+}
+
+/** ASS for burn-in, styled from the template's subtitle block (optional spoken-word highlight from word timings). */
+export function toAss(cues, style, { width = 1080, height = 1920, words = null } = {}) {
   const s = { font: "Arial", size: 60, primary: "&H00FFFFFF", outline_colour: "&H00000000", back: "&H64000000", bold: 1, outline: 4, shadow: 1, margin_v: 480, margin_h: 80, border_style: 1, ...style };
+  const kara = Boolean(s.karaoke && words?.length);
+  const pre = s.blur ? `{\\blur${s.blur}}` : "";
+  const body = (c) => (kara ? karaokeText(c, words) : null) ?? c.text.replace(/[{}]/g, "").replace(/\n/g, "\\N");
   const t = (x) => ts(x, ".").replace(/^0/, "").slice(0, -1); // H:MM:SS.cc
   return `[Script Info]\nScriptType: v4.00+\nPlayResX: ${width}\nPlayResY: ${height}\nWrapStyle: 2\n\n[V4+ Styles]\n` +
     "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n" +
-    `Style: Sub,${s.font},${s.size},${s.primary},${s.primary},${s.outline_colour},${s.back},${s.bold},0,0,0,100,100,0,0,${s.border_style},${s.outline},${s.shadow},2,${s.margin_h},${s.margin_h},${s.margin_v},1\n\n` +
+    `Style: Sub,${s.font},${s.size},${s.primary},${kara ? (s.secondary ?? s.primary) : s.primary},${s.outline_colour},${s.back},${s.bold},0,0,0,100,100,0,0,${s.border_style},${s.outline},${s.shadow},2,${s.margin_h},${s.margin_h},${s.margin_v},1\n\n` +
     "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n" +
-    cues.map((c) => `Dialogue: 0,${t(c.start)},${t(c.end)},Sub,,0,0,0,,${c.text.replace(/[{}]/g, "").replace(/\n/g, "\\N")}`).join("\n") + "\n";
+    cues.map((c) => `Dialogue: 0,${t(c.start)},${t(c.end)},Sub,,0,0,0,,${pre}${body(c)}`).join("\n") + "\n";
 }
 
 /**
@@ -131,7 +156,9 @@ export function checkCues(cues, { rules = DEFAULT_RULES, videoDuration = null, w
       while (wi < words.length && words[wi].text !== first) wi++;
       if (wi >= words.length) { flag("fail", `cue text "${first}…" not found in aligned words`); break; }
       maxOffset = Math.max(maxOffset, Math.abs(c.start - words[wi].start));
-      wi++;
+      // Step past this cue's own words, so a common first word ("the", "you") in the next cue is matched to its own
+      // occurrence, not an earlier one inside this cue.
+      wi += Math.max(1, c.text.replace(/\n/g, " ").split(" ").filter(Boolean).length);
     }
     if (maxOffset > rules.sync_tolerance_s) flag("fail", `cue start up to ${maxOffset.toFixed(3)} s away from the spoken word (max ${rules.sync_tolerance_s})`);
   }

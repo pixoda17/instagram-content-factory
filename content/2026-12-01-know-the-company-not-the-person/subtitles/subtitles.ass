@@ -1,0 +1,24 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Segoe UI,58,&H00FFFFFF,&H00FFFFFF,&H66000000,&H00000000,1,0,0,0,100,100,0,0,3,14,0,2,80,80,480,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:02.23,Sub,,0,0,0,,You know the company\Nyou want to sell to.
+Dialogue: 0,0:00:02.25,0:00:04.74,Sub,,0,0,0,,You don't know who to ask.
+Dialogue: 0,0:00:04.76,0:00:09.28,Sub,,0,0,0,,So you message whoever you find\Nfirst, and it goes nowhere.
+Dialogue: 0,0:00:09.30,0:00:11.53,Sub,,0,0,0,,Start with the\Nrole, not the name:
+Dialogue: 0,0:00:11.55,0:00:14.97,Sub,,0,0,0,,the seniority, the\Ndepartment, the location.
+Dialogue: 0,0:00:14.99,0:00:16.70,Sub,,0,0,0,,Creamstack's People\NPrompt Search
+Dialogue: 0,0:00:16.72,0:00:18.38,Sub,,0,0,0,,lets you filter by seniority,
+Dialogue: 0,0:00:18.40,0:00:22.04,Sub,,0,0,0,,industry and location\Nto find decision-makers.
+Dialogue: 0,0:00:22.06,0:00:23.40,Sub,,0,0,0,,Now your first message goes to
+Dialogue: 0,0:00:23.42,0:00:26.21,Sub,,0,0,0,,someone who can\Nactually say yes.
+Dialogue: 0,0:00:26.23,0:00:27.37,Sub,,0,0,0,,See how it works.
+Dialogue: 0,0:00:27.39,0:00:28.93,Sub,,0,0,0,,The link is in our profile.

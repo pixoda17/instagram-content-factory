@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "skill": "claims-guard",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-25-shortlist-before-you-arrive",
+    "created_at": "2026-11-25T15:30:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-25-shortlist-before-you-arrive/10-caption.json",
+      "memory/products/creamstack.md",
+      "shared/rules/claims-policy.md",
+      "6sense 2026 B2B Buyer Experience Report findings (6sense.com, 2026-11-05)"
+    ],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "target": "content/2026-11-25-shortlist-before-you-arrive/10-caption.json",
+    "product_slug": "creamstack",
+    "verdict": "pass",
+    "claims": [
+      {
+        "text": "on an average ten-month journey, buyers don't contact sellers until month six",
+        "location": "captions A, B, C",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Same wording as the 6sense findings blog; source named in every variant. 6sense 2026 B2B Buyer Experience Report findings (6sense.com, 2026-11-05)"
+      },
+      {
+        "text": "The early favourite wins 82% of deals",
+        "location": "captions A, B, C",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "6sense: the pre-contact favourite goes on to win 82% of deals"
+      },
+      {
+        "text": "92% of winners were on the day-one shortlist",
+        "location": "captions A, C",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "6sense: the eventual winner was on the Day 1 shortlist 92% of the time"
+      },
+      {
+        "text": "Most buyers have a favourite before they ever talk to you / most of the decision is already made by month six",
+        "location": "caption A first line, caption B first line",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Interpretation of the 82% finding ('most'); framed as summary of the cited research, no new number"
+      },
+      {
+        "text": "Creamstack helps you find decision-makers",
+        "location": "caption B",
+        "fact_ids": [
+          "F-CS-003"
+        ],
+        "verdict": "supported",
+        "reason": "People Prompt Search with seniority filters"
+      },
+      {
+        "text": "write first lines from their recent posts",
+        "location": "caption B",
+        "fact_ids": [
+          "F-CS-008"
+        ],
+        "verdict": "supported",
+        "reason": "AI personalisation writes icebreakers from a prospect's recent posts"
+      },
+      {
+        "text": "The shortlist is already written",
+        "location": "cover title",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Headline paraphrase of the 92% day-one shortlist finding; no product claim"
+      }
+    ]
+  }
+}

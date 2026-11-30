@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "skill": "claims-guard",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-09-the-deal-died-on-day-four",
+    "created_at": "2026-11-27T05:02:19.658Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-12-09-the-deal-died-on-day-four/06-script.json",
+      "memory/products/creamstack.md",
+      "research/2026-11-26-campaign-trend-research.md"
+    ],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "target": "content/2026-12-09-the-deal-died-on-day-four/06-script.json",
+    "product_slug": "creamstack",
+    "claims": [
+      {
+        "text": "Creamstack runs multi-step sequences across LinkedIn and email, with conditions",
+        "location": "product beat",
+        "fact_ids": [
+          "F-CS-007"
+        ],
+        "verdict": "supported",
+        "reason": "Matches verified fact(s) F-CS-007; no needs_evidence wording."
+      }
+    ],
+    "verdict": "pass"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "skill": "reel-builder",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-01-three-questions-who-signs",
+    "created_at": "2026-11-27T09:06:22.366Z",
+    "status": "partial",
+    "inputs_used": [
+      "content/2026-12-01-three-questions-who-signs/06-script.json (approved, hash checked)",
+      "memory/brand/marketing-guidelines.md",
+      "templates/video/creamstack-editorial.json",
+      "tools/motion (2D engine components)"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Re-timed to the ElevenLabs Dan narration (content/2026-12-01-three-questions-who-signs/assets/voice-elevenlabs.wav).",
+      "Animation-first: no footage, no screen recordings, no 3D."
+    ]
+  },
+  "result": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "total_duration_s": 30.3,
+    "audio": {
+      "voiceover": {
+        "mode": "tts",
+        "file": "content/2026-12-01-three-questions-who-signs/assets/voice-elevenlabs.wav"
+      },
+      "music": {
+        "note": "Original in-project music bed (tools/sound-design.mjs), ducked under the voice"
+      },
+      "ducking": true
+    },
+    "scenes": [
+      {
+        "n": 1,
+        "beat_ref": 1,
+        "duration_s": 4.78,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Email reply card from 'Contact'",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Warm paper with subtle grain",
+        "action": "Email reply card from 'Contact'; a pen hovers over a different, greyed-out card",
+        "text_overlay": {
+          "text": "The person replying ≠ the person signing",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "The person replying to your email often isn't the one who signs.",
+        "transition_out": "slide_up",
+        "sfx": "whoosh in, soft slam on the key word"
+      },
+      {
+        "n": 2,
+        "beat_ref": 2,
+        "duration_s": 5.39,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Three blank cards drop in, numbered",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Warm paper with subtle grain",
+        "action": "Three blank cards drop in, numbered",
+        "text_overlay": {
+          "text": "3 questions before you pitch",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Before you pitch, find out who actually decides. Three questions help.",
+        "transition_out": "slide_left",
+        "sfx": "soft pops"
+      },
+      {
+        "n": 3,
+        "beat_ref": 3,
+        "duration_s": 4.19,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Each card flips to its question in turn",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Warm paper with subtle grain",
+        "action": "Each card flips to its question in turn",
+        "text_overlay": {
+          "text": "1 Who else is involved? · 2 Who owns the budget? · 3 What could stop it?",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "One: who else will be involved in this decision? Two: who owns the budget for it? Three: what could stop this from going ahead?",
+        "transition_out": "whip",
+        "sfx": "pop per chip / card"
+      },
+      {
+        "n": 4,
+        "beat_ref": 4,
+        "duration_s": 12.31,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Answers turn into three icons: people, coin, warning sign",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Warm paper with subtle grain",
+        "action": "Answers turn into three icons: people, coin, warning sign",
+        "text_overlay": {
+          "text": "Names · Budget · Objections",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Their answers give you names, the money, and the real objections, before they surprise you.",
+        "transition_out": "crossfade",
+        "sfx": "pop per chip / card"
+      },
+      {
+        "n": 5,
+        "beat_ref": 5,
+        "duration_s": 3.63,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Save icon",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "zoom_out",
+        "background": "Warm paper with subtle grain",
+        "action": "Save icon; logo end card",
+        "text_overlay": {
+          "text": "Save for your next discovery call",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Save this for your next discovery call.",
+        "transition_out": "none",
+        "sfx": "click on Save / Follow, brand reveal"
+      }
+    ],
+    "shots_to_film": [],
+    "ai_generated_footage": false
+  }
+}

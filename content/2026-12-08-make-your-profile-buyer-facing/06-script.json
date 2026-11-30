@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-08-make-your-profile-buyer-facing",
+    "created_at": "2026-11-27T05:02:19.658Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved)."
+    ]
+  },
+  "result": {
+    "title": "Make your profile buyer-facing",
+    "hook_id": "CAL-2026-12-08-B",
+    "target_duration_s": 35,
+    "estimated_duration_s": 31.8,
+    "word_count": 72,
+    "main_message": "Start with a headline that says who you help and how. Then an About section that names the problem you solve. Add one recent post that's genuinely useful. It shows you know the field, not just the pitch.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "They'll check your profile before they reply. What will they see?",
+        "on_screen_text": "They check your profile first",
+        "visual_ref": "2D: A message card; a magnifier moves to a profile card (placeholder)",
+        "est_seconds": 5
+      },
+      {
+        "n": 2,
+        "purpose": "context",
+        "voiceover": "Most sales profiles read like a CV: past jobs, old titles, and nothing about the buyer.",
+        "on_screen_text": "Reads like a CV",
+        "visual_ref": "2D: Profile card with stacked job-title bars greyed out",
+        "est_seconds": 7
+      },
+      {
+        "n": 3,
+        "purpose": "value",
+        "voiceover": "Start with a headline that says who you help and how. Then an About section that names the problem you solve.",
+        "on_screen_text": "Headline: who you help · About: the problem you solve",
+        "visual_ref": "2D: Headline and About sections redraw, each gets a check",
+        "est_seconds": 9
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "Add one recent post that's genuinely useful. It shows you know the field, not just the pitch.",
+        "on_screen_text": "One useful recent post",
+        "visual_ref": "2D: A post card slides into the profile with a chart icon",
+        "est_seconds": 7.4
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "Save this, and update your headline today.",
+        "on_screen_text": "Save · Update your headline",
+        "visual_ref": "2D: Save icon; logo end card",
+        "est_seconds": 3.4
+      }
+    ],
+    "product_integration": "No product mention in the voiceover; Creamstack logo on the end card only (educational Reel).",
+    "benefits": [],
+    "claims": [],
+    "cta": {
+      "text": "Save this, and update your headline today.",
+      "objective": "saves"
+    },
+    "originality_checked": true
+  }
+}

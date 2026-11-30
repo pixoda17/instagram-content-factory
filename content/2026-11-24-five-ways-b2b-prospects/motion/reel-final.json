@@ -1,0 +1,2339 @@
+{
+  "$comment": "FINAL SPEC: 5 ways to find better B2B prospects, production voice en-GB-RyanNeural (owner choice 2026-11-24). Derived from the approved preview choreography, scaled per scene to the production voice timing. Text from the approved script or generic UI words; conceptual UI labelled Illustrative.",
+  "template": "creamstack-editorial",
+  "storyboard": "content/2026-11-24-five-ways-b2b-prospects/storyboard.json",
+  "subtitles": "content/2026-11-24-five-ways-b2b-prospects/subtitles/subtitles.json",
+  "from": 0,
+  "duration": 42.65,
+  "theme": {
+    "accent": "#2F7FD8",
+    "accentText": "#0062CC",
+    "named": {
+      "accent": "#2F7FD8"
+    }
+  },
+  "captions": {
+    "emphasis": [
+      "ideal customer",
+      "LinkedIn",
+      "business directories",
+      "competitors",
+      "opportunities",
+      "industry communities",
+      "relevant",
+      "Better targeting",
+      "better conversations"
+    ],
+    "mute": [
+      {
+        "text": "randomly.",
+        "nth": 1
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 4.2,
+      "header": {
+        "right": {
+          "text": "",
+          "values": [
+            {
+              "t": 0,
+              "v": "B2B LEADS"
+            }
+          ]
+        }
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1000
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            4.288,
+            1.12,
+            40,
+            -60
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "lens",
+        "dur": 0.6,
+        "x": 457,
+        "y": 951
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 90,
+          "y": 132,
+          "w": 360,
+          "t0": -0.33,
+          "dur": 0.4,
+          "fixed": true
+        },
+        {
+          "type": "map",
+          "x": 70,
+          "y": 520,
+          "w": 940,
+          "h": 1000,
+          "t0": -0.99,
+          "draw": 1.6,
+          "seed": 5,
+          "sfx": "draw"
+        },
+        {
+          "type": "pin",
+          "x": 260,
+          "y": 760,
+          "colour": "blue",
+          "size": 58,
+          "t0": 0.165
+        },
+        {
+          "type": "pin",
+          "x": 720,
+          "y": 690,
+          "colour": "pink",
+          "size": 58,
+          "t0": 0.308
+        },
+        {
+          "type": "pin",
+          "x": 430,
+          "y": 1010,
+          "colour": "accent",
+          "size": 58,
+          "t0": 0.451,
+          "pulseAt": 3.463,
+          "pulseColour": "accent"
+        },
+        {
+          "type": "pin",
+          "x": 840,
+          "y": 1060,
+          "colour": "yellow",
+          "size": 58,
+          "t0": 0.594
+        },
+        {
+          "type": "pin",
+          "x": 300,
+          "y": 1290,
+          "colour": "pink",
+          "size": 58,
+          "t0": 0.737
+        },
+        {
+          "type": "pin",
+          "x": 650,
+          "y": 1330,
+          "colour": "blue",
+          "size": 58,
+          "t0": 0.88
+        },
+        {
+          "type": "icon",
+          "name": "magnifier",
+          "colour": "ink",
+          "size": 170,
+          "x": 820,
+          "y": 1420,
+          "t0": 0.99,
+          "dur": 0.35,
+          "move": [
+            [
+              1.319,
+              0,
+              0
+            ],
+            [
+              1.924,
+              -520,
+              -420
+            ],
+            [
+              2.529,
+              -60,
+              -560
+            ],
+            [
+              3.134,
+              -560,
+              -120
+            ],
+            [
+              3.683,
+              -390,
+              -410
+            ]
+          ],
+          "sfx": "whoosh"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "start": 4.2,
+      "end": 10.91,
+      "header": {
+        "left": "// define your ideal customer",
+        "right": {
+          "text": "",
+          "values": [
+            {
+              "t": 0,
+              "v": "1 / 5"
+            }
+          ]
+        }
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1030
+        ],
+        "keys": [
+          [
+            0,
+            1.06,
+            0,
+            0
+          ],
+          [
+            6.699,
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "fade",
+        "dur": 0.5
+      },
+      "components": [
+        {
+          "type": "ring",
+          "x": 540,
+          "y": 1030,
+          "r": 410,
+          "dashed": true,
+          "colour": "#857E76",
+          "lw": 3,
+          "dur": 0.5,
+          "t0": 0,
+          "sfx": false
+        },
+        {
+          "type": "dots",
+          "x": 540,
+          "y": 1030,
+          "r": 390,
+          "n": 150,
+          "seed": 21,
+          "rk": [
+            [
+              0,
+              410
+            ],
+            [
+              2.485,
+              340
+            ],
+            [
+              3.133,
+              270
+            ],
+            [
+              4.268,
+              205
+            ],
+            [
+              5.349,
+              140
+            ]
+          ],
+          "t0": 0
+        },
+        {
+          "type": "ring",
+          "x": 540,
+          "y": 1030,
+          "rk": [
+            [
+              0,
+              410
+            ],
+            [
+              2.485,
+              340
+            ],
+            [
+              3.133,
+              270
+            ],
+            [
+              4.268,
+              205
+            ],
+            [
+              5.349,
+              140
+            ]
+          ],
+          "colour": "accent",
+          "lw": 7,
+          "fill": "blue",
+          "fillAlpha": 0.1,
+          "dur": 0.6,
+          "t0": 0.054
+        },
+        {
+          "type": "tag",
+          "text": "Industry",
+          "x": 90,
+          "y": 600,
+          "size": 34,
+          "fill": "blue",
+          "colour": "ink",
+          "t0": 2.431
+        },
+        {
+          "type": "connector",
+          "from": [
+            230,
+            662
+          ],
+          "to": [
+            330,
+            820
+          ],
+          "t0": 2.539,
+          "dur": 0.35,
+          "colour": "ink",
+          "lw": 3,
+          "sfx": false
+        },
+        {
+          "type": "tag",
+          "text": "Company size",
+          "x": 640,
+          "y": 600,
+          "size": 34,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 3.025
+        },
+        {
+          "type": "connector",
+          "from": [
+            790,
+            662
+          ],
+          "to": [
+            700,
+            860
+          ],
+          "t0": 3.133,
+          "dur": 0.35,
+          "colour": "ink",
+          "lw": 3,
+          "sfx": false
+        },
+        {
+          "type": "tag",
+          "text": "Location",
+          "x": 90,
+          "y": 1440,
+          "size": 34,
+          "fill": "pink",
+          "colour": "ink",
+          "t0": 4.192
+        },
+        {
+          "type": "connector",
+          "from": [
+            210,
+            1440
+          ],
+          "to": [
+            400,
+            1170
+          ],
+          "t0": 4.3,
+          "dur": 0.35,
+          "colour": "ink",
+          "lw": 3,
+          "sfx": false
+        },
+        {
+          "type": "tag",
+          "text": "Role",
+          "x": 760,
+          "y": 1440,
+          "size": 34,
+          "fill": "white",
+          "colour": "ink",
+          "t0": 5.24
+        },
+        {
+          "type": "connector",
+          "from": [
+            830,
+            1440
+          ],
+          "to": [
+            640,
+            1140
+          ],
+          "t0": 5.349,
+          "dur": 0.35,
+          "colour": "ink",
+          "lw": 3,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 330,
+          "y": 940,
+          "w": 420,
+          "h": 180,
+          "t0": 5.781,
+          "enter": "pop",
+          "dur": 0.45,
+          "seed": 23,
+          "fill": "#FFF7E0",
+          "children": [
+            {
+              "type": "character",
+              "x": 80,
+              "y": 90,
+              "r": 46,
+              "body": false,
+              "seed": 7,
+              "t0": 5.889
+            },
+            {
+              "type": "icon",
+              "name": "building",
+              "colour": "blue",
+              "size": 90,
+              "x": 340,
+              "y": 92,
+              "t0": 5.997
+            }
+          ],
+          "lines": [
+            {
+              "x": 150,
+              "y": 70,
+              "w": 120,
+              "t": 0.216
+            },
+            {
+              "x": 150,
+              "y": 104,
+              "w": 90,
+              "t": 0.27,
+              "colour": "#F1EAE0"
+            }
+          ]
+        },
+        {
+          "type": "tag",
+          "text": "Ideal customer",
+          "x": 365,
+          "y": 1150,
+          "size": 34,
+          "fill": "ink",
+          "colour": "white",
+          "t0": 6.105,
+          "icon": "check",
+          "iconColour": "yellow"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "start": 10.91,
+      "end": 16.57,
+      "header": {
+        "left": "// search LinkedIn",
+        "right": {
+          "text": "",
+          "values": [
+            {
+              "t": 0,
+              "v": "2 / 5"
+            }
+          ]
+        }
+      },
+      "stage": {
+        "pivot": [
+          540,
+          900
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            30
+          ],
+          [
+            5.696,
+            1,
+            0,
+            -50
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "push",
+        "dur": 0.5
+      },
+      "components": [
+        {
+          "type": "card",
+          "x": 90,
+          "y": 540,
+          "w": 900,
+          "h": 940,
+          "t0": 0.044,
+          "enter": "rise",
+          "from": 140,
+          "dur": 0.5,
+          "seed": 29,
+          "header": "ink",
+          "headerH": 84,
+          "dots": true,
+          "title": "Search",
+          "titleX": 130,
+          "titleY": 54,
+          "titleSize": 34,
+          "titleColour": "#FFFFFF",
+          "children": [
+            {
+              "type": "search",
+              "x": 40,
+              "y": 110,
+              "w": 820,
+              "h": 100,
+              "t0": 0.267,
+              "text": ""
+            },
+            {
+              "type": "tag",
+              "text": "Industry",
+              "x": 40,
+              "y": 255,
+              "size": 34,
+              "fill": "blue",
+              "colour": "ink",
+              "t0": 1.646
+            },
+            {
+              "type": "tag",
+              "text": "Job title",
+              "x": 245,
+              "y": 255,
+              "size": 34,
+              "fill": "yellow",
+              "colour": "ink",
+              "t0": 2.545
+            },
+            {
+              "type": "tag",
+              "text": "Location",
+              "x": 440,
+              "y": 255,
+              "size": 34,
+              "fill": "pink",
+              "colour": "ink",
+              "t0": 3.311
+            },
+            {
+              "type": "card",
+              "x": 40,
+              "y": 335,
+              "w": 820,
+              "h": 128,
+              "t0": 3.693,
+              "enter": "rise",
+              "from": 60,
+              "dur": 0.4,
+              "seed": 30,
+              "shadow": 8,
+              "lw": 4,
+              "fill": "white",
+              "children": [
+                {
+                  "type": "icon",
+                  "name": "building",
+                  "colour": "blue",
+                  "size": 74,
+                  "x": 70,
+                  "y": 64,
+                  "t0": 3.693
+                }
+              ],
+              "lines": [
+                {
+                  "x": 140,
+                  "y": 40,
+                  "w": 330,
+                  "t": 0.133
+                },
+                {
+                  "x": 140,
+                  "y": 76,
+                  "w": 200,
+                  "t": 0.178,
+                  "colour": "#F1EAE0"
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "x": 40,
+              "y": 485,
+              "w": 820,
+              "h": 128,
+              "t0": 3.871,
+              "enter": "rise",
+              "from": 60,
+              "dur": 0.4,
+              "seed": 31,
+              "shadow": 8,
+              "lw": 4,
+              "fill": "white",
+              "children": [
+                {
+                  "type": "character",
+                  "x": 70,
+                  "y": 64,
+                  "r": 38,
+                  "body": false,
+                  "seed": 9,
+                  "t0": 3.871
+                }
+              ],
+              "lines": [
+                {
+                  "x": 140,
+                  "y": 40,
+                  "w": 260,
+                  "t": 0.133
+                },
+                {
+                  "x": 140,
+                  "y": 76,
+                  "w": 300,
+                  "t": 0.178,
+                  "colour": "#F1EAE0"
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "x": 40,
+              "y": 635,
+              "w": 820,
+              "h": 128,
+              "t0": 4.049,
+              "enter": "rise",
+              "from": 60,
+              "dur": 0.4,
+              "seed": 32,
+              "shadow": 8,
+              "lw": 4,
+              "fill": "white",
+              "children": [
+                {
+                  "type": "icon",
+                  "name": "building",
+                  "colour": "blue",
+                  "size": 74,
+                  "x": 70,
+                  "y": 64,
+                  "t0": 4.049
+                }
+              ],
+              "lines": [
+                {
+                  "x": 140,
+                  "y": 40,
+                  "w": 330,
+                  "t": 0.133
+                },
+                {
+                  "x": 140,
+                  "y": 76,
+                  "w": 200,
+                  "t": 0.178,
+                  "colour": "#F1EAE0"
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "x": 40,
+              "y": 785,
+              "w": 820,
+              "h": 128,
+              "t0": 4.227,
+              "enter": "rise",
+              "from": 60,
+              "dur": 0.4,
+              "seed": 33,
+              "shadow": 8,
+              "lw": 4,
+              "fill": "#EAF4FF",
+              "children": [
+                {
+                  "type": "character",
+                  "x": 70,
+                  "y": 64,
+                  "r": 38,
+                  "body": false,
+                  "seed": 11,
+                  "t0": 4.227
+                }
+              ],
+              "lines": [
+                {
+                  "x": 140,
+                  "y": 40,
+                  "w": 260,
+                  "t": 0.133
+                },
+                {
+                  "x": 140,
+                  "y": 76,
+                  "w": 300,
+                  "t": 0.178,
+                  "colour": "#F1EAE0"
+                }
+              ]
+            },
+            {
+              "type": "cursor",
+              "t0": 4.361,
+              "path": [
+                [
+                  0,
+                  760,
+                  820
+                ],
+                [
+                  0.4,
+                  600,
+                  820
+                ]
+              ],
+              "clicks": [
+                0.445
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tag",
+          "text": "Decision-makers",
+          "x": 560,
+          "y": 1505,
+          "size": 34,
+          "fill": "ink",
+          "colour": "white",
+          "t0": 4.672,
+          "icon": "person",
+          "iconColour": "yellow"
+        },
+        {
+          "type": "label",
+          "text": "Illustrative",
+          "x": 90,
+          "y": 1590,
+          "size": 28,
+          "colour": "#857E76",
+          "t0": 0.267,
+          "sfx": false
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "start": 16.57,
+      "end": 21.64,
+      "header": {
+        "left": "// explore business directories",
+        "right": {
+          "text": "",
+          "values": [
+            {
+              "t": 0,
+              "v": "3 / 5"
+            }
+          ]
+        }
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1000
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            5.091,
+            1.06,
+            0,
+            -20
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.5,
+        "colour": "pink"
+      },
+      "components": [
+        {
+          "type": "connector",
+          "from": [
+            90,
+            860
+          ],
+          "to": [
+            990,
+            760
+          ],
+          "t0": 0,
+          "dur": 0.6,
+          "colour": "#857E76",
+          "lw": 3,
+          "dashed": true,
+          "bend": 0.2,
+          "sfx": false
+        },
+        {
+          "type": "iso",
+          "x": 210,
+          "y": 600,
+          "w": 110,
+          "d": 85,
+          "h": 210,
+          "seed": 0,
+          "roof": "blue",
+          "t0": 0.104,
+          "dur": 0.6,
+          "foldAt": 1.455,
+          "sfx": "pop"
+        },
+        {
+          "type": "iso",
+          "x": 430,
+          "y": 650,
+          "w": 110,
+          "d": 85,
+          "h": 270,
+          "seed": 1,
+          "roof": "pink",
+          "t0": 0.26,
+          "dur": 0.6,
+          "foldAt": 1.579,
+          "sfx": "pop"
+        },
+        {
+          "type": "iso",
+          "x": 650,
+          "y": 590,
+          "w": 110,
+          "d": 85,
+          "h": 190,
+          "seed": 2,
+          "roof": "yellow",
+          "t0": 0.416,
+          "dur": 0.6,
+          "foldAt": 1.704,
+          "sfx": "pop"
+        },
+        {
+          "type": "iso",
+          "x": 870,
+          "y": 640,
+          "w": 110,
+          "d": 85,
+          "h": 250,
+          "seed": 3,
+          "roof": "blue",
+          "t0": 0.571,
+          "dur": 0.6,
+          "foldAt": 1.829,
+          "sfx": "pop"
+        },
+        {
+          "type": "card",
+          "x": 120,
+          "y": 1010,
+          "w": 840,
+          "h": 500,
+          "t0": 1.351,
+          "enter": "rise",
+          "from": 120,
+          "dur": 0.5,
+          "seed": 44,
+          "fill": "#FFFDF8",
+          "children": [
+            {
+              "type": "card",
+              "x": 40,
+              "y": 70,
+              "w": 340,
+              "h": 170,
+              "t0": 1.558,
+              "enter": "drop",
+              "from": 260,
+              "dur": 0.45,
+              "seed": 40,
+              "shadow": 8,
+              "lw": 4,
+              "children": [
+                {
+                  "type": "icon",
+                  "name": "building",
+                  "colour": "blue",
+                  "size": 70,
+                  "x": 60,
+                  "y": 85,
+                  "t0": 1.558
+                }
+              ],
+              "lines": [
+                {
+                  "x": 115,
+                  "y": 62,
+                  "w": 190,
+                  "t": 0.156
+                },
+                {
+                  "x": 115,
+                  "y": 96,
+                  "w": 140,
+                  "t": 0.208,
+                  "colour": "#F1EAE0"
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "x": 420,
+              "y": 70,
+              "w": 340,
+              "h": 170,
+              "t0": 1.683,
+              "enter": "drop",
+              "from": 260,
+              "dur": 0.45,
+              "seed": 41,
+              "shadow": 8,
+              "lw": 4,
+              "children": [
+                {
+                  "type": "icon",
+                  "name": "building",
+                  "colour": "yellow",
+                  "size": 70,
+                  "x": 60,
+                  "y": 85,
+                  "t0": 1.683
+                }
+              ],
+              "lines": [
+                {
+                  "x": 115,
+                  "y": 62,
+                  "w": 190,
+                  "t": 0.156
+                },
+                {
+                  "x": 115,
+                  "y": 96,
+                  "w": 140,
+                  "t": 0.208,
+                  "colour": "#F1EAE0"
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "x": 40,
+              "y": 270,
+              "w": 340,
+              "h": 170,
+              "t0": 1.808,
+              "enter": "drop",
+              "from": 260,
+              "dur": 0.45,
+              "seed": 42,
+              "shadow": 8,
+              "lw": 4,
+              "children": [
+                {
+                  "type": "icon",
+                  "name": "building",
+                  "colour": "pink",
+                  "size": 70,
+                  "x": 60,
+                  "y": 85,
+                  "t0": 1.808
+                }
+              ],
+              "lines": [
+                {
+                  "x": 115,
+                  "y": 62,
+                  "w": 190,
+                  "t": 0.156
+                },
+                {
+                  "x": 115,
+                  "y": 96,
+                  "w": 140,
+                  "t": 0.208,
+                  "colour": "#F1EAE0"
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "x": 420,
+              "y": 270,
+              "w": 340,
+              "h": 170,
+              "t0": 1.932,
+              "enter": "drop",
+              "from": 260,
+              "dur": 0.45,
+              "seed": 43,
+              "shadow": 8,
+              "lw": 4,
+              "children": [
+                {
+                  "type": "icon",
+                  "name": "building",
+                  "colour": "blue",
+                  "size": 70,
+                  "x": 60,
+                  "y": 85,
+                  "t0": 1.932
+                }
+              ],
+              "lines": [
+                {
+                  "x": 115,
+                  "y": 62,
+                  "w": 190,
+                  "t": 0.156
+                },
+                {
+                  "x": 115,
+                  "y": 96,
+                  "w": 140,
+                  "t": 0.208,
+                  "colour": "#F1EAE0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tag",
+          "text": "Directories",
+          "x": 140,
+          "y": 940,
+          "size": 34,
+          "fill": "blue",
+          "colour": "ink",
+          "t0": 1.434
+        },
+        {
+          "type": "tag",
+          "text": "Listings",
+          "x": 400,
+          "y": 940,
+          "size": 34,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 2.701
+        },
+        {
+          "type": "tag",
+          "text": "Associations",
+          "x": 600,
+          "y": 940,
+          "size": 34,
+          "fill": "pink",
+          "colour": "ink",
+          "t0": 3.948
+        },
+        {
+          "type": "label",
+          "text": "Illustrative",
+          "x": 90,
+          "y": 1590,
+          "size": 28,
+          "colour": "#857E76",
+          "t0": 0.312,
+          "sfx": false
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "start": 21.64,
+      "end": 28.35,
+      "header": {
+        "left": "// research competitors",
+        "right": {
+          "text": "",
+          "values": [
+            {
+              "t": 0,
+              "v": "4 / 5"
+            }
+          ]
+        }
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1.1,
+            0,
+            0
+          ],
+          [
+            6.739,
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "fade",
+        "dur": 0.5
+      },
+      "components": [
+        {
+          "type": "shape",
+          "kind": "ellipse",
+          "w": 220,
+          "h": 220,
+          "x": 540,
+          "y": 880,
+          "fill": "white",
+          "t0": 0.144,
+          "dur": 0.45
+        },
+        {
+          "type": "icon",
+          "name": "building",
+          "colour": "#D9D3CA",
+          "size": 120,
+          "x": 540,
+          "y": 890,
+          "t0": 0.241,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "flag",
+          "colour": "accent",
+          "size": 70,
+          "x": 600,
+          "y": 800,
+          "t0": 1.252
+        },
+        {
+          "type": "connector",
+          "from": [
+            540,
+            990
+          ],
+          "to": [
+            230,
+            1110
+          ],
+          "t0": 1.348,
+          "dur": 0.5,
+          "colour": "ink",
+          "lw": 4
+        },
+        {
+          "type": "connector",
+          "from": [
+            540,
+            990
+          ],
+          "to": [
+            540,
+            1260
+          ],
+          "t0": 1.492,
+          "dur": 0.5,
+          "colour": "ink",
+          "lw": 4
+        },
+        {
+          "type": "connector",
+          "from": [
+            540,
+            990
+          ],
+          "to": [
+            850,
+            1110
+          ],
+          "t0": 1.637,
+          "dur": 0.5,
+          "colour": "ink",
+          "lw": 4
+        },
+        {
+          "type": "ring",
+          "x": 230,
+          "y": 1230,
+          "r": 125,
+          "dashed": true,
+          "colour": "blue",
+          "lw": 5,
+          "fill": "blue",
+          "fillAlpha": 0.16,
+          "t0": 2.31,
+          "dur": 0.6
+        },
+        {
+          "type": "ring",
+          "x": 540,
+          "y": 1380,
+          "r": 125,
+          "dashed": true,
+          "colour": "ink",
+          "lw": 5,
+          "fill": "yellow",
+          "fillAlpha": 0.16,
+          "t0": 2.426,
+          "dur": 0.6
+        },
+        {
+          "type": "ring",
+          "x": 850,
+          "y": 1230,
+          "r": 125,
+          "dashed": true,
+          "colour": "pink",
+          "lw": 5,
+          "fill": "pink",
+          "fillAlpha": 0.16,
+          "t0": 2.542,
+          "dur": 0.6
+        },
+        {
+          "type": "icon",
+          "name": "building",
+          "colour": "blue",
+          "size": 60,
+          "x": 185,
+          "y": 1200,
+          "t0": 2.696,
+          "dur": 0.3,
+          "move": [
+            [
+              2.696,
+              -250,
+              -260
+            ],
+            [
+              3.369,
+              0,
+              0
+            ]
+          ],
+          "sfx": "pop"
+        },
+        {
+          "type": "icon",
+          "name": "building",
+          "colour": "blue",
+          "size": 60,
+          "x": 275,
+          "y": 1205,
+          "t0": 2.753,
+          "dur": 0.3,
+          "move": [
+            [
+              2.696,
+              -90,
+              -300
+            ],
+            [
+              3.369,
+              0,
+              0
+            ]
+          ],
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "colour": "blue",
+          "size": 60,
+          "x": 230,
+          "y": 1275,
+          "t0": 2.811,
+          "dur": 0.3,
+          "move": [
+            [
+              2.696,
+              70,
+              -340
+            ],
+            [
+              3.369,
+              0,
+              0
+            ]
+          ],
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "building",
+          "colour": "yellow",
+          "size": 60,
+          "x": 495,
+          "y": 1350,
+          "t0": 2.792,
+          "dur": 0.3,
+          "move": [
+            [
+              2.696,
+              -160,
+              -260
+            ],
+            [
+              3.369,
+              0,
+              0
+            ]
+          ],
+          "sfx": "pop"
+        },
+        {
+          "type": "icon",
+          "name": "building",
+          "colour": "yellow",
+          "size": 60,
+          "x": 585,
+          "y": 1355,
+          "t0": 2.85,
+          "dur": 0.3,
+          "move": [
+            [
+              2.696,
+              0,
+              -300
+            ],
+            [
+              3.369,
+              0,
+              0
+            ]
+          ],
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "colour": "yellow",
+          "size": 60,
+          "x": 540,
+          "y": 1425,
+          "t0": 2.907,
+          "dur": 0.3,
+          "move": [
+            [
+              2.696,
+              160,
+              -340
+            ],
+            [
+              3.369,
+              0,
+              0
+            ]
+          ],
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "building",
+          "colour": "pink",
+          "size": 60,
+          "x": 805,
+          "y": 1200,
+          "t0": 2.888,
+          "dur": 0.3,
+          "move": [
+            [
+              2.696,
+              -70,
+              -260
+            ],
+            [
+              3.369,
+              0,
+              0
+            ]
+          ],
+          "sfx": "pop"
+        },
+        {
+          "type": "icon",
+          "name": "building",
+          "colour": "pink",
+          "size": 60,
+          "x": 895,
+          "y": 1205,
+          "t0": 2.946,
+          "dur": 0.3,
+          "move": [
+            [
+              2.696,
+              90,
+              -300
+            ],
+            [
+              3.369,
+              0,
+              0
+            ]
+          ],
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "colour": "pink",
+          "size": 60,
+          "x": 850,
+          "y": 1275,
+          "t0": 3.004,
+          "dur": 0.3,
+          "move": [
+            [
+              2.696,
+              250,
+              -340
+            ],
+            [
+              3.369,
+              0,
+              0
+            ]
+          ],
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 100,
+          "y": 560,
+          "w": 520,
+          "h": 130,
+          "t0": 4.477,
+          "enter": "drop",
+          "from": 200,
+          "dur": 0.45,
+          "rotate": -3,
+          "fill": "yellow",
+          "seed": 51,
+          "shadow": 10,
+          "children": [
+            {
+              "type": "label",
+              "text": "Opportunities, not proof",
+              "role": "ui",
+              "size": 38,
+              "x": 36,
+              "y": 80,
+              "colour": "ink",
+              "t0": 4.573,
+              "sfx": false
+            }
+          ]
+        },
+        {
+          "type": "ring",
+          "x": 540,
+          "y": 1230,
+          "r": 400,
+          "dashed": true,
+          "colour": "accent",
+          "lw": 5,
+          "t0": 4.91,
+          "dur": 0.9
+        },
+        {
+          "type": "label",
+          "text": "Illustrative",
+          "x": 90,
+          "y": 1590,
+          "size": 28,
+          "colour": "#857E76",
+          "t0": 0.289,
+          "sfx": false
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "start": 28.35,
+      "end": 33.69,
+      "header": {
+        "left": "// explore industry communities",
+        "right": {
+          "text": "",
+          "values": [
+            {
+              "t": 0,
+              "v": "5 / 5"
+            }
+          ]
+        }
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1000
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            20
+          ],
+          [
+            5.361,
+            1,
+            0,
+            -20
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "fade",
+        "dur": 0.5
+      },
+      "components": [
+        {
+          "type": "card",
+          "x": 90,
+          "y": 530,
+          "w": 900,
+          "h": 290,
+          "t0": 0.368,
+          "enter": "drop",
+          "from": 300,
+          "dur": 0.5,
+          "swing": 3,
+          "seed": 61,
+          "fill": "#FFFDF8",
+          "children": [
+            {
+              "type": "shape",
+              "kind": "rect",
+              "w": 300,
+              "h": 60,
+              "r": 30,
+              "x": 330,
+              "y": 210,
+              "fill": "#EFE7DC",
+              "t0": 0.473
+            },
+            {
+              "type": "character",
+              "x": 210,
+              "y": 150,
+              "r": 30,
+              "seed": 3,
+              "shirt": "blue",
+              "t0": 0.526,
+              "react": [
+                {
+                  "t": 3.837,
+                  "type": "hop",
+                  "amp": 18,
+                  "dur": 0.35
+                }
+              ]
+            },
+            {
+              "type": "character",
+              "x": 330,
+              "y": 150,
+              "r": 30,
+              "seed": 4,
+              "shirt": "pink",
+              "t0": 0.599,
+              "react": [
+                {
+                  "t": 3.889,
+                  "type": "hop",
+                  "amp": 18,
+                  "dur": 0.35
+                }
+              ]
+            },
+            {
+              "type": "character",
+              "x": 450,
+              "y": 150,
+              "r": 30,
+              "seed": 5,
+              "shirt": "yellow",
+              "t0": 0.673,
+              "react": [
+                {
+                  "t": 3.942,
+                  "type": "hop",
+                  "amp": 18,
+                  "dur": 0.35
+                }
+              ]
+            },
+            {
+              "type": "character",
+              "x": 570,
+              "y": 150,
+              "r": 30,
+              "seed": 6,
+              "shirt": "blue",
+              "t0": 0.746,
+              "react": [
+                {
+                  "t": 3.994,
+                  "type": "hop",
+                  "amp": 18,
+                  "dur": 0.35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tag",
+          "text": "Communities",
+          "x": 120,
+          "y": 540,
+          "size": 34,
+          "fill": "white",
+          "colour": "ink",
+          "t0": 0.946,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 90,
+          "y": 860,
+          "w": 900,
+          "h": 290,
+          "t0": 2.365,
+          "enter": "drop",
+          "from": 300,
+          "dur": 0.5,
+          "swing": 3,
+          "seed": 62,
+          "fill": "#FFFDF8",
+          "children": [
+            {
+              "type": "bubble",
+              "x": 330,
+              "y": 60,
+              "w": 240,
+              "h": 80,
+              "t0": 2.628,
+              "lineWidths": [
+                0.7
+              ],
+              "seed": 63
+            },
+            {
+              "type": "bubble",
+              "x": 400,
+              "y": 160,
+              "w": 280,
+              "h": 80,
+              "t0": 2.838,
+              "lineWidths": [
+                0.6
+              ],
+              "seed": 64,
+              "fill": "#EAF4FF"
+            },
+            {
+              "type": "character",
+              "x": 210,
+              "y": 150,
+              "r": 30,
+              "seed": 3,
+              "shirt": "blue",
+              "t0": 2.523,
+              "react": [
+                {
+                  "t": 3.837,
+                  "type": "hop",
+                  "amp": 18,
+                  "dur": 0.35
+                }
+              ]
+            },
+            {
+              "type": "character",
+              "x": 740,
+              "y": 150,
+              "r": 30,
+              "seed": 9,
+              "shirt": "pink",
+              "t0": 2.681
+            }
+          ]
+        },
+        {
+          "type": "tag",
+          "text": "Groups",
+          "x": 120,
+          "y": 870,
+          "size": 34,
+          "fill": "blue",
+          "colour": "ink",
+          "t0": 2.418
+        },
+        {
+          "type": "card",
+          "x": 90,
+          "y": 1190,
+          "w": 900,
+          "h": 290,
+          "t0": 2.891,
+          "enter": "drop",
+          "from": 300,
+          "dur": 0.5,
+          "swing": 3,
+          "seed": 65,
+          "fill": "#FFFDF8",
+          "children": [
+            {
+              "type": "shape",
+              "kind": "rect",
+              "w": 520,
+              "h": 34,
+              "r": 8,
+              "x": 450,
+              "y": 90,
+              "fill": "blue",
+              "t0": 2.996
+            },
+            {
+              "type": "character",
+              "x": 170,
+              "y": 190,
+              "r": 30,
+              "seed": 3,
+              "shirt": "blue",
+              "t0": 3.101,
+              "react": [
+                {
+                  "t": 3.837,
+                  "type": "hop",
+                  "amp": 18,
+                  "dur": 0.35
+                }
+              ]
+            },
+            {
+              "type": "character",
+              "x": 310,
+              "y": 190,
+              "r": 30,
+              "seed": 4,
+              "shirt": "pink",
+              "t0": 3.175,
+              "react": [
+                {
+                  "t": 3.889,
+                  "type": "hop",
+                  "amp": 18,
+                  "dur": 0.35
+                }
+              ]
+            },
+            {
+              "type": "character",
+              "x": 450,
+              "y": 190,
+              "r": 30,
+              "seed": 5,
+              "shirt": "yellow",
+              "t0": 3.248,
+              "react": [
+                {
+                  "t": 3.942,
+                  "type": "hop",
+                  "amp": 18,
+                  "dur": 0.35
+                }
+              ]
+            },
+            {
+              "type": "character",
+              "x": 590,
+              "y": 190,
+              "r": 30,
+              "seed": 6,
+              "shirt": "blue",
+              "t0": 3.322,
+              "react": [
+                {
+                  "t": 3.994,
+                  "type": "hop",
+                  "amp": 18,
+                  "dur": 0.35
+                }
+              ]
+            },
+            {
+              "type": "character",
+              "x": 730,
+              "y": 190,
+              "r": 30,
+              "seed": 7,
+              "shirt": "pink",
+              "t0": 3.395,
+              "react": [
+                {
+                  "t": 4.047,
+                  "type": "hop",
+                  "amp": 18,
+                  "dur": 0.35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tag",
+          "text": "Events",
+          "x": 120,
+          "y": 1200,
+          "size": 34,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 2.922
+        },
+        {
+          "type": "icon",
+          "name": "building",
+          "colour": "blue",
+          "size": 70,
+          "x": 930,
+          "y": 650,
+          "t0": 3.942
+        },
+        {
+          "type": "icon",
+          "name": "building",
+          "colour": "pink",
+          "size": 70,
+          "x": 930,
+          "y": 990,
+          "t0": 4.068
+        },
+        {
+          "type": "icon",
+          "name": "building",
+          "colour": "yellow",
+          "size": 70,
+          "x": 930,
+          "y": 1320,
+          "t0": 4.194
+        },
+        {
+          "type": "connector",
+          "from": [
+            420,
+            690
+          ],
+          "to": [
+            930,
+            650
+          ],
+          "t0": 4.047,
+          "dur": 0.45,
+          "colour": "accent",
+          "lw": 3,
+          "bend": 0.3,
+          "sfx": "draw"
+        },
+        {
+          "type": "connector",
+          "from": [
+            560,
+            1010
+          ],
+          "to": [
+            930,
+            990
+          ],
+          "t0": 4.152,
+          "dur": 0.45,
+          "colour": "accent",
+          "lw": 3,
+          "bend": 0.3,
+          "sfx": false
+        },
+        {
+          "type": "connector",
+          "from": [
+            620,
+            1390
+          ],
+          "to": [
+            930,
+            1320
+          ],
+          "t0": 4.257,
+          "dur": 0.45,
+          "colour": "accent",
+          "lw": 3,
+          "bend": 0.3,
+          "sfx": false
+        },
+        {
+          "type": "connector",
+          "from": [
+            300,
+            690
+          ],
+          "to": [
+            930,
+            990
+          ],
+          "t0": 4.362,
+          "dur": 0.45,
+          "colour": "accent",
+          "lw": 3,
+          "bend": 0.3,
+          "sfx": false
+        },
+        {
+          "type": "connector",
+          "from": [
+            470,
+            1010
+          ],
+          "to": [
+            930,
+            1320
+          ],
+          "t0": 4.468,
+          "dur": 0.45,
+          "colour": "accent",
+          "lw": 3,
+          "bend": 0.3,
+          "sfx": false
+        },
+        {
+          "type": "label",
+          "text": "Illustrative",
+          "x": 90,
+          "y": 1590,
+          "size": 28,
+          "colour": "#857E76",
+          "t0": 0.315,
+          "sfx": false
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "start": 33.69,
+      "end": 42.65,
+      "header": {
+        "left": "// start with the right prospects"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          900
+        ],
+        "keys": [
+          [
+            0,
+            1.4,
+            0,
+            60
+          ],
+          [
+            1.337,
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      "components": [
+        {
+          "type": "map",
+          "x": 70,
+          "y": 520,
+          "w": 940,
+          "h": 780,
+          "t0": -3.086,
+          "draw": 0.01,
+          "seed": 5,
+          "sfx": false
+        },
+        {
+          "type": "shape",
+          "kind": "ellipse",
+          "w": 130,
+          "h": 130,
+          "x": 230,
+          "y": 680,
+          "fill": "white",
+          "t0": 0.154,
+          "dur": 0.35,
+          "sfx": "pop"
+        },
+        {
+          "type": "icon",
+          "name": "target",
+          "colour": "blue",
+          "size": 74,
+          "x": 230,
+          "y": 680,
+          "t0": 0.206,
+          "sfx": false
+        },
+        {
+          "type": "connector",
+          "from": [
+            230,
+            680
+          ],
+          "to": [
+            540,
+            905
+          ],
+          "t0": 0.514,
+          "dur": 0.6,
+          "colour": "accent",
+          "lw": 4,
+          "dashed": true,
+          "bend": 0.4,
+          "sfx": "draw"
+        },
+        {
+          "type": "shape",
+          "kind": "ellipse",
+          "w": 130,
+          "h": 130,
+          "x": 850,
+          "y": 680,
+          "fill": "white",
+          "t0": 0.237,
+          "dur": 0.35,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "magnifier",
+          "colour": "ink",
+          "size": 74,
+          "x": 850,
+          "y": 680,
+          "t0": 0.288,
+          "sfx": false
+        },
+        {
+          "type": "connector",
+          "from": [
+            850,
+            680
+          ],
+          "to": [
+            540,
+            905
+          ],
+          "t0": 0.617,
+          "dur": 0.6,
+          "colour": "accent",
+          "lw": 4,
+          "dashed": true,
+          "bend": 0.4,
+          "sfx": false
+        },
+        {
+          "type": "shape",
+          "kind": "ellipse",
+          "w": 130,
+          "h": 130,
+          "x": 220,
+          "y": 1120,
+          "fill": "white",
+          "t0": 0.319,
+          "dur": 0.35,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "building",
+          "colour": "yellow",
+          "size": 74,
+          "x": 220,
+          "y": 1120,
+          "t0": 0.37,
+          "sfx": false
+        },
+        {
+          "type": "connector",
+          "from": [
+            220,
+            1120
+          ],
+          "to": [
+            540,
+            905
+          ],
+          "t0": 0.72,
+          "dur": 0.6,
+          "colour": "accent",
+          "lw": 4,
+          "dashed": true,
+          "bend": 0.4,
+          "sfx": false
+        },
+        {
+          "type": "shape",
+          "kind": "ellipse",
+          "w": 130,
+          "h": 130,
+          "x": 860,
+          "y": 1120,
+          "fill": "white",
+          "t0": 0.401,
+          "dur": 0.35,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "cluster",
+          "colour": "pink",
+          "size": 74,
+          "x": 860,
+          "y": 1120,
+          "t0": 0.453,
+          "sfx": false
+        },
+        {
+          "type": "connector",
+          "from": [
+            860,
+            1120
+          ],
+          "to": [
+            540,
+            905
+          ],
+          "t0": 0.823,
+          "dur": 0.6,
+          "colour": "accent",
+          "lw": 4,
+          "dashed": true,
+          "bend": 0.4,
+          "sfx": false
+        },
+        {
+          "type": "shape",
+          "kind": "ellipse",
+          "w": 130,
+          "h": 130,
+          "x": 540,
+          "y": 1210,
+          "fill": "white",
+          "t0": 0.483,
+          "dur": 0.35,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "people",
+          "colour": "blue",
+          "size": 74,
+          "x": 540,
+          "y": 1210,
+          "t0": 0.535,
+          "sfx": false
+        },
+        {
+          "type": "connector",
+          "from": [
+            540,
+            1210
+          ],
+          "to": [
+            540,
+            905
+          ],
+          "t0": 0.926,
+          "dur": 0.6,
+          "colour": "accent",
+          "lw": 4,
+          "dashed": true,
+          "bend": 0.4,
+          "sfx": false
+        },
+        {
+          "type": "pin",
+          "x": 540,
+          "y": 930,
+          "size": 80,
+          "colour": "accent",
+          "t0": 0.309,
+          "pulseAt": 1.543,
+          "pulseColour": "accent"
+        },
+        {
+          "type": "ring",
+          "x": 540,
+          "y": 880,
+          "r": 100,
+          "colour": "accent",
+          "lw": 7,
+          "t0": 1.492,
+          "dur": 0.5,
+          "fill": "white",
+          "fillAlpha": 0.6,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "check",
+          "colour": "accent",
+          "size": 90,
+          "x": 540,
+          "y": 880,
+          "t0": 1.594
+        },
+        {
+          "type": "tag",
+          "text": "Relevant",
+          "x": 600,
+          "y": 960,
+          "size": 34,
+          "fill": "ink",
+          "colour": "white",
+          "t0": 1.646,
+          "icon": "check",
+          "iconColour": "yellow"
+        },
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 240,
+          "y": 1345,
+          "w": 600,
+          "t0": 5.349,
+          "dur": 0.6,
+          "fixed": true
+        },
+        {
+          "type": "button",
+          "text": "Save",
+          "x": 540,
+          "y": 1500,
+          "size": 46,
+          "w": 300,
+          "fill": "yellow",
+          "t0": 5.915,
+          "pressAt": 6.327,
+          "react": [
+            {
+              "t": 7.818,
+              "type": "pulse",
+              "dur": 0.4,
+              "amp": 0.06
+            }
+          ]
+        },
+        {
+          "type": "cursor",
+          "t0": 5.966,
+          "path": [
+            [
+              0,
+              900,
+              1640
+            ],
+            [
+              0.36,
+              600,
+              1515
+            ],
+            [
+              1.44,
+              600,
+              1515
+            ],
+            [
+              2.263,
+              960,
+              1660
+            ]
+          ],
+          "clicks": [
+            0.391
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "skill": "video-qa",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-25-cfo-undoes-the-yes",
+    "created_at": "2026-11-26T04:42:47.630Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-25-cfo-undoes-the-yes/output/reel.mp4",
+      "content/2026-11-25-cfo-undoes-the-yes/output/reel-motion-report.json",
+      "content/2026-11-25-cfo-undoes-the-yes/qa-report-motion.json",
+      "content/2026-11-25-cfo-undoes-the-yes/storyboard.json",
+      "content/2026-11-25-cfo-undoes-the-yes/subtitles/subtitles.srt"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Voice is American English (owner's choice of Dan)",
+      "ElevenLabs free-plan commercial-use terms unconfirmed",
+      "Caption cue 14 reads at 22.6 chars/s (voice pace)",
+      "v2: beats 6-7 are a separate ElevenLabs take spliced in at measured silences"
+    ]
+  },
+  "result": {
+    "video_path": "content/2026-11-25-cfo-undoes-the-yes/output/reel.mp4",
+    "sha256": "765231ae025dc34c464ad6e9bb0d60b3457f437190903ab7ca3eeba873fc30c5",
+    "checks": [
+      {
+        "check": "resolution",
+        "result": "pass",
+        "value": "1080x1920",
+        "method": "probe"
+      },
+      {
+        "check": "aspect_ratio",
+        "result": "pass",
+        "value": "0.5625 (9:16 = 0.5625)",
+        "method": "probe"
+      },
+      {
+        "check": "frame_rate",
+        "result": "pass",
+        "value": "30.000 fps",
+        "method": "probe"
+      },
+      {
+        "check": "duration",
+        "result": "pass",
+        "value": "46.37 s (target 46.35 s)",
+        "method": "probe"
+      },
+      {
+        "check": "codecs",
+        "result": "pass",
+        "value": "h264/yuv420p + aac, faststart",
+        "method": "probe"
+      },
+      {
+        "check": "audio_present",
+        "result": "pass",
+        "value": "audio present",
+        "method": "probe"
+      },
+      {
+        "check": "loudness",
+        "result": "pass",
+        "value": "-14.3 LUFS, peak -1.4 dBFS",
+        "method": "probe"
+      },
+      {
+        "check": "black_frames",
+        "result": "pass",
+        "value": "longest 0 s",
+        "method": "probe"
+      },
+      {
+        "check": "frozen_frames",
+        "result": "pass",
+        "value": "longest 0 s (check in visual review if planned)",
+        "method": "probe"
+      },
+      {
+        "check": "silence",
+        "result": "pass",
+        "value": "longest 0 s",
+        "method": "probe"
+      },
+      {
+        "check": "export_integrity",
+        "result": "pass",
+        "value": "0 decode error line(s)",
+        "method": "probe"
+      },
+      {
+        "check": "subtitles",
+        "result": "warn",
+        "value": "16 cues, max sync offset 0.000 s: warn: cue 14: 22.6 chars/s (aim ≤ 20); warn: a cue starts 0.26 s from the measured speech onset",
+        "method": "probe"
+      },
+      {
+        "check": "text_readability",
+        "result": "pass",
+        "value": "Captions DM Sans 72 px; card titles 40 px, card lines 30 px, profile labels 32 px; source and Illustrative 28 px; spelling checked against the approved script (LinkedIn, Email, Phone, Lead profile, Job title)",
+        "method": "visual"
+      },
+      {
+        "check": "safe_zones",
+        "result": "pass",
+        "value": "Contact cards y 610-1040 and lead profile y 1090-1520 inside 90 px side margins; captions in the top zone; nothing touches the frame edge (also during the profile pulse)",
+        "method": "visual"
+      },
+      {
+        "check": "scene_consistency",
+        "result": "pass",
+        "value": "8 scenes in storyboard order; new scenes 6-7: prospect + empty contact slots, then LinkedIn (slide-in), Email (drop-in notification), Phone (ringing) join one lead profile; no ghosting at the S6->S7 and S7->S8 fades (checked at transition midpoints). Pure 2D: no 3D geometry or camera",
+        "method": "visual"
+      },
+      {
+        "check": "brand_consistency",
+        "result": "pass",
+        "value": "Official logo at opening and CTA (uniform scale, colours measured); Creamstack blue accent; brand fonts hash-checked; contact icons are generic shapes (no third-party logos); profile values are placeholder bars (no contact data)",
+        "method": "visual"
+      }
+    ],
+    "verdict": "pass_with_warnings",
+    "fixes": [
+      "Owner: confirm the ElevenLabs licence for commercial posting before publishing",
+      "Owner: confirm F-CS-027 (direct phone numbers) before any 'direct phone' wording"
+    ]
+  }
+}

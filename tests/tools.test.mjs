@@ -80,7 +80,7 @@ test("config: zero budget locks paid services and live publishing", () => {
     const base = JSON.parse(readFileSync(cfgPath, "utf8"));
     const tryCfg = (mut) => { const c = structuredClone(base); mut(c); writeFileSync(cfgPath, JSON.stringify(c)); return validateConfig(createAjv(root), root).valid; };
     assert.equal(tryCfg((c) => { c.budget.paid_services_enabled = true; }), false, "paid at ₹0");
-    assert.equal(tryCfg((c) => { c.publishing.mode = "live"; }), false, "live mode without live_enabled");
+    assert.equal(tryCfg((c) => { c.publishing.mode = "live"; c.publishing.live_enabled = false; }), false, "live mode without live_enabled");
     assert.equal(tryCfg((c) => { c.providers.ai_video_generation = "runway"; }), false, "paid video provider");
     assert.equal(tryCfg((c) => { c.production.max_reels_per_day = 9; }), false, "over 5/day");
   } finally { rmSync(root, { recursive: true, force: true }); }

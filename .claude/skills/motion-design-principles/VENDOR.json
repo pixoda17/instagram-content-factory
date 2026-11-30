@@ -1,0 +1,34 @@
+{
+  "name": "motion-design-principles",
+  "source_repo": "https://github.com/VisualxIntelligence/motion-tools-and-skills",
+  "source_path": "skills/motion-design-principles",
+  "commit": "69eb0c3d362d4740cacf7b619b1bdf40d3c2c752",
+  "vendored_at": "2026-11-25",
+  "licence": "MIT © 2025 LottieFiles (upstream LottieFiles/motion-design-skill @ d77a9fc)",
+  "licence_file": "LICENSE",
+  "files": {
+    "director/choreography.md": "c81257b56160b9b2f3d99f78d4b8172b425c22d9ca73be06d3ffaa7305a34deb",
+    "director/context-adaptation.md": "550e96a1c8c369513304ee74c0e89b63168bc7287b83e9ed5685bb65609986b3",
+    "director/core-philosophy.md": "7aaa8a065d9940dad0198cf9cfe74979008495e6daf87f46f9022fff1b6a85e9",
+    "director/decision-framework.md": "4b6758da6742475c928b4f8be8c662f4b5ed0964468ba7760df8f7635c779358",
+    "director/disney-principles.md": "39024711890c2684a3434659a4d95a52ca8231facea74e87e79503054aaca671",
+    "director/emotion-mapping.md": "a279e55a3f52a9f5830d38dc54679c652d9a5c26f0dd360700c16e23766d468b",
+    "director/motion-personality.md": "66a3623b6654869482c02157ca791034a614ca6dcb02a8112049e28d292ee18a",
+    "director/narrative-structure.md": "d49db19db40425dec027c3012d553b50fd74ed79e27ace9dec1226796469061b",
+    "LICENSE": "9fc2e8685daa09e28d54b6afa8a38f168417c5735a3cd676c80c159785e93a80",
+    "NOTES.md": "56e6b5726d4092f2b2159cd7cf51002a3496762a60796637b6dbb0abf5a53421",
+    "patterns/ambient-continuous.md": "f9cfa00d3325dceadcb9ffd77dcb5dcbc51d34121f3b1f162979939006056773",
+    "patterns/entrance-exit.md": "70b3fc3a8d58ebe58e293e643b78fd13750d9c8ef1c8fc5fe85e52f7378cbd91",
+    "patterns/multi-element.md": "46c8da91843c593deb763a4a7fa32849bdaeb7a7ecd4d559e3b21bcc976f2c46",
+    "patterns/state-feedback.md": "dac86388c2d8fcdfc2f194b4f8877caedcdc010df9ce29d27dfc99d08cf8c60e",
+    "reference/export-and-render.md": "355468ea4aef4679b18d98c379db5806c07036165e0f63eae978607e89c4ab1b",
+    "reference/property-selection.md": "053d830795fc824fed27618fbd18084207af6aeed55b73c0a6e1d5665de894ae",
+    "reference/quality-checklist.md": "c11bf193b700d9c9ebc5d871f1d5f193bccc441c4eccc0509b53a40d6e8dc558",
+    "reference/timing-easing-tables.md": "e478f3b99c4cac3f96eca008e20f8808d4cfae165f5799f260092baf9b6ebcff",
+    "reference/troubleshooting.md": "69e5aaeee108231d51187143ae3fce4db7a42936f10682908ca9462a008a047a",
+    "SKILL.md": "63e6d8e401eee2a83a4c472a3eb6cd9e74ab66c963af2f9bf8ad71e8d7116050"
+  },
+  "project_overrides": [
+    "Project rules in .claude/CLAUDE.md take precedence over this skill (₹0 budget, approvals, claims, honesty labels)."
+  ]
+}

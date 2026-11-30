@@ -1,0 +1,162 @@
+{
+  "meta": {
+    "skill": "reel-builder",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-01-know-the-company-not-the-person",
+    "created_at": "2026-11-27T09:06:39.932Z",
+    "status": "partial",
+    "inputs_used": [
+      "content/2026-12-01-know-the-company-not-the-person/06-script.json (approved, hash checked)",
+      "memory/brand/marketing-guidelines.md",
+      "templates/video/creamstack-editorial.json",
+      "tools/motion (2D engine components)"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Re-timed to the ElevenLabs Dan narration (content/2026-12-01-know-the-company-not-the-person/assets/voice-elevenlabs.wav).",
+      "Animation-first: no footage, no screen recordings, no 3D."
+    ]
+  },
+  "result": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "total_duration_s": 29.98,
+    "audio": {
+      "voiceover": {
+        "mode": "tts",
+        "file": "content/2026-12-01-know-the-company-not-the-person/assets/voice-elevenlabs.wav"
+      },
+      "music": {
+        "note": "Original in-project music bed (tools/sound-design.mjs), ducked under the voice"
+      },
+      "ducking": true
+    },
+    "scenes": [
+      {
+        "n": 1,
+        "beat_ref": 1,
+        "duration_s": 4.64,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "A company building icon with a row of identical grey people icons and a question mark",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Soft blue tint with layered 2D panels (parallax)",
+        "action": "A company building icon with a row of identical grey people icons and a question mark",
+        "text_overlay": {
+          "text": "Right company. Wrong person?",
+          "position": "center",
+          "style": "clean UI-card layout, Illustrative label on product UI; captions burned in the top zone"
+        },
+        "voiceover": "You know the company you want to sell to. You don't know who to ask.",
+        "transition_out": "slide_left",
+        "sfx": "whoosh in, soft slam on the key word"
+      },
+      {
+        "n": 2,
+        "beat_ref": 2,
+        "duration_s": 4.54,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "A message flies to a random icon and fades out",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "pan_left",
+        "background": "Soft blue tint with layered 2D panels (parallax)",
+        "action": "A message flies to a random icon and fades out",
+        "text_overlay": {
+          "text": "First person you find → no reply",
+          "position": "center",
+          "style": "clean UI-card layout, Illustrative label on product UI; captions burned in the top zone"
+        },
+        "voiceover": "So you message whoever you find first, and it goes nowhere.",
+        "transition_out": "zoom",
+        "sfx": "low thud"
+      },
+      {
+        "n": 3,
+        "beat_ref": 3,
+        "duration_s": 5.7,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Three filter chips appear: Seniority · Department · Location",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Soft blue tint with layered 2D panels (parallax)",
+        "action": "Three filter chips appear: Seniority · Department · Location",
+        "text_overlay": {
+          "text": "Start with the role",
+          "position": "center",
+          "style": "clean UI-card layout, Illustrative label on product UI; captions burned in the top zone"
+        },
+        "voiceover": "Start with the role, not the name: the seniority, the department, the location.",
+        "transition_out": "slide_up",
+        "sfx": "pop per chip / card"
+      },
+      {
+        "n": 4,
+        "beat_ref": 4,
+        "duration_s": 7.06,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Illustrative search panel",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Soft blue tint with layered 2D panels (parallax)",
+        "action": "Illustrative search panel; chips snap into filters; result rows with placeholder bars; label: Illustrative",
+        "text_overlay": {
+          "text": "People Prompt Search: seniority · industry · location",
+          "position": "center",
+          "style": "clean UI-card layout, Illustrative label on product UI; captions burned in the top zone"
+        },
+        "voiceover": "Creamstack's People Prompt Search lets you filter by seniority, industry and location to find decision-makers.",
+        "transition_out": "crossfade",
+        "sfx": "soft UI clicks and typing"
+      },
+      {
+        "n": 5,
+        "beat_ref": 5,
+        "duration_s": 4.17,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "A message flies to the highlighted decision-maker card, which lights up",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Soft blue tint with layered 2D panels (parallax)",
+        "action": "A message flies to the highlighted decision-maker card, which lights up",
+        "text_overlay": {
+          "text": "First message → someone who can say yes",
+          "position": "center",
+          "style": "clean UI-card layout, Illustrative label on product UI; captions burned in the top zone"
+        },
+        "voiceover": "Now your first message goes to someone who can actually say yes.",
+        "transition_out": "slide_left",
+        "sfx": "pop per chip / card"
+      },
+      {
+        "n": 6,
+        "beat_ref": 6,
+        "duration_s": 3.87,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Logo end card with profile-link arrow",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "zoom_out",
+        "background": "Soft blue tint with layered 2D panels (parallax)",
+        "action": "Logo end card with profile-link arrow",
+        "text_overlay": {
+          "text": "Link in profile",
+          "position": "center",
+          "style": "clean UI-card layout, Illustrative label on product UI; captions burned in the top zone"
+        },
+        "voiceover": "See how it works. The link is in our profile.",
+        "transition_out": "none",
+        "sfx": "click on Save / Follow, brand reveal"
+      }
+    ],
+    "shots_to_film": [],
+    "ai_generated_footage": false
+  }
+}

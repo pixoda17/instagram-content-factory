@@ -1,0 +1,71 @@
+{
+  "package": "content/2026-11-25-cfo-undoes-the-yes",
+  "status": "ready_for_approval",
+  "production_complete": true,
+  "items": [
+    {
+      "name": "reel.mp4",
+      "status": "pass",
+      "detail": "37.9 s, template motion creamstack-editorial",
+      "file": "content/2026-11-25-cfo-undoes-the-yes/output/reel.mp4"
+    },
+    {
+      "name": "original voice preserved",
+      "status": "pass",
+      "detail": "content/2026-11-25-cfo-undoes-the-yes/assets/voice-elevenlabs.wav unchanged (sha256 aee5b958fc26…)",
+      "file": "content/2026-11-25-cfo-undoes-the-yes/assets/voice-elevenlabs.wav"
+    },
+    {
+      "name": "subtitle file",
+      "status": "pass",
+      "detail": "13 cues, pass, max sync offset 0.000 s",
+      "file": "content/2026-11-25-cfo-undoes-the-yes/subtitles/subtitles.srt"
+    },
+    {
+      "name": "caption",
+      "status": "pass",
+      "detail": "3 variants",
+      "file": "content/2026-11-25-cfo-undoes-the-yes/10-caption.json"
+    },
+    {
+      "name": "hashtags",
+      "status": "pass",
+      "detail": "9 hashtags",
+      "file": null
+    },
+    {
+      "name": "cover text",
+      "status": "pass",
+      "detail": "The CFO undid the yes",
+      "file": null
+    },
+    {
+      "name": "caption claims check",
+      "status": "pass",
+      "detail": "verdict pass",
+      "file": null
+    },
+    {
+      "name": "script claims check",
+      "status": "pass",
+      "detail": "verdict pass",
+      "file": null
+    },
+    {
+      "name": "content audit",
+      "status": "pass",
+      "detail": "verdict pass",
+      "file": null
+    },
+    {
+      "name": "QA report",
+      "status": "pass",
+      "detail": "verdict pass_with_warnings",
+      "file": "content/2026-11-25-cfo-undoes-the-yes/qa-report.json"
+    }
+  ],
+  "approval": {
+    "status": "awaiting_owner_approval"
+  },
+  "checked_at": "2026-11-25T11:02:31.338Z"
+}

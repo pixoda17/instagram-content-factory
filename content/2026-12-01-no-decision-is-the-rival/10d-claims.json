@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "skill": "claims-guard",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-01-no-decision-is-the-rival",
+    "created_at": "2026-11-27T09:09:00.013Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-12-01-no-decision-is-the-rival/10-caption.json",
+      "memory/products/creamstack.md",
+      "content/2026-12-01-no-decision-is-the-rival/06c-claims.json"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Statistic is reported (secondary coverage); caption says 'as reported'"
+    ]
+  },
+  "result": {
+    "target": "content/2026-12-01-no-decision-is-the-rival/10-caption.json",
+    "product_slug": "creamstack",
+    "claims": [
+      {
+        "text": "38% of major buying initiatives end with no decision; risk and compliance 39%, budget or ROI uncertainty 34% (top reasons); 750 B2B buyers",
+        "location": "captions + first comment",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Third-party statistic, reported: VML Future Buyer Report 2026, as reported by MarketScale (Nov 14, 2026) and MediaNews4U; same wording and numbers as the approved script; source in every variant"
+      },
+      {
+        "text": "Hashtags: #b2bsales #b2bmarketing #salestips #b2bbuying #salesstrategy #marketingstrategy #buyerjourney #creamstack",
+        "location": "hashtags",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Topic and brand tags only; no claims"
+      }
+    ],
+    "verdict": "pass"
+  }
+}

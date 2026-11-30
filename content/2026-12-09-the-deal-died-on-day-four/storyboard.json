@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "skill": "reel-builder",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-09-the-deal-died-on-day-four",
+    "created_at": "2026-11-27T05:07:35.215Z",
+    "status": "partial",
+    "inputs_used": [
+      "content/2026-12-09-the-deal-died-on-day-four/06-script.json (approved, hash checked)",
+      "memory/brand/marketing-guidelines.md",
+      "templates/video/creamstack-editorial.json",
+      "tools/motion (2D engine components)"
+    ],
+    "missing_inputs": [
+      "ElevenLabs voiceover under a paid plan with commercial rights (Dan, approved sample delivery)"
+    ],
+    "warnings": [
+      "Provisional timing at 2.3 words/s (approved Dan sample pace); scenes are re-timed to the real narration before render.",
+      "Animation-first: no footage, no screen recordings, no 3D.",
+      "Product UI is conceptual and labelled Illustrative; placeholder contact values only."
+    ]
+  },
+  "result": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "total_duration_s": 35.88,
+    "audio": {
+      "voiceover": {
+        "mode": "tts"
+      },
+      "music": {
+        "note": "Original in-project music bed (tools/sound-design.mjs), ducked under the voice"
+      },
+      "ducking": true
+    },
+    "scenes": [
+      {
+        "n": 1,
+        "beat_ref": 1,
+        "duration_s": 5.72,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Calendar strip",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Soft blue tint with layered 2D panels (parallax)",
+        "action": "Calendar strip; day 4 lights up red",
+        "text_overlay": {
+          "text": "It didn't die. Day four was missed.",
+          "position": "center",
+          "style": "clean UI-card layout, Illustrative label on product UI; captions burned in the top zone"
+        },
+        "voiceover": "The deal didn't die. You forgot to follow up on day four.",
+        "transition_out": "slide_left",
+        "sfx": "whoosh in, soft slam on the key word"
+      },
+      {
+        "n": 2,
+        "beat_ref": 2,
+        "duration_s": 9.2,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Sticky note peels off a card and falls",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "pan_left",
+        "background": "Soft blue tint with layered 2D panels (parallax)",
+        "action": "Sticky note peels off a card and falls",
+        "text_overlay": {
+          "text": "Follow-ups slip",
+          "position": "center",
+          "style": "clean UI-card layout, Illustrative label on product UI; captions burned in the top zone"
+        },
+        "voiceover": "Follow-ups slip when they live in your head or on a sticky note. A busy week is all it takes.",
+        "transition_out": "zoom",
+        "sfx": "low thud"
+      },
+      {
+        "n": 3,
+        "beat_ref": 3,
+        "duration_s": 7.89,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Illustrative sequence blocks with a condition diamond",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Soft blue tint with layered 2D panels (parallax)",
+        "action": "Illustrative sequence blocks with a condition diamond; label: Illustrative",
+        "text_overlay": {
+          "text": "Multi-step sequences · LinkedIn + email · conditions",
+          "position": "center",
+          "style": "clean UI-card layout, Illustrative label on product UI; captions burned in the top zone"
+        },
+        "voiceover": "Creamstack runs multi-step sequences across LinkedIn and email, with conditions, so each next step is already planned.",
+        "transition_out": "slide_up",
+        "sfx": "soft UI clicks and typing"
+      },
+      {
+        "n": 4,
+        "beat_ref": 4,
+        "duration_s": 7.02,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Sequence runs along a timeline",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Soft blue tint with layered 2D panels (parallax)",
+        "action": "Sequence runs along a timeline; reply bubbles appear",
+        "text_overlay": {
+          "text": "Decide once. Focus on replies.",
+          "position": "center",
+          "style": "clean UI-card layout, Illustrative label on product UI; captions burned in the top zone"
+        },
+        "voiceover": "You decide the steps once. The sequence keeps going while you focus on the replies.",
+        "transition_out": "crossfade",
+        "sfx": "pop per chip / card"
+      },
+      {
+        "n": 5,
+        "beat_ref": 5,
+        "duration_s": 6.05,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Logo end card",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "zoom_out",
+        "background": "Soft blue tint with layered 2D panels (parallax)",
+        "action": "Logo end card",
+        "text_overlay": {
+          "text": "Link in profile",
+          "position": "center",
+          "style": "clean UI-card layout, Illustrative label on product UI; captions burned in the top zone"
+        },
+        "voiceover": "See how it works. The link is in our profile.",
+        "transition_out": "none",
+        "sfx": "click on Save / Follow, brand reveal"
+      }
+    ],
+    "shots_to_film": [],
+    "ai_generated_footage": false
+  }
+}

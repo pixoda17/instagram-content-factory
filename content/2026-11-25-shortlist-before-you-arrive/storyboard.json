@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "skill": "reel-builder",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-25-shortlist-before-you-arrive",
+    "created_at": "2026-11-25T14:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-25-shortlist-before-you-arrive/06-script.json",
+      "research/2026-11-25-animation-trend-board.md",
+      "studio/src/library"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Rendered with the Remotion studio (React Three Fiber).",
+      "Conceptual UI labelled Illustrative; statistics carry the 6sense source on screen."
+    ]
+  },
+  "result": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "total_duration_s": 34.08,
+    "audio": {
+      "voiceover": {
+        "mode": "tts",
+        "file": "content/2026-11-25-shortlist-before-you-arrive/assets/voice-ai.wav"
+      },
+      "music": {
+        "note": "Original in-project music bed"
+      },
+      "ducking": true
+    },
+    "scenes": [
+      {
+        "n": 1,
+        "beat_ref": 1,
+        "duration_s": 4.21,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "3D frosted shortlist card stamped favourite over a receding timeline",
+        "camera_angle": "3D perspective with 2D editorial layers",
+        "camera_movement": "push_in",
+        "background": "Warm paper",
+        "action": "Card already present on frame 0; stamp lands on 'favourite'",
+        "text_overlay": {
+          "text": "By the time a buyer talks to you, they've usually already picked a favourite.",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "By the time a buyer talks to you, they've usually already picked a favourite.",
+        "transition_out": "zoom",
+        "sfx": "on animation events"
+      },
+      {
+        "n": 2,
+        "beat_ref": 2,
+        "duration_s": 6.38,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "3D 10-month timeline",
+        "camera_angle": "3D perspective with 2D editorial layers",
+        "camera_movement": "pan_right",
+        "background": "Warm paper",
+        "action": "Camera dollies along the months; months 1-5 glow; extruded 6 rises at 'month six'",
+        "text_overlay": {
+          "text": "Month 6 of 10",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "New research from 6sense: on an average ten-month journey, buyers don't contact sellers until month six.",
+        "transition_out": "crossfade",
+        "sfx": "on animation events"
+      },
+      {
+        "n": 3,
+        "beat_ref": 3,
+        "duration_s": 7.46,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Extruded 82% / 92% numerals + day-one shortlist stack",
+        "camera_angle": "3D perspective with 2D editorial layers",
+        "camera_movement": "zoom_in",
+        "background": "Warm paper",
+        "action": "82% rises; cards stack; winner highlighted; 92% rises; source line",
+        "text_overlay": {
+          "text": "82% · 92%",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "That early favourite wins 82% of deals. And 92% of winners were on the day-one shortlist.",
+        "transition_out": "whip",
+        "sfx": "on animation events"
+      },
+      {
+        "n": 4,
+        "beat_ref": 4,
+        "duration_s": 4.75,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Message card meets the shortlist",
+        "camera_angle": "3D perspective with 2D editorial layers",
+        "camera_movement": "static",
+        "background": "Warm paper",
+        "action": "Message card flies in; scan line passes; 'tested'",
+        "text_overlay": {
+          "text": "Outreach isn't where their search starts. It's where you're tested.",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "So outreach isn't where their search starts. It's where you're tested.",
+        "transition_out": "slide_left",
+        "sfx": "on animation events"
+      },
+      {
+        "n": 5,
+        "beat_ref": 5,
+        "duration_s": 3.87,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Decision-maker card + message card",
+        "camera_angle": "3D perspective with 2D editorial layers",
+        "camera_movement": "push_in",
+        "background": "Warm paper",
+        "action": "Group of cards; one lifts; post feeds the first line",
+        "text_overlay": {
+          "text": "Reach the right people early",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "Reach the right people early, with messages built on what they've shared.",
+        "transition_out": "zoom",
+        "sfx": "on animation events"
+      },
+      {
+        "n": 6,
+        "beat_ref": 6,
+        "duration_s": 4.99,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "3D laptop + floating cards",
+        "camera_angle": "3D perspective with 2D editorial layers",
+        "camera_movement": "orbit",
+        "background": "Warm paper",
+        "action": "Laptop opens; cards orbit with labels",
+        "text_overlay": {
+          "text": "Find decision-makers · First lines from recent posts",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "Creamstack helps you find decision-makers and write first lines from their recent posts.",
+        "transition_out": "crossfade",
+        "sfx": "on animation events"
+      },
+      {
+        "n": 7,
+        "beat_ref": 7,
+        "duration_s": 2.42,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Logo + Save CTA over the timeline",
+        "camera_angle": "3D perspective with 2D editorial layers",
+        "camera_movement": "pull_out",
+        "background": "Warm paper",
+        "action": "Logo reveal; Save pressed; timeline returns",
+        "text_overlay": {
+          "text": "Save this for your next campaign.",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "Save this for your next campaign.",
+        "transition_out": "none",
+        "sfx": "on animation events"
+      }
+    ],
+    "shots_to_film": [],
+    "ai_generated_footage": false
+  }
+}

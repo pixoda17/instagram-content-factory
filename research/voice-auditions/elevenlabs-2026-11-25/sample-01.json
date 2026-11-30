@@ -1,0 +1,17 @@
+{
+  "provider": "ElevenLabs (connected MCP, free plan)",
+  "purpose": "Voice sample for owner approval (CFO Reel draft). Not a production voiceover.",
+  "created_at": "2026-11-25T15:52:00+05:30",
+  "voice_id": "tqBu2Ec9Kn3lqYbj1w4m",
+  "voice_name": "Roland - B2B SaaS Product & GTM Demo (ElevenLabs shared library, Indian English male)",
+  "model_id": "eleven_v4",
+  "voice_settings": "model defaults (the MCP tool exposes no settings; eleven_v4 has no speed control; delivery set with audio tags)",
+  "prompt": "[confident] Your deal got a yes. [short pause] Then the CFO said no. [conversational] G2 surveyed over a thousand B2B buyers this year. 49% said their CFO reversed a deal the team had already approved.",
+  "takes": 1,
+  "credits": 201,
+  "flow_id": "M3lBDxjhPZgmxQxFPmIj",
+  "generation_id": "vuOgIsjM4WeKRwNsHShE",
+  "files": { "mp3": "sample-01-roland-v4.mp3", "mp3_sha256": "0e7d6547ee8eb2ea733536f8d12a9b154bccc5007e36ef1fc60d9df9ad3f13d9", "wav_48k_mono": "sample-01-roland-v4.wav" },
+  "measured": { "duration_s": 12.48, "loudness_lufs": -21.2, "peak_dbfs": -1.9, "whisper_base_en": "all words recognised as scripted", "pace_wps": 2.4 },
+  "label": "AI-generated voice"
+}

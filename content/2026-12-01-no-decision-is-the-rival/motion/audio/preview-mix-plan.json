@@ -1,0 +1,112 @@
+{
+  "mix": "D:\\project\\instagram-content-factory\\content\\2026-12-01-no-decision-is-the-rival\\motion\\audio\\preview-mix.wav",
+  "voice": "D:\\project\\instagram-content-factory\\content\\2026-12-01-no-decision-is-the-rival\\assets\\voice-elevenlabs-TEST.wav",
+  "music": "D:\\project\\instagram-content-factory\\content\\2026-12-01-no-decision-is-the-rival\\assets\\sound\\music-bed.wav",
+  "duration_s": 30.6,
+  "events": [
+    {
+      "t": 3.08,
+      "kind": "slam",
+      "scene": 1,
+      "component": "stamp"
+    },
+    {
+      "t": 4.9,
+      "kind": "whoosh",
+      "scene": 1,
+      "component": "transition:lens"
+    },
+    {
+      "t": 5.35,
+      "kind": "draw",
+      "scene": 2,
+      "component": "dots"
+    },
+    {
+      "t": 7.45,
+      "kind": "pop",
+      "scene": 2,
+      "component": "tag"
+    },
+    {
+      "t": 9.65,
+      "kind": "slam",
+      "scene": 2,
+      "component": "bigText"
+    },
+    {
+      "t": 13.7,
+      "kind": "whoosh",
+      "scene": 2,
+      "component": "transition:wipe"
+    },
+    {
+      "t": 15.98,
+      "kind": "tick",
+      "scene": 3,
+      "component": "progress"
+    },
+    {
+      "t": 18.24,
+      "kind": "tick",
+      "scene": 3,
+      "component": "progress"
+    },
+    {
+      "t": 19.2,
+      "kind": "whoosh",
+      "scene": 3,
+      "component": "transition:wipe"
+    },
+    {
+      "t": 23.4,
+      "kind": "pop",
+      "scene": 4,
+      "component": "tag"
+    },
+    {
+      "t": 24.36,
+      "kind": "pop",
+      "scene": 4,
+      "component": "tag"
+    },
+    {
+      "t": 25.4,
+      "kind": "pop",
+      "scene": 4,
+      "component": "tag"
+    },
+    {
+      "t": 27.1,
+      "kind": "whoosh",
+      "scene": 4,
+      "component": "transition:fade"
+    },
+    {
+      "t": 27.45,
+      "kind": "reveal",
+      "scene": 5,
+      "component": "logo"
+    },
+    {
+      "t": 27.6,
+      "kind": "pop",
+      "scene": 5,
+      "component": "button"
+    },
+    {
+      "t": 28.65,
+      "kind": "click",
+      "scene": 5,
+      "component": "button"
+    }
+  ],
+  "loudness_lufs": -14.4,
+  "true_peak_dbfs": -1.5,
+  "checks": {
+    "loudness": "pass",
+    "true_peak": "pass"
+  },
+  "sfx_source": "templates/sound/sfx (synthesised in this project)",
+  "music_source": "original bed from tools/sound-design.mjs"
+}

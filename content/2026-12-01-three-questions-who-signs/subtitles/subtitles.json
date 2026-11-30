@@ -1,0 +1,508 @@
+{
+  "source": "voice-aligned",
+  "script": "content/2026-12-01-three-questions-who-signs/06-script.json",
+  "words_file": "content/2026-12-01-three-questions-who-signs/assets/voice-words.json",
+  "voice_file": "content/2026-12-01-three-questions-who-signs/assets/voice-elevenlabs.wav",
+  "voice_sha256": "e5664c057251ac20a8a9b4734b070a88dfd63213ca5d339471c840a3bb5ec130",
+  "timing_source": "whisper.cpp",
+  "coverage": 1,
+  "extra_words_heard": [],
+  "template": "default",
+  "rules": {
+    "max_chars_per_line": 32,
+    "max_lines": 2,
+    "min_duration_s": 0.8,
+    "max_cps_warn": 20,
+    "max_cps_fail": 25,
+    "sync_tolerance_s": 0.15,
+    "tail_s": 0.25
+  },
+  "created_at": "2026-11-27T09:06:21.487Z",
+  "words": [
+    {
+      "text": "The",
+      "beat": 1,
+      "start": 0.07,
+      "end": 0.19,
+      "matched": true
+    },
+    {
+      "text": "person",
+      "beat": 1,
+      "start": 0.19,
+      "end": 0.55,
+      "matched": true
+    },
+    {
+      "text": "replying",
+      "beat": 1,
+      "start": 0.55,
+      "end": 1.03,
+      "matched": true
+    },
+    {
+      "text": "to",
+      "beat": 1,
+      "start": 1.03,
+      "end": 1.15,
+      "matched": true
+    },
+    {
+      "text": "your",
+      "beat": 1,
+      "start": 1.15,
+      "end": 1.39,
+      "matched": true
+    },
+    {
+      "text": "email",
+      "beat": 1,
+      "start": 1.39,
+      "end": 1.82,
+      "matched": true
+    },
+    {
+      "text": "often",
+      "beat": 1,
+      "start": 1.82,
+      "end": 2.24,
+      "matched": true
+    },
+    {
+      "text": "isn't",
+      "beat": 1,
+      "start": 2.24,
+      "end": 2.56,
+      "matched": true
+    },
+    {
+      "text": "the",
+      "beat": 1,
+      "start": 2.56,
+      "end": 2.82,
+      "matched": true
+    },
+    {
+      "text": "one",
+      "beat": 1,
+      "start": 2.82,
+      "end": 3,
+      "matched": true
+    },
+    {
+      "text": "who",
+      "beat": 1,
+      "start": 3,
+      "end": 3.33,
+      "matched": true
+    },
+    {
+      "text": "signs.",
+      "beat": 1,
+      "start": 3.33,
+      "end": 4.8,
+      "matched": true
+    },
+    {
+      "text": "Before",
+      "beat": 2,
+      "start": 4.898,
+      "end": 5.17,
+      "matched": true
+    },
+    {
+      "text": "you",
+      "beat": 2,
+      "start": 5.17,
+      "end": 5.35,
+      "matched": true
+    },
+    {
+      "text": "pitch,",
+      "beat": 2,
+      "start": 5.35,
+      "end": 5.81,
+      "matched": true
+    },
+    {
+      "text": "find",
+      "beat": 2,
+      "start": 5.81,
+      "end": 6.12,
+      "matched": true
+    },
+    {
+      "text": "out",
+      "beat": 2,
+      "start": 6.12,
+      "end": 6.36,
+      "matched": true
+    },
+    {
+      "text": "who",
+      "beat": 2,
+      "start": 6.36,
+      "end": 6.63,
+      "matched": true
+    },
+    {
+      "text": "actually",
+      "beat": 2,
+      "start": 6.63,
+      "end": 7.23,
+      "matched": true
+    },
+    {
+      "text": "decides.",
+      "beat": 2,
+      "start": 7.23,
+      "end": 8.04,
+      "matched": true
+    },
+    {
+      "text": "Three",
+      "beat": 2,
+      "start": 8.108,
+      "end": 8.56,
+      "matched": true
+    },
+    {
+      "text": "questions",
+      "beat": 2,
+      "start": 8.56,
+      "end": 9.5,
+      "matched": true
+    },
+    {
+      "text": "help.",
+      "beat": 2,
+      "start": 10.292,
+      "end": 10.372,
+      "matched": true
+    },
+    {
+      "text": "One:",
+      "beat": 3,
+      "start": 10.292,
+      "end": 10.6,
+      "matched": true
+    },
+    {
+      "text": "who",
+      "beat": 3,
+      "start": 11.004,
+      "end": 11.084,
+      "matched": true
+    },
+    {
+      "text": "else",
+      "beat": 3,
+      "start": 11.004,
+      "end": 11.11,
+      "matched": true
+    },
+    {
+      "text": "will",
+      "beat": 3,
+      "start": 11.11,
+      "end": 11.4,
+      "matched": true
+    },
+    {
+      "text": "be",
+      "beat": 3,
+      "start": 11.4,
+      "end": 11.54,
+      "matched": true
+    },
+    {
+      "text": "involved",
+      "beat": 3,
+      "start": 11.54,
+      "end": 12.12,
+      "matched": true
+    },
+    {
+      "text": "in",
+      "beat": 3,
+      "start": 12.12,
+      "end": 12.34,
+      "matched": true
+    },
+    {
+      "text": "this",
+      "beat": 3,
+      "start": 12.34,
+      "end": 12.56,
+      "matched": true
+    },
+    {
+      "text": "decision?",
+      "beat": 3,
+      "start": 12.56,
+      "end": 13.4,
+      "matched": true
+    },
+    {
+      "text": "Two:",
+      "beat": 3,
+      "start": 13.468,
+      "end": 13.85,
+      "matched": true
+    },
+    {
+      "text": "who",
+      "beat": 3,
+      "start": 14.204,
+      "end": 14.284,
+      "matched": true
+    },
+    {
+      "text": "owns",
+      "beat": 3,
+      "start": 14.204,
+      "end": 14.48,
+      "matched": true
+    },
+    {
+      "text": "the",
+      "beat": 3,
+      "start": 14.48,
+      "end": 14.75,
+      "matched": true
+    },
+    {
+      "text": "budget",
+      "beat": 3,
+      "start": 14.75,
+      "end": 15.29,
+      "matched": true
+    },
+    {
+      "text": "for",
+      "beat": 3,
+      "start": 15.29,
+      "end": 15.56,
+      "matched": true
+    },
+    {
+      "text": "it?",
+      "beat": 3,
+      "start": 15.56,
+      "end": 16.04,
+      "matched": true
+    },
+    {
+      "text": "Three:",
+      "beat": 3,
+      "start": 16.092,
+      "end": 16.73,
+      "matched": true
+    },
+    {
+      "text": "what",
+      "beat": 3,
+      "start": 16.928,
+      "end": 17.11,
+      "matched": true
+    },
+    {
+      "text": "could",
+      "beat": 3,
+      "start": 17.11,
+      "end": 17.6,
+      "matched": true
+    },
+    {
+      "text": "stop",
+      "beat": 3,
+      "start": 17.6,
+      "end": 17.99,
+      "matched": true
+    },
+    {
+      "text": "this",
+      "beat": 3,
+      "start": 17.99,
+      "end": 18.38,
+      "matched": true
+    },
+    {
+      "text": "from",
+      "beat": 3,
+      "start": 18.38,
+      "end": 18.77,
+      "matched": true
+    },
+    {
+      "text": "going",
+      "beat": 3,
+      "start": 18.77,
+      "end": 19.26,
+      "matched": true
+    },
+    {
+      "text": "ahead?",
+      "beat": 3,
+      "start": 20.133,
+      "end": 20.213,
+      "matched": true
+    },
+    {
+      "text": "Their",
+      "beat": 4,
+      "start": 20.133,
+      "end": 20.4,
+      "matched": true
+    },
+    {
+      "text": "answers",
+      "beat": 4,
+      "start": 20.4,
+      "end": 20.85,
+      "matched": true
+    },
+    {
+      "text": "give",
+      "beat": 4,
+      "start": 20.85,
+      "end": 21.1,
+      "matched": true
+    },
+    {
+      "text": "you",
+      "beat": 4,
+      "start": 21.1,
+      "end": 21.29,
+      "matched": true
+    },
+    {
+      "text": "names,",
+      "beat": 4,
+      "start": 21.29,
+      "end": 21.76,
+      "matched": true
+    },
+    {
+      "text": "the",
+      "beat": 4,
+      "start": 21.76,
+      "end": 22,
+      "matched": true
+    },
+    {
+      "text": "money,",
+      "beat": 4,
+      "start": 22,
+      "end": 22.4,
+      "matched": true
+    },
+    {
+      "text": "and",
+      "beat": 4,
+      "start": 22.485,
+      "end": 22.69,
+      "matched": true
+    },
+    {
+      "text": "the",
+      "beat": 4,
+      "start": 22.69,
+      "end": 22.98,
+      "matched": true
+    },
+    {
+      "text": "real",
+      "beat": 4,
+      "start": 22.98,
+      "end": 23.37,
+      "matched": true
+    },
+    {
+      "text": "objections,",
+      "beat": 4,
+      "start": 23.37,
+      "end": 24.35,
+      "matched": true
+    },
+    {
+      "text": "before",
+      "beat": 4,
+      "start": 24.35,
+      "end": 24.93,
+      "matched": true
+    },
+    {
+      "text": "they",
+      "beat": 4,
+      "start": 24.93,
+      "end": 25.32,
+      "matched": true
+    },
+    {
+      "text": "surprise",
+      "beat": 4,
+      "start": 25.32,
+      "end": 26.09,
+      "matched": true
+    },
+    {
+      "text": "you.",
+      "beat": 4,
+      "start": 26.793,
+      "end": 26.873,
+      "matched": true
+    },
+    {
+      "text": "Save",
+      "beat": 5,
+      "start": 26.793,
+      "end": 26.98,
+      "matched": true
+    },
+    {
+      "text": "this",
+      "beat": 5,
+      "start": 26.98,
+      "end": 27.24,
+      "matched": true
+    },
+    {
+      "text": "for",
+      "beat": 5,
+      "start": 27.24,
+      "end": 27.47,
+      "matched": true
+    },
+    {
+      "text": "your",
+      "beat": 5,
+      "start": 27.47,
+      "end": 27.69,
+      "matched": true
+    },
+    {
+      "text": "next",
+      "beat": 5,
+      "start": 27.69,
+      "end": 28.02,
+      "matched": true
+    },
+    {
+      "text": "discovery",
+      "beat": 5,
+      "start": 28.02,
+      "end": 28.54,
+      "matched": true
+    },
+    {
+      "text": "call.",
+      "beat": 5,
+      "start": 28.54,
+      "end": 29,
+      "matched": true
+    }
+  ],
+  "status": "ok",
+  "cues": 10
+}

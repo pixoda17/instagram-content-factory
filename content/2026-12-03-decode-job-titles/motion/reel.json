@@ -1,0 +1,533 @@
+{
+  "$comment": "Week 1 SILENT PREVIEW (2026-12-03-decode-job-titles). Pure 2D Canvas engine. Provisional timing (2.3 words/s); re-time to the Dan narration before any final render. No captions (no voice yet).",
+  "template": "creamstack-editorial",
+  "storyboard": "content/2026-12-03-decode-job-titles/storyboard.json",
+  "subtitles": null,
+  "from": 0,
+  "duration": 38.47,
+  "theme": {
+    "accent": "#2F7FD8",
+    "accentText": "#0062CC",
+    "named": {
+      "accent": "#2F7FD8",
+      "accentText": "#0062CC"
+    }
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 4.41,
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            4.41,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "lens",
+        "dur": 0.6,
+        "x": 540,
+        "y": 1100
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 90,
+          "y": 132,
+          "w": 360,
+          "t0": -0.33,
+          "dur": 0.4,
+          "fixed": true
+        },
+        {
+          "type": "tag",
+          "text": "Head of Growth",
+          "x": 300,
+          "y": 820,
+          "size": 44,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": -0.4,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 90,
+          "y": 1000,
+          "w": 280,
+          "h": 360,
+          "header": "blue",
+          "dots": true,
+          "t0": 2.42,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 120,
+              "w": 200,
+              "h": 20
+            },
+            {
+              "x": 30,
+              "y": 160,
+              "w": 150,
+              "h": 16
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "x": 400,
+          "y": 1000,
+          "w": 280,
+          "h": 360,
+          "header": "yellow",
+          "dots": true,
+          "t0": 2.6,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 120,
+              "w": 200,
+              "h": 20
+            },
+            {
+              "x": 30,
+              "y": 160,
+              "w": 150,
+              "h": 16
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "x": 710,
+          "y": 1000,
+          "w": 280,
+          "h": 360,
+          "header": "pink",
+          "dots": true,
+          "t0": 2.78,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 120,
+              "w": 200,
+              "h": 20
+            },
+            {
+              "x": 30,
+              "y": 160,
+              "w": 150,
+              "h": 16
+            }
+          ]
+        },
+        {
+          "type": "icon",
+          "name": "question",
+          "x": 230,
+          "y": 1270,
+          "size": 90,
+          "colour": "accent",
+          "t0": 3.73
+        },
+        {
+          "type": "icon",
+          "name": "question",
+          "x": 540,
+          "y": 1270,
+          "size": 90,
+          "colour": "accent",
+          "t0": 3.85
+        },
+        {
+          "type": "icon",
+          "name": "question",
+          "x": 850,
+          "y": 1270,
+          "size": 90,
+          "colour": "accent",
+          "t0": 3.9699999999999998
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "start": 4.41,
+      "end": 17.08,
+      "header": {
+        "left": "// startup"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            12.67,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "blue"
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "Startup: runs everything",
+          "x": 90,
+          "y": 780,
+          "size": 42,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 1.12
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 260,
+          "y": 1000,
+          "size": 180,
+          "colour": "blue",
+          "t0": 1.12
+        },
+        {
+          "type": "label",
+          "text": "Large company: may have no budget",
+          "x": 90,
+          "y": 1200,
+          "size": 42,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 6.34
+        },
+        {
+          "type": "icon",
+          "name": "network",
+          "x": 820,
+          "y": 1000,
+          "size": 220,
+          "colour": "yellow",
+          "t0": 6.34
+        },
+        {
+          "type": "icon",
+          "name": "coin",
+          "x": 820,
+          "y": 1400,
+          "size": 110,
+          "colour": "white",
+          "t0": 10.68
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "start": 17.08,
+      "end": 26.71,
+      "header": {
+        "left": "// check"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            9.63,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "yellow"
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "Check: posts · team · hiring",
+          "x": 90,
+          "y": 690,
+          "size": 50,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.1
+        },
+        {
+          "type": "card",
+          "x": 240,
+          "y": 800,
+          "w": 600,
+          "h": 600,
+          "header": "blue",
+          "dots": true,
+          "t0": 0.1,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 50,
+              "y": 140,
+              "w": 400,
+              "h": 24
+            },
+            {
+              "x": 50,
+              "y": 190,
+              "w": 300,
+              "h": 18
+            },
+            {
+              "x": 50,
+              "y": 240,
+              "w": 360,
+              "h": 18
+            }
+          ]
+        },
+        {
+          "type": "icon",
+          "name": "chart",
+          "x": 330,
+          "y": 1250,
+          "size": 110,
+          "colour": "blue",
+          "t0": 4.16
+        },
+        {
+          "type": "icon",
+          "name": "people",
+          "x": 540,
+          "y": 1250,
+          "size": 110,
+          "colour": "yellow",
+          "t0": 5.9
+        },
+        {
+          "type": "icon",
+          "name": "magnifier",
+          "x": 750,
+          "y": 1250,
+          "size": 110,
+          "colour": "pink",
+          "t0": 8.51
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "start": 26.71,
+      "end": 33.73,
+      "header": {
+        "left": "// where to look"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            7.02,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "fade",
+        "dur": 0.5
+      },
+      "components": [
+        {
+          "type": "tag",
+          "text": "Title",
+          "x": 90,
+          "y": 860,
+          "size": 44,
+          "fill": "white",
+          "colour": "ink",
+          "t0": 0.1
+        },
+        {
+          "type": "label",
+          "text": "→ where to look",
+          "x": 280,
+          "y": 885,
+          "size": 42,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 1.99
+        },
+        {
+          "type": "tag",
+          "text": "Responsibilities",
+          "x": 90,
+          "y": 1060,
+          "size": 44,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 3.29
+        },
+        {
+          "type": "label",
+          "text": "→ who to talk to",
+          "x": 470,
+          "y": 1085,
+          "size": 42,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 5.9
+        },
+        {
+          "type": "icon",
+          "name": "magnifier",
+          "x": 820,
+          "y": 1350,
+          "size": 180,
+          "colour": "blue",
+          "t0": 2.86
+        },
+        {
+          "type": "icon",
+          "name": "people",
+          "x": 420,
+          "y": 1350,
+          "size": 180,
+          "colour": "yellow",
+          "t0": 5.9
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "start": 33.73,
+      "end": 38.47,
+      "header": {
+        "left": "// save this"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            4.74,
+            1,
+            0,
+            -10
+          ]
+        ]
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 230,
+          "y": 760,
+          "w": 620,
+          "t0": 0.1,
+          "dur": 0.6
+        },
+        {
+          "type": "button",
+          "text": "Save",
+          "x": 540,
+          "y": 1090,
+          "size": 56,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 0.25,
+          "pressAt": 1.3
+        },
+        {
+          "type": "label",
+          "text": "for your next prospect list",
+          "x": 540,
+          "y": 1260,
+          "size": 40,
+          "role": "ui",
+          "colour": "ink",
+          "align": "center",
+          "t0": 1.1
+        },
+        {
+          "type": "cursor",
+          "t0": 0.6,
+          "path": [
+            [
+              0.05,
+              820,
+              1480
+            ],
+            [
+              0.7,
+              575,
+              1110
+            ],
+            [
+              3,
+              575,
+              1110
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

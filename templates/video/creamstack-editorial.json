@@ -1,0 +1,147 @@
+{
+  "$schema": "./template.schema.json",
+  "name": "creamstack-editorial",
+  "description": "Creamstack editorial brand template (V2 redesign): DM Sans Bold headlines measured and revealed word by word on the voice timings, Satoshi Bold labels/UI and Satoshi Medium body, highlighter markers and elevated layered cards in the exact logo colours (#74B7FF, #FF9AA3, #FFD971) on white. Box-free Satoshi subtitles with spoken-word highlighting. Source: products/creamstack/brand/brand-kit.json.",
+  "brand_specific": true,
+  "fonts": {
+    "candidates": [
+      "C:/Windows/Fonts/segoeuib.ttf",
+      "C:/Windows/Fonts/arialbd.ttf",
+      "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+    ],
+    "headline": ".tools/fonts/dm-sans/DMSans-Bold.ttf",
+    "supporting": ".tools/fonts/satoshi/Satoshi_Complete/Fonts/OTF/Satoshi-Bold.otf",
+    "body": ".tools/fonts/satoshi/Satoshi_Complete/Fonts/OTF/Satoshi-Medium.otf"
+  },
+  "overlay": {
+    "box_colour": "white@0.88",
+    "box_border": 26,
+    "font_colour": "0x0F172A",
+    "line_spacing": 14,
+    "positions": {
+      "top": {
+        "y": "300",
+        "font_size": 54,
+        "wrap": 26
+      },
+      "center": {
+        "y": "(h-text_h)/2",
+        "font_size": 66,
+        "wrap": 22
+      },
+      "bottom": {
+        "y": "h-460-text_h",
+        "font_size": 54,
+        "wrap": 26
+      }
+    }
+  },
+  "text_animation": {
+    "enabled": true,
+    "delay_s": 0.12,
+    "duration_s": 0.35,
+    "rise_px": 36
+  },
+  "motion": {
+    "default_zoom": 0.04,
+    "focus_zoom": 0.35
+  },
+  "layouts": {
+    "framed": {
+      "width": 960,
+      "y": 600,
+      "radius": 28,
+      "shadow": true,
+      "background": {
+        "c0": "0xFFFFFF",
+        "c1": "0xEEF6FF"
+      }
+    }
+  },
+  "progress_bar": {
+    "enabled": true,
+    "colour": "0x74B7FF",
+    "height": 8,
+    "y": 0
+  },
+  "text_card": {
+    "background": "0xFFFFFF"
+  },
+  "placeholder": {
+    "background": "0x2b2f36",
+    "font_colour": "0xF5C542",
+    "font_size": 36,
+    "y": "500"
+  },
+  "subtitles": {
+    "style": {
+      "font": "Satoshi",
+      "size": 54,
+      "bold": -1,
+      "primary": "&H002A170F",
+      "secondary": "&H008B7464",
+      "outline_colour": "&H00FFFFFF",
+      "back": "&H00000000",
+      "outline": 6,
+      "shadow": 0,
+      "blur": 3,
+      "margin_v": 410,
+      "margin_h": 90,
+      "border_style": 1,
+      "karaoke": true
+    },
+    "rules": {
+      "max_chars_per_line": 32,
+      "max_lines": 2,
+      "min_duration_s": 0.8,
+      "max_cps_warn": 20,
+      "max_cps_fail": 25,
+      "sync_tolerance_s": 0.15,
+      "tail_s": 0.25
+    }
+  },
+  "end_card": {
+    "logo": "products/creamstack/brand/creamstack-logo.png",
+    "symbol": "products/creamstack/brand/creamstack-symbol.png",
+    "recap": true
+  },
+  "animation": {
+    "background": {
+      "c0": "0xFFFFFF",
+      "c1": "0xEEF6FF"
+    },
+    "text": "0x0F172A",
+    "accent": "0x74B7FF",
+    "accent_soft": "0xEAF4FF",
+    "card": "white",
+    "card_header": "0xF8FAFC",
+    "card_text": "0x0F172A",
+    "row": "0xF8FAFC",
+    "skeleton": "0xE2E8F0",
+    "muted": "0x64748B",
+    "label_box": "white@0.8",
+    "accent_text": "0x0062CC",
+    "accents": [
+      "0x74B7FF",
+      "0xFF9AA3",
+      "0xFFD971"
+    ],
+    "button": "0x74B7FF",
+    "button_text": "0x0F172A",
+    "badge_text": "0x0F172A",
+    "style": "editorial",
+    "marker": [
+      "0xFFD971",
+      "0xFF9AA3",
+      "0x74B7FF"
+    ]
+  },
+  "brand_kit_source": "products/creamstack/brand/brand-kit.json",
+  "transitions": {
+    "crossfade": "fade",
+    "slide_left": "smoothleft",
+    "zoom": "smoothup",
+    "slide_up": "smoothup",
+    "whip": "smoothleft"
+  }
+}

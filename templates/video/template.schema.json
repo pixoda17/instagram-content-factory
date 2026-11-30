@@ -58,6 +58,10 @@
         "supporting": {
           "type": "string",
           "description": "Font file for supporting text, UI labels, cards and overlays"
+        },
+        "body": {
+          "type": "string",
+          "description": "Font file for body text inside cards (e.g. a Medium weight); defaults to supporting"
         }
       }
     },
@@ -438,6 +442,124 @@
         },
         "badge_text": {
           "type": "string"
+        },
+        "style": {
+          "enum": [
+            "classic",
+            "editorial"
+          ],
+          "description": "classic (centred) or editorial (measured left-aligned word-by-word headlines, markers, elevated cards)"
+        },
+        "marker": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "maxItems": 6,
+          "description": "Highlighter colours for emphasised words (editorial)"
+        }
+      }
+    },
+    "transitions": {
+      "type": "object",
+      "description": "Override which FFmpeg xfade effect each storyboard transition uses",
+      "additionalProperties": false,
+      "properties": {
+        "crossfade": {
+          "enum": [
+            "fade",
+            "fadefast",
+            "fadeslow",
+            "smoothleft",
+            "smoothright",
+            "smoothup",
+            "smoothdown",
+            "slideleft",
+            "slideup",
+            "wipeleft",
+            "zoomin",
+            "hblur",
+            "dissolve",
+            "coverleft",
+            "coverup"
+          ]
+        },
+        "slide_left": {
+          "enum": [
+            "fade",
+            "fadefast",
+            "fadeslow",
+            "smoothleft",
+            "smoothright",
+            "smoothup",
+            "smoothdown",
+            "slideleft",
+            "slideup",
+            "wipeleft",
+            "zoomin",
+            "hblur",
+            "dissolve",
+            "coverleft",
+            "coverup"
+          ]
+        },
+        "slide_up": {
+          "enum": [
+            "fade",
+            "fadefast",
+            "fadeslow",
+            "smoothleft",
+            "smoothright",
+            "smoothup",
+            "smoothdown",
+            "slideleft",
+            "slideup",
+            "wipeleft",
+            "zoomin",
+            "hblur",
+            "dissolve",
+            "coverleft",
+            "coverup"
+          ]
+        },
+        "zoom": {
+          "enum": [
+            "fade",
+            "fadefast",
+            "fadeslow",
+            "smoothleft",
+            "smoothright",
+            "smoothup",
+            "smoothdown",
+            "slideleft",
+            "slideup",
+            "wipeleft",
+            "zoomin",
+            "hblur",
+            "dissolve",
+            "coverleft",
+            "coverup"
+          ]
+        },
+        "whip": {
+          "enum": [
+            "fade",
+            "fadefast",
+            "fadeslow",
+            "smoothleft",
+            "smoothright",
+            "smoothup",
+            "smoothdown",
+            "slideleft",
+            "slideup",
+            "wipeleft",
+            "zoomin",
+            "hblur",
+            "dissolve",
+            "coverleft",
+            "coverup"
+          ]
         }
       }
     }

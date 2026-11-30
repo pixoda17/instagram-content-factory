@@ -1,0 +1,16 @@
+// EXAMPLE ONLY - Phase 1 does not deploy anything. Copy to wrangler.jsonc in Phase 2 after the owner approves.
+{
+  "name": "creamstack-publisher",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  // 09:00 IST = 03:30 UTC; 13:30 and 19:30 IST = 08:00 and 14:00 UTC (2 of the 5 cron triggers Workers Free allows).
+  "triggers": { "crons": ["30 3 * * *", "0 8,14 * * *"] },
+  "durable_objects": { "bindings": [{ "name": "STATE", "class_name": "PublisherStateDO" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["PublisherStateDO"] }],
+  "workflows": [{ "name": "creamstack-slot", "binding": "SLOT_WORKFLOW", "class_name": "SlotWorkflow" }],
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "creamstack-reels" }],
+  "vars": { "PUBLISHING_LIVE": "false" }
+  // Secrets (wrangler secret put, never in this file): IG_ACCESS_TOKEN, IG_USER_ID, SIGNING_KEYS, ADMIN_TOKEN,
+  // R2_ACCOUNT_ID, R2_BUCKET, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY
+}

@@ -1,0 +1,34 @@
+{
+  "name": "creamstack-editorial",
+  "description": "Editorial motion-graphics style adapted to Creamstack: warm paper, ink outlines, halftone shadows, terracotta structure accent, the exact logo colours for fills and characters, DM Sans headlines/captions, Satoshi Bold Italic emphasis, Satoshi UI. Official logo only scaled uniformly.",
+  "brand_kit_source": "products/creamstack/brand/brand-kit.json",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "fonts": {
+    "caption": ".tools/fonts/dm-sans/DMSans-Medium.ttf",
+    "head": ".tools/fonts/dm-sans/DMSans-Bold.ttf",
+    "emph": ".tools/fonts/satoshi/Satoshi_Complete/Fonts/OTF/Satoshi-BoldItalic.otf",
+    "ui": ".tools/fonts/satoshi/Satoshi_Complete/Fonts/OTF/Satoshi-Bold.otf",
+    "body": ".tools/fonts/satoshi/Satoshi_Complete/Fonts/OTF/Satoshi-Medium.otf",
+    "label": ".tools/fonts/satoshi/Satoshi_Complete/Fonts/OTF/Satoshi-Bold.otf"
+  },
+  "theme": {
+    "paper": "#FAF7F1",
+    "ink": "#1A1814",
+    "grey": "#857E76",
+    "card": "#FFFFFF",
+    "skeleton": "#E9E2D8",
+    "stranger": "#D9D3CA",
+    "accent": "#D9694F",
+    "accentText": "#B84A33",
+    "brand": ["#74B7FF", "#FF9AA3", "#FFD971"],
+    "skins": ["#F2C7A5", "#D9A07A", "#B97A55", "#8A5A3C", "#F6D9C0"],
+    "named": { "blue": "#74B7FF", "pink": "#FF9AA3", "yellow": "#FFD971", "accent": "#D9694F", "ink": "#1A1814", "paper": "#FAF7F1", "white": "#FFFFFF", "blush": "#F6E1D8" }
+  },
+  "layout": { "marginX": 90, "headerY": 170, "labelSize": 30, "captionY": 330 },
+  "captions": { "size": 72, "lineHeight": 1.14, "maxLines": 2, "emphasisScale": 1.1 },
+  "paper": { "marks": 34, "seed": 7 },
+  "logo": { "logo": "products/creamstack/brand/creamstack-logo.png", "symbol": "products/creamstack/brand/creamstack-symbol.png" },
+  "min_text_px": 28
+}

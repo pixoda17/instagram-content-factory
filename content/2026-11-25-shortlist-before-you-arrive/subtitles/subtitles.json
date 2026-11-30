@@ -1,0 +1,729 @@
+{
+  "source": "voice-aligned",
+  "script": "content/2026-11-25-shortlist-before-you-arrive/assets/voice-ai/manifest.json",
+  "words_file": "content/2026-11-25-shortlist-before-you-arrive/assets/voice-ai/words.json",
+  "voice_file": "content/2026-11-25-shortlist-before-you-arrive/assets/voice-ai.wav",
+  "voice_sha256": "5e5da20ce9f59dc1b3593fc8ac27c130cb8ae2c5037727a7233cb8ff9b841270",
+  "timing_source": "edge-tts-word-boundaries",
+  "coverage": 1,
+  "extra_words_heard": [],
+  "template": "creamstack-editorial",
+  "rules": {
+    "max_chars_per_line": 32,
+    "max_lines": 2,
+    "min_duration_s": 0.8,
+    "max_cps_warn": 20,
+    "max_cps_fail": 25,
+    "sync_tolerance_s": 0.15,
+    "tail_s": 0.25
+  },
+  "created_at": "2026-11-25T05:58:46.213Z",
+  "words": [
+    {
+      "text": "By",
+      "beat": 1,
+      "lang": "EN",
+      "start": 0.31,
+      "end": 0.497,
+      "matched": true
+    },
+    {
+      "text": "the",
+      "beat": 1,
+      "lang": "EN",
+      "start": 0.51,
+      "end": 0.598,
+      "matched": true
+    },
+    {
+      "text": "time",
+      "beat": 1,
+      "lang": "EN",
+      "start": 0.61,
+      "end": 0.872,
+      "matched": true
+    },
+    {
+      "text": "a",
+      "beat": 1,
+      "lang": "EN",
+      "start": 0.885,
+      "end": 0.948,
+      "matched": true
+    },
+    {
+      "text": "buyer",
+      "beat": 1,
+      "lang": "EN",
+      "start": 0.96,
+      "end": 1.248,
+      "matched": true
+    },
+    {
+      "text": "talks",
+      "beat": 1,
+      "lang": "EN",
+      "start": 1.26,
+      "end": 1.56,
+      "matched": true
+    },
+    {
+      "text": "to",
+      "beat": 1,
+      "lang": "EN",
+      "start": 1.573,
+      "end": 1.672,
+      "matched": true
+    },
+    {
+      "text": "you,",
+      "beat": 1,
+      "lang": "EN",
+      "start": 1.685,
+      "end": 1.86,
+      "matched": true
+    },
+    {
+      "text": "they've",
+      "beat": 1,
+      "lang": "EN",
+      "start": 2.085,
+      "end": 2.235,
+      "matched": true
+    },
+    {
+      "text": "usually",
+      "beat": 1,
+      "lang": "EN",
+      "start": 2.248,
+      "end": 2.585,
+      "matched": true
+    },
+    {
+      "text": "already",
+      "beat": 1,
+      "lang": "EN",
+      "start": 2.598,
+      "end": 2.985,
+      "matched": true
+    },
+    {
+      "text": "picked",
+      "beat": 1,
+      "lang": "EN",
+      "start": 2.998,
+      "end": 3.235,
+      "matched": true
+    },
+    {
+      "text": "a",
+      "beat": 1,
+      "lang": "EN",
+      "start": 3.248,
+      "end": 3.285,
+      "matched": true
+    },
+    {
+      "text": "favourite.",
+      "beat": 1,
+      "lang": "EN",
+      "start": 3.297,
+      "end": 3.897,
+      "matched": true
+    },
+    {
+      "text": "New",
+      "beat": 2,
+      "lang": "EN",
+      "start": 4.271,
+      "end": 4.559,
+      "matched": true
+    },
+    {
+      "text": "research",
+      "beat": 2,
+      "lang": "EN",
+      "start": 4.571,
+      "end": 5.084,
+      "matched": true
+    },
+    {
+      "text": "from",
+      "beat": 2,
+      "lang": "EN",
+      "start": 5.096,
+      "end": 5.259,
+      "matched": true
+    },
+    {
+      "text": "6sense:",
+      "beat": 2,
+      "lang": "EN",
+      "start": 5.271,
+      "end": 5.984,
+      "matched": true
+    },
+    {
+      "text": "on",
+      "beat": 2,
+      "lang": "EN",
+      "start": 6.171,
+      "end": 6.309,
+      "matched": true
+    },
+    {
+      "text": "an",
+      "beat": 2,
+      "lang": "EN",
+      "start": 6.321,
+      "end": 6.409,
+      "matched": true
+    },
+    {
+      "text": "average",
+      "beat": 2,
+      "lang": "EN",
+      "start": 6.421,
+      "end": 6.809,
+      "matched": true
+    },
+    {
+      "text": "ten-month",
+      "beat": 2,
+      "lang": "EN",
+      "start": 6.821,
+      "end": 7.284,
+      "matched": true
+    },
+    {
+      "text": "journey,",
+      "beat": 2,
+      "lang": "EN",
+      "start": 7.296,
+      "end": 7.684,
+      "matched": true
+    },
+    {
+      "text": "buyers",
+      "beat": 2,
+      "lang": "EN",
+      "start": 7.834,
+      "end": 8.121,
+      "matched": true
+    },
+    {
+      "text": "don't",
+      "beat": 2,
+      "lang": "EN",
+      "start": 8.134,
+      "end": 8.359,
+      "matched": true
+    },
+    {
+      "text": "contact",
+      "beat": 2,
+      "lang": "EN",
+      "start": 8.371,
+      "end": 8.834,
+      "matched": true
+    },
+    {
+      "text": "sellers",
+      "beat": 2,
+      "lang": "EN",
+      "start": 8.846,
+      "end": 9.209,
+      "matched": true
+    },
+    {
+      "text": "until",
+      "beat": 2,
+      "lang": "EN",
+      "start": 9.221,
+      "end": 9.534,
+      "matched": true
+    },
+    {
+      "text": "month",
+      "beat": 2,
+      "lang": "EN",
+      "start": 9.546,
+      "end": 9.821,
+      "matched": true
+    },
+    {
+      "text": "six.",
+      "beat": 2,
+      "lang": "EN",
+      "start": 9.834,
+      "end": 10.271,
+      "matched": true
+    },
+    {
+      "text": "That",
+      "beat": 3,
+      "lang": "EN",
+      "start": 10.647,
+      "end": 10.909,
+      "matched": true
+    },
+    {
+      "text": "early",
+      "beat": 3,
+      "lang": "EN",
+      "start": 10.922,
+      "end": 11.159,
+      "matched": true
+    },
+    {
+      "text": "favourite",
+      "beat": 3,
+      "lang": "EN",
+      "start": 11.172,
+      "end": 11.622,
+      "matched": true
+    },
+    {
+      "text": "wins",
+      "beat": 3,
+      "lang": "EN",
+      "start": 11.634,
+      "end": 11.959,
+      "matched": true
+    },
+    {
+      "text": "82%",
+      "beat": 3,
+      "lang": "EN",
+      "start": 11.972,
+      "end": 12.884,
+      "matched": true
+    },
+    {
+      "text": "of",
+      "beat": 3,
+      "lang": "EN",
+      "start": 12.897,
+      "end": 13.009,
+      "matched": true
+    },
+    {
+      "text": "deals.",
+      "beat": 3,
+      "lang": "EN",
+      "start": 13.022,
+      "end": 13.647,
+      "matched": true
+    },
+    {
+      "text": "And",
+      "beat": 3,
+      "lang": "EN",
+      "start": 14.509,
+      "end": 14.734,
+      "matched": true
+    },
+    {
+      "text": "92%",
+      "beat": 3,
+      "lang": "EN",
+      "start": 14.747,
+      "end": 15.672,
+      "matched": true
+    },
+    {
+      "text": "of",
+      "beat": 3,
+      "lang": "EN",
+      "start": 15.684,
+      "end": 15.772,
+      "matched": true
+    },
+    {
+      "text": "winners",
+      "beat": 3,
+      "lang": "EN",
+      "start": 15.784,
+      "end": 16.159,
+      "matched": true
+    },
+    {
+      "text": "were",
+      "beat": 3,
+      "lang": "EN",
+      "start": 16.172,
+      "end": 16.359,
+      "matched": true
+    },
+    {
+      "text": "on",
+      "beat": 3,
+      "lang": "EN",
+      "start": 16.372,
+      "end": 16.484,
+      "matched": true
+    },
+    {
+      "text": "the",
+      "beat": 3,
+      "lang": "EN",
+      "start": 16.497,
+      "end": 16.584,
+      "matched": true
+    },
+    {
+      "text": "day-one",
+      "beat": 3,
+      "lang": "EN",
+      "start": 16.597,
+      "end": 17.034,
+      "matched": true
+    },
+    {
+      "text": "shortlist.",
+      "beat": 3,
+      "lang": "EN",
+      "start": 17.047,
+      "end": 17.734,
+      "matched": true
+    },
+    {
+      "text": "So",
+      "beat": 4,
+      "lang": "EN",
+      "start": 18.109,
+      "end": 18.372,
+      "matched": true
+    },
+    {
+      "text": "outreach",
+      "beat": 4,
+      "lang": "EN",
+      "start": 18.384,
+      "end": 18.834,
+      "matched": true
+    },
+    {
+      "text": "isn't",
+      "beat": 4,
+      "lang": "EN",
+      "start": 18.847,
+      "end": 19.097,
+      "matched": true
+    },
+    {
+      "text": "where",
+      "beat": 4,
+      "lang": "EN",
+      "start": 19.109,
+      "end": 19.234,
+      "matched": true
+    },
+    {
+      "text": "their",
+      "beat": 4,
+      "lang": "EN",
+      "start": 19.247,
+      "end": 19.434,
+      "matched": true
+    },
+    {
+      "text": "search",
+      "beat": 4,
+      "lang": "EN",
+      "start": 19.447,
+      "end": 19.797,
+      "matched": true
+    },
+    {
+      "text": "starts.",
+      "beat": 4,
+      "lang": "EN",
+      "start": 19.809,
+      "end": 20.409,
+      "matched": true
+    },
+    {
+      "text": "It's",
+      "beat": 4,
+      "lang": "EN",
+      "start": 21.272,
+      "end": 21.497,
+      "matched": true
+    },
+    {
+      "text": "where",
+      "beat": 4,
+      "lang": "EN",
+      "start": 21.509,
+      "end": 21.672,
+      "matched": true
+    },
+    {
+      "text": "you're",
+      "beat": 4,
+      "lang": "EN",
+      "start": 21.684,
+      "end": 21.909,
+      "matched": true
+    },
+    {
+      "text": "tested.",
+      "beat": 4,
+      "lang": "EN",
+      "start": 21.922,
+      "end": 22.472,
+      "matched": true
+    },
+    {
+      "text": "Reach",
+      "beat": 5,
+      "lang": "EN",
+      "start": 22.855,
+      "end": 23.18,
+      "matched": true
+    },
+    {
+      "text": "the",
+      "beat": 5,
+      "lang": "EN",
+      "start": 23.193,
+      "end": 23.293,
+      "matched": true
+    },
+    {
+      "text": "right",
+      "beat": 5,
+      "lang": "EN",
+      "start": 23.305,
+      "end": 23.555,
+      "matched": true
+    },
+    {
+      "text": "people",
+      "beat": 5,
+      "lang": "EN",
+      "start": 23.568,
+      "end": 23.905,
+      "matched": true
+    },
+    {
+      "text": "early,",
+      "beat": 5,
+      "lang": "EN",
+      "start": 23.918,
+      "end": 24.23,
+      "matched": true
+    },
+    {
+      "text": "with",
+      "beat": 5,
+      "lang": "EN",
+      "start": 24.393,
+      "end": 24.53,
+      "matched": true
+    },
+    {
+      "text": "messages",
+      "beat": 5,
+      "lang": "EN",
+      "start": 24.543,
+      "end": 25.018,
+      "matched": true
+    },
+    {
+      "text": "built",
+      "beat": 5,
+      "lang": "EN",
+      "start": 25.03,
+      "end": 25.33,
+      "matched": true
+    },
+    {
+      "text": "on",
+      "beat": 5,
+      "lang": "EN",
+      "start": 25.343,
+      "end": 25.443,
+      "matched": true
+    },
+    {
+      "text": "what",
+      "beat": 5,
+      "lang": "EN",
+      "start": 25.455,
+      "end": 25.618,
+      "matched": true
+    },
+    {
+      "text": "they've",
+      "beat": 5,
+      "lang": "EN",
+      "start": 25.63,
+      "end": 25.83,
+      "matched": true
+    },
+    {
+      "text": "shared.",
+      "beat": 5,
+      "lang": "EN",
+      "start": 25.843,
+      "end": 26.33,
+      "matched": true
+    },
+    {
+      "text": "Creamstack",
+      "beat": 6,
+      "lang": "EN",
+      "start": 26.725,
+      "end": 27.4,
+      "matched": true
+    },
+    {
+      "text": "helps",
+      "beat": 6,
+      "lang": "EN",
+      "start": 27.413,
+      "end": 27.675,
+      "matched": true
+    },
+    {
+      "text": "you",
+      "beat": 6,
+      "lang": "EN",
+      "start": 27.688,
+      "end": 27.788,
+      "matched": true
+    },
+    {
+      "text": "find",
+      "beat": 6,
+      "lang": "EN",
+      "start": 27.8,
+      "end": 28.113,
+      "matched": true
+    },
+    {
+      "text": "decision-makers",
+      "beat": 6,
+      "lang": "EN",
+      "start": 28.125,
+      "end": 28.888,
+      "matched": true
+    },
+    {
+      "text": "and",
+      "beat": 6,
+      "lang": "EN",
+      "start": 28.9,
+      "end": 29.038,
+      "matched": true
+    },
+    {
+      "text": "write",
+      "beat": 6,
+      "lang": "EN",
+      "start": 29.05,
+      "end": 29.3,
+      "matched": true
+    },
+    {
+      "text": "first",
+      "beat": 6,
+      "lang": "EN",
+      "start": 29.313,
+      "end": 29.663,
+      "matched": true
+    },
+    {
+      "text": "lines",
+      "beat": 6,
+      "lang": "EN",
+      "start": 29.675,
+      "end": 30.013,
+      "matched": true
+    },
+    {
+      "text": "from",
+      "beat": 6,
+      "lang": "EN",
+      "start": 30.025,
+      "end": 30.175,
+      "matched": true
+    },
+    {
+      "text": "their",
+      "beat": 6,
+      "lang": "EN",
+      "start": 30.188,
+      "end": 30.3,
+      "matched": true
+    },
+    {
+      "text": "recent",
+      "beat": 6,
+      "lang": "EN",
+      "start": 30.313,
+      "end": 30.738,
+      "matched": true
+    },
+    {
+      "text": "posts.",
+      "beat": 6,
+      "lang": "EN",
+      "start": 30.75,
+      "end": 31.338,
+      "matched": true
+    },
+    {
+      "text": "Save",
+      "beat": 7,
+      "lang": "EN",
+      "start": 31.714,
+      "end": 32.114,
+      "matched": true
+    },
+    {
+      "text": "this",
+      "beat": 7,
+      "lang": "EN",
+      "start": 32.126,
+      "end": 32.289,
+      "matched": true
+    },
+    {
+      "text": "for",
+      "beat": 7,
+      "lang": "EN",
+      "start": 32.301,
+      "end": 32.376,
+      "matched": true
+    },
+    {
+      "text": "your",
+      "beat": 7,
+      "lang": "EN",
+      "start": 32.389,
+      "end": 32.564,
+      "matched": true
+    },
+    {
+      "text": "next",
+      "beat": 7,
+      "lang": "EN",
+      "start": 32.576,
+      "end": 32.889,
+      "matched": true
+    },
+    {
+      "text": "campaign.",
+      "beat": 7,
+      "lang": "EN",
+      "start": 32.901,
+      "end": 33.576,
+      "matched": true
+    }
+  ],
+  "status": "ok",
+  "cues": 13
+}

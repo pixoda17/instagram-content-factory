@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "skill": "claims-guard",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-25-cfo-undoes-the-yes",
+    "created_at": "2026-11-26T04:42:47.630Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-25-cfo-undoes-the-yes/10-caption.json",
+      "memory/products/creamstack.md",
+      "shared/rules/claims-policy.md",
+      "https://sell.g2.com/2026-buyer-behavior-report"
+    ],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "target": "content/2026-11-25-cfo-undoes-the-yes/10-caption.json",
+    "product_slug": "creamstack",
+    "verdict": "pass",
+    "claims": [
+      {
+        "text": "49% of buyers said their CFO reversed a deal the team had already approved in the last 12 months",
+        "location": "captions A, B, C",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "G2 report wording; share of buyers"
+      },
+      {
+        "text": "Finance involvement jumped from 31% to 46% in a single year",
+        "location": "captions A, B, C",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "G2 report wording"
+      },
+      {
+        "text": "The yes you celebrate might not be the final yes / A champion's yes isn't the finish line",
+        "location": "captions A, B",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Interpretation; no number; hedged"
+      },
+      {
+        "text": "Map who signs off; reach them early; cost, risk, payback",
+        "location": "caption C",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Advice; no claim"
+      },
+      {
+        "text": "The CFO undid the yes",
+        "location": "cover title",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Headline of the illustrative scenario; no number"
+      },
+      {
+        "text": "Creamstack helps you find decision-makers on LinkedIn",
+        "location": "caption B",
+        "fact_ids": [
+          "F-CS-003"
+        ],
+        "verdict": "supported",
+        "reason": "LinkedIn Search and People Prompt Search with seniority filters"
+      },
+      {
+        "text": "plus professional emails and available business phone numbers, in one lead profile",
+        "location": "caption B",
+        "fact_ids": [
+          "F-CS-004"
+        ],
+        "verdict": "supported",
+        "reason": "Enrichment returns email, phone, company, designation, LinkedIn; 'available' avoids implying full coverage; no 'direct' (F-CS-027) or 'verified' (F-CS-021)"
+      },
+      {
+        "text": "Have more than one way to reach them: LinkedIn, email, phone",
+        "location": "caption C",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Advice; no product claim"
+      },
+      {
+        "text": "Alt text: illustrative lead profile with placeholder values",
+        "location": "alt text",
+        "fact_ids": [
+          "F-CS-004"
+        ],
+        "verdict": "supported",
+        "reason": "Describes the illustrative visual; no contact data"
+      }
+    ]
+  }
+}

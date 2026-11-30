@@ -1,0 +1,761 @@
+{
+  "source": "voice-aligned",
+  "script": "content/2026-11-24-five-ways-b2b-prospects/sandbox/voice-brian/assets/voice-ai/manifest.json",
+  "words_file": "content/2026-11-24-five-ways-b2b-prospects/sandbox/voice-brian/assets/voice-ai/words.json",
+  "voice_file": "content/2026-11-24-five-ways-b2b-prospects/sandbox/voice-brian/assets/voice-ai.wav",
+  "voice_sha256": "a9c46741a81c19f9f15053e524cc6c6a1eb1115252b51e7ae79605ef14d48e89",
+  "timing_source": "edge-tts-word-boundaries",
+  "coverage": 1,
+  "extra_words_heard": [],
+  "template": "creamstack-editorial",
+  "rules": {
+    "max_chars_per_line": 32,
+    "max_lines": 2,
+    "min_duration_s": 0.8,
+    "max_cps_warn": 20,
+    "max_cps_fail": 25,
+    "sync_tolerance_s": 0.15,
+    "tail_s": 0.25
+  },
+  "created_at": "2026-11-24T06:17:14.463Z",
+  "words": [
+    {
+      "text": "Looking",
+      "beat": 1,
+      "lang": "EN",
+      "start": 0.31,
+      "end": 0.589,
+      "matched": true
+    },
+    {
+      "text": "for",
+      "beat": 1,
+      "lang": "EN",
+      "start": 0.6,
+      "end": 0.79,
+      "matched": true
+    },
+    {
+      "text": "B2B",
+      "beat": 1,
+      "lang": "EN",
+      "start": 0.801,
+      "end": 1.348,
+      "matched": true
+    },
+    {
+      "text": "leads?",
+      "beat": 1,
+      "lang": "EN",
+      "start": 1.359,
+      "end": 1.794,
+      "matched": true
+    },
+    {
+      "text": "Stop",
+      "beat": 1,
+      "lang": "EN",
+      "start": 2.121,
+      "end": 2.456,
+      "matched": true
+    },
+    {
+      "text": "searching",
+      "beat": 1,
+      "lang": "EN",
+      "start": 2.467,
+      "end": 2.913,
+      "matched": true
+    },
+    {
+      "text": "randomly.",
+      "beat": 1,
+      "lang": "EN",
+      "start": 2.924,
+      "end": 3.549,
+      "matched": true
+    },
+    {
+      "text": "One:",
+      "beat": 2,
+      "lang": "EN",
+      "start": 3.881,
+      "end": 4.194,
+      "matched": true
+    },
+    {
+      "text": "define",
+      "beat": 2,
+      "lang": "EN",
+      "start": 4.216,
+      "end": 4.651,
+      "matched": true
+    },
+    {
+      "text": "your",
+      "beat": 2,
+      "lang": "EN",
+      "start": 4.663,
+      "end": 4.83,
+      "matched": true
+    },
+    {
+      "text": "ideal",
+      "beat": 2,
+      "lang": "EN",
+      "start": 4.841,
+      "end": 5.176,
+      "matched": true
+    },
+    {
+      "text": "customer.",
+      "beat": 2,
+      "lang": "EN",
+      "start": 5.187,
+      "end": 5.756,
+      "matched": true
+    },
+    {
+      "text": "Industry,",
+      "beat": 2,
+      "lang": "EN",
+      "start": 6.114,
+      "end": 6.649,
+      "matched": true
+    },
+    {
+      "text": "company",
+      "beat": 2,
+      "lang": "EN",
+      "start": 6.672,
+      "end": 7.018,
+      "matched": true
+    },
+    {
+      "text": "size,",
+      "beat": 2,
+      "lang": "EN",
+      "start": 7.029,
+      "end": 7.542,
+      "matched": true
+    },
+    {
+      "text": "location",
+      "beat": 2,
+      "lang": "EN",
+      "start": 7.743,
+      "end": 8.413,
+      "matched": true
+    },
+    {
+      "text": "and",
+      "beat": 2,
+      "lang": "EN",
+      "start": 8.424,
+      "end": 8.614,
+      "matched": true
+    },
+    {
+      "text": "the",
+      "beat": 2,
+      "lang": "EN",
+      "start": 8.625,
+      "end": 8.703,
+      "matched": true
+    },
+    {
+      "text": "decision-maker's",
+      "beat": 2,
+      "lang": "EN",
+      "start": 8.714,
+      "end": 9.428,
+      "matched": true
+    },
+    {
+      "text": "role.",
+      "beat": 2,
+      "lang": "EN",
+      "start": 9.439,
+      "end": 9.785,
+      "matched": true
+    },
+    {
+      "text": "Two:",
+      "beat": 3,
+      "lang": "EN",
+      "start": 10.087,
+      "end": 10.41,
+      "matched": true
+    },
+    {
+      "text": "search",
+      "beat": 3,
+      "lang": "EN",
+      "start": 10.879,
+      "end": 11.247,
+      "matched": true
+    },
+    {
+      "text": "LinkedIn",
+      "beat": 3,
+      "lang": "EN",
+      "start": 11.258,
+      "end": 11.716,
+      "matched": true
+    },
+    {
+      "text": "by",
+      "beat": 3,
+      "lang": "EN",
+      "start": 11.727,
+      "end": 11.872,
+      "matched": true
+    },
+    {
+      "text": "industry,",
+      "beat": 3,
+      "lang": "EN",
+      "start": 11.883,
+      "end": 12.497,
+      "matched": true
+    },
+    {
+      "text": "job",
+      "beat": 3,
+      "lang": "EN",
+      "start": 12.888,
+      "end": 13.2,
+      "matched": true
+    },
+    {
+      "text": "title",
+      "beat": 3,
+      "lang": "EN",
+      "start": 13.212,
+      "end": 13.613,
+      "matched": true
+    },
+    {
+      "text": "and",
+      "beat": 3,
+      "lang": "EN",
+      "start": 13.625,
+      "end": 13.736,
+      "matched": true
+    },
+    {
+      "text": "location",
+      "beat": 3,
+      "lang": "EN",
+      "start": 13.747,
+      "end": 14.216,
+      "matched": true
+    },
+    {
+      "text": "to",
+      "beat": 3,
+      "lang": "EN",
+      "start": 14.227,
+      "end": 14.317,
+      "matched": true
+    },
+    {
+      "text": "find",
+      "beat": 3,
+      "lang": "EN",
+      "start": 14.328,
+      "end": 14.629,
+      "matched": true
+    },
+    {
+      "text": "companies",
+      "beat": 3,
+      "lang": "EN",
+      "start": 14.64,
+      "end": 15.142,
+      "matched": true
+    },
+    {
+      "text": "and",
+      "beat": 3,
+      "lang": "EN",
+      "start": 15.154,
+      "end": 15.299,
+      "matched": true
+    },
+    {
+      "text": "decision-makers.",
+      "beat": 3,
+      "lang": "EN",
+      "start": 15.31,
+      "end": 16.136,
+      "matched": true
+    },
+    {
+      "text": "Three:",
+      "beat": 4,
+      "lang": "EN",
+      "start": 16.451,
+      "end": 16.908,
+      "matched": true
+    },
+    {
+      "text": "explore",
+      "beat": 4,
+      "lang": "EN",
+      "start": 16.931,
+      "end": 17.422,
+      "matched": true
+    },
+    {
+      "text": "business",
+      "beat": 4,
+      "lang": "EN",
+      "start": 17.433,
+      "end": 17.757,
+      "matched": true
+    },
+    {
+      "text": "directories,",
+      "beat": 4,
+      "lang": "EN",
+      "start": 17.768,
+      "end": 18.426,
+      "matched": true
+    },
+    {
+      "text": "industry",
+      "beat": 4,
+      "lang": "EN",
+      "start": 18.571,
+      "end": 18.996,
+      "matched": true
+    },
+    {
+      "text": "listings",
+      "beat": 4,
+      "lang": "EN",
+      "start": 19.007,
+      "end": 19.542,
+      "matched": true
+    },
+    {
+      "text": "and",
+      "beat": 4,
+      "lang": "EN",
+      "start": 19.554,
+      "end": 19.743,
+      "matched": true
+    },
+    {
+      "text": "professional",
+      "beat": 4,
+      "lang": "EN",
+      "start": 19.754,
+      "end": 20.212,
+      "matched": true
+    },
+    {
+      "text": "associations.",
+      "beat": 4,
+      "lang": "EN",
+      "start": 20.223,
+      "end": 21.016,
+      "matched": true
+    },
+    {
+      "text": "Four:",
+      "beat": 5,
+      "lang": "EN",
+      "start": 21.333,
+      "end": 21.668,
+      "matched": true
+    },
+    {
+      "text": "research",
+      "beat": 5,
+      "lang": "EN",
+      "start": 21.991,
+      "end": 22.471,
+      "matched": true
+    },
+    {
+      "text": "your",
+      "beat": 5,
+      "lang": "EN",
+      "start": 22.483,
+      "end": 22.616,
+      "matched": true
+    },
+    {
+      "text": "competitors.",
+      "beat": 5,
+      "lang": "EN",
+      "start": 22.628,
+      "end": 23.364,
+      "matched": true
+    },
+    {
+      "text": "Similar",
+      "beat": 5,
+      "lang": "EN",
+      "start": 23.721,
+      "end": 24.101,
+      "matched": true
+    },
+    {
+      "text": "companies",
+      "beat": 5,
+      "lang": "EN",
+      "start": 24.112,
+      "end": 24.603,
+      "matched": true
+    },
+    {
+      "text": "are",
+      "beat": 5,
+      "lang": "EN",
+      "start": 24.614,
+      "end": 24.826,
+      "matched": true
+    },
+    {
+      "text": "opportunities,",
+      "beat": 5,
+      "lang": "EN",
+      "start": 24.837,
+      "end": 25.652,
+      "matched": true
+    },
+    {
+      "text": "not",
+      "beat": 5,
+      "lang": "EN",
+      "start": 25.976,
+      "end": 26.3,
+      "matched": true
+    },
+    {
+      "text": "proof",
+      "beat": 5,
+      "lang": "EN",
+      "start": 26.311,
+      "end": 26.657,
+      "matched": true
+    },
+    {
+      "text": "that",
+      "beat": 5,
+      "lang": "EN",
+      "start": 26.668,
+      "end": 26.858,
+      "matched": true
+    },
+    {
+      "text": "anyone",
+      "beat": 5,
+      "lang": "EN",
+      "start": 26.869,
+      "end": 27.226,
+      "matched": true
+    },
+    {
+      "text": "wants",
+      "beat": 5,
+      "lang": "EN",
+      "start": 27.237,
+      "end": 27.494,
+      "matched": true
+    },
+    {
+      "text": "to",
+      "beat": 5,
+      "lang": "EN",
+      "start": 27.505,
+      "end": 27.594,
+      "matched": true
+    },
+    {
+      "text": "buy.",
+      "beat": 5,
+      "lang": "EN",
+      "start": 27.605,
+      "end": 27.985,
+      "matched": true
+    },
+    {
+      "text": "Five:",
+      "beat": 6,
+      "lang": "EN",
+      "start": 28.305,
+      "end": 28.729,
+      "matched": true
+    },
+    {
+      "text": "join",
+      "beat": 6,
+      "lang": "EN",
+      "start": 28.751,
+      "end": 29.097,
+      "matched": true
+    },
+    {
+      "text": "industry",
+      "beat": 6,
+      "lang": "EN",
+      "start": 29.108,
+      "end": 29.555,
+      "matched": true
+    },
+    {
+      "text": "communities.",
+      "beat": 6,
+      "lang": "EN",
+      "start": 29.566,
+      "end": 30.202,
+      "matched": true
+    },
+    {
+      "text": "Groups",
+      "beat": 6,
+      "lang": "EN",
+      "start": 30.559,
+      "end": 30.928,
+      "matched": true
+    },
+    {
+      "text": "and",
+      "beat": 6,
+      "lang": "EN",
+      "start": 30.939,
+      "end": 31.028,
+      "matched": true
+    },
+    {
+      "text": "events",
+      "beat": 6,
+      "lang": "EN",
+      "start": 31.039,
+      "end": 31.329,
+      "matched": true
+    },
+    {
+      "text": "show",
+      "beat": 6,
+      "lang": "EN",
+      "start": 31.341,
+      "end": 31.653,
+      "matched": true
+    },
+    {
+      "text": "who's",
+      "beat": 6,
+      "lang": "EN",
+      "start": 31.664,
+      "end": 31.91,
+      "matched": true
+    },
+    {
+      "text": "active",
+      "beat": 6,
+      "lang": "EN",
+      "start": 31.921,
+      "end": 32.356,
+      "matched": true
+    },
+    {
+      "text": "in",
+      "beat": 6,
+      "lang": "EN",
+      "start": 32.367,
+      "end": 32.479,
+      "matched": true
+    },
+    {
+      "text": "your",
+      "beat": 6,
+      "lang": "EN",
+      "start": 32.49,
+      "end": 32.591,
+      "matched": true
+    },
+    {
+      "text": "market.",
+      "beat": 6,
+      "lang": "EN",
+      "start": 32.602,
+      "end": 33.071,
+      "matched": true
+    },
+    {
+      "text": "Then",
+      "beat": 7,
+      "lang": "EN",
+      "start": 33.381,
+      "end": 33.548,
+      "matched": true
+    },
+    {
+      "text": "check",
+      "beat": 7,
+      "lang": "EN",
+      "start": 33.559,
+      "end": 33.872,
+      "matched": true
+    },
+    {
+      "text": "every",
+      "beat": 7,
+      "lang": "EN",
+      "start": 33.894,
+      "end": 34.14,
+      "matched": true
+    },
+    {
+      "text": "prospect",
+      "beat": 7,
+      "lang": "EN",
+      "start": 34.151,
+      "end": 34.675,
+      "matched": true
+    },
+    {
+      "text": "is",
+      "beat": 7,
+      "lang": "EN",
+      "start": 34.686,
+      "end": 34.832,
+      "matched": true
+    },
+    {
+      "text": "relevant",
+      "beat": 7,
+      "lang": "EN",
+      "start": 34.843,
+      "end": 35.334,
+      "matched": true
+    },
+    {
+      "text": "before",
+      "beat": 7,
+      "lang": "EN",
+      "start": 35.345,
+      "end": 35.669,
+      "matched": true
+    },
+    {
+      "text": "you",
+      "beat": 7,
+      "lang": "EN",
+      "start": 35.68,
+      "end": 35.802,
+      "matched": true
+    },
+    {
+      "text": "reach",
+      "beat": 7,
+      "lang": "EN",
+      "start": 35.814,
+      "end": 36.048,
+      "matched": true
+    },
+    {
+      "text": "out.",
+      "beat": 7,
+      "lang": "EN",
+      "start": 36.059,
+      "end": 36.383,
+      "matched": true
+    },
+    {
+      "text": "Better",
+      "beat": 7,
+      "lang": "EN",
+      "start": 36.74,
+      "end": 37.03,
+      "matched": true
+    },
+    {
+      "text": "targeting,",
+      "beat": 7,
+      "lang": "EN",
+      "start": 37.041,
+      "end": 37.689,
+      "matched": true
+    },
+    {
+      "text": "better",
+      "beat": 7,
+      "lang": "EN",
+      "start": 37.7,
+      "end": 37.979,
+      "matched": true
+    },
+    {
+      "text": "conversations.",
+      "beat": 7,
+      "lang": "EN",
+      "start": 37.99,
+      "end": 38.849,
+      "matched": true
+    },
+    {
+      "text": "Save",
+      "beat": 7,
+      "lang": "EN",
+      "start": 39.195,
+      "end": 39.485,
+      "matched": true
+    },
+    {
+      "text": "this",
+      "beat": 7,
+      "lang": "EN",
+      "start": 39.497,
+      "end": 39.776,
+      "matched": true
+    },
+    {
+      "text": "for",
+      "beat": 7,
+      "lang": "EN",
+      "start": 39.787,
+      "end": 39.943,
+      "matched": true
+    },
+    {
+      "text": "your",
+      "beat": 7,
+      "lang": "EN",
+      "start": 39.954,
+      "end": 40.088,
+      "matched": true
+    },
+    {
+      "text": "next",
+      "beat": 7,
+      "lang": "EN",
+      "start": 40.099,
+      "end": 40.378,
+      "matched": true
+    },
+    {
+      "text": "prospecting",
+      "beat": 7,
+      "lang": "EN",
+      "start": 40.39,
+      "end": 40.936,
+      "matched": true
+    },
+    {
+      "text": "session.",
+      "beat": 7,
+      "lang": "EN",
+      "start": 40.948,
+      "end": 41.427,
+      "matched": true
+    }
+  ],
+  "status": "ok",
+  "cues": 16
+}

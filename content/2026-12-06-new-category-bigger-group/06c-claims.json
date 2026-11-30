@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "skill": "claims-guard",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-06-new-category-bigger-group",
+    "created_at": "2026-11-26T10:40:39.148Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-12-06-new-category-bigger-group/06-script.json",
+      "memory/products/creamstack.md",
+      "research/2026-11-26-campaign-trend-research.md"
+    ],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "target": "content/2026-12-06-new-category-bigger-group/06-script.json",
+    "product_slug": "creamstack",
+    "claims": [
+      {
+        "text": "Buying group grows from 8.4 to 10.9 people for new capabilities; 11.3 months vs 8.2 for replacements",
+        "location": "voiceover + on-screen",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Third-party statistic, verified: 6sense 2026 B2B Buyer Experience Report (Nov 5, 2026). Numbers match the source exactly; source shown on screen."
+      }
+    ],
+    "verdict": "pass"
+  }
+}

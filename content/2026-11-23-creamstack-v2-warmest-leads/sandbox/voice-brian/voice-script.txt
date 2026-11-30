@@ -1,0 +1,27 @@
+# SANDBOX voice script (candidate A, en-US-BrianNeural, default delivery). Words identical to the approved V2 script.
+# The words are exactly the approved script. Only the delivery is tuned:
+#   EN[rate=...,pitch=...] = per-line prosody (limited to +/-12%); PAUSE: s = an extra breath after the previous line.
+# Hook: slightly faster (+3%) for energy, with a beat of silence before the payoff. (A +2 Hz pitch lift was tried and
+# dropped: whisper heard "warmest" as "war must".)
+
+[scene 1]
+EN: The warmest leads on LinkedIn aren't in search.
+PAUSE: 0.12
+EN: They're in the comments.
+
+[scene 2]
+EN: Search gives you strangers.
+
+[scene 3]
+EN: Commenters have already told you what they care about.
+
+[scene 4]
+EN: Paste the post link into Creamstack to see who engaged, with role and company.
+
+[scene 5]
+EN: Keep the decision-makers.
+PAUSE: 0.05
+EN: Open with the post, not a pitch, and let Creamstack's AI help with the first line.
+
+[scene 6]
+EN: Save this for your next prospecting day.

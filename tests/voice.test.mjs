@@ -130,9 +130,10 @@ test("live: EN, TA and mixed voices generate, convert to 48 kHz mono WAV, sync, 
     const m = readJson(join(dir, "assets", "voice-ai", "manifest.json"));
     // Voice selection from labels.
     const seg = (n, k) => m.scenes.find((s) => s.n === n).segments[k];
-    assert.equal(seg(1, 0).voice, "en-IN-PrabhatNeural");
-    assert.equal(seg(2, 0).voice, "ta-IN-ValluvarNeural");
-    assert.deepEqual(m.scenes.find((s) => s.n === 3).segments.map((s) => s.voice), ["en-IN-PrabhatNeural", "ta-IN-ValluvarNeural"]);
+    const vcfg = readJson(join(PROJECT_ROOT, "config", "voice.json")).languages; // EN/TA voices come from the config
+    assert.equal(seg(1, 0).voice, vcfg.EN.voice);
+    assert.equal(seg(2, 0).voice, vcfg.TA.voice);
+    assert.deepEqual(m.scenes.find((s) => s.n === 3).segments.map((s) => s.voice), [vcfg.EN.voice, vcfg.TA.voice]);
     // Format and duration.
     assert.deepEqual(m.format, { sample_rate: 48000, channels: 1, codec: "pcm_s16le" });
     const probe = JSON.parse(runOrThrow(findBin("ffprobe"), ["-v", "error", "-show_streams", "-of", "json", join(PROJECT_ROOT, m.file)]).stdout).streams[0];

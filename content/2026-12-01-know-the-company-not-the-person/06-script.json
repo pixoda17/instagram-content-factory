@@ -1,0 +1,101 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-01-know-the-company-not-the-person",
+    "created_at": "2026-11-26T10:40:39.148Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved).",
+      "Product UI is illustrative and labelled; contact values are placeholders; no 'direct' phone or 'verified' email wording."
+    ]
+  },
+  "result": {
+    "title": "You know the company, not the person",
+    "hook_id": "CAL-2026-12-01-C",
+    "target_duration_s": 35,
+    "estimated_duration_s": 34,
+    "word_count": 76,
+    "main_message": "Start with the role, not the name: the seniority, the department, the location. Creamstack's People Prompt Search lets you filter by seniority, industry and location to find decision-makers. Now your first message goes to someone who can actually say yes.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "You know the company you want to sell to. You don't know who to ask.",
+        "on_screen_text": "Right company. Wrong person?",
+        "visual_ref": "2D: A company building icon with a row of identical grey people icons and a question mark",
+        "est_seconds": 6.6
+      },
+      {
+        "n": 2,
+        "purpose": "tension",
+        "voiceover": "So you message whoever you find first, and it goes nowhere.",
+        "on_screen_text": "First person you find → no reply",
+        "visual_ref": "2D: A message flies to a random icon and fades out",
+        "est_seconds": 5
+      },
+      {
+        "n": 3,
+        "purpose": "value",
+        "voiceover": "Start with the role, not the name: the seniority, the department, the location.",
+        "on_screen_text": "Start with the role",
+        "visual_ref": "2D: Three filter chips appear: Seniority · Department · Location",
+        "est_seconds": 5.8
+      },
+      {
+        "n": 4,
+        "purpose": "product",
+        "voiceover": "Creamstack's People Prompt Search lets you filter by seniority, industry and location to find decision-makers.",
+        "on_screen_text": "People Prompt Search: seniority · industry · location",
+        "visual_ref": "2D: Illustrative search panel; chips snap into filters; result rows with placeholder bars; label: Illustrative",
+        "est_seconds": 6.6
+      },
+      {
+        "n": 5,
+        "purpose": "value",
+        "voiceover": "Now your first message goes to someone who can actually say yes.",
+        "on_screen_text": "First message → someone who can say yes",
+        "visual_ref": "2D: A message flies to the highlighted decision-maker card, which lights up",
+        "est_seconds": 5.4
+      },
+      {
+        "n": 6,
+        "purpose": "cta",
+        "voiceover": "See how it works. The link is in our profile.",
+        "on_screen_text": "Link in profile",
+        "visual_ref": "2D: Logo end card with profile-link arrow",
+        "est_seconds": 4.6
+      }
+    ],
+    "product_integration": "Beat 4: Creamstack's People Prompt Search lets you filter by seniority, industry and location to find decision-makers.",
+    "benefits": [
+      {
+        "text": "Creamstack's People Prompt Search lets you filter by seniority, industry and location to find decision-makers",
+        "fact_ids": [
+          "F-CS-003"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "Creamstack's People Prompt Search lets you filter by seniority, industry and location to find decision-makers",
+        "fact_ids": [
+          "F-CS-003"
+        ]
+      }
+    ],
+    "cta": {
+      "text": "See how it works. The link is in our profile.",
+      "objective": "profile visits"
+    },
+    "originality_checked": true
+  }
+}

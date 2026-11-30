@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "skill": "video-qa",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-25-shortlist-before-you-arrive",
+    "created_at": "2026-11-25T07:02:25.470Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-25-shortlist-before-you-arrive/output/reel.mp4",
+      "content/2026-11-25-shortlist-before-you-arrive/output/reel-studio-report.json",
+      "content/2026-11-25-shortlist-before-you-arrive/qa-report-final.json",
+      "content/2026-11-25-shortlist-before-you-arrive/storyboard.json",
+      "content/2026-11-25-shortlist-before-you-arrive/subtitles/subtitles.srt"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Caption cue 2 reads at 20.9 chars/s (aim <= 20)",
+      "AI voice may occasionally pronounce Creamstack as 'Creme stack'; owner to listen to scene 6"
+    ]
+  },
+  "result": {
+    "video_path": "content/2026-11-25-shortlist-before-you-arrive/output/reel.mp4",
+    "sha256": "24d973b5e74707293a094c9c6fa6101669c4b84035b25df130aa8d4ae3cc12df",
+    "checks": [
+      {
+        "check": "resolution",
+        "result": "pass",
+        "value": "1080x1920",
+        "method": "probe"
+      },
+      {
+        "check": "aspect_ratio",
+        "result": "pass",
+        "value": "0.5625 (9:16 = 0.5625)",
+        "method": "probe"
+      },
+      {
+        "check": "frame_rate",
+        "result": "pass",
+        "value": "30.000 fps",
+        "method": "probe"
+      },
+      {
+        "check": "duration",
+        "result": "pass",
+        "value": "34.07 s (target 34.08 s)",
+        "method": "probe"
+      },
+      {
+        "check": "codecs",
+        "result": "pass",
+        "value": "h264/yuv420p + aac, faststart",
+        "method": "probe"
+      },
+      {
+        "check": "audio_present",
+        "result": "pass",
+        "value": "audio present",
+        "method": "probe"
+      },
+      {
+        "check": "loudness",
+        "result": "pass",
+        "value": "-14.2 LUFS, peak -1.5 dBFS",
+        "method": "probe"
+      },
+      {
+        "check": "black_frames",
+        "result": "pass",
+        "value": "longest 0 s",
+        "method": "probe"
+      },
+      {
+        "check": "frozen_frames",
+        "result": "pass",
+        "value": "longest 0 s (check in visual review if planned)",
+        "method": "probe"
+      },
+      {
+        "check": "silence",
+        "result": "pass",
+        "value": "longest 0 s",
+        "method": "probe"
+      },
+      {
+        "check": "export_integrity",
+        "result": "pass",
+        "value": "0 decode error line(s)",
+        "method": "probe"
+      },
+      {
+        "check": "subtitles",
+        "result": "warn",
+        "value": "13 cues, max sync offset 0.000 s: warn: cue 2: 20.9 chars/s (aim ≤ 20)",
+        "method": "probe"
+      },
+      {
+        "check": "text_readability",
+        "result": "pass",
+        "value": "Captions DM Sans 52-60 px on warm paper; minimum drawn text 28 px (source line, Illustrative label); contact sheets at 15 timestamps",
+        "method": "visual"
+      },
+      {
+        "check": "safe_zones",
+        "result": "pass",
+        "value": "After fixes, captions, 3D numerals and product cards stay inside 90 px side margins and the top/bottom UI zones (checked 9.75-10.5 s, 29-31.3 s and every scene)",
+        "method": "visual"
+      },
+      {
+        "check": "scene_consistency",
+        "result": "pass",
+        "value": "7 scenes in storyboard order; each visual matches its voiceover beat; transitions zoom / diagonal wipe / blinds, no black frames",
+        "method": "visual"
+      },
+      {
+        "check": "brand_consistency",
+        "result": "pass",
+        "value": "Official logo at opening and CTA (uniform scale, brand colours measured); brand palette; DM Sans + Satoshi fonts hash-checked; conceptual UI labelled Illustrative",
+        "method": "visual"
+      }
+    ],
+    "verdict": "pass_with_warnings",
+    "fixes": [
+      "Optional: split caption cue 2 to bring it under 20 chars/s",
+      "Owner listening check of 'Creamstack' in scene 6"
+    ]
+  }
+}

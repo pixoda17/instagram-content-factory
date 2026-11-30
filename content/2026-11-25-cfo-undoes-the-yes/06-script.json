@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-25-cfo-undoes-the-yes",
+    "created_at": "2026-11-26T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "research/2026-11-25-trend-research-v2.md (R1)",
+      "research/2026-11-25-reel-ideas-v2.md (#1)",
+      "research/2026-11-25-script-draft-cfo.md (owner chose voice Dan 2026-11-25)",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md",
+      "owner feedback 2026-11-26: add LinkedIn, email and phone discovery"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Third-party statistics are quoted from G2 with the source on screen.",
+      "49% is a share of buyers, not of deals.",
+      "No claim that Creamstack prevents reversals or wins deals.",
+      "v2: 'direct' phone numbers (F-CS-027) and email verification (F-CS-021) are needs_evidence and are not claimed; phone is described as 'available business phone numbers' (F-CS-004)."
+    ]
+  },
+  "result": {
+    "title": "The CFO undoes the yes",
+    "hook_id": "IDEA-1-2026-11-25-V2",
+    "target_duration_s": 46,
+    "estimated_duration_s": 50.6,
+    "word_count": 117,
+    "main_message": "Finance increasingly reverses approved deals (G2 2026), so reach the people who sign off early with a reason for finance. Finding the right prospect is only the beginning: Creamstack helps find decision-makers on LinkedIn plus professional emails and available business phone numbers in one lead profile.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "Your deal got a yes. Then the CFO said no.",
+        "on_screen_text": "APPROVED → REVERSED · CFO",
+        "visual_ref": "Deal card stamped APPROVED on frame 0; a CFO card slides in, the stamp is struck and replaced by REVERSED",
+        "est_seconds": 4.5
+      },
+      {
+        "n": 2,
+        "purpose": "proof",
+        "voiceover": "G2 surveyed over a thousand B2B buyers this year. 49% said their CFO reversed a deal the team had already approved.",
+        "on_screen_text": "49% of buyers: CFO reversed an approved deal",
+        "visual_ref": "Big 49%; a grid of buyer dots, half turn accent; source line",
+        "est_seconds": 9.1
+      },
+      {
+        "n": 3,
+        "purpose": "context",
+        "voiceover": "And finance now joins far more decisions: up from 31% to 46% in a single year.",
+        "on_screen_text": "Finance involvement 31% → 46%",
+        "visual_ref": "Two bars: 31%, then 46%; a finance chip joins a buying-group row",
+        "est_seconds": 7
+      },
+      {
+        "n": 4,
+        "purpose": "tension",
+        "voiceover": "So your champion's yes isn't the finish line.",
+        "on_screen_text": "A champion's yes isn't the finish line",
+        "visual_ref": "Champion card with a check; the finish line slides further away to a sign-off card",
+        "est_seconds": 3.6
+      },
+      {
+        "n": 5,
+        "purpose": "value",
+        "voiceover": "Reach the people who sign off early, and give finance its own reason to agree: cost, risk, payback.",
+        "on_screen_text": "Reach sign-off early · Cost · Risk · Payback",
+        "visual_ref": "Buying-group cards; connectors draw to sign-off; three chips stack",
+        "est_seconds": 7.8
+      },
+      {
+        "n": 6,
+        "purpose": "tension",
+        "voiceover": "Finding the right prospect is only the beginning. You also need the right way to reach them.",
+        "on_screen_text": "Finding the right prospect is only the beginning",
+        "visual_ref": "The sign-off cards merge into one prospect card; three empty contact slots appear beneath it",
+        "est_seconds": 7.1
+      },
+      {
+        "n": 7,
+        "purpose": "product",
+        "voiceover": "Creamstack helps you find decision-makers on LinkedIn, plus professional emails and available business phone numbers, in one lead profile.",
+        "on_screen_text": "LinkedIn: Find the right decision-makers. · Email: Discover professional email contacts. · Phone: Find available business contact numbers. · Lead profile: Company · Job title · LinkedIn · Email · Phone",
+        "visual_ref": "LinkedIn card slides in; Email card drops in like a notification; Phone card rings; connectors join them into one animated lead profile with Company, Job title, LinkedIn, Email and Phone fields (placeholder values only)",
+        "est_seconds": 7.9
+      },
+      {
+        "n": 8,
+        "purpose": "cta",
+        "voiceover": "Save this before your next deal reaches finance.",
+        "on_screen_text": "Save this before your next deal reaches finance.",
+        "visual_ref": "Official logo; Save button pressed",
+        "est_seconds": 3.6
+      }
+    ],
+    "product_integration": "Product appears in beats 6-7 only, after the insight and the advice; capabilities from verified facts F-CS-003 and F-CS-004, no outcome or coverage claims.",
+    "benefits": [
+      {
+        "text": "Creamstack helps you find decision-makers on LinkedIn",
+        "fact_ids": [
+          "F-CS-003"
+        ]
+      },
+      {
+        "text": "plus professional emails and available business phone numbers, in one lead profile",
+        "fact_ids": [
+          "F-CS-004"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "Creamstack helps you find decision-makers on LinkedIn",
+        "fact_ids": [
+          "F-CS-003"
+        ]
+      },
+      {
+        "text": "plus professional emails and available business phone numbers, in one lead profile",
+        "fact_ids": [
+          "F-CS-004"
+        ]
+      }
+    ],
+    "cta": {
+      "text": "Save this before your next deal reaches finance",
+      "objective": "saves"
+    },
+    "originality_checked": true
+  }
+}

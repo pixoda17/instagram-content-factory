@@ -1,0 +1,23 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Segoe UI,58,&H00FFFFFF,&H00FFFFFF,&H66000000,&H00000000,1,0,0,0,100,100,0,0,3,14,0,2,80,80,480,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:02.72,Sub,,0,0,0,,Your biggest competitor\Nisn't another company.
+Dialogue: 0,0:00:02.74,0:00:05.09,Sub,,0,0,0,,It's "let's not decide yet".
+Dialogue: 0,0:00:05.11,0:00:09.58,Sub,,0,0,0,,In VML's 2026 survey\Nof 750 B2B buyers,
+Dialogue: 0,0:00:09.60,0:00:14.28,Sub,,0,0,0,,38% of major buying projects\Nended with no decision at all.
+Dialogue: 0,0:00:14.30,0:00:15.42,Sub,,0,0,0,,The top reasons?
+Dialogue: 0,0:00:15.44,0:00:17.45,Sub,,0,0,0,,Worries about risk\Nand compliance,
+Dialogue: 0,0:00:17.47,0:00:20.00,Sub,,0,0,0,,then doubts about\Nbudget and return.
+Dialogue: 0,0:00:20.02,0:00:21.85,Sub,,0,0,0,,So don't just prove\Nyou're better.
+Dialogue: 0,0:00:21.87,0:00:24.70,Sub,,0,0,0,,Make choosing you feel\Nsafe: how it works,
+Dialogue: 0,0:00:24.72,0:00:28.18,Sub,,0,0,0,,what it costs, and what happens\Nif something goes wrong.
+Dialogue: 0,0:00:28.20,0:00:30.33,Sub,,0,0,0,,Save this for your\Nnext proposal.

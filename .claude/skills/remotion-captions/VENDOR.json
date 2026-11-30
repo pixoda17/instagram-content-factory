@@ -1,0 +1,24 @@
+{
+  "name": "remotion-captions",
+  "source_repo": "https://github.com/remotion-dev/remotion",
+  "source_path": "packages/skills/skills/remotion-captions",
+  "commit": "39ba10162371e8e74b78682607b2cacabcc47443",
+  "vendored_at": "2026-11-25",
+  "licence": "Remotion License (repository LICENSE.md)",
+  "licence_file": "LICENSE.md",
+  "files": {
+    "SKILL.md": "498f64087bcba325ac41d48295517e40851f77116fe48786afe20424da9c54f3",
+    "display-captions.md": "fbc34ebada2d2a8f8eb076c50b49879e3f054fbcd7ff6bea667562bc73b35114",
+    "import-srt-captions.md": "8afb4d11f9568b724a271d7d191014bb682508c8e1cb4324583a756dfed147ff",
+    "transcribe-captions.md": "5dd2195c1795a2a3edb208d7788bd658657fa206058dd25b13582a9388e6e182",
+    "LICENSE.md": "c0fe249b71989fa6966cef7a7772bf7807b52ef401692db7d1902f27bcf62799"
+  },
+  "project_overrides": [
+    "Project rules in .claude/CLAUDE.md take precedence over this skill.",
+    "Do not run `npx remotion add`, `npx remotion elements`, `npx skills add` or any install command without the owner's explicit approval; the studio/ module has pinned dependencies.",
+    "Never pass a licence key; renders use the Free License (owner statement 2026-11-25, studio/LICENSE-DECISION.md) and no usage telemetry.",
+    "Render with studio/scripts/render.mjs (local Edge, temp on D:, fonts hash-checked), not `npx remotion render`.",
+    "Captions come from tools/subtitles.mjs (whisper.cpp + script alignment); do not install Whisper WebGPU or other transcription packages.",
+    "No Remotion Lambda / Cloud Run (paid)."
+  ]
+}

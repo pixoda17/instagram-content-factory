@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "skill": "video-qa",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-01-no-decision-is-the-rival",
+    "created_at": "2026-11-26T11:53:08.357Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-12-01-no-decision-is-the-rival/output/previews/day1-reel-a-preview.mp4",
+      "content/2026-12-01-no-decision-is-the-rival/motion/previews/motion-2026-11-26-11_47-44-report.json",
+      "content/2026-12-01-no-decision-is-the-rival/storyboard.json",
+      "content/2026-12-01-no-decision-is-the-rival/subtitles/subtitles.srt",
+      ".tmp/d1a-qa-motion.json"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "PREVIEW ONLY: narration is ElevenLabs FREE-PLAN test audio (no commercial licence); not for publishing",
+      "VML figures are reported (secondary coverage), labelled 'as reported' on screen",
+      "Slot-A background kit (cool white) not applied: the brand template's paper background is used"
+    ]
+  },
+  "result": {
+    "video_path": "content/2026-12-01-no-decision-is-the-rival/output/previews/day1-reel-a-preview.mp4",
+    "sha256": "829ea6563e94806feb6f580ebeeeb987f3eaf7e4595548420b3ee4920439a58b",
+    "checks": [
+      {
+        "check": "resolution",
+        "result": "pass",
+        "value": "1080x1920",
+        "method": "probe"
+      },
+      {
+        "check": "aspect_ratio",
+        "result": "pass",
+        "value": "0.5625 (9:16 = 0.5625)",
+        "method": "probe"
+      },
+      {
+        "check": "frame_rate",
+        "result": "pass",
+        "value": "30.000 fps",
+        "method": "probe"
+      },
+      {
+        "check": "duration",
+        "result": "pass",
+        "value": "30.6 s",
+        "method": "probe"
+      },
+      {
+        "check": "codecs",
+        "result": "pass",
+        "value": "h264/yuv420p + aac, faststart",
+        "method": "probe"
+      },
+      {
+        "check": "audio_present",
+        "result": "pass",
+        "value": "audio present",
+        "method": "probe"
+      },
+      {
+        "check": "loudness",
+        "result": "pass",
+        "value": "-14.4 LUFS, peak -1.4 dBFS",
+        "method": "probe"
+      },
+      {
+        "check": "black_frames",
+        "result": "pass",
+        "value": "longest 0 s",
+        "method": "probe"
+      },
+      {
+        "check": "frozen_frames",
+        "result": "pass",
+        "value": "longest 0 s (check in visual review if planned)",
+        "method": "probe"
+      },
+      {
+        "check": "export_integrity",
+        "result": "pass",
+        "value": "0 decode error line(s)",
+        "method": "probe"
+      },
+      {
+        "check": "subtitles",
+        "result": "pass",
+        "value": "11 cues from the approved script, voice-aligned; max offset to measured speech onsets 0.105 s; narration: Dan eleven_v4 one take 29.28 s, every script word heard",
+        "method": "probe"
+      },
+      {
+        "check": "text_readability",
+        "result": "pass",
+        "value": "Captions DM Sans in the top zone; headlines 50-60 px, labels 40-48 px, source line 28 px; stats 38% / 39% / 34% match the source exactly",
+        "method": "visual"
+      },
+      {
+        "check": "safe_zones",
+        "result": "pass",
+        "value": "Content inside 90 px side margins; nothing touches the frame edge; captions never covered after the push transition was replaced",
+        "method": "visual"
+      },
+      {
+        "check": "scene_consistency",
+        "result": "pass",
+        "value": "5 scenes in script order; transitions lens, blue wipe, yellow wipe, fade; checked at every transition midpoint; frame 0 shows logo + two vendor cards (not empty)",
+        "method": "visual"
+      },
+      {
+        "check": "brand_consistency",
+        "result": "pass",
+        "value": "Official logo at opening and CTA (uniform scale, colours measured); brand fonts hash-checked; accent blue; generic icons only (no third-party logos); motion QA: font_caption pass; font_head pass; font_emph pass; font_ui pass; font_body pass; font_label pass; logo_uniform_scaling pass; logo_file_unchanged pass; symbol_file_unchanged pass; logo_colours_opening pass; logo_colours_cta pass; source pass; text_check pass",
+        "method": "visual"
+      }
+    ],
+    "verdict": "pass_with_warnings",
+    "fixes": [
+      "Before publishing: regenerate the narration under a paid ElevenLabs plan with commercial rights, then re-time, re-render and re-run QA",
+      "Optional: fill the lower third (y 1300-1550) in scenes 1 and 3"
+    ]
+  }
+}

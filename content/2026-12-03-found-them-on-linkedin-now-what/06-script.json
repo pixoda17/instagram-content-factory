@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-03-found-them-on-linkedin-now-what",
+    "created_at": "2026-11-26T10:40:39.148Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved).",
+      "Product UI is illustrative and labelled; contact values are placeholders; no 'direct' phone or 'verified' email wording."
+    ]
+  },
+  "result": {
+    "title": "Found them on LinkedIn. Now what?",
+    "hook_id": "CAL-2026-12-03-C",
+    "target_duration_s": 35,
+    "estimated_duration_s": 32.2,
+    "word_count": 73,
+    "main_message": "With Creamstack, you can start enrichment from a LinkedIn profile. It returns details like their designation, company, professional email and phone number, where available. Now you can reach them on more than one channel: a connection request, an email, or a call when it makes sense.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "Found the right person on LinkedIn. Now what?",
+        "on_screen_text": "Right person found. Now what?",
+        "visual_ref": "2D: A generic profile card (placeholder) with a pending 'Connect' button",
+        "est_seconds": 3.8
+      },
+      {
+        "n": 2,
+        "purpose": "tension",
+        "voiceover": "Connection requests take time, and some people rarely check their messages.",
+        "on_screen_text": "Pending… pending…",
+        "visual_ref": "2D: A clock spins next to the pending request",
+        "est_seconds": 5
+      },
+      {
+        "n": 3,
+        "purpose": "product",
+        "voiceover": "With Creamstack, you can start enrichment from a LinkedIn profile. It returns details like their designation, company, professional email and phone number, where available.",
+        "on_screen_text": "Designation · Company · Email · Phone (where available)",
+        "visual_ref": "2D: Illustrative: the profile card expands into a lead record with placeholder bars and checks; label: Illustrative",
+        "est_seconds": 10.2
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "Now you can reach them on more than one channel: a connection request, an email, or a call when it makes sense.",
+        "on_screen_text": "More than one way to reach them",
+        "visual_ref": "2D: LinkedIn, mail and phone icons line up beside the record",
+        "est_seconds": 9.4
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "See it from the link in our profile.",
+        "on_screen_text": "Link in profile",
+        "visual_ref": "2D: Logo end card",
+        "est_seconds": 3.8
+      }
+    ],
+    "product_integration": "Beat 3: With Creamstack, you can start enrichment from a LinkedIn profile. It returns details like their designation, company, professional email and phone number, where available.",
+    "benefits": [
+      {
+        "text": "Creamstack can start enrichment from a LinkedIn profile",
+        "fact_ids": [
+          "F-CS-005"
+        ]
+      },
+      {
+        "text": "Enrichment returns designation, company, email and phone (and more) where available",
+        "fact_ids": [
+          "F-CS-004"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "Creamstack can start enrichment from a LinkedIn profile",
+        "fact_ids": [
+          "F-CS-005"
+        ]
+      },
+      {
+        "text": "Enrichment returns designation, company, email and phone (and more) where available",
+        "fact_ids": [
+          "F-CS-004"
+        ]
+      }
+    ],
+    "cta": {
+      "text": "See it from the link in our profile.",
+      "objective": "profile visits"
+    },
+    "originality_checked": true
+  }
+}

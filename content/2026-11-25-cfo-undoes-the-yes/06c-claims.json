@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "skill": "claims-guard",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-25-cfo-undoes-the-yes",
+    "created_at": "2026-11-26T10:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-25-cfo-undoes-the-yes/06-script.json",
+      "memory/products/creamstack.md",
+      "shared/rules/claims-policy.md",
+      "G2 2026 Buyer Behavior Report (survey of 1,038 B2B decision-makers, June 2026): https://sell.g2.com/2026-buyer-behavior-report"
+    ],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "target": "content/2026-11-25-cfo-undoes-the-yes/06-script.json",
+    "product_slug": "creamstack",
+    "verdict": "pass",
+    "claims": [
+      {
+        "text": "Your deal got a yes. Then the CFO said no.",
+        "location": "beat 1",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Illustrative scenario matching the G2 finding; no number"
+      },
+      {
+        "text": "G2 surveyed over a thousand B2B buyers this year",
+        "location": "beat 2",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "G2 methodology: 1,038 B2B decision-makers, fielded June 2026. G2 2026 Buyer Behavior Report (survey of 1,038 B2B decision-makers, June 2026): https://sell.g2.com/2026-buyer-behavior-report"
+      },
+      {
+        "text": "49% said their CFO reversed a deal the team had already approved",
+        "location": "beat 2",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "G2 report: '49% say their CFO reversed a deal the buying team had already approved in the last 12 months'. Share of buyers, as worded."
+      },
+      {
+        "text": "finance now joins far more decisions: up from 31% to 46% in a single year",
+        "location": "beat 3",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "G2 report: 'Finance involvement jumped from 31% to 46% in a single year'"
+      },
+      {
+        "text": "So your champion's yes isn't the finish line.",
+        "location": "beat 4",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Interpretation of the cited findings; no number"
+      },
+      {
+        "text": "Reach the people who sign off early, and give finance its own reason to agree: cost, risk, payback.",
+        "location": "beat 5",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Advice; no claim"
+      },
+      {
+        "text": "Save this before your next deal reaches finance.",
+        "location": "beat 8",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "CTA"
+      },
+      {
+        "text": "Finding the right prospect is only the beginning. You also need the right way to reach them.",
+        "location": "beat 6",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Framing; no claim"
+      },
+      {
+        "text": "Creamstack helps you find decision-makers on LinkedIn",
+        "location": "beat 7; LinkedIn card",
+        "fact_ids": [
+          "F-CS-003"
+        ],
+        "verdict": "supported",
+        "reason": "LinkedIn Search and People Prompt Search with seniority filters"
+      },
+      {
+        "text": "plus professional emails and available business phone numbers, in one lead profile",
+        "location": "beat 7; Email and Phone cards; lead profile",
+        "fact_ids": [
+          "F-CS-004"
+        ],
+        "verdict": "supported",
+        "reason": "Lead enrichment returns name, designation, company, email, phone, website and LinkedIn. 'Available' avoids implying every prospect has a number. No 'direct' (F-CS-027 needs_evidence) and no 'verified' (F-CS-021 needs_evidence)."
+      },
+      {
+        "text": "Discover professional email contacts / Find available business contact numbers / Find the right decision-makers",
+        "location": "beat 7 card text",
+        "fact_ids": [
+          "F-CS-003",
+          "F-CS-004"
+        ],
+        "verdict": "supported",
+        "reason": "Card copy within F-CS-003 and F-CS-004; no coverage or accuracy claim"
+      },
+      {
+        "text": "Lead profile fields: Company, Job title, LinkedIn, Email, Phone",
+        "location": "beat 7 visual",
+        "fact_ids": [
+          "F-CS-004"
+        ],
+        "verdict": "supported",
+        "reason": "Field labels only; values are placeholder bars, no real or invented contact details"
+      }
+    ]
+  }
+}

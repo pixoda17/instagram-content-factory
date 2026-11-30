@@ -1,0 +1,2 @@
+{"action":"failed_safe","run":"2026-12-01-three-questions-who-signs","reason":"POST /ig-api-upload/v27.0/18009993047827212: timed out","at":"2026-11-27T13:41:21.087Z","local_date":"2026-11-27","slot":"19:30","status":"FAILED_SLOT"}
+{"action":"published","run":"2026-12-01-no-decision-is-the-rival","media_id":"18415995436095228","permalink":"https://www.instagram.com/reel/DgRS5h3iqg_/","published_at":"2026-11-28T03:32:00.000Z","at":"2026-11-28T03:30:03.532Z","local_date":"2026-11-28","slot":"09:00","status":"PUBLISHED"}

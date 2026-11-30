@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "skill": "content-audit",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-01-know-the-company-not-the-person",
+    "created_at": "2026-11-27T09:40:45.114Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-12-01-know-the-company-not-the-person/06-script.json",
+      "content/2026-12-01-know-the-company-not-the-person/10-caption.json",
+      "content/2026-12-01-know-the-company-not-the-person/10d-claims.json",
+      "content/2026-12-01-know-the-company-not-the-person/qa-report.json",
+      "memory/brand/brand-voice.md",
+      "memory/content/production-history.md"
+    ],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "scope": "package",
+    "scores": {
+      "brand_consistency": {
+        "score": 5,
+        "reason": "Logo, colours, fonts consistent"
+      },
+      "content_quality": {
+        "score": 4,
+        "reason": "Clear problem -> method -> product in 30 s"
+      },
+      "hook_quality": {
+        "score": 4,
+        "reason": "'You know the company... You don't know who to ask'"
+      },
+      "storytelling": {
+        "score": 4,
+        "reason": "Problem -> consequence -> method -> product -> outcome -> CTA"
+      },
+      "product_accuracy": {
+        "score": 5,
+        "reason": "People Prompt Search with seniority/industry/location filters = F-CS-003; UI labelled Illustrative"
+      },
+      "cta": {
+        "score": 4,
+        "reason": "Link in profile; soft and relevant"
+      },
+      "visual_quality": {
+        "score": 4,
+        "reason": "Illustrative search panel with filters and rows"
+      },
+      "originality": {
+        "score": 4,
+        "reason": "Own framing of a common problem"
+      },
+      "repetition": {
+        "score": 4,
+        "reason": "Same visual system"
+      }
+    },
+    "issues": [
+      {
+        "severity": "minor",
+        "area": "content_quality",
+        "finding": "One caption cue is fast (22.4 chars/s)",
+        "fix": "Acceptable; it follows the voice"
+      }
+    ],
+    "verdict": "pass"
+  }
+}

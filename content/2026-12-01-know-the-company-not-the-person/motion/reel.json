@@ -1,0 +1,663 @@
+{
+  "$comment": "FINAL (2026-12-01-know-the-company-not-the-person). Pure 2D Canvas engine. Scene cuts and cues from the ElevenLabs Dan narration (word timings); captions voice-aligned.",
+  "template": "creamstack-editorial",
+  "storyboard": "content/2026-12-01-know-the-company-not-the-person/storyboard.json",
+  "subtitles": "content/2026-12-01-know-the-company-not-the-person/subtitles/subtitles.json",
+  "from": 0,
+  "duration": 29.98,
+  "theme": {
+    "accent": "#2F7FD8",
+    "accentText": "#0062CC",
+    "named": {
+      "accent": "#2F7FD8",
+      "accentText": "#0062CC"
+    }
+  },
+  "captions": {
+    "emphasis": [
+      "Creamstack's"
+    ]
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 4.64,
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            4.64,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "lens",
+        "dur": 0.6,
+        "x": 540,
+        "y": 1100
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 90,
+          "y": 132,
+          "w": 360,
+          "t0": -0.33,
+          "dur": 0.4,
+          "fixed": true
+        },
+        {
+          "type": "icon",
+          "name": "building",
+          "x": 540,
+          "y": 900,
+          "size": 260,
+          "colour": "blue",
+          "t0": -0.5,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 220,
+          "y": 1230,
+          "size": 110,
+          "colour": "white",
+          "t0": 0.2
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 380,
+          "y": 1230,
+          "size": 110,
+          "colour": "white",
+          "t0": 0.28
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 540,
+          "y": 1230,
+          "size": 110,
+          "colour": "white",
+          "t0": 0.36
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 700,
+          "y": 1230,
+          "size": 110,
+          "colour": "white",
+          "t0": 0.44
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 860,
+          "y": 1230,
+          "size": 110,
+          "colour": "white",
+          "t0": 0.52
+        },
+        {
+          "type": "icon",
+          "name": "question",
+          "x": 540,
+          "y": 1420,
+          "size": 140,
+          "colour": "accent",
+          "t0": 3.47
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "start": 4.64,
+      "end": 9.18,
+      "header": {
+        "left": "// wrong person?"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            4.54,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "blue"
+      },
+      "components": [
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 220,
+          "y": 1100,
+          "size": 110,
+          "colour": "white",
+          "t0": -0.2,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 380,
+          "y": 1100,
+          "size": 110,
+          "colour": "white",
+          "t0": -0.2,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 540,
+          "y": 1100,
+          "size": 110,
+          "colour": "white",
+          "t0": -0.2,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 700,
+          "y": 1100,
+          "size": 110,
+          "colour": "white",
+          "t0": -0.2,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 860,
+          "y": 1100,
+          "size": 110,
+          "colour": "white",
+          "t0": -0.2,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "mail",
+          "x": 220,
+          "y": 860,
+          "size": 110,
+          "colour": "blue",
+          "t0": 0.4,
+          "enter": "slideLeft",
+          "from": 300
+        },
+        {
+          "type": "connector",
+          "from": [
+            220,
+            920
+          ],
+          "to": [
+            220,
+            1040
+          ],
+          "t0": 1.93
+        },
+        {
+          "type": "stamp",
+          "text": "no reply",
+          "x": 560,
+          "y": 1350,
+          "size": 80,
+          "colour": "ink",
+          "rotate": -5,
+          "t0": 3.49
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "start": 9.18,
+      "end": 14.88,
+      "header": {
+        "left": "// start with the role"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            5.7,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "yellow"
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "Start with the role",
+          "x": 90,
+          "y": 690,
+          "size": 56,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.1
+        },
+        {
+          "type": "tag",
+          "text": "Seniority",
+          "x": 90,
+          "y": 880,
+          "size": 44,
+          "fill": "blue",
+          "colour": "ink",
+          "t0": 2.64
+        },
+        {
+          "type": "tag",
+          "text": "Department",
+          "x": 90,
+          "y": 1000,
+          "size": 44,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 3.48
+        },
+        {
+          "type": "tag",
+          "text": "Location",
+          "x": 90,
+          "y": 1120,
+          "size": 44,
+          "fill": "pink",
+          "colour": "ink",
+          "t0": 4.77
+        },
+        {
+          "type": "icon",
+          "name": "target",
+          "x": 820,
+          "y": 1020,
+          "size": 220,
+          "colour": "accent",
+          "t0": 0.94
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "start": 14.88,
+      "end": 21.94,
+      "header": {
+        "left": "// people prompt search"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            7.06,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "fade",
+        "dur": 0.5
+      },
+      "components": [
+        {
+          "type": "card",
+          "x": 90,
+          "y": 760,
+          "w": 900,
+          "h": 640,
+          "header": "ink",
+          "dots": true,
+          "t0": -0.1,
+          "dur": 0.45,
+          "lines": [],
+          "title": "People Prompt Search",
+          "titleSize": 40,
+          "titleColour": "#FFFFFF",
+          "titleX": 130
+        },
+        {
+          "type": "tag",
+          "text": "seniority",
+          "x": 130,
+          "y": 900,
+          "size": 44,
+          "fill": "blue",
+          "colour": "ink",
+          "t0": 2.8
+        },
+        {
+          "type": "tag",
+          "text": "industry",
+          "x": 420,
+          "y": 900,
+          "size": 44,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 3.52
+        },
+        {
+          "type": "tag",
+          "text": "location",
+          "x": 690,
+          "y": 900,
+          "size": 44,
+          "fill": "pink",
+          "colour": "ink",
+          "t0": 4.43
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 540,
+          "y": 1060,
+          "w": 820,
+          "h": 70,
+          "r": 14,
+          "fill": "#E9E2D8",
+          "lw": 3,
+          "shadow": 0,
+          "enter": "rise",
+          "dur": 0.3,
+          "t0": 5.57,
+          "sfx": "pop"
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 540,
+          "y": 1160,
+          "w": 820,
+          "h": 70,
+          "r": 14,
+          "fill": "#E9E2D8",
+          "lw": 3,
+          "shadow": 0,
+          "enter": "rise",
+          "dur": 0.3,
+          "t0": 5.69,
+          "sfx": false
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 540,
+          "y": 1260,
+          "w": 820,
+          "h": 70,
+          "r": 14,
+          "fill": "#E9E2D8",
+          "lw": 3,
+          "shadow": 0,
+          "enter": "rise",
+          "dur": 0.3,
+          "t0": 5.8100000000000005,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "check",
+          "x": 900,
+          "y": 1060,
+          "size": 60,
+          "colour": "blue",
+          "t0": 5.970000000000001
+        },
+        {
+          "type": "label",
+          "text": "Illustrative",
+          "x": 90,
+          "y": 1690,
+          "size": 28,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 0.3,
+          "sfx": false
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "start": 21.94,
+      "end": 26.11,
+      "header": {
+        "left": "// first message"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            4.17,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "lens",
+        "dur": 0.6,
+        "x": 540,
+        "y": 1100
+      },
+      "components": [
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 220,
+          "y": 1150,
+          "size": 120,
+          "colour": "white",
+          "t0": -0.3,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 430,
+          "y": 1150,
+          "size": 120,
+          "colour": "white",
+          "t0": -0.3,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 640,
+          "y": 1150,
+          "size": 120,
+          "colour": "white",
+          "t0": -0.3,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 850,
+          "y": 1150,
+          "size": 120,
+          "colour": "white",
+          "t0": -0.3,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 640,
+          "y": 1150,
+          "size": 150,
+          "colour": "blue",
+          "t0": 1.48,
+          "react": {
+            "type": "pulse",
+            "t": 4.29,
+            "dur": 0.5,
+            "amp": 0.1
+          }
+        },
+        {
+          "type": "icon",
+          "name": "mail",
+          "x": 240,
+          "y": 860,
+          "size": 110,
+          "colour": "yellow",
+          "t0": 0.2
+        },
+        {
+          "type": "connector",
+          "from": [
+            290,
+            900
+          ],
+          "to": [
+            620,
+            1060
+          ],
+          "t0": 0.5
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "start": 26.11,
+      "end": 29.98,
+      "header": {
+        "left": "// link in profile"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            3.87,
+            1,
+            0,
+            -10
+          ]
+        ]
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 230,
+          "y": 760,
+          "w": 620,
+          "t0": 0.1,
+          "dur": 0.6
+        },
+        {
+          "type": "button",
+          "text": "Link in profile",
+          "x": 540,
+          "y": 1090,
+          "size": 56,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 0.25,
+          "pressAt": 1.3
+        },
+        {
+          "type": "cursor",
+          "t0": 0.6,
+          "path": [
+            [
+              0.05,
+              820,
+              1480
+            ],
+            [
+              0.7,
+              575,
+              1110
+            ],
+            [
+              3,
+              575,
+              1110
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

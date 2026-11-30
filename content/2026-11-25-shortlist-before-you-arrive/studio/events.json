@@ -1,0 +1,97 @@
+{
+  "duration_s": 34.08,
+  "events": [
+    {
+      "t": 0.05,
+      "kind": "reveal"
+    },
+    {
+      "t": 3.247,
+      "kind": "slam"
+    },
+    {
+      "t": 3.91,
+      "kind": "whoosh"
+    },
+    {
+      "t": 7.296,
+      "kind": "draw"
+    },
+    {
+      "t": 9.834,
+      "kind": "pop"
+    },
+    {
+      "t": 9.884,
+      "kind": "slam"
+    },
+    {
+      "t": 10.59,
+      "kind": "whoosh"
+    },
+    {
+      "t": 11.772,
+      "kind": "slam"
+    },
+    {
+      "t": 14.547,
+      "kind": "slam"
+    },
+    {
+      "t": 16.597,
+      "kind": "tick"
+    },
+    {
+      "t": 17.75,
+      "kind": "whoosh"
+    },
+    {
+      "t": 18.284,
+      "kind": "swing"
+    },
+    {
+      "t": 19.584,
+      "kind": "pop"
+    },
+    {
+      "t": 21.322,
+      "kind": "draw"
+    },
+    {
+      "t": 22.8,
+      "kind": "whoosh"
+    },
+    {
+      "t": 23.168,
+      "kind": "pop"
+    },
+    {
+      "t": 23.868,
+      "kind": "pop"
+    },
+    {
+      "t": 25.143,
+      "kind": "draw"
+    },
+    {
+      "t": 26.67,
+      "kind": "whoosh"
+    },
+    {
+      "t": 26.97,
+      "kind": "reveal"
+    },
+    {
+      "t": 31.36,
+      "kind": "whoosh"
+    },
+    {
+      "t": 31.66,
+      "kind": "reveal"
+    },
+    {
+      "t": 32.064,
+      "kind": "click"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-03-decode-job-titles",
+    "created_at": "2026-11-26T10:40:39.148Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved)."
+    ]
+  },
+  "result": {
+    "title": "Decode job titles",
+    "hook_id": "CAL-2026-12-03-B",
+    "target_duration_s": 35,
+    "estimated_duration_s": 35,
+    "word_count": 80,
+    "main_message": "So don't target by title alone. Check what they post about, who they manage, and what their team is hiring for. The title tells you where to look. Their responsibilities tell you who to talk to.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "\"Head of Growth\" can mean three completely different jobs.",
+        "on_screen_text": "\"Head of Growth\" = 3 different jobs",
+        "visual_ref": "2D: One title card splits into three cards",
+        "est_seconds": 4.2
+      },
+      {
+        "n": 2,
+        "purpose": "context",
+        "voiceover": "At a startup, it might be one person running all of marketing. At a large company, it might be a team lead with no budget of their own.",
+        "on_screen_text": "Startup: runs everything · Large company: may have no budget",
+        "visual_ref": "2D: Illustrative examples: a small team icon vs a large org chart; label: Example",
+        "est_seconds": 11.8
+      },
+      {
+        "n": 3,
+        "purpose": "value",
+        "voiceover": "So don't target by title alone. Check what they post about, who they manage, and what their team is hiring for.",
+        "on_screen_text": "Check: posts · team · hiring",
+        "visual_ref": "2D: Three magnifier checks over a placeholder profile",
+        "est_seconds": 9
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "The title tells you where to look. Their responsibilities tell you who to talk to.",
+        "on_screen_text": "Title → where to look · Responsibilities → who to talk to",
+        "visual_ref": "2D: Two-line comparison with arrows",
+        "est_seconds": 6.6
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "Save this for your next prospect list.",
+        "on_screen_text": "Save for your next list",
+        "visual_ref": "2D: Save icon; logo end card",
+        "est_seconds": 3.4
+      }
+    ],
+    "product_integration": "No product mention in the voiceover; Creamstack logo on the end card only (educational Reel).",
+    "benefits": [],
+    "claims": [],
+    "cta": {
+      "text": "Save this for your next prospect list.",
+      "objective": "saves"
+    },
+    "originality_checked": true
+  }
+}

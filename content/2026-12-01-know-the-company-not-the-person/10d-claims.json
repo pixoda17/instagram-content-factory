@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "skill": "claims-guard",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-01-know-the-company-not-the-person",
+    "created_at": "2026-11-27T09:09:02.012Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-12-01-know-the-company-not-the-person/10-caption.json",
+      "memory/products/creamstack.md",
+      "content/2026-12-01-know-the-company-not-the-person/06c-claims.json"
+    ],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "target": "content/2026-12-01-know-the-company-not-the-person/10-caption.json",
+    "product_slug": "creamstack",
+    "claims": [
+      {
+        "text": "Creamstack's People Prompt Search lets you filter by seniority, industry and location to find decision-makers",
+        "location": "captions",
+        "fact_ids": [
+          "F-CS-003"
+        ],
+        "verdict": "supported",
+        "reason": "Matches verified fact(s) F-CS-003 (approved script wording)"
+      },
+      {
+        "text": "Hashtags: #b2bsales #leadgeneration #b2bmarketing #salesprospecting #linkedinprospecting #outboundsales #salestools #creamstack",
+        "location": "hashtags",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Topic and brand tags only; no claims"
+      }
+    ],
+    "verdict": "pass"
+  }
+}

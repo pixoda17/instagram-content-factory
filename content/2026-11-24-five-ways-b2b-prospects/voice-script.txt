@@ -1,0 +1,25 @@
+# Voice script for content/2026-11-24-five-ways-b2b-prospects. One line per segment; the label picks the voice:
+# Production voice en-GB-RyanNeural (owner choice 2026-11-24). Rate +12% on every line (owner target 30-40 s); words exactly as approved.
+#   EN = en-GB-RyanNeural, TA = ta-IN-ValluvarNeural
+# EN lines must match the approved storyboard. Tamil lines must be approved by the owner before publishing.
+
+[scene 1]
+EN[rate=+12%]: Looking for B2B leads? Stop searching randomly.
+
+[scene 2]
+EN[rate=+12%]: One: define your ideal customer. Industry, company size, location and the decision-maker's role.
+
+[scene 3]
+EN[rate=+12%]: Two: search LinkedIn by industry, job title and location to find companies and decision-makers.
+
+[scene 4]
+EN[rate=+12%]: Three: explore business directories, industry listings and professional associations.
+
+[scene 5]
+EN[rate=+12%]: Four: research your competitors. Similar companies are opportunities, not proof that anyone wants to buy.
+
+[scene 6]
+EN[rate=+12%]: Five: join industry communities. Groups and events show who's active in your market.
+
+[scene 7]
+EN[rate=+12%]: Then check every prospect is relevant before you reach out. Better targeting, better conversations. Save this for your next prospecting session.

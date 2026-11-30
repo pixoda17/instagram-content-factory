@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "skill": "claims-guard",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-10-no-linkedin-login-to-find-leads",
+    "created_at": "2026-11-27T05:02:19.658Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-12-10-no-linkedin-login-to-find-leads/06-script.json",
+      "memory/products/creamstack.md",
+      "research/2026-11-26-campaign-trend-research.md"
+    ],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "target": "content/2026-12-10-no-linkedin-login-to-find-leads/06-script.json",
+    "product_slug": "creamstack",
+    "claims": [
+      {
+        "text": "Lead enrichment works without connecting a LinkedIn account; LinkedIn is connected only for LinkedIn outreach automation",
+        "location": "product beat",
+        "fact_ids": [
+          "F-CS-013"
+        ],
+        "verdict": "supported",
+        "reason": "Matches verified fact(s) F-CS-013; no needs_evidence wording."
+      }
+    ],
+    "verdict": "pass"
+  }
+}

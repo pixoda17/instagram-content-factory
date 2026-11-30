@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-25-shortlist-before-you-arrive",
+    "created_at": "2026-11-25T14:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "research/2026-11-25-trend-research.md (T1)",
+      "research/2026-11-25-reel-ideas.md (#1, owner-selected 2026-11-25)",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Third-party statistics are quoted from 6sense with the source on screen.",
+      "No claim that Creamstack gets a vendor onto shortlists."
+    ]
+  },
+  "result": {
+    "title": "The shortlist is written before you arrive",
+    "hook_id": "IDEA-1-2026-11-25",
+    "target_duration_s": 35,
+    "estimated_duration_s": 34.1,
+    "word_count": 88,
+    "main_message": "Buyers form a favourite and a shortlist long before they contact sellers (6sense 2026), so outreach must be relevant and reach the right people early; Creamstack helps find decision-makers and personalise first lines.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "By the time a buyer talks to you, they've usually already picked a favourite.",
+        "on_screen_text": "By the time a buyer talks to you, they've usually already picked a favourite.",
+        "visual_ref": "3D frosted shortlist card already stamped 'favourite' over a receding 10-month timeline",
+        "est_seconds": 5.4
+      },
+      {
+        "n": 2,
+        "purpose": "context",
+        "voiceover": "New research from 6sense: on an average ten-month journey, buyers don't contact sellers until month six.",
+        "on_screen_text": "Month 6 of 10",
+        "visual_ref": "Camera dollies along months 1-10; months 1-5 light up; extruded 6 rises at month six",
+        "est_seconds": 6.1
+      },
+      {
+        "n": 3,
+        "purpose": "proof",
+        "voiceover": "That early favourite wins 82% of deals. And 92% of winners were on the day-one shortlist.",
+        "on_screen_text": "82% · 92%",
+        "visual_ref": "Extruded 82% and 92% numerals; day-one shortlist cards stack, winner highlighted; source on screen",
+        "est_seconds": 6.1
+      },
+      {
+        "n": 4,
+        "purpose": "tension",
+        "voiceover": "So outreach isn't where their search starts. It's where you're tested.",
+        "on_screen_text": "Outreach isn't where their search starts. It's where you're tested.",
+        "visual_ref": "A message card flies to the shortlist; a scan line passes over it",
+        "est_seconds": 4.3
+      },
+      {
+        "n": 5,
+        "purpose": "value",
+        "voiceover": "Reach the right people early, with messages built on what they've shared.",
+        "on_screen_text": "Reach the right people early",
+        "visual_ref": "Decision-maker card lifts from a group; their post feeds the first line of a message card",
+        "est_seconds": 4.7
+      },
+      {
+        "n": 6,
+        "purpose": "product",
+        "voiceover": "Creamstack helps you find decision-makers and write first lines from their recent posts.",
+        "on_screen_text": "Find decision-makers · First lines from recent posts",
+        "visual_ref": "3D laptop with an illustrative Creamstack list; floating cards 'Decision-makers' and 'First line'",
+        "est_seconds": 5
+      },
+      {
+        "n": 7,
+        "purpose": "cta",
+        "voiceover": "Save this for your next campaign.",
+        "on_screen_text": "Save this for your next campaign.",
+        "visual_ref": "Official logo reveal; Save pressed; timeline returns (loop)",
+        "est_seconds": 2.5
+      }
+    ],
+    "product_integration": "Product appears in beat 6 only, after the insight and the takeaway; two verified capabilities, no outcome claims.",
+    "benefits": [
+      {
+        "text": "Creamstack helps you find decision-makers",
+        "fact_ids": [
+          "F-CS-003"
+        ]
+      },
+      {
+        "text": "write first lines from their recent posts",
+        "fact_ids": [
+          "F-CS-008"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "Creamstack helps you find decision-makers",
+        "fact_ids": [
+          "F-CS-003"
+        ]
+      },
+      {
+        "text": "write first lines from their recent posts",
+        "fact_ids": [
+          "F-CS-008"
+        ]
+      }
+    ],
+    "cta": {
+      "text": "Save this for your next campaign",
+      "objective": "saves"
+    },
+    "originality_checked": true
+  }
+}

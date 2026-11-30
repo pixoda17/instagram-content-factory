@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "skill": "reel-builder",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-05-icp-in-four-questions",
+    "created_at": "2026-11-26T11:05:48.820Z",
+    "status": "partial",
+    "inputs_used": [
+      "content/2026-12-05-icp-in-four-questions/06-script.json (approved, hash checked)",
+      "memory/brand/marketing-guidelines.md",
+      "templates/video/creamstack-editorial.json",
+      "tools/motion (2D engine components)"
+    ],
+    "missing_inputs": [
+      "ElevenLabs voiceover under a paid plan with commercial rights (Dan, approved sample delivery)"
+    ],
+    "warnings": [
+      "Provisional timing at 2.3 words/s (approved Dan sample pace); scenes are re-timed to the real narration before render.",
+      "Animation-first: no footage, no screen recordings, no 3D."
+    ]
+  },
+  "result": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "total_duration_s": 38.48,
+    "audio": {
+      "voiceover": {
+        "mode": "tts"
+      },
+      "music": {
+        "note": "Original in-project music bed (tools/sound-design.mjs), ducked under the voice"
+      },
+      "ducking": true
+    },
+    "scenes": [
+      {
+        "n": 1,
+        "beat_ref": 1,
+        "duration_s": 5.28,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "A crowd of grey dots labelled 'Any business'",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Warm paper with subtle grain",
+        "action": "A crowd of grey dots labelled 'Any business'",
+        "text_overlay": {
+          "text": "\"Any business\" isn't a customer",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "If your ideal customer is \"any business\", you don't have one.",
+        "transition_out": "slide_up",
+        "sfx": "whoosh in, soft slam on the key word"
+      },
+      {
+        "n": 2,
+        "beat_ref": 2,
+        "duration_s": 6.59,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Three icons light up: list, message, follow-up",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Warm paper with subtle grain",
+        "action": "Three icons light up: list, message, follow-up",
+        "text_overlay": {
+          "text": "Clear ICP → easier lists, messages, follow-ups",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "A clear ideal customer profile makes every list, every message and every follow-up easier.",
+        "transition_out": "slide_left",
+        "sfx": "soft pops"
+      },
+      {
+        "n": 3,
+        "beat_ref": 3,
+        "duration_s": 10.07,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Four funnel filters narrow the crowd",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Warm paper with subtle grain",
+        "action": "Four funnel filters narrow the crowd; dots that pass turn blue",
+        "text_overlay": {
+          "text": "Industry · Size · Problem · Who feels it",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Answer four questions. Which industry? What size? What problem do they feel right now? And who inside the company feels it most?",
+        "transition_out": "whip",
+        "sfx": "pop per chip / card"
+      },
+      {
+        "n": 4,
+        "beat_ref": 4,
+        "duration_s": 11.8,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "A sentence card types itself",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Warm paper with subtle grain",
+        "action": "A sentence card types itself; a list gets ticks and crosses",
+        "text_overlay": {
+          "text": "One sentence. Test every list.",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Write the answers in one sentence, and test your next list against it. If a company doesn't fit the sentence, it doesn't go on the list.",
+        "transition_out": "crossfade",
+        "sfx": "pop per chip / card"
+      },
+      {
+        "n": 5,
+        "beat_ref": 5,
+        "duration_s": 4.74,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Save icon",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "zoom_out",
+        "background": "Warm paper with subtle grain",
+        "action": "Save icon; logo end card",
+        "text_overlay": {
+          "text": "Save & write yours",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Save this, and write your sentence today.",
+        "transition_out": "none",
+        "sfx": "click on Save / Follow, brand reveal"
+      }
+    ],
+    "shots_to_film": [],
+    "ai_generated_footage": false
+  }
+}

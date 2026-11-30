@@ -96,7 +96,7 @@ export function build(scriptFile, wordsFile, outDir, templateName = "default") {
   }
   const cues = buildCues(words, rules);
   writeFileSync(join(dir, "subtitles.srt"), toSrt(cues));
-  writeFileSync(join(dir, "subtitles.ass"), toAss(cues, tpl.subtitles.style));
+  writeFileSync(join(dir, "subtitles.ass"), toAss(cues, tpl.subtitles.style, { words }));
   writeFileSync(join(dir, "subtitles.json"), JSON.stringify({ ...meta, status: "ok", cues: cues.length }, null, 2) + "\n");
   return { cues, coverage, extra, meta };
 }

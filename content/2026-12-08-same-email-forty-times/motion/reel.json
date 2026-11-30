@@ -1,0 +1,581 @@
+{
+  "$comment": "Week 1 SILENT PREVIEW (2026-12-08-same-email-forty-times). Pure 2D Canvas engine. Provisional timing (2.3 words/s); re-time to the Dan narration before any final render. No captions (no voice yet).",
+  "template": "creamstack-editorial",
+  "storyboard": "content/2026-12-08-same-email-forty-times/storyboard.json",
+  "subtitles": null,
+  "from": 0,
+  "duration": 33.27,
+  "theme": {
+    "accent": "#2F7FD8",
+    "accentText": "#0062CC",
+    "named": {
+      "accent": "#2F7FD8",
+      "accentText": "#0062CC"
+    }
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 4.85,
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            4.85,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "lens",
+        "dur": 0.6,
+        "x": 540,
+        "y": 1100
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 90,
+          "y": 132,
+          "w": 360,
+          "t0": -0.33,
+          "dur": 0.4,
+          "fixed": true
+        },
+        {
+          "type": "card",
+          "x": 150,
+          "y": 800,
+          "w": 680,
+          "h": 380,
+          "header": "white",
+          "dots": false,
+          "t0": -0.6,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 40,
+              "y": 100,
+              "w": 460,
+              "h": 22
+            },
+            {
+              "x": 40,
+              "y": 146,
+              "w": 360,
+              "h": 18
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 186,
+          "y": 860,
+          "w": 680,
+          "h": 380,
+          "header": "white",
+          "dots": false,
+          "t0": -0.5,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 40,
+              "y": 100,
+              "w": 460,
+              "h": 22
+            },
+            {
+              "x": 40,
+              "y": 146,
+              "w": 360,
+              "h": 18
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 222,
+          "y": 920,
+          "w": 680,
+          "h": 380,
+          "header": "white",
+          "dots": false,
+          "t0": -0.39999999999999997,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 40,
+              "y": 100,
+              "w": 460,
+              "h": 22
+            },
+            {
+              "x": 40,
+              "y": 146,
+              "w": 360,
+              "h": 18
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 258,
+          "y": 980,
+          "w": 680,
+          "h": 380,
+          "header": "white",
+          "dots": false,
+          "t0": -0.29999999999999993,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 40,
+              "y": 100,
+              "w": 460,
+              "h": 22
+            },
+            {
+              "x": 40,
+              "y": 146,
+              "w": 360,
+              "h": 18
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 294,
+          "y": 1040,
+          "w": 680,
+          "h": 380,
+          "header": "white",
+          "dots": false,
+          "t0": -0.19999999999999996,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 40,
+              "y": 100,
+              "w": 460,
+              "h": 22
+            },
+            {
+              "x": 40,
+              "y": 146,
+              "w": 360,
+              "h": 18
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "bigText",
+          "text": "40",
+          "x": 880,
+          "y": 1620,
+          "size": 180,
+          "t0": 2.86
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "start": 4.85,
+      "end": 10.57,
+      "header": {
+        "left": "// tired messages"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            5.72,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "blue"
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "Tired messages · slipping details",
+          "x": 90,
+          "y": 690,
+          "size": 50,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.1
+        },
+        {
+          "type": "card",
+          "x": 190,
+          "y": 820,
+          "w": 700,
+          "h": 420,
+          "header": "white",
+          "dots": false,
+          "t0": 0.1,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 40,
+              "y": 100,
+              "w": 460,
+              "h": 22
+            },
+            {
+              "x": 40,
+              "y": 146,
+              "w": 360,
+              "h": 18
+            }
+          ],
+          "headerH": 50
+        },
+        {
+          "type": "icon",
+          "name": "warning",
+          "x": 780,
+          "y": 1180,
+          "size": 130,
+          "colour": "pink",
+          "t0": 4.16
+        },
+        {
+          "type": "icon",
+          "name": "clock",
+          "x": 300,
+          "y": 1420,
+          "size": 120,
+          "colour": "white",
+          "t0": 2.86
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "start": 10.57,
+      "end": 18.46,
+      "header": {
+        "left": "// templates with variables"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            7.89,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "yellow"
+      },
+      "components": [
+        {
+          "type": "card",
+          "x": 90,
+          "y": 760,
+          "w": 900,
+          "h": 720,
+          "header": "ink",
+          "dots": true,
+          "t0": -0.1,
+          "dur": 0.45,
+          "lines": [],
+          "title": "Creamstack",
+          "titleSize": 40,
+          "titleColour": "#FFFFFF",
+          "titleX": 130
+        },
+        {
+          "type": "tag",
+          "text": "Templates with variables",
+          "x": 140,
+          "y": 900,
+          "size": 44,
+          "fill": "blue",
+          "colour": "ink",
+          "t0": 2.42
+        },
+        {
+          "type": "tag",
+          "text": "AI-assisted writing",
+          "x": 140,
+          "y": 1020,
+          "size": 44,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 6.77
+        },
+        {
+          "type": "icon",
+          "name": "composer",
+          "x": 250,
+          "y": 1300,
+          "size": 220,
+          "colour": "blue",
+          "t0": 3.29
+        },
+        {
+          "type": "icon",
+          "name": "composer",
+          "x": 540,
+          "y": 1300,
+          "size": 220,
+          "colour": "blue",
+          "t0": 3.49
+        },
+        {
+          "type": "icon",
+          "name": "composer",
+          "x": 830,
+          "y": 1300,
+          "size": 220,
+          "colour": "blue",
+          "t0": 3.69
+        },
+        {
+          "type": "label",
+          "text": "Illustrative",
+          "x": 90,
+          "y": 1690,
+          "size": 28,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 0.3,
+          "sfx": false
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "start": 18.46,
+      "end": 27.22,
+      "header": {
+        "left": "// one structure"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            8.76,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "fade",
+        "dur": 0.5
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "One structure. The right details.",
+          "x": 90,
+          "y": 690,
+          "size": 50,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.1
+        },
+        {
+          "type": "icon",
+          "name": "composer",
+          "x": 250,
+          "y": 1050,
+          "size": 230,
+          "colour": "blue",
+          "t0": 0.2
+        },
+        {
+          "type": "icon",
+          "name": "composer",
+          "x": 540,
+          "y": 1050,
+          "size": 230,
+          "colour": "blue",
+          "t0": 0.35
+        },
+        {
+          "type": "icon",
+          "name": "composer",
+          "x": 830,
+          "y": 1050,
+          "size": 230,
+          "colour": "blue",
+          "t0": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "check",
+          "x": 250,
+          "y": 1250,
+          "size": 80,
+          "colour": "blue",
+          "t0": 4.16
+        },
+        {
+          "type": "icon",
+          "name": "check",
+          "x": 540,
+          "y": 1250,
+          "size": 80,
+          "colour": "blue",
+          "t0": 4.3100000000000005
+        },
+        {
+          "type": "icon",
+          "name": "check",
+          "x": 830,
+          "y": 1250,
+          "size": 80,
+          "colour": "blue",
+          "t0": 4.46
+        },
+        {
+          "type": "label",
+          "text": "Less copying, fewer mistakes.",
+          "x": 90,
+          "y": 1450,
+          "size": 42,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 6.77
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "start": 27.22,
+      "end": 33.27,
+      "header": {
+        "left": "// link in profile"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            6.05,
+            1,
+            0,
+            -10
+          ]
+        ]
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 230,
+          "y": 760,
+          "w": 620,
+          "t0": 0.1,
+          "dur": 0.6
+        },
+        {
+          "type": "button",
+          "text": "Link in profile",
+          "x": 540,
+          "y": 1090,
+          "size": 56,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 0.25,
+          "pressAt": 1.3
+        },
+        {
+          "type": "cursor",
+          "t0": 0.6,
+          "path": [
+            [
+              0.05,
+              820,
+              1480
+            ],
+            [
+              0.7,
+              575,
+              1110
+            ],
+            [
+              3,
+              575,
+              1110
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

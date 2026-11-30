@@ -31,3 +31,15 @@ content/**/frames/
 # Test scratch folders
 .tmp/
 content/**/.render/
+
+# Remotion studio module: installed packages and local build output; brand fonts are copied in at render time
+# (Satoshi must never be committed).
+studio/node_modules/
+studio/out/
+studio/build/
+studio/public/fonts/
+studio/public/brand/
+
+# Python bytecode caches
+__pycache__/
+*.pyc

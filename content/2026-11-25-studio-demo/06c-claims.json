@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "skill": "claims-guard",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-25-studio-demo",
+    "created_at": "2026-11-25T12:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-25-studio-demo/06-script.json",
+      "memory/products/creamstack.md",
+      "shared/rules/claims-policy.md"
+    ],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "target": "content/2026-11-25-studio-demo/06-script.json",
+    "product_slug": "creamstack",
+    "verdict": "pass",
+    "claims": [
+      {
+        "text": "Every lead you find should land in one place.",
+        "location": "beat 1",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Opinion/advice; no product claim or number"
+      },
+      {
+        "text": "Creamstack finds and enriches prospects: name, role, company and contact details",
+        "location": "beat 2",
+        "fact_ids": [
+          "F-CS-002",
+          "F-CS-004"
+        ],
+        "verdict": "supported",
+        "reason": "Matches the cited verified facts; no exaggeration"
+      },
+      {
+        "text": "It runs LinkedIn and email steps in one sequence",
+        "location": "beat 3",
+        "fact_ids": [
+          "F-CS-007"
+        ],
+        "verdict": "supported",
+        "reason": "Matches the cited verified facts; no exaggeration"
+      },
+      {
+        "text": "Replies from both channels arrive in one inbox",
+        "location": "beat 4",
+        "fact_ids": [
+          "F-CS-009"
+        ],
+        "verdict": "supported",
+        "reason": "Matches the cited verified facts; no exaggeration"
+      },
+      {
+        "text": "The five-day trial includes all features and 150 credits",
+        "location": "beat 5",
+        "fact_ids": [
+          "F-CS-014"
+        ],
+        "verdict": "supported",
+        "reason": "Matches the cited verified facts; no exaggeration"
+      },
+      {
+        "text": "Full plan: 2,000 credits per month (chart only)",
+        "location": "beat 5 (chart)",
+        "fact_ids": [
+          "F-CS-015"
+        ],
+        "verdict": "supported",
+        "reason": "Matches the cited verified facts; no exaggeration"
+      },
+      {
+        "text": "Save this for your next prospecting session.",
+        "location": "beat 6",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "CTA"
+      }
+    ]
+  }
+}

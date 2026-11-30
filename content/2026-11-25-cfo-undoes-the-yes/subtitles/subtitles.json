@@ -1,0 +1,844 @@
+{
+  "source": "voice-aligned",
+  "script": "content/2026-11-25-cfo-undoes-the-yes/06-script.json",
+  "words_file": "content/2026-11-25-cfo-undoes-the-yes/assets/voice-elevenlabs-v2-words-onset.json",
+  "voice_file": "content/2026-11-25-cfo-undoes-the-yes/assets/voice-elevenlabs-v2.wav",
+  "voice_sha256": "76698fee48a782892abd2c5c181f62366d1d99beb32309a4f2f7904bb2d5995a",
+  "timing_source": "whisper.cpp",
+  "coverage": 1,
+  "extra_words_heard": [],
+  "template": "default",
+  "rules": {
+    "max_chars_per_line": 32,
+    "max_lines": 2,
+    "min_duration_s": 0.8,
+    "max_cps_warn": 20,
+    "max_cps_fail": 25,
+    "sync_tolerance_s": 0.15,
+    "tail_s": 0.25
+  },
+  "created_at": "2026-11-26T04:20:48.433Z",
+  "words": [
+    {
+      "text": "Your",
+      "beat": 1,
+      "start": 0.12,
+      "end": 0.42,
+      "matched": true
+    },
+    {
+      "text": "deal",
+      "beat": 1,
+      "start": 0.42,
+      "end": 0.84,
+      "matched": true
+    },
+    {
+      "text": "got",
+      "beat": 1,
+      "start": 0.84,
+      "end": 1.15,
+      "matched": true
+    },
+    {
+      "text": "a",
+      "beat": 1,
+      "start": 1.15,
+      "end": 1.25,
+      "matched": true
+    },
+    {
+      "text": "yes.",
+      "beat": 1,
+      "start": 1.25,
+      "end": 2.21,
+      "matched": true
+    },
+    {
+      "text": "Then",
+      "beat": 1,
+      "start": 2.223,
+      "end": 2.303,
+      "matched": true
+    },
+    {
+      "text": "the",
+      "beat": 1,
+      "start": 2.26,
+      "end": 2.57,
+      "matched": true
+    },
+    {
+      "text": "CFO",
+      "beat": 1,
+      "start": 2.57,
+      "end": 2.88,
+      "matched": true
+    },
+    {
+      "text": "said",
+      "beat": 1,
+      "start": 2.88,
+      "end": 3.29,
+      "matched": true
+    },
+    {
+      "text": "no.",
+      "beat": 1,
+      "start": 3.29,
+      "end": 3.84,
+      "matched": true
+    },
+    {
+      "text": "G2",
+      "beat": 2,
+      "start": 4.493,
+      "end": 4.573,
+      "matched": true
+    },
+    {
+      "text": "surveyed",
+      "beat": 2,
+      "start": 4.493,
+      "end": 5.36,
+      "matched": true
+    },
+    {
+      "text": "over",
+      "beat": 2,
+      "start": 5.36,
+      "end": 5.6,
+      "matched": true
+    },
+    {
+      "text": "a",
+      "beat": 2,
+      "start": 5.6,
+      "end": 6.01,
+      "matched": true
+    },
+    {
+      "text": "thousand",
+      "beat": 2,
+      "start": 6.01,
+      "end": 6.4,
+      "matched": true
+    },
+    {
+      "text": "B2B",
+      "beat": 2,
+      "start": 6.4,
+      "end": 6.76,
+      "matched": true
+    },
+    {
+      "text": "buyers",
+      "beat": 2,
+      "start": 6.76,
+      "end": 7.19,
+      "matched": true
+    },
+    {
+      "text": "this",
+      "beat": 2,
+      "start": 7.19,
+      "end": 7.44,
+      "matched": true
+    },
+    {
+      "text": "year.",
+      "beat": 2,
+      "start": 7.44,
+      "end": 7.92,
+      "matched": true
+    },
+    {
+      "text": "49%",
+      "beat": 2,
+      "start": 7.992,
+      "end": 8.5,
+      "matched": true
+    },
+    {
+      "text": "said",
+      "beat": 2,
+      "start": 8.5,
+      "end": 8.83,
+      "matched": true
+    },
+    {
+      "text": "their",
+      "beat": 2,
+      "start": 8.83,
+      "end": 9.24,
+      "matched": true
+    },
+    {
+      "text": "CFO",
+      "beat": 2,
+      "start": 9.24,
+      "end": 9.49,
+      "matched": true
+    },
+    {
+      "text": "reversed",
+      "beat": 2,
+      "start": 9.49,
+      "end": 10.16,
+      "matched": true
+    },
+    {
+      "text": "a",
+      "beat": 2,
+      "start": 10.16,
+      "end": 10.24,
+      "matched": true
+    },
+    {
+      "text": "deal",
+      "beat": 2,
+      "start": 10.24,
+      "end": 10.57,
+      "matched": true
+    },
+    {
+      "text": "the",
+      "beat": 2,
+      "start": 10.57,
+      "end": 10.82,
+      "matched": true
+    },
+    {
+      "text": "team",
+      "beat": 2,
+      "start": 10.82,
+      "end": 11.15,
+      "matched": true
+    },
+    {
+      "text": "had",
+      "beat": 2,
+      "start": 11.15,
+      "end": 11.4,
+      "matched": true
+    },
+    {
+      "text": "already",
+      "beat": 2,
+      "start": 11.4,
+      "end": 12.41,
+      "matched": true
+    },
+    {
+      "text": "approved.",
+      "beat": 2,
+      "start": 12.41,
+      "end": 12.72,
+      "matched": true
+    },
+    {
+      "text": "And",
+      "beat": 3,
+      "start": 12.92,
+      "end": 13,
+      "matched": true
+    },
+    {
+      "text": "finance",
+      "beat": 3,
+      "start": 12.96,
+      "end": 13.52,
+      "matched": true
+    },
+    {
+      "text": "now",
+      "beat": 3,
+      "start": 13.52,
+      "end": 13.92,
+      "matched": true
+    },
+    {
+      "text": "joins",
+      "beat": 3,
+      "start": 13.92,
+      "end": 14.16,
+      "matched": true
+    },
+    {
+      "text": "far",
+      "beat": 3,
+      "start": 14.16,
+      "end": 14.48,
+      "matched": true
+    },
+    {
+      "text": "more",
+      "beat": 3,
+      "start": 14.48,
+      "end": 14.64,
+      "matched": true
+    },
+    {
+      "text": "decisions:",
+      "beat": 3,
+      "start": 14.64,
+      "end": 15.45,
+      "matched": true
+    },
+    {
+      "text": "up",
+      "beat": 3,
+      "start": 15.536,
+      "end": 15.62,
+      "matched": true
+    },
+    {
+      "text": "from",
+      "beat": 3,
+      "start": 15.62,
+      "end": 15.97,
+      "matched": true
+    },
+    {
+      "text": "31%",
+      "beat": 3,
+      "start": 15.97,
+      "end": 16.8,
+      "matched": true
+    },
+    {
+      "text": "to",
+      "beat": 3,
+      "start": 16.8,
+      "end": 16.86,
+      "matched": true
+    },
+    {
+      "text": "46%",
+      "beat": 3,
+      "start": 16.86,
+      "end": 17.52,
+      "matched": true
+    },
+    {
+      "text": "in",
+      "beat": 3,
+      "start": 17.52,
+      "end": 17.61,
+      "matched": true
+    },
+    {
+      "text": "a",
+      "beat": 3,
+      "start": 17.61,
+      "end": 17.7,
+      "matched": true
+    },
+    {
+      "text": "single",
+      "beat": 3,
+      "start": 17.7,
+      "end": 18.23,
+      "matched": true
+    },
+    {
+      "text": "year.",
+      "beat": 3,
+      "start": 18.23,
+      "end": 19.05,
+      "matched": true
+    },
+    {
+      "text": "So",
+      "beat": 4,
+      "start": 19.635,
+      "end": 19.715,
+      "matched": true
+    },
+    {
+      "text": "your",
+      "beat": 4,
+      "start": 19.635,
+      "end": 19.715,
+      "matched": true
+    },
+    {
+      "text": "champion's",
+      "beat": 4,
+      "start": 19.635,
+      "end": 20.21,
+      "matched": true
+    },
+    {
+      "text": "yes",
+      "beat": 4,
+      "start": 20.21,
+      "end": 20.64,
+      "matched": true
+    },
+    {
+      "text": "isn't",
+      "beat": 4,
+      "start": 20.64,
+      "end": 20.94,
+      "matched": true
+    },
+    {
+      "text": "the",
+      "beat": 4,
+      "start": 20.94,
+      "end": 21.21,
+      "matched": true
+    },
+    {
+      "text": "finish",
+      "beat": 4,
+      "start": 21.21,
+      "end": 21.75,
+      "matched": true
+    },
+    {
+      "text": "line.",
+      "beat": 4,
+      "start": 21.75,
+      "end": 22.24,
+      "matched": true
+    },
+    {
+      "text": "Reach",
+      "beat": 5,
+      "start": 22.347,
+      "end": 22.58,
+      "matched": true
+    },
+    {
+      "text": "the",
+      "beat": 5,
+      "start": 22.58,
+      "end": 22.78,
+      "matched": true
+    },
+    {
+      "text": "people",
+      "beat": 5,
+      "start": 22.78,
+      "end": 23.19,
+      "matched": true
+    },
+    {
+      "text": "who",
+      "beat": 5,
+      "start": 23.19,
+      "end": 23.39,
+      "matched": true
+    },
+    {
+      "text": "sign",
+      "beat": 5,
+      "start": 23.39,
+      "end": 23.66,
+      "matched": true
+    },
+    {
+      "text": "off",
+      "beat": 5,
+      "start": 23.66,
+      "end": 23.86,
+      "matched": true
+    },
+    {
+      "text": "early,",
+      "beat": 5,
+      "start": 23.86,
+      "end": 24.4,
+      "matched": true
+    },
+    {
+      "text": "and",
+      "beat": 5,
+      "start": 24.4,
+      "end": 24.46,
+      "matched": true
+    },
+    {
+      "text": "give",
+      "beat": 5,
+      "start": 24.46,
+      "end": 24.67,
+      "matched": true
+    },
+    {
+      "text": "finance",
+      "beat": 5,
+      "start": 24.67,
+      "end": 25.15,
+      "matched": true
+    },
+    {
+      "text": "its",
+      "beat": 5,
+      "start": 25.15,
+      "end": 25.4,
+      "matched": true
+    },
+    {
+      "text": "own",
+      "beat": 5,
+      "start": 25.4,
+      "end": 25.55,
+      "matched": true
+    },
+    {
+      "text": "reason",
+      "beat": 5,
+      "start": 25.55,
+      "end": 25.96,
+      "matched": true
+    },
+    {
+      "text": "to",
+      "beat": 5,
+      "start": 25.96,
+      "end": 26.09,
+      "matched": true
+    },
+    {
+      "text": "agree:",
+      "beat": 5,
+      "start": 26.09,
+      "end": 26.56,
+      "matched": true
+    },
+    {
+      "text": "cost,",
+      "beat": 5,
+      "start": 26.68,
+      "end": 26.99,
+      "matched": true
+    },
+    {
+      "text": "risk,",
+      "beat": 5,
+      "start": 26.99,
+      "end": 27.41,
+      "matched": true
+    },
+    {
+      "text": "payback.",
+      "beat": 5,
+      "start": 27.41,
+      "end": 28.15,
+      "matched": true
+    },
+    {
+      "text": "Finding",
+      "beat": 6,
+      "start": 28.791,
+      "end": 28.871,
+      "matched": true
+    },
+    {
+      "text": "the",
+      "beat": 6,
+      "start": 28.791,
+      "end": 28.88,
+      "matched": true
+    },
+    {
+      "text": "right",
+      "beat": 6,
+      "start": 28.88,
+      "end": 29.25,
+      "matched": true
+    },
+    {
+      "text": "prospect",
+      "beat": 6,
+      "start": 29.25,
+      "end": 29.84,
+      "matched": true
+    },
+    {
+      "text": "is",
+      "beat": 6,
+      "start": 29.84,
+      "end": 29.98,
+      "matched": true
+    },
+    {
+      "text": "only",
+      "beat": 6,
+      "start": 29.98,
+      "end": 30.27,
+      "matched": true
+    },
+    {
+      "text": "the",
+      "beat": 6,
+      "start": 30.27,
+      "end": 31.05,
+      "matched": true
+    },
+    {
+      "text": "beginning.",
+      "beat": 6,
+      "start": 31.05,
+      "end": 31.44,
+      "matched": true
+    },
+    {
+      "text": "You",
+      "beat": 6,
+      "start": 31.57,
+      "end": 31.68,
+      "matched": true
+    },
+    {
+      "text": "also",
+      "beat": 6,
+      "start": 31.68,
+      "end": 32.02,
+      "matched": true
+    },
+    {
+      "text": "need",
+      "beat": 6,
+      "start": 32.02,
+      "end": 32.24,
+      "matched": true
+    },
+    {
+      "text": "the",
+      "beat": 6,
+      "start": 32.24,
+      "end": 32.32,
+      "matched": true
+    },
+    {
+      "text": "right",
+      "beat": 6,
+      "start": 32.32,
+      "end": 32.48,
+      "matched": true
+    },
+    {
+      "text": "way",
+      "beat": 6,
+      "start": 32.48,
+      "end": 32.67,
+      "matched": true
+    },
+    {
+      "text": "to",
+      "beat": 6,
+      "start": 32.67,
+      "end": 32.79,
+      "matched": true
+    },
+    {
+      "text": "reach",
+      "beat": 6,
+      "start": 32.79,
+      "end": 33.11,
+      "matched": true
+    },
+    {
+      "text": "them.",
+      "beat": 6,
+      "start": 33.11,
+      "end": 33.54,
+      "matched": true
+    },
+    {
+      "text": "Creamstack",
+      "beat": 7,
+      "start": 33.839,
+      "end": 34.11,
+      "matched": true
+    },
+    {
+      "text": "helps",
+      "beat": 7,
+      "start": 34.11,
+      "end": 34.69,
+      "matched": true
+    },
+    {
+      "text": "you",
+      "beat": 7,
+      "start": 34.69,
+      "end": 34.7,
+      "matched": true
+    },
+    {
+      "text": "find",
+      "beat": 7,
+      "start": 34.7,
+      "end": 34.95,
+      "matched": true
+    },
+    {
+      "text": "decision-makers",
+      "beat": 7,
+      "start": 34.95,
+      "end": 35.84,
+      "matched": true
+    },
+    {
+      "text": "on",
+      "beat": 7,
+      "start": 35.84,
+      "end": 35.96,
+      "matched": true
+    },
+    {
+      "text": "LinkedIn,",
+      "beat": 7,
+      "start": 35.96,
+      "end": 36.96,
+      "matched": true
+    },
+    {
+      "text": "plus",
+      "beat": 7,
+      "start": 36.96,
+      "end": 36.97,
+      "matched": true
+    },
+    {
+      "text": "professional",
+      "beat": 7,
+      "start": 36.97,
+      "end": 37.52,
+      "matched": true
+    },
+    {
+      "text": "emails",
+      "beat": 7,
+      "start": 37.52,
+      "end": 37.94,
+      "matched": true
+    },
+    {
+      "text": "and",
+      "beat": 7,
+      "start": 37.94,
+      "end": 38.09,
+      "matched": true
+    },
+    {
+      "text": "available",
+      "beat": 7,
+      "start": 38.09,
+      "end": 38.66,
+      "matched": true
+    },
+    {
+      "text": "business",
+      "beat": 7,
+      "start": 38.66,
+      "end": 39.1,
+      "matched": true
+    },
+    {
+      "text": "phone",
+      "beat": 7,
+      "start": 39.1,
+      "end": 39.74,
+      "matched": true
+    },
+    {
+      "text": "numbers,",
+      "beat": 7,
+      "start": 39.74,
+      "end": 39.95,
+      "matched": true
+    },
+    {
+      "text": "in",
+      "beat": 7,
+      "start": 39.95,
+      "end": 40.07,
+      "matched": true
+    },
+    {
+      "text": "one",
+      "beat": 7,
+      "start": 40.07,
+      "end": 40.26,
+      "matched": true
+    },
+    {
+      "text": "lead",
+      "beat": 7,
+      "start": 40.26,
+      "end": 40.51,
+      "matched": true
+    },
+    {
+      "text": "profile.",
+      "beat": 7,
+      "start": 40.51,
+      "end": 41.2,
+      "matched": true
+    },
+    {
+      "text": "Save",
+      "beat": 8,
+      "start": 42.459,
+      "end": 42.539,
+      "matched": true
+    },
+    {
+      "text": "this",
+      "beat": 8,
+      "start": 42.459,
+      "end": 42.539,
+      "matched": true
+    },
+    {
+      "text": "before",
+      "beat": 8,
+      "start": 42.459,
+      "end": 43.12,
+      "matched": true
+    },
+    {
+      "text": "your",
+      "beat": 8,
+      "start": 43.12,
+      "end": 43.68,
+      "matched": true
+    },
+    {
+      "text": "next",
+      "beat": 8,
+      "start": 43.68,
+      "end": 43.92,
+      "matched": true
+    },
+    {
+      "text": "deal",
+      "beat": 8,
+      "start": 43.92,
+      "end": 44.16,
+      "matched": true
+    },
+    {
+      "text": "reaches",
+      "beat": 8,
+      "start": 44.16,
+      "end": 44.58,
+      "matched": true
+    },
+    {
+      "text": "finance.",
+      "beat": 8,
+      "start": 44.58,
+      "end": 45.2,
+      "matched": true
+    }
+  ],
+  "status": "ok",
+  "cues": 16
+}

@@ -3,55 +3,184 @@
   "$id": "voice.schema.json",
   "title": "AI voice configuration (free Edge TTS voices only)",
   "type": "object",
-  "required": ["engine", "languages", "pauses_s", "trim_silence_to_s", "output", "protected_terms", "pronunciation", "retry"],
+  "required": [
+    "engine",
+    "languages",
+    "pauses_s",
+    "trim_silence_to_s",
+    "output",
+    "protected_terms",
+    "pronunciation",
+    "retry"
+  ],
   "additionalProperties": false,
   "properties": {
-    "$schema": { "type": "string" },
-    "engine": { "const": "edge-tts" },
+    "$schema": {
+      "type": "string"
+    },
+    "engine": {
+      "const": "edge-tts"
+    },
     "languages": {
       "type": "object",
-      "required": ["EN", "TA"],
+      "required": [
+        "EN",
+        "TA"
+      ],
       "additionalProperties": false,
       "properties": {
-        "EN": { "$ref": "#/$defs/voice" },
-        "TA": { "$ref": "#/$defs/voice" }
+        "EN": {
+          "$ref": "#/$defs/voice"
+        },
+        "TA": {
+          "$ref": "#/$defs/voice"
+        }
       }
     },
     "pauses_s": {
-      "type": "object", "required": ["lead_in", "between_segments", "between_scenes", "tail"], "additionalProperties": false,
+      "type": "object",
+      "required": [
+        "lead_in",
+        "between_segments",
+        "between_scenes",
+        "tail"
+      ],
+      "additionalProperties": false,
       "properties": {
-        "lead_in": { "type": "number", "minimum": 0, "maximum": 1 },
-        "between_segments": { "type": "number", "minimum": 0, "maximum": 1 },
-        "between_scenes": { "type": "number", "minimum": 0, "maximum": 1.5 },
-        "tail": { "type": "number", "minimum": 0, "maximum": 2 }
+        "lead_in": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "between_segments": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "between_scenes": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1.5
+        },
+        "tail": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        }
       }
     },
-    "trim_silence_to_s": { "type": "number", "minimum": 0, "maximum": 0.5 },
-    "output": {
-      "type": "object", "required": ["sample_rate", "channels", "codec"], "additionalProperties": false,
-      "properties": { "sample_rate": { "enum": [44100, 48000] }, "channels": { "enum": [1, 2] }, "codec": { "const": "pcm_s16le" } }
+    "trim_silence_to_s": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 0.5
     },
-    "protected_terms": { "type": "array", "items": { "type": "string" } },
-    "pronunciation": {
-      "type": "object", "required": ["EN", "TA"], "additionalProperties": false,
+    "output": {
+      "type": "object",
+      "required": [
+        "sample_rate",
+        "channels",
+        "codec"
+      ],
+      "additionalProperties": false,
       "properties": {
-        "EN": { "type": "object", "additionalProperties": { "type": "string" } },
-        "TA": { "type": "object", "additionalProperties": { "type": "string" } }
+        "sample_rate": {
+          "enum": [
+            44100,
+            48000
+          ]
+        },
+        "channels": {
+          "enum": [
+            1,
+            2
+          ]
+        },
+        "codec": {
+          "const": "pcm_s16le"
+        }
+      }
+    },
+    "protected_terms": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "pronunciation": {
+      "type": "object",
+      "required": [
+        "EN",
+        "TA"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "EN": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "TA": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
       }
     },
     "retry": {
-      "type": "object", "required": ["attempts", "backoff_s"], "additionalProperties": false,
-      "properties": { "attempts": { "type": "integer", "minimum": 1, "maximum": 8 }, "backoff_s": { "type": "number", "minimum": 0, "maximum": 30 } }
+      "type": "object",
+      "required": [
+        "attempts",
+        "backoff_s"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "attempts": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 8
+        },
+        "backoff_s": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 30
+        }
+      }
     }
   },
   "$defs": {
     "voice": {
-      "type": "object", "required": ["voice", "rate", "pitch", "volume"], "additionalProperties": false,
+      "type": "object",
+      "required": [
+        "voice",
+        "rate",
+        "pitch",
+        "volume"
+      ],
+      "additionalProperties": false,
       "properties": {
-        "voice": { "enum": ["en-IN-PrabhatNeural", "ta-IN-ValluvarNeural"], "description": "Male Microsoft neural voices requested by the owner. No voice cloning." },
-        "rate": { "type": "string", "pattern": "^[+-][0-9]{1,2}%$", "description": "Kept moderate: never used to squeeze speech into a scene." },
-        "pitch": { "type": "string", "pattern": "^[+-][0-9]{1,2}Hz$" },
-        "volume": { "type": "string", "pattern": "^[+-][0-9]{1,2}%$" }
+        "voice": {
+          "enum": [
+            "en-GB-RyanNeural",
+            "en-IN-PrabhatNeural",
+            "ta-IN-ValluvarNeural"
+          ],
+          "description": "Male Microsoft neural voices chosen by the owner (EN production: en-GB-RyanNeural since 2026-11-24; Prabhat kept for earlier runs). No voice cloning."
+        },
+        "rate": {
+          "type": "string",
+          "pattern": "^[+-][0-9]{1,2}%$",
+          "description": "Kept moderate: never used to squeeze speech into a scene."
+        },
+        "pitch": {
+          "type": "string",
+          "pattern": "^[+-][0-9]{1,2}Hz$"
+        },
+        "volume": {
+          "type": "string",
+          "pattern": "^[+-][0-9]{1,2}%$"
+        }
       }
     }
   }

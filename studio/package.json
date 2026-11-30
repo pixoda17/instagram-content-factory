@@ -1,0 +1,22 @@
+{
+  "name": "creamstack-studio",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Remotion + React Three Fiber production module of the Instagram Content Factory (3D, cards, data viz). Isolated from the core factory.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "studio": "remotion studio src/index.ts"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/bundler": "4.0.547",
+    "@remotion/cli": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "@remotion/three": "4.0.547",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.547",
+    "three": "0.187.0"
+  }
+}

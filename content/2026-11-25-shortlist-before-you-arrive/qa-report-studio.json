@@ -1,0 +1,157 @@
+{
+  "video": "content/2026-11-25-shortlist-before-you-arrive/output/previews/studio-2026-11-25-06-16-43.mp4",
+  "verdict": "pass",
+  "checks": [
+    {
+      "area": "video",
+      "check": "resolution",
+      "result": "pass",
+      "value": "1080x1920"
+    },
+    {
+      "area": "video",
+      "check": "aspect_ratio",
+      "result": "pass",
+      "value": "0.5625 (9:16 = 0.5625)"
+    },
+    {
+      "area": "video",
+      "check": "frame_rate",
+      "result": "pass",
+      "value": "30.000 fps"
+    },
+    {
+      "area": "video",
+      "check": "duration",
+      "result": "pass",
+      "value": "34.07 s"
+    },
+    {
+      "area": "video",
+      "check": "codecs",
+      "result": "pass",
+      "value": "h264/yuv420p + aac, faststart"
+    },
+    {
+      "area": "video",
+      "check": "audio_present",
+      "result": "pass",
+      "value": "audio present"
+    },
+    {
+      "area": "video",
+      "check": "loudness",
+      "result": "pass",
+      "value": "-14.2 LUFS, peak -1.5 dBFS"
+    },
+    {
+      "area": "video",
+      "check": "black_frames",
+      "result": "pass",
+      "value": "longest 0 s"
+    },
+    {
+      "area": "video",
+      "check": "frozen_frames",
+      "result": "pass",
+      "value": "longest 0 s (check in visual review if planned)"
+    },
+    {
+      "area": "video",
+      "check": "export_integrity",
+      "result": "pass",
+      "value": "0 decode error line(s)"
+    },
+    {
+      "area": "fonts",
+      "check": "font_cs-head",
+      "result": "pass",
+      "value": "DMSans-Bold.ttf sha256 9d801f8a966a… loaded=loaded distinct_from_fallback=true"
+    },
+    {
+      "area": "fonts",
+      "check": "font_cs-caption",
+      "result": "pass",
+      "value": "DMSans-Medium.ttf sha256 4f6a909db85e… loaded=loaded distinct_from_fallback=true"
+    },
+    {
+      "area": "fonts",
+      "check": "font_cs-ui",
+      "result": "pass",
+      "value": "Satoshi-Bold.otf sha256 50e4f9b7c186… loaded=loaded distinct_from_fallback=true"
+    },
+    {
+      "area": "fonts",
+      "check": "font_cs-body",
+      "result": "pass",
+      "value": "Satoshi-Medium.otf sha256 93330866d109… loaded=loaded distinct_from_fallback=true"
+    },
+    {
+      "area": "fonts",
+      "check": "font_cs-emph",
+      "result": "pass",
+      "value": "Satoshi-BoldItalic.otf sha256 b7ae114a1ac1… loaded=loaded distinct_from_fallback=true"
+    },
+    {
+      "area": "brand",
+      "check": "logo_uniform_scaling",
+      "result": "pass",
+      "value": "max aspect deviation 0.010 % over 2 size(s)"
+    },
+    {
+      "area": "brand",
+      "check": "logo_file_unchanged",
+      "result": "pass",
+      "value": "products/creamstack/brand/creamstack-logo.png"
+    },
+    {
+      "area": "brand",
+      "check": "symbol_file_unchanged",
+      "result": "pass",
+      "value": "products/creamstack/brand/creamstack-symbol.png"
+    },
+    {
+      "area": "brand",
+      "check": "logo_colours_opening",
+      "result": "pass",
+      "value": "blue 7149 px, pink 6941 px, yellow 110605 px at 1.20 s"
+    },
+    {
+      "area": "brand",
+      "check": "logo_colours_cta",
+      "result": "pass",
+      "value": "blue 1223 px, pink 764 px, yellow 34031 px at 33.08 s"
+    },
+    {
+      "area": "captions",
+      "check": "source",
+      "result": "pass",
+      "value": "88 words from content/2026-11-25-shortlist-before-you-arrive/subtitles/subtitles.json"
+    },
+    {
+      "area": "audio",
+      "check": "loudness",
+      "result": "pass",
+      "value": "-14.2 LUFS"
+    },
+    {
+      "area": "audio",
+      "check": "true_peak",
+      "result": "pass",
+      "value": "-1.5 dBFS"
+    },
+    {
+      "area": "audio",
+      "check": "sfx_on_events",
+      "result": "pass",
+      "value": "23 SFX on animation events"
+    },
+    {
+      "area": "content",
+      "check": "text_check",
+      "result": "pass",
+      "value": "all drawn text from the approved script / generic UI words; min 28 px"
+    }
+  ],
+  "checked_at": "2026-11-25T06:17:45.315Z"
+}

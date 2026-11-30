@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-05-five-more-weeks-after-they-pick-you",
+    "created_at": "2026-11-26T10:40:39.148Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved).",
+      "Third-party statistic (reported): VML Future Buyer Report 2026, as reported by MarketScale (Nov 14, 2026) and MediaNews4U: After a preferred supplier is picked: an average of 6.8 stakeholders and 5.35 extra weeks of alignment. Source line shown on screen."
+    ]
+  },
+  "result": {
+    "title": "Five more weeks after they pick you",
+    "hook_id": "CAL-2026-12-05-A",
+    "target_duration_s": 35,
+    "estimated_duration_s": 35.4,
+    "word_count": 81,
+    "main_message": "When you become the favourite, ask two questions: who still needs to agree, and what does each of them need from us?",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "They picked you. Then five more weeks of meetings started.",
+        "on_screen_text": "They picked you. +5 weeks.",
+        "visual_ref": "2D: A 'Preferred' badge lands on a vendor card; a calendar starts flipping weeks",
+        "est_seconds": 4.6
+      },
+      {
+        "n": 2,
+        "purpose": "proof",
+        "voiceover": "VML's 2026 buyer research, as reported, found that even after a favourite supplier is chosen, an average of 6.8 people still need to align, and that takes more than five extra weeks.",
+        "on_screen_text": "6.8 stakeholders · 5.35 extra weeks",
+        "visual_ref": "2D: A timeline keeps extending past the 'Chosen' marker with 7 people icons (one partly drawn); source line: VML Future Buyer 2026, as reported",
+        "est_seconds": 13.4
+      },
+      {
+        "n": 3,
+        "purpose": "tension",
+        "voiceover": "That's where forecasts slip, because nobody planned for that time.",
+        "on_screen_text": "Forecasts slip here",
+        "visual_ref": "2D: A forecast line bends downward at the extension",
+        "est_seconds": 4.6
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "When you become the favourite, ask two questions: who still needs to agree, and what does each of them need from us?",
+        "on_screen_text": "Who still needs to agree? · What do they need from us?",
+        "visual_ref": "2D: Two question cards pin to the extended timeline",
+        "est_seconds": 9.4
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "Save this for your next forecast call.",
+        "on_screen_text": "Save for your next forecast",
+        "visual_ref": "2D: Save icon; logo end card",
+        "est_seconds": 3.4
+      }
+    ],
+    "product_integration": "No product mention in the voiceover; Creamstack logo on the end card only (educational Reel).",
+    "benefits": [],
+    "claims": [],
+    "cta": {
+      "text": "Save this for your next forecast call.",
+      "objective": "saves"
+    },
+    "originality_checked": true
+  }
+}

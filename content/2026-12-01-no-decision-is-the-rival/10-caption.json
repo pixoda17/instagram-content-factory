@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "skill": "caption-hashtags",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-01-no-decision-is-the-rival",
+    "created_at": "2026-11-27T09:09:00.013Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-12-01-no-decision-is-the-rival/06-script.json (owner-approved)",
+      "content/2026-12-01-no-decision-is-the-rival/06c-claims.json",
+      "memory/brand/brand-voice.md",
+      "memory/products/creamstack.md"
+    ],
+    "missing_inputs": [
+      "04-strategy.json (concept from the campaign calendar)"
+    ],
+    "warnings": [
+      "All caption text is the approved script wording; no new claims",
+      "Voice is AI-generated (ElevenLabs Dan): use Instagram's AI label if prompted",
+      "Hashtags chosen for relevance only; no reach data for this account yet",
+      "Statistic quoted with its source (reported)"
+    ]
+  },
+  "result": {
+    "captions": [
+      {
+        "variant": "A",
+        "text": "Your biggest competitor isn't another company. It's \"let's not decide yet\".\n\nSo don't just prove you're better. Make choosing you feel safe: how it works, what it costs, and what happens if something goes wrong.\n\nSource: VML Future Buyer Report 2026, as reported by MarketScale (Nov 14, 2026) and MediaNews4U\n\nSave this for your next proposal.",
+        "cta": "Save this for your next proposal."
+      },
+      {
+        "variant": "B",
+        "text": "Your biggest competitor isn't another company. It's \"let's not decide yet\".\n\nIn VML's 2026 survey of 750 B2B buyers, 38% of major buying projects ended with no decision at all. The top reasons? Worries about risk and compliance, then doubts about budget and return. So don't just prove you're better. Make choosing you feel safe: how it works, what it costs, and what happens if something goes wrong.\n\nSource: VML Future Buyer Report 2026, as reported by MarketScale (Nov 14, 2026) and MediaNews4U\n\nSave this for your next proposal.",
+        "cta": "Save this for your next proposal."
+      },
+      {
+        "variant": "C",
+        "text": "38% of big purchases end in no decision:\n\n→ In VML's 2026 survey of 750 B2B buyers, 38% of major buying projects ended with no decision at all.\n→ So don't just prove you're better.\n→ Make choosing you feel safe: how it works, what it costs, and what happens if something goes wrong.\n\nSource: VML Future Buyer Report 2026, as reported by MarketScale (Nov 14, 2026) and MediaNews4U\n\nSave this for your next proposal.",
+        "cta": "Save this for your next proposal."
+      }
+    ],
+    "hashtags": {
+      "broad": [
+        "#b2bsales",
+        "#b2bmarketing",
+        "#salestips"
+      ],
+      "niche": [
+        "#b2bbuying",
+        "#salesstrategy",
+        "#marketingstrategy",
+        "#buyerjourney"
+      ],
+      "brand": [
+        "#creamstack"
+      ]
+    },
+    "first_comment": "Source: VML Future Buyer Report 2026, as reported by MarketScale (Nov 14, 2026) and MediaNews4U What do you see in your own market?",
+    "cover_title": "Your biggest competitor: NO DECISION",
+    "alt_text": "Flat 2D animated video: Two vendor cards face off; a third card labelled 'No decision' slides between them and both dim; Big kinetic 38%; a ring chart drains 38% into a tray labelled 'No decision'; source line: VML Future Buyer 2026, as reported; Two horizontal bars grow to 39 and 34 with shield and coin icons; Three chips stack into a shield: How it works · What it costs · Plan B; Save icon pulses; logo end card; the Creamstack logo and a call-to-action button.",
+    "claims": []
+  }
+}

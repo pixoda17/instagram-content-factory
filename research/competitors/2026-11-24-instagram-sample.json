@@ -1,0 +1,954 @@
+{
+  "meta": {
+    "created_at": "2026-11-24",
+    "purpose": "Phase 1 competitor research (owner-requested). Public, anonymous access only; nothing downloaded; captions stored as paraphrases; no personal contact data.",
+    "access": {
+      "instagram_connector": "cannot read other accounts (no Business Discovery tool; username lookup refused, 2026-11-24)",
+      "public_profile_pages": "readable without login",
+      "public_embed_pages": "caption, like and comment counts and audio label readable without login; video streams in the embed player",
+      "audio": "not analysed (would require capturing audio; not done)"
+    },
+    "labels": {
+      "observed": "seen on the public page on observed_at",
+      "paraphrase": "our summary, not the creator's words",
+      "unavailable": "null"
+    }
+  },
+  "accounts": [
+    {
+      "handle": "leadgenwithkani",
+      "url": "https://www.instagram.com/leadgenwithkani/",
+      "observed_at": "2026-11-24",
+      "source": "public profile page without login (HTTP 200) and page text in an anonymous browser tab",
+      "display_name": "Kanishka Gopal",
+      "verified_badge": true,
+      "followers": "44.4K",
+      "following": "55",
+      "bio_observed": [
+        "Building systems that scale you to 7 figures (paraphrase)",
+        "Claims to have helped 240+ clients get booked out (creator's claim, unverified)",
+        "Bio truncated"
+      ],
+      "link": "linktr.ee/kanishkagopal",
+      "highlights": [
+        "INSIDER VIEW",
+        "Client wins",
+        "Not responsible",
+        "About Me!"
+      ],
+      "grid_types": "10 Reels + 2 carousels in latest 12",
+      "pinned_likely": [],
+      "profile_image": "Personal face photo"
+    },
+    {
+      "handle": "vdmsocial",
+      "url": "https://www.instagram.com/vdmsocial/",
+      "observed_at": "2026-11-24",
+      "source": "public profile page without login (HTTP 200) and page text in an anonymous browser tab",
+      "display_name": "Vidit Mehrotra | Ai tools",
+      "verified_badge": true,
+      "followers": "182K",
+      "following": "567",
+      "bio_observed": [
+        "Helping you work smarter with AI (paraphrase)",
+        "DM for social media management",
+        "Business email in bio (not recorded)"
+      ],
+      "link": null,
+      "highlights": [
+        "Pixel 11",
+        "Gemini",
+        "Ai Impact",
+        "1B Dubai",
+        "Google",
+        "Microsoft",
+        "Physics Wallah",
+        "Meta",
+        "Ai tools",
+        "Viral"
+      ],
+      "grid_types": "6 Reels + 6 carousels in latest 12",
+      "pinned_likely": [
+        "DfNByn3nypJ",
+        "DTchRNGkj4c",
+        "DI-zgi4pVP8"
+      ],
+      "profile_image": "Personal face photo"
+    },
+    {
+      "handle": "abhijeetawsarmal",
+      "url": "https://www.instagram.com/abhijeetawsarmal/",
+      "observed_at": "2026-11-24",
+      "source": "public profile page without login (HTTP 200) and page text in an anonymous browser tab",
+      "display_name": "Abhijeet | Personal Branding Strategist",
+      "verified_badge": true,
+      "followers": "12.5K",
+      "following": "1",
+      "bio_observed": [
+        "Helps founders build visibility, authority and business through LinkedIn (paraphrase)",
+        "GTM | Marketing & AI",
+        "Bio truncated"
+      ],
+      "link": "youthrive.in (+1 more)",
+      "highlights": [
+        "Team Offsite",
+        "Testimonials",
+        "Life",
+        "Events",
+        "Clients",
+        "Results",
+        "Collabs",
+        "1:1 Calls",
+        "Workshop",
+        "Portfolio"
+      ],
+      "grid_types": "12 Reels in latest 12",
+      "pinned_likely": [
+        "DMIelOTpkHJ"
+      ],
+      "profile_image": "Personal photo"
+    },
+    {
+      "handle": "pavels_life",
+      "url": "https://www.instagram.com/pavels_life/",
+      "observed_at": "2026-11-24",
+      "source": "public profile page without login (HTTP 200) and page text in an anonymous browser tab",
+      "display_name": "Pavel ketsuk",
+      "verified_badge": true,
+      "followers": "51.2K",
+      "following": "995",
+      "bio_observed": [
+        "Personal origin story, refugee to business owner (paraphrase; creator's claim)",
+        "Owns 2 companies (creator's claim)",
+        "Bio truncated"
+      ],
+      "link": "laptopceo.com/free-course",
+      "highlights": [
+        "who am i",
+        "Testimonials",
+        "Lifestyle",
+        "(4 flag-emoji highlights)",
+        "Gymnastics Shit"
+      ],
+      "grid_types": "2 Reels + 9 carousels + 1 photo in latest 12 (grid not chronological)",
+      "pinned_likely": [
+        "DAriAhessNW",
+        "CzSXUodtKGW",
+        "DXFgVr1mrPs"
+      ],
+      "profile_image": "Personal photo"
+    },
+    {
+      "handle": "suprava.ss",
+      "url": "https://www.instagram.com/suprava.ss/",
+      "observed_at": "2026-11-24",
+      "source": "public profile page without login (HTTP 200) and page text in an anonymous browser tab",
+      "display_name": "Suprava Sabat",
+      "verified_badge": false,
+      "followers": "248K",
+      "following": "79",
+      "bio_observed": [
+        "Talks about GTM, AI and startups (paraphrase)",
+        "Building a related business account",
+        "Business email in bio (not recorded)"
+      ],
+      "link": null,
+      "highlights": [
+        "Offline meet-up"
+      ],
+      "grid_types": "3 Reels + 1 carousel + 8 photos in latest 12",
+      "pinned_likely": [
+        "Danc_P6kgjp",
+        "DXGek4OkWsj",
+        "DYltZeBRznk"
+      ],
+      "profile_image": "Personal photo"
+    }
+  ],
+  "reels": [
+    {
+      "account": "leadgenwithkani",
+      "code": "DgHHFNrSOpp",
+      "url": "https://www.instagram.com/leadgenwithkani/reel/DgHHFNrSOpp/",
+      "date_shown_on_grid": "2026-11-23",
+      "duration_s": 43.28,
+      "likes": 12,
+      "comments": null,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "talking_head",
+        "typography_overlay",
+        "diagram_insert"
+      ],
+      "storytelling": [
+        "educational",
+        "problem_solution"
+      ],
+      "hook_observed": "Question hook in a red caption box pinned at top from 0.2 s (getting clients from Instagram without going viral)",
+      "visual_observed": "Hand-held mic, home setting; word-by-word white captions with red keywords; black cut-in slide with bold white headline and a triangle diagram (~13 s)",
+      "caption_paraphrase": "Pitches a different approach to booking high-ticket calls; comment-keyword CTA"
+    },
+    {
+      "account": "leadgenwithkani",
+      "code": "DgB84NSBRVP",
+      "url": "https://www.instagram.com/leadgenwithkani/reel/DgB84NSBRVP/",
+      "date_shown_on_grid": "2026-11-21",
+      "duration_s": 89.45,
+      "likes": 63,
+      "comments": 11,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "talking_head",
+        "kinetic_typography",
+        "editorial_paper_insert"
+      ],
+      "storytelling": [
+        "case_study",
+        "business"
+      ],
+      "hook_observed": "Large red kinetic words over the speaker in the first second, then big white price numbers (2 s) and a booked-in-days line (3-4 s)",
+      "visual_observed": "Talking head; green cutting-mat backdrop insert with paper step notes (~45 s); word captions",
+      "caption_paraphrase": "Client raised prices after problem-led outbound (creator's claim); comment-number CTA"
+    },
+    {
+      "account": "leadgenwithkani",
+      "code": "Df1ZeVKyahy",
+      "url": "https://www.instagram.com/leadgenwithkani/reel/Df1ZeVKyahy/",
+      "date_shown_on_grid": "2026-11-16",
+      "duration_s": 176,
+      "likes": 179,
+      "comments": 34,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "letterbox_template",
+        "whiteboard_tutorial",
+        "talking_head"
+      ],
+      "storytelling": [
+        "educational",
+        "tutorial"
+      ],
+      "hook_observed": "Title text in a black top band from 0.2 s; speaker begins mid-sentence",
+      "visual_observed": "Letterbox: black top band (title), middle video of speaker at a hand-drawn whiteboard formula and funnel, black bottom band with captions",
+      "caption_paraphrase": "Problem-aware vs solution-aware prospects; comment-keyword CTA for a framework"
+    },
+    {
+      "account": "leadgenwithkani",
+      "code": "Dfya-UVSXCG",
+      "url": "https://www.instagram.com/leadgenwithkani/reel/Dfya-UVSXCG/",
+      "date_shown_on_grid": "2026-11-15",
+      "duration_s": 71.25,
+      "likes": 99,
+      "comments": 51,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "talking_head",
+        "kinetic_typography",
+        "document_insert"
+      ],
+      "storytelling": [
+        "case_study",
+        "business"
+      ],
+      "hook_observed": "Huge white score-style number at the top from 0.2 s",
+      "visual_observed": "Talking head; black insert slide with a message document mock (~36 s); word captions",
+      "caption_paraphrase": "Claims about booked calls and a client result (creator's claims); comment-number CTA"
+    },
+    {
+      "account": "leadgenwithkani",
+      "code": "Dfgf12Myt1i",
+      "url": "https://www.instagram.com/leadgenwithkani/reel/Dfgf12Myt1i/",
+      "date_shown_on_grid": "2026-11-08",
+      "duration_s": 98.58,
+      "likes": 335,
+      "comments": 95,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "talking_head",
+        "roleplay",
+        "label_overlay"
+      ],
+      "storytelling": [
+        "tutorial",
+        "business"
+      ],
+      "hook_observed": "Pinned red objection label + white quoted objection line at top from 0.2 s",
+      "visual_observed": "Role-play of a sales objection; different room; word captions with yellow keywords",
+      "caption_paraphrase": "Common sales objections and handling; comment-number CTA"
+    },
+    {
+      "account": "leadgenwithkani",
+      "code": "DfYvtatoc-v",
+      "url": "https://www.instagram.com/leadgenwithkani/reel/DfYvtatoc-v/",
+      "date_shown_on_grid": "2026-11-05",
+      "duration_s": 57.21,
+      "likes": 146,
+      "comments": 46,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "talking_head",
+        "chat_overlay"
+      ],
+      "storytelling": [
+        "educational",
+        "problem_solution"
+      ],
+      "hook_observed": "Question hook in a red caption box at top from 0.2 s",
+      "visual_observed": "Talking head; white rounded comment chip overlay (~17-29 s); word captions",
+      "caption_paraphrase": "Five-step single-call close; comment-keyword CTA"
+    },
+    {
+      "account": "leadgenwithkani",
+      "code": "DfWL9KxSvIo",
+      "url": "https://www.instagram.com/leadgenwithkani/reel/DfWL9KxSvIo/",
+      "date_shown_on_grid": "2026-11-04",
+      "duration_s": 77.42,
+      "likes": 53,
+      "comments": 9,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "talking_head",
+        "chat_screenshot_insert"
+      ],
+      "storytelling": [
+        "educational"
+      ],
+      "hook_observed": "First sampled frame (0.2 s) is black; small top text hook from 1 s",
+      "visual_observed": "Talking head; chat-bubble screenshot insert (~23 s); word captions",
+      "caption_paraphrase": "ROI and cost-of-inaction framing; promotes a sales challenge; comment-keyword CTA (caption truncated in embed)"
+    },
+    {
+      "account": "leadgenwithkani",
+      "code": "DfPO4ZwyX1t",
+      "url": "https://www.instagram.com/leadgenwithkani/reel/DfPO4ZwyX1t/",
+      "date_shown_on_grid": "2026-11-02",
+      "duration_s": 174.98,
+      "likes": 116,
+      "comments": 36,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "letterbox_template",
+        "whiteboard_tutorial"
+      ],
+      "storytelling": [
+        "educational",
+        "tutorial"
+      ],
+      "hook_observed": "Title text in black top band from 0.2 s",
+      "visual_observed": "Same letterbox whiteboard format as Df1ZeVKyahy",
+      "caption_paraphrase": "Fixing call structure for ghosted founders; comment-keyword CTA"
+    },
+    {
+      "account": "leadgenwithkani",
+      "code": "DfL3umUSrdd",
+      "url": "https://www.instagram.com/leadgenwithkani/reel/DfL3umUSrdd/",
+      "date_shown_on_grid": "2026-10-31",
+      "duration_s": 63.15,
+      "likes": 79,
+      "comments": 37,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "talking_head",
+        "kinetic_typography",
+        "broll",
+        "editorial_paper_insert"
+      ],
+      "storytelling": [
+        "educational"
+      ],
+      "hook_observed": "Big red kinetic words beside the speaker from 0.2 s",
+      "visual_observed": "Bookshelf setting; lifestyle B-roll cut (~4 s); black editorial insert with a paper note (~32 s)",
+      "caption_paraphrase": "Diagnosis-based content to get premium calls; comment-number CTA"
+    },
+    {
+      "account": "leadgenwithkani",
+      "code": "DfJTXNehm12",
+      "url": "https://www.instagram.com/leadgenwithkani/reel/DfJTXNehm12/",
+      "date_shown_on_grid": "2026-10-30",
+      "duration_s": 77.52,
+      "likes": 219,
+      "comments": 33,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "talking_head",
+        "roleplay",
+        "label_overlay"
+      ],
+      "storytelling": [
+        "tutorial"
+      ],
+      "hook_observed": "Pinned black label + yellow italic quoted objection at top from 0.2 s",
+      "visual_observed": "Role-play; word captions",
+      "caption_paraphrase": "Objection-handling script offered via comment keyword"
+    },
+    {
+      "account": "vdmsocial",
+      "code": "DgFgi3chwm0",
+      "url": "https://www.instagram.com/vdmsocial/reel/DgFgi3chwm0/",
+      "date_shown_on_grid": "2026-11-23",
+      "duration_s": 64.46,
+      "likes": 213,
+      "comments": 731,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "presenter_plus_screen",
+        "screen_recording",
+        "end_card_follow"
+      ],
+      "storytelling": [
+        "tutorial"
+      ],
+      "hook_observed": "Phone product shot on top + presenter pointing below with a white title box from 0.2 s",
+      "visual_observed": "Phone UI screen recordings; ends on animated brand name + follow-button card",
+      "caption_paraphrase": "AI-built interactive wedding invitation site; comment-keyword CTA"
+    },
+    {
+      "account": "vdmsocial",
+      "code": "DgDLBIcgsku",
+      "url": "https://www.instagram.com/vdmsocial/reel/DgDLBIcgsku/",
+      "date_shown_on_grid": "2026-11-22",
+      "duration_s": null,
+      "likes": 239,
+      "comments": null,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Licensed song shown",
+      "visual_sample": "not sampled",
+      "formats": [
+        "cinematic_cgi"
+      ],
+      "storytelling": [
+        "promotional"
+      ],
+      "hook_observed": "Poster frame: cinematic sunset scene with a building sign",
+      "visual_observed": "Did not play in embed (opens Instagram); poster frame only",
+      "caption_paraphrase": "Promo for a streaming show season (appears sponsored; not verified)"
+    },
+    {
+      "account": "vdmsocial",
+      "code": "DgCkGsMtvr0",
+      "url": "https://www.instagram.com/vdmsocial/reel/DgCkGsMtvr0/",
+      "date_shown_on_grid": "2026-11-22",
+      "duration_s": 67.87,
+      "likes": 5119,
+      "comments": 1079,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "presenter_motion_graphics",
+        "kinetic_typography",
+        "broll",
+        "split_screen",
+        "screen_recording"
+      ],
+      "storytelling": [
+        "educational",
+        "tutorial"
+      ],
+      "hook_observed": "Presenter with big 3D kinetic game titles and cover pop-ins changing every second (0.2-4 s)",
+      "visual_observed": "Very fast cutting (new visual every 1-2 s); split-screen streamer clips; screen recording",
+      "caption_paraphrase": "AI clipping starter guide; comment-keyword CTA"
+    },
+    {
+      "account": "vdmsocial",
+      "code": "Df_7xadhHeD",
+      "url": "https://www.instagram.com/vdmsocial/reel/Df_7xadhHeD/",
+      "date_shown_on_grid": "2026-11-21",
+      "duration_s": 33.76,
+      "likes": 101,
+      "comments": 224,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "motion_graphics",
+        "pip_presenter",
+        "infographic_cards",
+        "end_card_follow"
+      ],
+      "storytelling": [
+        "tutorial"
+      ],
+      "hook_observed": "Presenter cut-out inside a rounded card on an orange gradient with a huge bold 3D word, from 0.2 s",
+      "visual_observed": "Coloured gradient backgrounds, PiP face, labelled infographic cards, logo card; animated follow end card",
+      "caption_paraphrase": "Turning streams into short clips with AI tools; comment-keyword CTA"
+    },
+    {
+      "account": "vdmsocial",
+      "code": "Df89TdFB_3f",
+      "url": "https://www.instagram.com/vdmsocial/reel/Df89TdFB_3f/",
+      "date_shown_on_grid": "2026-11-19",
+      "duration_s": 43.49,
+      "likes": 171,
+      "comments": 55,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "motion_graphics",
+        "pip_presenter",
+        "numbered_listicle"
+      ],
+      "storytelling": [
+        "educational"
+      ],
+      "hook_observed": "PiP presenter over game footage, big title word, red stamp-like word at 2-3 s",
+      "visual_observed": "Numbered tool cards over footage; ends on presenter with like-icon pop",
+      "caption_paraphrase": "Game launch framed as a business opportunity; comment-keyword CTA"
+    },
+    {
+      "account": "vdmsocial",
+      "code": "Df6jgfisA-V",
+      "url": "https://www.instagram.com/vdmsocial/reel/Df6jgfisA-V/",
+      "date_shown_on_grid": "2026-11-18",
+      "duration_s": 40.33,
+      "likes": 676,
+      "comments": 405,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "talking_head",
+        "screen_recording",
+        "number_overlay"
+      ],
+      "storytelling": [
+        "tutorial",
+        "business"
+      ],
+      "hook_observed": "Presenter with kinetic game title, large green earnings number at 3 s",
+      "visual_observed": "Laptop and tablet screen recordings; campaign results card",
+      "caption_paraphrase": "Step-by-step process; comment-keyword CTA"
+    },
+    {
+      "account": "abhijeetawsarmal",
+      "code": "DfygTA2to2o",
+      "url": "https://www.instagram.com/abhijeetawsarmal/reel/DfygTA2to2o/",
+      "date_shown_on_grid": "2026-11-15",
+      "duration_s": 69.45,
+      "likes": 62,
+      "comments": null,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio (collab)",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "split_screen",
+        "podcast_conversation",
+        "photo_montage"
+      ],
+      "storytelling": [
+        "personal",
+        "business"
+      ],
+      "hook_observed": "Top half: article screenshots and photos; bottom half: two people talking, from 0.2 s",
+      "visual_observed": "Two-person seated conversation with captions; photo and article montage on top",
+      "caption_paraphrase": "Milestone story of the founder's business with team thanks"
+    },
+    {
+      "account": "abhijeetawsarmal",
+      "code": "DfW4-PSNljQ",
+      "url": "https://www.instagram.com/abhijeetawsarmal/reel/DfW4-PSNljQ/",
+      "date_shown_on_grid": "2026-11-05",
+      "duration_s": 56.21,
+      "likes": null,
+      "comments": null,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "presenter_over_screenshots",
+        "template_slides"
+      ],
+      "storytelling": [
+        "promotional",
+        "educational"
+      ],
+      "hook_observed": "Presenter over LinkedIn profile screenshots with a title box from 0.2 s",
+      "visual_observed": "Screenshot backdrops, purple and white template slides",
+      "caption_paraphrase": "LinkedIn lead-gen service offer; DM CTA"
+    },
+    {
+      "account": "abhijeetawsarmal",
+      "code": "DfXCmjDt6RR",
+      "url": "https://www.instagram.com/abhijeetawsarmal/reel/DfXCmjDt6RR/",
+      "date_shown_on_grid": "2026-11-05",
+      "duration_s": null,
+      "likes": 54,
+      "comments": 5,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio (collab)",
+      "visual_sample": "not sampled",
+      "formats": [],
+      "storytelling": [
+        "personal"
+      ],
+      "hook_observed": null,
+      "visual_observed": null,
+      "caption_paraphrase": "Team offsite announcement"
+    },
+    {
+      "account": "abhijeetawsarmal",
+      "code": "Deg6y45hoQA",
+      "url": "https://www.instagram.com/abhijeetawsarmal/reel/Deg6y45hoQA/",
+      "date_shown_on_grid": "2026-10-15",
+      "duration_s": 49.08,
+      "likes": null,
+      "comments": 19,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "presenter_over_screenshots",
+        "document_insert",
+        "label_overlay"
+      ],
+      "storytelling": [
+        "educational",
+        "promotional"
+      ],
+      "hook_observed": "Presenter over LinkedIn profile screenshots with title box from 0.2 s",
+      "visual_observed": "Document and table inserts; year graphic; green follow-and-comment CTA box at the end",
+      "caption_paraphrase": "LinkedIn lead-gen offer; comment-keyword CTA"
+    },
+    {
+      "account": "abhijeetawsarmal",
+      "code": "DeeUg9PNist",
+      "url": "https://www.instagram.com/abhijeetawsarmal/reel/DeeUg9PNist/",
+      "date_shown_on_grid": "2026-10-14",
+      "duration_s": null,
+      "likes": null,
+      "comments": null,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "not sampled",
+      "formats": [],
+      "storytelling": [
+        "promotional"
+      ],
+      "hook_observed": null,
+      "visual_observed": null,
+      "caption_paraphrase": "LinkedIn lead-gen offer; DM CTA"
+    },
+    {
+      "account": "abhijeetawsarmal",
+      "code": "DdjPHDINNQJ",
+      "url": "https://www.instagram.com/abhijeetawsarmal/reel/DdjPHDINNQJ/",
+      "date_shown_on_grid": "2026-09-21",
+      "duration_s": 16.02,
+      "likes": null,
+      "comments": 61,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "talking_head",
+        "logo_popins",
+        "website_screenshot_cards"
+      ],
+      "storytelling": [
+        "educational"
+      ],
+      "hook_observed": "Speaker with marketplace logos popping in at the top from 0.2 s",
+      "visual_observed": "Listicle of website screenshot cards; save-this end",
+      "caption_paraphrase": "Websites to find international clients; save CTA"
+    },
+    {
+      "account": "abhijeetawsarmal",
+      "code": "DdjQFNKsEPn",
+      "url": "https://www.instagram.com/abhijeetawsarmal/reel/DdjQFNKsEPn/",
+      "date_shown_on_grid": "2026-09-21",
+      "duration_s": 48.06,
+      "likes": 30,
+      "comments": null,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "talking_head",
+        "editorial_paper_insert",
+        "serif_typography"
+      ],
+      "storytelling": [
+        "educational",
+        "personal"
+      ],
+      "hook_observed": "Speaker hook from 0.2 s; beige paper-texture slide with polaroid and serif-italic title at 2 s",
+      "visual_observed": "Editorial collage inserts (paper texture, polaroid, serif type), cream typographic slide with large serif figures",
+      "caption_paraphrase": "Roadmap for starting a business"
+    },
+    {
+      "account": "abhijeetawsarmal",
+      "code": "DdEKadbTIZb",
+      "url": "https://www.instagram.com/abhijeetawsarmal/reel/DdEKadbTIZb/",
+      "date_shown_on_grid": "2026-09-09",
+      "duration_s": 9.45,
+      "likes": null,
+      "comments": 9,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "faceless_broll",
+        "text_card_listicle"
+      ],
+      "storytelling": [
+        "educational"
+      ],
+      "hook_observed": "Back-view B-roll at a desk with a text title from 0.2 s",
+      "visual_observed": "White text cards listing steps over B-roll; save-for-later end",
+      "caption_paraphrase": "Save-for-later checklist"
+    },
+    {
+      "account": "abhijeetawsarmal",
+      "code": "Dc_HWB9s4er",
+      "url": "https://www.instagram.com/abhijeetawsarmal/reel/Dc_HWB9s4er/",
+      "date_shown_on_grid": "2026-09-07",
+      "duration_s": null,
+      "likes": null,
+      "comments": null,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "not sampled",
+      "formats": [],
+      "storytelling": [
+        "motivational"
+      ],
+      "hook_observed": null,
+      "visual_observed": null,
+      "caption_paraphrase": "Hard-work motivation"
+    },
+    {
+      "account": "abhijeetawsarmal",
+      "code": "DctdGrls7r5",
+      "url": "https://www.instagram.com/abhijeetawsarmal/reel/DctdGrls7r5/",
+      "date_shown_on_grid": "2026-08-31",
+      "duration_s": null,
+      "likes": null,
+      "comments": null,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "not sampled",
+      "formats": [],
+      "storytelling": [
+        "promotional"
+      ],
+      "hook_observed": null,
+      "visual_observed": null,
+      "caption_paraphrase": "Points to a CRM product"
+    },
+    {
+      "account": "abhijeetawsarmal",
+      "code": "DctatkOtRSg",
+      "url": "https://www.instagram.com/abhijeetawsarmal/reel/DctatkOtRSg/",
+      "date_shown_on_grid": "2026-08-31",
+      "duration_s": null,
+      "likes": 51,
+      "comments": 36,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "not sampled",
+      "formats": [],
+      "storytelling": [
+        "promotional"
+      ],
+      "hook_observed": null,
+      "visual_observed": null,
+      "caption_paraphrase": "Freelancing offer; comment-keyword CTA"
+    },
+    {
+      "account": "abhijeetawsarmal",
+      "code": "DMIelOTpkHJ",
+      "url": "https://www.instagram.com/abhijeetawsarmal/reel/DMIelOTpkHJ/",
+      "date_shown_on_grid": "2025-07-15",
+      "duration_s": null,
+      "likes": 12604,
+      "comments": 122,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Licensed song shown",
+      "visual_sample": "not sampled",
+      "formats": [
+        "personal_story"
+      ],
+      "storytelling": [
+        "personal"
+      ],
+      "hook_observed": "Poster frame: founder standing at an event",
+      "visual_observed": "Did not play in embed; poster frame only",
+      "caption_paraphrase": "Long personal journey story with income milestones (creator's claims); appears pinned"
+    },
+    {
+      "account": "pavels_life",
+      "code": "DW2MORbjXB3",
+      "url": "https://www.instagram.com/pavels_life/reel/DW2MORbjXB3/",
+      "date_shown_on_grid": "2026-04-07",
+      "duration_s": 22.64,
+      "likes": 488,
+      "comments": 40,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "not shown",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "lifestyle_vlog"
+      ],
+      "storytelling": [
+        "personal"
+      ],
+      "hook_observed": "Person walking with a chair in a town square, no text",
+      "visual_observed": "Travel footage, no overlays",
+      "caption_paraphrase": "Short travel caption"
+    },
+    {
+      "account": "pavels_life",
+      "code": "CpDU9JsjLT8",
+      "url": "https://www.instagram.com/pavels_life/reel/CpDU9JsjLT8/",
+      "date_shown_on_grid": "2023-02-24",
+      "duration_s": null,
+      "likes": null,
+      "comments": 10,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "not sampled",
+      "formats": [],
+      "storytelling": [
+        "personal",
+        "motivational"
+      ],
+      "hook_observed": null,
+      "visual_observed": null,
+      "caption_paraphrase": "Gym motivation"
+    },
+    {
+      "account": "suprava.ss",
+      "code": "DYltZeBRznk",
+      "url": "https://www.instagram.com/suprava.ss/reel/DYltZeBRznk/",
+      "date_shown_on_grid": "2026-05-20",
+      "duration_s": 117.42,
+      "likes": 4814,
+      "comments": 124,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "talking_head",
+        "letterbox_template",
+        "broll"
+      ],
+      "storytelling": [
+        "educational"
+      ],
+      "hook_observed": "Selfie close-up with word captions from 0.2 s, then letterbox framing",
+      "visual_observed": "Selfie talking head then letterboxed clip, B-roll inserts, word captions",
+      "caption_paraphrase": "How to find international clients"
+    },
+    {
+      "account": "suprava.ss",
+      "code": "DYG26wrx0cR",
+      "url": "https://www.instagram.com/suprava.ss/reel/DYG26wrx0cR/",
+      "date_shown_on_grid": "2026-05-08",
+      "duration_s": 85.05,
+      "likes": 19106,
+      "comments": 335,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "letterbox_template",
+        "podcast_clip",
+        "screenshot_insert"
+      ],
+      "storytelling": [
+        "educational",
+        "business"
+      ],
+      "hook_observed": "Title in black top band with yellow-highlighted keyword from 0.2 s",
+      "visual_observed": "Letterbox podcast or interview clip, night-city B-roll, cold-email screenshot insert, word captions",
+      "caption_paraphrase": "Podcast clip on cold email replies; comment-keyword CTA"
+    },
+    {
+      "account": "suprava.ss",
+      "code": "DXGek4OkWsj",
+      "url": "https://www.instagram.com/suprava.ss/reel/DXGek4OkWsj/",
+      "date_shown_on_grid": "2026-04-13",
+      "duration_s": 46.65,
+      "likes": 27618,
+      "comments": 217,
+      "engagement_label": "observed",
+      "engagement_observed_at": "2026-11-24",
+      "audio_label": "Original audio",
+      "visual_sample": "10 frames (0.2-4 s + 30/50/70/85 % + end) viewed in the public embed player",
+      "formats": [
+        "letterbox_template",
+        "kinetic_typography_end"
+      ],
+      "storytelling": [
+        "educational",
+        "business"
+      ],
+      "hook_observed": "Title in black top band with yellow keyword from 0.2 s",
+      "visual_observed": "Letterbox talking clip, dark cinematic B-roll, ending black slide with white kinetic words",
+      "caption_paraphrase": "Minimal caption (hashtags only)"
+    }
+  ],
+  "summary": {
+    "reels_accessible": 33,
+    "reels_visually_sampled": 25,
+    "duration_measured_n": 25,
+    "duration_median_s": 63.15,
+    "duration_min_s": 9.45,
+    "duration_max_s": 176
+  }
+}

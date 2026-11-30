@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "skill": "caption-hashtags",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-25-cfo-undoes-the-yes",
+    "created_at": "2026-11-26T04:42:47.630Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-25-cfo-undoes-the-yes/06-script.json",
+      "content/2026-11-25-cfo-undoes-the-yes/06c-claims.json",
+      "memory/brand/brand-voice.md",
+      "memory/brand/marketing-guidelines.md",
+      "memory/products/creamstack.md"
+    ],
+    "missing_inputs": [
+      "04-strategy.json (concept chosen from research/2026-11-25-reel-ideas-v2.md)"
+    ],
+    "warnings": [
+      "Statistics are G2's, quoted with the source in every variant; 49% is a share of buyers, not deals",
+      "Voice is AI-generated (ElevenLabs): use Instagram's AI label if prompted",
+      "Hashtags chosen for relevance only; no reach data for this account yet",
+      "v2: product line now covers LinkedIn, professional email and available business phone numbers (F-CS-003, F-CS-004); no 'direct' or 'verified' wording (needs_evidence)."
+    ]
+  },
+  "result": {
+    "captions": [
+      {
+        "variant": "A",
+        "text": "Your deal got a yes. Then the CFO said no.\n\nIn G2's 2026 Buyer Behavior Report, 49% of buyers said their CFO reversed a deal the team had already approved in the last 12 months. Finance involvement jumped from 31% to 46% in a single year.\n\nA champion's yes isn't the finish line.\n\nSave this before your next deal reaches finance.",
+        "cta": "Save this before your next deal reaches finance"
+      },
+      {
+        "variant": "B",
+        "text": "The yes you celebrate might not be the final yes.\n\nFinance now joins far more buying decisions (31% → 46% in one year, per G2's 2026 Buyer Behavior Report), and 49% of buyers said their CFO reversed an approved deal.\n\nReach the people who sign off early and give finance its own reason to agree: cost, risk, payback. Finding the right prospect is only the beginning. Creamstack helps you find decision-makers on LinkedIn, plus professional emails and available business phone numbers, in one lead profile.\n\nSave this before your next deal reaches finance.",
+        "cta": "Save this before your next deal reaches finance"
+      },
+      {
+        "variant": "C",
+        "text": "Before your next deal reaches finance:\n\n→ 49% of buyers saw their CFO reverse an approved deal\n→ Finance involvement: 31% → 46% in one year\n(Source: G2 2026 Buyer Behavior Report (1,038 B2B decision-makers, June 2026))\n\n1. Map who signs off, not just who says yes\n2. Reach them early\n3. Give finance its own case: cost, risk, payback\n4. Have more than one way to reach them: LinkedIn, email, phone\n\nSave this before your next deal reaches finance.",
+        "cta": "Save this before your next deal reaches finance"
+      }
+    ],
+    "hashtags": {
+      "broad": [
+        "#b2bsales",
+        "#salestips",
+        "#b2bmarketing"
+      ],
+      "niche": [
+        "#salesstrategy",
+        "#enterprisesales",
+        "#dealclosing",
+        "#buyingcommittee",
+        "#salesprospecting"
+      ],
+      "brand": [
+        "#creamstack"
+      ]
+    },
+    "first_comment": "Source: G2 2026 Buyer Behavior Report (1,038 B2B decision-makers, June 2026). Who usually signs off on deals in your market?",
+    "cover_title": "The CFO undid the yes",
+    "alt_text": "Flat 2D animated video: a deal card stamped Approved is struck through and stamped Reversed when a CFO card arrives; a large 49% over a group of buyer icons with the G2 source; bars growing from 31% to 46% for finance involvement; a champion card linked to a sign-off card; cost, risk and payback chips; a prospect card with three empty contact slots filled by LinkedIn, Email and Phone cards that connect into an illustrative lead profile with Company, Job title, LinkedIn, Email and Phone fields (placeholder values); the Creamstack logo and a Save button.",
+    "claims": [
+      {
+        "text": "Creamstack helps you find decision-makers on LinkedIn",
+        "fact_ids": [
+          "F-CS-003"
+        ]
+      },
+      {
+        "text": "plus professional emails and available business phone numbers, in one lead profile",
+        "fact_ids": [
+          "F-CS-004"
+        ]
+      }
+    ]
+  }
+}

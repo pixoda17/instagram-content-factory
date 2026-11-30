@@ -1,0 +1,921 @@
+{
+  "$comment": "Week 1 SILENT PREVIEW (2026-12-02-twenty-two-people-in-your-deal). Pure 2D Canvas engine. Provisional timing (2.3 words/s); re-time to the Dan narration before any final render. No captions (no voice yet).",
+  "template": "creamstack-editorial",
+  "storyboard": "content/2026-12-02-twenty-two-people-in-your-deal/storyboard.json",
+  "subtitles": null,
+  "from": 0,
+  "duration": 38.05,
+  "theme": {
+    "accent": "#2F7FD8",
+    "accentText": "#0062CC",
+    "named": {
+      "accent": "#2F7FD8",
+      "accentText": "#0062CC"
+    }
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 5.28,
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            5.28,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "lens",
+        "dur": 0.6,
+        "x": 540,
+        "y": 1100
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 90,
+          "y": 132,
+          "w": 360,
+          "t0": -0.33,
+          "dur": 0.4,
+          "fixed": true
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 420,
+          "y": 1000,
+          "size": 150,
+          "colour": "blue",
+          "t0": -0.5,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 660,
+          "y": 1000,
+          "size": 150,
+          "colour": "blue",
+          "t0": -0.4,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 150,
+          "y": 1250,
+          "size": 80,
+          "colour": "white",
+          "t0": 1.55,
+          "alpha": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 280,
+          "y": 1250,
+          "size": 80,
+          "colour": "white",
+          "t0": 1.59,
+          "alpha": 0.6,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 410,
+          "y": 1250,
+          "size": 80,
+          "colour": "white",
+          "t0": 1.6300000000000001,
+          "alpha": 0.6,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 540,
+          "y": 1250,
+          "size": 80,
+          "colour": "white",
+          "t0": 1.67,
+          "alpha": 0.6,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 670,
+          "y": 1250,
+          "size": 80,
+          "colour": "white",
+          "t0": 1.71,
+          "alpha": 0.6,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 800,
+          "y": 1250,
+          "size": 80,
+          "colour": "white",
+          "t0": 1.75,
+          "alpha": 0.6,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 930,
+          "y": 1250,
+          "size": 80,
+          "colour": "white",
+          "t0": 1.79,
+          "alpha": 0.6,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 150,
+          "y": 1380,
+          "size": 80,
+          "colour": "white",
+          "t0": 1.83,
+          "alpha": 0.6,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 280,
+          "y": 1380,
+          "size": 80,
+          "colour": "white",
+          "t0": 1.87,
+          "alpha": 0.6,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 410,
+          "y": 1380,
+          "size": 80,
+          "colour": "white",
+          "t0": 1.9100000000000001,
+          "alpha": 0.6,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 540,
+          "y": 1380,
+          "size": 80,
+          "colour": "white",
+          "t0": 1.9500000000000002,
+          "alpha": 0.6,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 670,
+          "y": 1380,
+          "size": 80,
+          "colour": "white",
+          "t0": 1.99,
+          "alpha": 0.6,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 800,
+          "y": 1380,
+          "size": 80,
+          "colour": "white",
+          "t0": 2.0300000000000002,
+          "alpha": 0.6,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 930,
+          "y": 1380,
+          "size": 80,
+          "colour": "white",
+          "t0": 2.0700000000000003,
+          "alpha": 0.6,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 150,
+          "y": 1510,
+          "size": 80,
+          "colour": "white",
+          "t0": 2.1100000000000003,
+          "alpha": 0.6,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 280,
+          "y": 1510,
+          "size": 80,
+          "colour": "white",
+          "t0": 2.15,
+          "alpha": 0.6,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 410,
+          "y": 1510,
+          "size": 80,
+          "colour": "white",
+          "t0": 2.19,
+          "alpha": 0.6,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 540,
+          "y": 1510,
+          "size": 80,
+          "colour": "white",
+          "t0": 2.23,
+          "alpha": 0.6,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 670,
+          "y": 1510,
+          "size": 80,
+          "colour": "white",
+          "t0": 2.27,
+          "alpha": 0.6,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 800,
+          "y": 1510,
+          "size": 80,
+          "colour": "white",
+          "t0": 2.31,
+          "alpha": 0.6,
+          "sfx": false
+        },
+        {
+          "type": "bigText",
+          "text": "22",
+          "x": 540,
+          "y": 820,
+          "size": 160,
+          "t0": 1.55
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "start": 5.28,
+      "end": 16.65,
+      "header": {
+        "left": "// 13 inside + 9 outside"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            11.37,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "blue"
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "13 inside + 9 outside",
+          "x": 90,
+          "y": 690,
+          "size": 56,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.1
+        },
+        {
+          "type": "card",
+          "x": 90,
+          "y": 790,
+          "w": 600,
+          "h": 700,
+          "header": "blue",
+          "dots": true,
+          "t0": 0.2,
+          "dur": 0.45,
+          "lines": [],
+          "title": "Company",
+          "titleSize": 40,
+          "titleX": 130
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 170,
+          "y": 920,
+          "size": 90,
+          "colour": "blue",
+          "t0": 5.03,
+          "sfx": "pop"
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 310,
+          "y": 920,
+          "size": 90,
+          "colour": "blue",
+          "t0": 5.08,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 450,
+          "y": 920,
+          "size": 90,
+          "colour": "blue",
+          "t0": 5.13,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 590,
+          "y": 920,
+          "size": 90,
+          "colour": "blue",
+          "t0": 5.180000000000001,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 170,
+          "y": 1060,
+          "size": 90,
+          "colour": "blue",
+          "t0": 5.23,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 310,
+          "y": 1060,
+          "size": 90,
+          "colour": "blue",
+          "t0": 5.28,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 450,
+          "y": 1060,
+          "size": 90,
+          "colour": "blue",
+          "t0": 5.33,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 590,
+          "y": 1060,
+          "size": 90,
+          "colour": "blue",
+          "t0": 5.38,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 170,
+          "y": 1200,
+          "size": 90,
+          "colour": "blue",
+          "t0": 5.430000000000001,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 310,
+          "y": 1200,
+          "size": 90,
+          "colour": "blue",
+          "t0": 5.48,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 450,
+          "y": 1200,
+          "size": 90,
+          "colour": "blue",
+          "t0": 5.53,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 590,
+          "y": 1200,
+          "size": 90,
+          "colour": "blue",
+          "t0": 5.58,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 170,
+          "y": 1340,
+          "size": 90,
+          "colour": "blue",
+          "t0": 5.630000000000001,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 790,
+          "y": 860,
+          "size": 80,
+          "colour": "yellow",
+          "t0": 7.64,
+          "sfx": "pop"
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 910,
+          "y": 860,
+          "size": 80,
+          "colour": "yellow",
+          "t0": 7.6899999999999995,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 790,
+          "y": 1000,
+          "size": 80,
+          "colour": "yellow",
+          "t0": 7.739999999999999,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 910,
+          "y": 1000,
+          "size": 80,
+          "colour": "yellow",
+          "t0": 7.79,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 790,
+          "y": 1140,
+          "size": 80,
+          "colour": "yellow",
+          "t0": 7.84,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 910,
+          "y": 1140,
+          "size": 80,
+          "colour": "yellow",
+          "t0": 7.89,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 790,
+          "y": 1280,
+          "size": 80,
+          "colour": "yellow",
+          "t0": 7.9399999999999995,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 910,
+          "y": 1280,
+          "size": 80,
+          "colour": "yellow",
+          "t0": 7.989999999999999,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 790,
+          "y": 1420,
+          "size": 80,
+          "colour": "yellow",
+          "t0": 8.04,
+          "sfx": false
+        },
+        {
+          "type": "label",
+          "text": "Source: Forrester, State of Business Buying 2026",
+          "x": 90,
+          "y": 1690,
+          "size": 28,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 0.4,
+          "sfx": false
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "start": 16.65,
+      "end": 22.8,
+      "header": {
+        "left": "// second-hand"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            6.15,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "yellow"
+      },
+      "components": [
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 180,
+          "y": 1000,
+          "size": 130,
+          "colour": "blue",
+          "t0": 0
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 370,
+          "y": 1000,
+          "size": 110,
+          "colour": "white",
+          "t0": 3.49,
+          "alpha": 0.8200000000000001
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 560,
+          "y": 1000,
+          "size": 110,
+          "colour": "white",
+          "t0": 3.69,
+          "alpha": 0.64
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 750,
+          "y": 1000,
+          "size": 110,
+          "colour": "white",
+          "t0": 3.89,
+          "alpha": 0.45999999999999996
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 940,
+          "y": 1000,
+          "size": 110,
+          "colour": "white",
+          "t0": 4.09,
+          "alpha": 0.28
+        },
+        {
+          "type": "connector",
+          "from": [
+            230,
+            1000
+          ],
+          "to": [
+            320,
+            1000
+          ],
+          "t0": 4.16,
+          "dashed": true
+        },
+        {
+          "type": "connector",
+          "from": [
+            420,
+            1000
+          ],
+          "to": [
+            510,
+            1000
+          ],
+          "t0": 4.36,
+          "dashed": true
+        },
+        {
+          "type": "connector",
+          "from": [
+            610,
+            1000
+          ],
+          "to": [
+            700,
+            1000
+          ],
+          "t0": 4.5600000000000005,
+          "dashed": true
+        },
+        {
+          "type": "connector",
+          "from": [
+            800,
+            1000
+          ],
+          "to": [
+            890,
+            1000
+          ],
+          "t0": 4.76,
+          "dashed": true
+        },
+        {
+          "type": "label",
+          "text": "Everyone else hears it second-hand",
+          "x": 90,
+          "y": 1250,
+          "size": 42,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 5.47
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "start": 22.8,
+      "end": 32.87,
+      "header": {
+        "left": "// before your next pitch"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            10.07,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "fade",
+        "dur": 0.5
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "Before your next pitch",
+          "x": 90,
+          "y": 690,
+          "size": 50,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.05
+        },
+        {
+          "type": "tag",
+          "text": "Uses it",
+          "x": 90,
+          "y": 880,
+          "size": 44,
+          "fill": "blue",
+          "colour": "ink",
+          "t0": 2.86
+        },
+        {
+          "type": "tag",
+          "text": "Pays for it",
+          "x": 90,
+          "y": 1000,
+          "size": 44,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 4.16
+        },
+        {
+          "type": "tag",
+          "text": "Could block it",
+          "x": 90,
+          "y": 1120,
+          "size": 44,
+          "fill": "pink",
+          "colour": "ink",
+          "t0": 6.34
+        },
+        {
+          "type": "tag",
+          "text": "Advises from outside",
+          "x": 90,
+          "y": 1240,
+          "size": 44,
+          "fill": "white",
+          "colour": "ink",
+          "t0": 8.08
+        },
+        {
+          "type": "icon",
+          "name": "network",
+          "x": 830,
+          "y": 1060,
+          "size": 260,
+          "colour": "blue",
+          "t0": 1.99
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "start": 32.87,
+      "end": 38.05,
+      "header": {
+        "left": "// save this"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            5.18,
+            1,
+            0,
+            -10
+          ]
+        ]
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 230,
+          "y": 760,
+          "w": 620,
+          "t0": 0.1,
+          "dur": 0.6
+        },
+        {
+          "type": "button",
+          "text": "Save",
+          "x": 540,
+          "y": 1090,
+          "size": 56,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 0.25,
+          "pressAt": 1.3
+        },
+        {
+          "type": "label",
+          "text": "and map your biggest deal",
+          "x": 540,
+          "y": 1260,
+          "size": 40,
+          "role": "ui",
+          "colour": "ink",
+          "align": "center",
+          "t0": 1.1
+        },
+        {
+          "type": "cursor",
+          "t0": 0.6,
+          "path": [
+            [
+              0.05,
+              820,
+              1480
+            ],
+            [
+              0.7,
+              575,
+              1110
+            ],
+            [
+              3,
+              575,
+              1110
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

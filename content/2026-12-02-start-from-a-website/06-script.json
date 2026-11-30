@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-02-start-from-a-website",
+    "created_at": "2026-11-26T10:40:39.148Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved).",
+      "Product UI is illustrative and labelled; contact values are placeholders; no 'direct' phone or 'verified' email wording."
+    ]
+  },
+  "result": {
+    "title": "Start from a website",
+    "hook_id": "CAL-2026-12-02-C",
+    "target_duration_s": 35,
+    "estimated_duration_s": 33.4,
+    "word_count": 76,
+    "main_message": "Creamstack's Domain Enrichment starts from a company's website, so you can look for the people behind it. Then choose the roles that matter for your deal, instead of guessing someone's email address.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "All you have is a company website. That can be enough to start.",
+        "on_screen_text": "Just a website? That's a start.",
+        "visual_ref": "2D: A browser bar with a placeholder domain (example.com) types itself",
+        "est_seconds": 5.8
+      },
+      {
+        "n": 2,
+        "purpose": "context",
+        "voiceover": "Plenty of lead lists are just company names and domains. No people, no contacts. So most of them never get a real message.",
+        "on_screen_text": "Company names. No people.",
+        "visual_ref": "2D: A spreadsheet of company rows with empty 'Contact' cells",
+        "est_seconds": 9.8
+      },
+      {
+        "n": 3,
+        "purpose": "product",
+        "voiceover": "Creamstack's Domain Enrichment starts from a company's website, so you can look for the people behind it.",
+        "on_screen_text": "Domain Enrichment: start from the website",
+        "visual_ref": "2D: Illustrative: the domain card unfolds into person cards with placeholder bars; label: Illustrative",
+        "est_seconds": 7.4
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "Then choose the roles that matter for your deal, instead of guessing someone's email address.",
+        "on_screen_text": "Choose the roles. Stop guessing emails.",
+        "visual_ref": "2D: A guessed address (firstname@…) is crossed out; role chips get selected",
+        "est_seconds": 6.6
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "Try it from the link in our profile.",
+        "on_screen_text": "Link in profile",
+        "visual_ref": "2D: Logo end card",
+        "est_seconds": 3.8
+      }
+    ],
+    "product_integration": "Beat 3: Creamstack's Domain Enrichment starts from a company's website, so you can look for the people behind it.",
+    "benefits": [
+      {
+        "text": "Creamstack's Domain Enrichment can start from a company's website to find people at that company",
+        "fact_ids": [
+          "F-CS-003",
+          "F-CS-005"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "Creamstack's Domain Enrichment can start from a company's website to find people at that company",
+        "fact_ids": [
+          "F-CS-003",
+          "F-CS-005"
+        ]
+      }
+    ],
+    "cta": {
+      "text": "Try it from the link in our profile.",
+      "objective": "profile visits"
+    },
+    "originality_checked": true
+  }
+}

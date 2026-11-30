@@ -1,0 +1,539 @@
+{
+  "$comment": "Week 1 SILENT PREVIEW (2026-12-08-make-your-profile-buyer-facing). Pure 2D Canvas engine. Provisional timing (2.3 words/s); re-time to the Dan narration before any final render. No captions (no voice yet).",
+  "template": "creamstack-editorial",
+  "storyboard": "content/2026-12-08-make-your-profile-buyer-facing/storyboard.json",
+  "subtitles": null,
+  "from": 0,
+  "duration": 35,
+  "theme": {
+    "accent": "#2F7FD8",
+    "accentText": "#0062CC",
+    "named": {
+      "accent": "#2F7FD8",
+      "accentText": "#0062CC"
+    }
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 5.28,
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            5.28,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "lens",
+        "dur": 0.6,
+        "x": 540,
+        "y": 1100
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 90,
+          "y": 132,
+          "w": 360,
+          "t0": -0.33,
+          "dur": 0.4,
+          "fixed": true
+        },
+        {
+          "type": "icon",
+          "name": "mail",
+          "x": 240,
+          "y": 1000,
+          "size": 170,
+          "colour": "white",
+          "t0": -0.5,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 470,
+          "y": 780,
+          "w": 520,
+          "h": 560,
+          "header": "blue",
+          "dots": true,
+          "t0": 0.68,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 40,
+              "y": 320,
+              "w": 380,
+              "h": 24
+            },
+            {
+              "x": 40,
+              "y": 370,
+              "w": 280,
+              "h": 18
+            }
+          ]
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 730,
+          "y": 960,
+          "size": 170,
+          "colour": "white",
+          "t0": 0.8800000000000001
+        },
+        {
+          "type": "icon",
+          "name": "magnifier",
+          "x": 380,
+          "y": 1300,
+          "size": 150,
+          "colour": "accent",
+          "t0": 4.6
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "start": 5.28,
+      "end": 12.74,
+      "header": {
+        "left": "// reads like a CV"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            7.46,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "blue"
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "Reads like a CV",
+          "x": 90,
+          "y": 690,
+          "size": 56,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.1
+        },
+        {
+          "type": "card",
+          "x": 190,
+          "y": 800,
+          "w": 700,
+          "h": 680,
+          "header": "blue",
+          "dots": true,
+          "t0": -0.1,
+          "dur": 0.45,
+          "lines": []
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 540,
+          "y": 940,
+          "size": 150,
+          "colour": "white",
+          "t0": 0,
+          "sfx": false
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 540,
+          "y": 1080,
+          "w": 560,
+          "h": 34,
+          "r": 17,
+          "fill": "#E9E2D8",
+          "lw": 2,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.25,
+          "t0": 3.29,
+          "sfx": false
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 540,
+          "y": 1150,
+          "w": 560,
+          "h": 34,
+          "r": 17,
+          "fill": "#E9E2D8",
+          "lw": 2,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.25,
+          "t0": 3.41,
+          "sfx": false
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 540,
+          "y": 1220,
+          "w": 560,
+          "h": 34,
+          "r": 17,
+          "fill": "#E9E2D8",
+          "lw": 2,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.25,
+          "t0": 3.5300000000000002,
+          "sfx": false
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 540,
+          "y": 1290,
+          "w": 560,
+          "h": 34,
+          "r": 17,
+          "fill": "#E9E2D8",
+          "lw": 2,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.25,
+          "t0": 3.65,
+          "sfx": false
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 540,
+          "y": 1360,
+          "w": 560,
+          "h": 34,
+          "r": 17,
+          "fill": "#E9E2D8",
+          "lw": 2,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.25,
+          "t0": 3.77,
+          "sfx": false
+        },
+        {
+          "type": "stamp",
+          "text": "nothing about the buyer",
+          "x": 540,
+          "y": 1560,
+          "size": 56,
+          "colour": "ink",
+          "rotate": -5,
+          "t0": 5.47
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "start": 12.74,
+      "end": 22.37,
+      "header": {
+        "left": "// headline"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            9.63,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "yellow"
+      },
+      "components": [
+        {
+          "type": "card",
+          "x": 190,
+          "y": 760,
+          "w": 700,
+          "h": 760,
+          "header": "blue",
+          "dots": true,
+          "t0": -0.1,
+          "dur": 0.45,
+          "lines": []
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 540,
+          "y": 900,
+          "size": 140,
+          "colour": "white",
+          "t0": 0,
+          "sfx": false
+        },
+        {
+          "type": "tag",
+          "text": "Headline: who you help",
+          "x": 240,
+          "y": 1020,
+          "size": 44,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 1.55
+        },
+        {
+          "type": "tag",
+          "text": "About: the problem you solve",
+          "x": 240,
+          "y": 1160,
+          "size": 44,
+          "fill": "pink",
+          "colour": "ink",
+          "t0": 5.9
+        },
+        {
+          "type": "icon",
+          "name": "check",
+          "x": 820,
+          "y": 1050,
+          "size": 70,
+          "colour": "blue",
+          "t0": 2.05
+        },
+        {
+          "type": "icon",
+          "name": "check",
+          "x": 820,
+          "y": 1190,
+          "size": 70,
+          "colour": "blue",
+          "t0": 6.4
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "start": 22.37,
+      "end": 30.26,
+      "header": {
+        "left": "// one useful recent post"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            7.89,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "fade",
+        "dur": 0.5
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "One useful recent post",
+          "x": 90,
+          "y": 690,
+          "size": 56,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.1
+        },
+        {
+          "type": "card",
+          "x": 190,
+          "y": 800,
+          "w": 700,
+          "h": 460,
+          "header": "blue",
+          "dots": true,
+          "t0": -0.1,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 40,
+              "y": 120,
+              "w": 500,
+              "h": 22
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "x": 290,
+          "y": 1100,
+          "w": 500,
+          "h": 300,
+          "header": "yellow",
+          "dots": true,
+          "t0": 1.55,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 40,
+              "y": 110,
+              "w": 300,
+              "h": 20
+            }
+          ]
+        },
+        {
+          "type": "icon",
+          "name": "chart",
+          "x": 540,
+          "y": 1300,
+          "size": 130,
+          "colour": "blue",
+          "t0": 1.85
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "start": 30.26,
+      "end": 35,
+      "header": {
+        "left": "// save this"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            4.74,
+            1,
+            0,
+            -10
+          ]
+        ]
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 230,
+          "y": 760,
+          "w": 620,
+          "t0": 0.1,
+          "dur": 0.6
+        },
+        {
+          "type": "button",
+          "text": "Save",
+          "x": 540,
+          "y": 1090,
+          "size": 56,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 0.25,
+          "pressAt": 1.3
+        },
+        {
+          "type": "label",
+          "text": "and update your headline today",
+          "x": 540,
+          "y": 1260,
+          "size": 40,
+          "role": "ui",
+          "colour": "ink",
+          "align": "center",
+          "t0": 1.1
+        },
+        {
+          "type": "cursor",
+          "t0": 0.6,
+          "path": [
+            [
+              0.05,
+              820,
+              1480
+            ],
+            [
+              0.7,
+              575,
+              1110
+            ],
+            [
+              3,
+              575,
+              1110
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "generated_at": "2026-11-28T10:28:17.204Z",
+  "campaign": "campaign-2026-11-27",
+  "from": "2026-11-28",
+  "plan": [
+    {
+      "slot": {
+        "date": "2026-11-28",
+        "time": "19:30",
+        "utc": "2026-11-28T14:00:00.000Z"
+      },
+      "run": "2026-12-01-three-questions-who-signs",
+      "calendar": "2026-11-27 B",
+      "title": "3 questions to find who signs off",
+      "video": "D:\\project\\instagram-content-factory\\content\\2026-12-01-three-questions-who-signs\\output\\reel.mp4",
+      "cover_image": "D:\\project\\instagram-content-factory\\content\\2026-12-01-three-questions-who-signs\\output\\reel-cover.jpg",
+      "cover_time_s": 3.82,
+      "video_sha256": "5a035c8bd03986f77257cd3c3cbe60edf02190ee8fc8f9e1ba7e5267eef0a917",
+      "caption_variant": "C",
+      "caption": "3 questions to find who signs off:\n\n→ One: who else will be involved in this decision?\n→ Two: who owns the budget for it?\n→ Three: what could stop this from going ahead?\n→ Their answers give you names, the money, and the real objections, before they surprise you.\n\nSave this for your next discovery call.\n\n#b2bsales #salestips #leadgeneration #salesprospecting #outboundsales #prospectingtips #salesstrategy #creamstack",
+      "alt_text": "Flat 2D animated video: Email reply card from 'Contact'; a pen hovers over a different, greyed-out card; Three blank cards drop in, numbered; Each card flips to its question in turn; Answers turn into three icons: people, coin, warning sign; Save icon; logo end card; the Creamstack logo and a call-to-action button.",
+      "first_comment": "What would you add?",
+      "cover_title": "3 questions to find who signs"
+    },
+    {
+      "slot": {
+        "date": "2026-11-29",
+        "time": "09:00",
+        "utc": "2026-11-29T03:30:00.000Z"
+      },
+      "run": "2026-12-01-know-the-company-not-the-person",
+      "calendar": "2026-11-27 C",
+      "title": "You know the company, not the person",
+      "video": "D:\\project\\instagram-content-factory\\content\\2026-12-01-know-the-company-not-the-person\\output\\reel.mp4",
+      "cover_image": "D:\\project\\instagram-content-factory\\content\\2026-12-01-know-the-company-not-the-person\\output\\reel-cover.jpg",
+      "cover_time_s": 3.71,
+      "video_sha256": "b055edd6ca7830e9e617354bfccf4bd50effa7fd1b42dd958501e07ec0d76504",
+      "caption_variant": "C",
+      "caption": "You know the company, not the person:\n\n→ Start with the role, not the name: the seniority, the department, the location.\n→ Now your first message goes to someone who can actually say yes.\n→ Creamstack's People Prompt Search lets you filter by seniority, industry and location to find decision-makers.\n\nSee how it works. The link is in our profile.\n\n#b2bsales #leadgeneration #b2bmarketing #salesprospecting #linkedinprospecting #outboundsales #salestools #creamstack",
+      "alt_text": "Flat 2D animated video: A company building icon with a row of identical grey people icons and a question mark; A message flies to a random icon and fades out; Three filter chips appear: Seniority · Department · Location; Illustrative search panel; chips snap into filters; result rows with placeholder bars (illustrative); A message flies to the highlighted decision-maker card, which lights up; Logo end card with profile-link arrow; the Creamstack logo and a link-in-profile button.",
+      "first_comment": "How do you handle this today?",
+      "cover_title": "Right company. Wrong person?"
+    }
+  ],
+  "unscheduled_slots": [
+    "2026-11-29 13:30",
+    "2026-11-29 19:30",
+    "2026-11-30 09:00",
+    "2026-11-30 13:30",
+    "2026-11-30 19:30",
+    "2026-12-01 09:00",
+    "2026-12-01 13:30",
+    "2026-12-01 19:30",
+    "2026-12-02 09:00",
+    "2026-12-02 13:30",
+    "2026-12-02 19:30",
+    "2026-12-03 09:00",
+    "2026-12-03 13:30",
+    "2026-12-03 19:30",
+    "2026-12-04 09:00",
+    "2026-12-04 13:30",
+    "2026-12-04 19:30"
+  ],
+  "not_ready": [
+    {
+      "run": "2026-12-02-twenty-two-people-in-your-deal",
+      "calendar": "2026-11-28 A",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-02-map-an-account-in-four-boxes",
+      "calendar": "2026-11-28 B",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-02-start-from-a-website",
+      "calendar": "2026-11-28 C",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-03-procurement-now-decides",
+      "calendar": "2026-11-29 A",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-03-decode-job-titles",
+      "calendar": "2026-11-29 B",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-03-found-them-on-linkedin-now-what",
+      "calendar": "2026-11-29 C",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-04-buyers-choose-what-they-can-defend",
+      "calendar": "2026-11-30 A",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-04-reach-a-second-contact-politely",
+      "calendar": "2026-11-30 B",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-04-five-tabs-one-lead",
+      "calendar": "2026-11-30 C",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-05-five-more-weeks-after-they-pick-you",
+      "calendar": "2026-12-01 A",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-05-icp-in-four-questions",
+      "calendar": "2026-12-01 B",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-05-one-channel-isnt-enough",
+      "calendar": "2026-12-01 C",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-06-new-category-bigger-group",
+      "calendar": "2026-12-02 A",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-06-ceo-or-manager-first",
+      "calendar": "2026-12-02 B",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-06-target-one-industry",
+      "calendar": "2026-12-02 C",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-07-ai-sped-up-finding-not-buying",
+      "calendar": "2026-12-03 A",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-07-monday-15-minute-research",
+      "calendar": "2026-12-03 B",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-07-came-across-your-profile",
+      "calendar": "2026-12-03 C",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-08-cmos-write-for-ai-readers",
+      "calendar": "2026-12-04 A",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-08-make-your-profile-buyer-facing",
+      "calendar": "2026-12-04 B",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-08-same-email-forty-times",
+      "calendar": "2026-12-04 C",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-09-is-ai-wrong-about-your-brand",
+      "calendar": "2026-12-05 A",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-09-one-pager-your-champion-can-forward",
+      "calendar": "2026-12-05 B",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-09-the-deal-died-on-day-four",
+      "calendar": "2026-12-05 C",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-10-ai-and-the-cmos-job",
+      "calendar": "2026-12-06 A",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-10-no-case-studies-dont-invent-them",
+      "calendar": "2026-12-06 B",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    },
+    {
+      "run": "2026-12-10-no-linkedin-login-to-find-leads",
+      "calendar": "2026-12-06 C",
+      "reasons": [
+        "package incomplete: reel.mp4 (not rendered); original voice preserved (no voiceover in the render); subtitle file (subtitles not built from the recorded voice yet); caption (missing); hashtags (0 hashtags); cover text (missing); caption claims check (claims-guard has not checked the caption); content audit (content-audit not run on the final package); QA report (video QA not run)",
+        "owner approval required (status incomplete)",
+        "voice not cleared for commercial use: no rendered voiceover file"
+      ]
+    }
+  ],
+  "windows_task": "Disabled"
+}

@@ -285,3 +285,13 @@ test("whisper.cpp: real transcription of synthetic speech gives word timings; th
     assert.ok(out.words.every((w, i) => w.end >= w.start && (i === 0 || w.start >= out.words[i - 1].start - 0.01)));
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
+
+test("sync check matches each cue to its own first word, not an earlier occurrence of a common word", () => {
+  const w = (text, start) => ({ text, start, end: start + 0.2 });
+  const words = [w("Start", 8.3), w("with", 8.6), w("the", 8.9), w("role,", 9.1), w("the", 10.55), w("seniority,", 10.8)];
+  const cues = [{ start: 8.3, end: 10.5, text: "Start with the\nrole," }, { start: 10.55, end: 11.5, text: "the seniority," }];
+  const r = checkCues(cues, { words });
+  assert.equal(r.stats.max_sync_offset_s, 0, "cue 2 is matched to the 'the' at 10.55 s, not 8.9 s");
+  const late = [{ start: 8.3, end: 10.5, text: "Start with the\nrole," }, { start: 11.3, end: 12, text: "the seniority," }];
+  assert.match(checkCues(late, { words }).problems.join(" "), /cue start up to 0\.750 s/);
+});

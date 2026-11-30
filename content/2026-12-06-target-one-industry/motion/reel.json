@@ -1,0 +1,705 @@
+{
+  "$comment": "Week 1 SILENT PREVIEW (2026-12-06-target-one-industry). Pure 2D Canvas engine. Provisional timing (2.3 words/s); re-time to the Dan narration before any final render. No captions (no voice yet).",
+  "template": "creamstack-editorial",
+  "storyboard": "content/2026-12-06-target-one-industry/storyboard.json",
+  "subtitles": null,
+  "from": 0,
+  "duration": 35.88,
+  "theme": {
+    "accent": "#2F7FD8",
+    "accentText": "#0062CC",
+    "named": {
+      "accent": "#2F7FD8",
+      "accentText": "#0062CC"
+    }
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 3.98,
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            3.98,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "lens",
+        "dur": 0.6,
+        "x": 540,
+        "y": 1100
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 90,
+          "y": 132,
+          "w": 360,
+          "t0": -0.33,
+          "dur": 0.4,
+          "fixed": true
+        },
+        {
+          "type": "card",
+          "x": 90,
+          "y": 760,
+          "w": 280,
+          "h": 200,
+          "header": "blue",
+          "dots": false,
+          "t0": -0.6,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 100,
+              "w": 180,
+              "h": 18
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 400,
+          "y": 760,
+          "w": 280,
+          "h": 200,
+          "header": "yellow",
+          "dots": false,
+          "t0": -0.57,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 100,
+              "w": 180,
+              "h": 18
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 710,
+          "y": 760,
+          "w": 280,
+          "h": 200,
+          "header": "pink",
+          "dots": false,
+          "t0": -0.54,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 100,
+              "w": 180,
+              "h": 18
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 90,
+          "y": 990,
+          "w": 280,
+          "h": 200,
+          "header": "blue",
+          "dots": false,
+          "t0": -0.51,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 100,
+              "w": 180,
+              "h": 18
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 400,
+          "y": 990,
+          "w": 280,
+          "h": 200,
+          "header": "yellow",
+          "dots": false,
+          "t0": -0.48,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 100,
+              "w": 180,
+              "h": 18
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 710,
+          "y": 990,
+          "w": 280,
+          "h": 200,
+          "header": "pink",
+          "dots": false,
+          "t0": -0.44999999999999996,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 100,
+              "w": 180,
+              "h": 18
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 90,
+          "y": 1220,
+          "w": 280,
+          "h": 200,
+          "header": "blue",
+          "dots": false,
+          "t0": -0.42,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 100,
+              "w": 180,
+              "h": 18
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 400,
+          "y": 1220,
+          "w": 280,
+          "h": 200,
+          "header": "yellow",
+          "dots": false,
+          "t0": -0.39,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 100,
+              "w": 180,
+              "h": 18
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 710,
+          "y": 1220,
+          "w": 280,
+          "h": 200,
+          "header": "pink",
+          "dots": false,
+          "t0": -0.36,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 100,
+              "w": 180,
+              "h": 18
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 90,
+          "y": 1450,
+          "w": 280,
+          "h": 200,
+          "header": "blue",
+          "dots": false,
+          "t0": -0.32999999999999996,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 100,
+              "w": 180,
+              "h": 18
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 400,
+          "y": 1450,
+          "w": 280,
+          "h": 200,
+          "header": "yellow",
+          "dots": false,
+          "t0": -0.3,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 100,
+              "w": 180,
+              "h": 18
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 710,
+          "y": 1450,
+          "w": 280,
+          "h": 200,
+          "header": "pink",
+          "dots": false,
+          "t0": -0.27,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 100,
+              "w": 180,
+              "h": 18
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "start": 3.98,
+      "end": 11.87,
+      "header": {
+        "left": "// mostly wrong"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            7.89,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "blue"
+      },
+      "components": [
+        {
+          "type": "dots",
+          "x": 540,
+          "y": 1150,
+          "r": 340,
+          "n": 180,
+          "seed": 9,
+          "t0": -0.3,
+          "rk": [
+            [
+              0,
+              340
+            ],
+            [
+              5.9,
+              340
+            ],
+            [
+              6.9,
+              120
+            ]
+          ],
+          "sfx": "draw"
+        },
+        {
+          "type": "label",
+          "text": "Thousands of profiles. Mostly wrong.",
+          "x": 90,
+          "y": 690,
+          "size": 46,
+          "role": "head",
+          "colour": "ink",
+          "t0": 2.42
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "start": 11.87,
+      "end": 23.24,
+      "header": {
+        "left": "// industry"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            11.37,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "yellow"
+      },
+      "components": [
+        {
+          "type": "card",
+          "x": 90,
+          "y": 760,
+          "w": 900,
+          "h": 760,
+          "header": "ink",
+          "dots": true,
+          "t0": -0.1,
+          "dur": 0.45,
+          "lines": [],
+          "title": "People Prompt Search",
+          "titleSize": 40,
+          "titleColour": "#FFFFFF",
+          "titleX": 130
+        },
+        {
+          "type": "tag",
+          "text": "Industry",
+          "x": 140,
+          "y": 900,
+          "size": 44,
+          "fill": "blue",
+          "colour": "ink",
+          "t0": 3.29
+        },
+        {
+          "type": "connector",
+          "from": [
+            400,
+            930
+          ],
+          "to": [
+            480,
+            930
+          ],
+          "t0": 4.16
+        },
+        {
+          "type": "tag",
+          "text": "Seniority",
+          "x": 500,
+          "y": 900,
+          "size": 44,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 5.03
+        },
+        {
+          "type": "tag",
+          "text": "Location",
+          "x": 140,
+          "y": 1020,
+          "size": 44,
+          "fill": "pink",
+          "colour": "ink",
+          "t0": 5.9
+        },
+        {
+          "type": "dots",
+          "x": 540,
+          "y": 1300,
+          "r": 160,
+          "n": 60,
+          "seed": 4,
+          "t0": 0.3,
+          "rk": [
+            [
+              0,
+              160
+            ],
+            [
+              8.95,
+              160
+            ],
+            [
+              9.75,
+              70
+            ]
+          ],
+          "sfx": false
+        },
+        {
+          "type": "label",
+          "text": "Illustrative",
+          "x": 90,
+          "y": 1690,
+          "size": 28,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 0.3,
+          "sfx": false
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "start": 23.24,
+      "end": 28.96,
+      "header": {
+        "left": "// sharper list"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            5.72,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "fade",
+        "dur": 0.5
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "Smaller list. Sharper messages.",
+          "x": 90,
+          "y": 690,
+          "size": 50,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.1
+        },
+        {
+          "type": "card",
+          "x": 90,
+          "y": 820,
+          "w": 420,
+          "h": 140,
+          "header": "blue",
+          "dots": false,
+          "t0": 0.3,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 50,
+              "w": 260,
+              "h": 20
+            }
+          ],
+          "headerH": 0
+        },
+        {
+          "type": "card",
+          "x": 90,
+          "y": 990,
+          "w": 420,
+          "h": 140,
+          "header": "blue",
+          "dots": false,
+          "t0": 0.42,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 50,
+              "w": 260,
+              "h": 20
+            }
+          ],
+          "headerH": 0
+        },
+        {
+          "type": "card",
+          "x": 90,
+          "y": 1160,
+          "w": 420,
+          "h": 140,
+          "header": "blue",
+          "dots": false,
+          "t0": 0.54,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 50,
+              "w": 260,
+              "h": 20
+            }
+          ],
+          "headerH": 0
+        },
+        {
+          "type": "icon",
+          "name": "composer",
+          "x": 780,
+          "y": 1050,
+          "size": 340,
+          "colour": "blue",
+          "t0": 3.29
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "start": 28.96,
+      "end": 35.88,
+      "header": {
+        "left": "// link in profile"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            6.92,
+            1,
+            0,
+            -10
+          ]
+        ]
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 230,
+          "y": 760,
+          "w": 620,
+          "t0": 0.1,
+          "dur": 0.6
+        },
+        {
+          "type": "button",
+          "text": "Save",
+          "x": 540,
+          "y": 1090,
+          "size": 56,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 0.25,
+          "pressAt": 1.3
+        },
+        {
+          "type": "label",
+          "text": "and see the tool from the link in our profile",
+          "x": 540,
+          "y": 1260,
+          "size": 40,
+          "role": "ui",
+          "colour": "ink",
+          "align": "center",
+          "t0": 1.1
+        },
+        {
+          "type": "cursor",
+          "t0": 0.6,
+          "path": [
+            [
+              0.05,
+              820,
+              1480
+            ],
+            [
+              0.7,
+              575,
+              1110
+            ],
+            [
+              3,
+              575,
+              1110
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

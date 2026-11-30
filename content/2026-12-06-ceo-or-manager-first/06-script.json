@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-06-ceo-or-manager-first",
+    "created_at": "2026-11-26T10:40:39.148Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved)."
+    ]
+  },
+  "result": {
+    "title": "CEO or manager first?",
+    "hook_id": "CAL-2026-12-06-B",
+    "target_duration_s": 35,
+    "estimated_duration_s": 32.6,
+    "word_count": 74,
+    "main_message": "For big, strategic purchases, start high. For tools a team uses every day, start with the team lead who owns the problem, then go up together. The right first contact is the person who cares most about the problem.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "Pitching the CEO isn't always a shortcut.",
+        "on_screen_text": "CEO ≠ shortcut",
+        "visual_ref": "2D: An arrow shoots to the top of a ladder and bounces off",
+        "est_seconds": 3.4
+      },
+      {
+        "n": 2,
+        "purpose": "context",
+        "voiceover": "Senior people make the final call. But the people closer to the work feel the problem every day.",
+        "on_screen_text": "Seniors decide · Teams feel the pain",
+        "visual_ref": "2D: Ladder: the top rung labelled 'Decides', a middle rung labelled 'Feels the pain'",
+        "est_seconds": 7.8
+      },
+      {
+        "n": 3,
+        "purpose": "value",
+        "voiceover": "For big, strategic purchases, start high. For tools a team uses every day, start with the team lead who owns the problem, then go up together.",
+        "on_screen_text": "Strategic → start high · Daily tool → start with the team lead",
+        "visual_ref": "2D: Two paths drawn on the ladder",
+        "est_seconds": 11
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "The right first contact is the person who cares most about the problem.",
+        "on_screen_text": "Start with who cares most",
+        "visual_ref": "2D: The middle rung glows",
+        "est_seconds": 5.8
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "Who do you reach first? Tell us in the comments.",
+        "on_screen_text": "Who do you reach first? Comment",
+        "visual_ref": "2D: Comment icon; logo end card",
+        "est_seconds": 4.6
+      }
+    ],
+    "product_integration": "No product mention in the voiceover; Creamstack logo on the end card only (educational Reel).",
+    "benefits": [],
+    "claims": [],
+    "cta": {
+      "text": "Who do you reach first? Tell us in the comments.",
+      "objective": "comments"
+    },
+    "originality_checked": true
+  }
+}

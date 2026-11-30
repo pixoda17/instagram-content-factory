@@ -1,0 +1,24 @@
+# Voice script for content/2026-11-25-shortlist-before-you-arrive. One line per segment; the label picks the voice:
+#   EN = en-GB-RyanNeural, TA = ta-IN-ValluvarNeural
+# EN lines must match the approved storyboard. Tamil lines must be approved by the owner before publishing.
+
+[scene 1]
+EN: By the time a buyer talks to you, they've usually already picked a favourite.
+
+[scene 2]
+EN: New research from 6sense: on an average ten-month journey, buyers don't contact sellers until month six.
+
+[scene 3]
+EN: That early favourite wins 82% of deals. And 92% of winners were on the day-one shortlist.
+
+[scene 4]
+EN: So outreach isn't where their search starts. It's where you're tested.
+
+[scene 5]
+EN: Reach the right people early, with messages built on what they've shared.
+
+[scene 6]
+EN: Creamstack helps you find decision-makers and write first lines from their recent posts.
+
+[scene 7]
+EN: Save this for your next campaign.

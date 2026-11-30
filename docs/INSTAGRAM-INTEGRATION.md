@@ -10,7 +10,27 @@ Design and limitations: [BLUEPRINT.md §9](BLUEPRINT.md#9-zero-budget-limitation
   exist yet).
 - Publishing today means you upload the approved package yourself.
 
-## Phase 6 plan
+## Update 2026-11-27: scheduled publisher built (not live)
+
+The owner approved the plan (`docs/plans/2026-11-27-auto-publisher-plan.md`). Built:
+- `tools/publish/` (publisher, eligibility, ledger, Meta client and a fake Graph API for tests);
+- `config/campaign-2026-12.json`;
+- a commercial-voice gate in `check-package`;
+- `tests/publish.test.mjs`.
+
+Operating guide: [PUBLISHER-RUNBOOK.md](PUBLISHER-RUNBOOK.md).
+
+Meta docs read on 2026-11-27 show API v27.0. Login path: **Facebook Login for Business**, because resumable upload of a local file is "Only for apps that have implemented Facebook Login for Business".
+
+Still off:
+- `live_enabled` is false;
+- campaign `dry_run` is true;
+- there is no token;
+- no Reel is eligible yet.
+
+Still to verify: the media-insights metric names.
+
+## Phase 6 plan (original)
 
 1. Re-read the current official Meta documentation for the Instagram Platform. Record the date and version
    used, and verify:

@@ -1,0 +1,516 @@
+{
+  "$comment": "Week 1 SILENT PREVIEW (2026-12-06-new-category-bigger-group). Pure 2D Canvas engine. Provisional timing (2.3 words/s); re-time to the Dan narration before any final render. No captions (no voice yet).",
+  "template": "creamstack-editorial",
+  "storyboard": "content/2026-12-06-new-category-bigger-group/storyboard.json",
+  "subtitles": null,
+  "from": 0,
+  "duration": 38.04,
+  "theme": {
+    "accent": "#2F7FD8",
+    "accentText": "#0062CC",
+    "named": {
+      "accent": "#2F7FD8",
+      "accentText": "#0062CC"
+    }
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 6.15,
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            6.15,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "lens",
+        "dur": 0.6,
+        "x": 540,
+        "y": 1100
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 90,
+          "y": 132,
+          "w": 360,
+          "t0": -0.33,
+          "dur": 0.4,
+          "fixed": true
+        },
+        {
+          "type": "icon",
+          "name": "table",
+          "x": 540,
+          "y": 1100,
+          "size": 520,
+          "colour": "blue",
+          "t0": -0.5,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 300,
+          "y": 1450,
+          "size": 110,
+          "colour": "yellow",
+          "t0": 1.99
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 540,
+          "y": 1450,
+          "size": 110,
+          "colour": "yellow",
+          "t0": 2.14
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 780,
+          "y": 1450,
+          "size": 110,
+          "colour": "yellow",
+          "t0": 2.29
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "start": 6.15,
+      "end": 18.82,
+      "header": {
+        "left": "// 6sense 2026"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            12.67,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "blue"
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "8.4 → 10.9 people",
+          "x": 90,
+          "y": 780,
+          "size": 52,
+          "role": "head",
+          "colour": "ink",
+          "t0": 6.77
+        },
+        {
+          "type": "label",
+          "text": "8.2 → 11.3 months",
+          "x": 90,
+          "y": 860,
+          "size": 52,
+          "role": "head",
+          "colour": "accentText",
+          "t0": 10.25
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 150,
+          "y": 1080,
+          "size": 90,
+          "colour": "blue",
+          "t0": 6.77,
+          "sfx": "pop"
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 260,
+          "y": 1080,
+          "size": 90,
+          "colour": "blue",
+          "t0": 6.829999999999999,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 370,
+          "y": 1080,
+          "size": 90,
+          "colour": "blue",
+          "t0": 6.89,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 480,
+          "y": 1080,
+          "size": 90,
+          "colour": "blue",
+          "t0": 6.949999999999999,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 590,
+          "y": 1080,
+          "size": 90,
+          "colour": "blue",
+          "t0": 7.01,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 700,
+          "y": 1080,
+          "size": 90,
+          "colour": "blue",
+          "t0": 7.069999999999999,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 810,
+          "y": 1080,
+          "size": 90,
+          "colour": "blue",
+          "t0": 7.13,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 920,
+          "y": 1080,
+          "size": 90,
+          "colour": "blue",
+          "t0": 7.1899999999999995,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 260,
+          "y": 1220,
+          "size": 90,
+          "colour": "yellow",
+          "t0": 8.08,
+          "sfx": "pop"
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 370,
+          "y": 1220,
+          "size": 90,
+          "colour": "yellow",
+          "t0": 8.23,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 480,
+          "y": 1220,
+          "size": 90,
+          "colour": "yellow",
+          "t0": 8.38,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "calendar",
+          "x": 860,
+          "y": 1400,
+          "size": 140,
+          "colour": "accent",
+          "t0": 10.68
+        },
+        {
+          "type": "label",
+          "text": "Source: 6sense 2026 B2B Buyer Experience Report",
+          "x": 90,
+          "y": 1690,
+          "size": 28,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 0.4,
+          "sfx": false
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "start": 18.82,
+      "end": 26.28,
+      "header": {
+        "left": "// first: why this category?"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            7.46,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "yellow"
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "First: why this category?",
+          "x": 90,
+          "y": 690,
+          "size": 50,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.1
+        },
+        {
+          "type": "icon",
+          "name": "gate",
+          "x": 540,
+          "y": 1080,
+          "size": 340,
+          "colour": "accent",
+          "t0": 4.6
+        },
+        {
+          "type": "card",
+          "x": 150,
+          "y": 1350,
+          "w": 300,
+          "h": 200,
+          "header": "blue",
+          "dots": true,
+          "t0": 6.34,
+          "dur": 0.45,
+          "lines": []
+        },
+        {
+          "type": "card",
+          "x": 630,
+          "y": 1350,
+          "w": 300,
+          "h": 200,
+          "header": "yellow",
+          "dots": true,
+          "t0": 6.49,
+          "dur": 0.45,
+          "lines": []
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "start": 26.28,
+      "end": 33.3,
+      "header": {
+        "left": "// one sentence"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            7.02,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "fade",
+        "dur": 0.5
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "One sentence: what it costs them today",
+          "x": 90,
+          "y": 690,
+          "size": 44,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.1
+        },
+        {
+          "type": "icon",
+          "name": "table",
+          "x": 540,
+          "y": 1120,
+          "size": 420,
+          "colour": "blue",
+          "t0": -0.1,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 390,
+          "y": 1380,
+          "w": 300,
+          "h": 120,
+          "header": "ink",
+          "dots": true,
+          "t0": 3.73,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 70,
+              "w": 220,
+              "h": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "start": 33.3,
+      "end": 38.04,
+      "header": {
+        "left": "// follow for more"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            4.74,
+            1,
+            0,
+            -10
+          ]
+        ]
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 230,
+          "y": 760,
+          "w": 620,
+          "t0": 0.1,
+          "dur": 0.6
+        },
+        {
+          "type": "button",
+          "text": "Follow",
+          "x": 540,
+          "y": 1090,
+          "size": 56,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 0.25,
+          "pressAt": 1.3
+        },
+        {
+          "type": "label",
+          "text": "for more buyer research, explained simply",
+          "x": 540,
+          "y": 1260,
+          "size": 40,
+          "role": "ui",
+          "colour": "ink",
+          "align": "center",
+          "t0": 1.1
+        },
+        {
+          "type": "cursor",
+          "t0": 0.6,
+          "path": [
+            [
+              0.05,
+              820,
+              1480
+            ],
+            [
+              0.7,
+              575,
+              1110
+            ],
+            [
+              3,
+              575,
+              1110
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

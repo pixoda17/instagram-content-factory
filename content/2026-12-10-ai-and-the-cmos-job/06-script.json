@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-10-ai-and-the-cmos-job",
+    "created_at": "2026-11-27T05:02:19.658Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved).",
+      "Third-party statistic (verified): Gartner survey of 282 senior executives (Sep-Oct 2026), press release Nov 19, 2026: 91% of C-level executives expect AI to perform at least one-quarter of CMO responsibilities within two years; 20% expect AI to perform as much as 50% to 74%. Source line shown on screen."
+    ]
+  },
+  "result": {
+    "title": "AI and the CMO's job",
+    "hook_id": "CAL-2026-12-10-A",
+    "target_duration_s": 35,
+    "estimated_duration_s": 40.2,
+    "word_count": 93,
+    "main_message": "So the job shifts to judgment: choosing the right problems, checking what AI produces, and owning the result.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "91% of executives expect AI to do at least a quarter of the CMO's job within two years.",
+        "on_screen_text": "91% expect AI to do 25% of the CMO's job",
+        "visual_ref": "2D: Job card splits; a quarter slides to an 'AI' side",
+        "est_seconds": 7.8
+      },
+      {
+        "n": 2,
+        "purpose": "proof",
+        "voiceover": "That's from a Gartner survey of 282 senior executives in September and October. One in five expect AI to take on 50 to 74%.",
+        "on_screen_text": "282 executives · 1 in 5 expect 50-74%",
+        "visual_ref": "2D: Bar ranges; source line: Gartner, Nov 19, 2026",
+        "est_seconds": 10.2
+      },
+      {
+        "n": 3,
+        "purpose": "context",
+        "voiceover": "But as Gartner's analyst put it, AI will always have an answer, and the CMO is still accountable for the outcome.",
+        "on_screen_text": "AI has an answer. The CMO owns the outcome.",
+        "visual_ref": "2D: Answer bubble vs a person card holding a check",
+        "est_seconds": 9
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "So the job shifts to judgment: choosing the right problems, checking what AI produces, and owning the result.",
+        "on_screen_text": "Choose · Check · Own",
+        "visual_ref": "2D: Three chips stack on the 'Human' side",
+        "est_seconds": 7.8
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "Comment: which part of your job would you hand to AI first?",
+        "on_screen_text": "What would you hand to AI first? Comment",
+        "visual_ref": "2D: Comment icon; logo end card",
+        "est_seconds": 5.4
+      }
+    ],
+    "product_integration": "No product mention in the voiceover; Creamstack logo on the end card only (educational Reel).",
+    "benefits": [],
+    "claims": [],
+    "cta": {
+      "text": "Comment: which part of your job would you hand to AI first?",
+      "objective": "comments"
+    },
+    "originality_checked": true
+  }
+}

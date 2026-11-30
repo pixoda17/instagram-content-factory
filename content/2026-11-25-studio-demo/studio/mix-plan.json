@@ -1,0 +1,104 @@
+{
+  "mix": "D:\\project\\instagram-content-factory\\content\\2026-11-25-studio-demo\\studio\\mix.wav",
+  "voice": "D:\\project\\instagram-content-factory\\content\\2026-11-25-studio-demo\\assets\\voice-ai.wav",
+  "music": "D:\\project\\instagram-content-factory\\content\\2026-11-25-studio-demo\\assets\\sound\\music-bed.wav",
+  "duration_s": 23.66,
+  "events": [
+    {
+      "t": 0.05,
+      "kind": "pop"
+    },
+    {
+      "t": 0.27,
+      "kind": "pop"
+    },
+    {
+      "t": 0.49,
+      "kind": "pop"
+    },
+    {
+      "t": 2.68,
+      "kind": "whoosh"
+    },
+    {
+      "t": 3.13,
+      "kind": "reveal"
+    },
+    {
+      "t": 3.48,
+      "kind": "pop"
+    },
+    {
+      "t": 6.117,
+      "kind": "swing"
+    },
+    {
+      "t": 9.97,
+      "kind": "whoosh"
+    },
+    {
+      "t": 9.97,
+      "kind": "pop"
+    },
+    {
+      "t": 10.27,
+      "kind": "draw"
+    },
+    {
+      "t": 10.42,
+      "kind": "pop"
+    },
+    {
+      "t": 10.87,
+      "kind": "pop"
+    },
+    {
+      "t": 13.26,
+      "kind": "whoosh"
+    },
+    {
+      "t": 13.41,
+      "kind": "slam"
+    },
+    {
+      "t": 14.333,
+      "kind": "pop"
+    },
+    {
+      "t": 14.683,
+      "kind": "pop"
+    },
+    {
+      "t": 16.2,
+      "kind": "whoosh"
+    },
+    {
+      "t": 18.934,
+      "kind": "tick"
+    },
+    {
+      "t": 19.284,
+      "kind": "tick"
+    },
+    {
+      "t": 20.68,
+      "kind": "reveal"
+    },
+    {
+      "t": 20.78,
+      "kind": "whoosh"
+    },
+    {
+      "t": 21.141,
+      "kind": "click"
+    }
+  ],
+  "loudness_lufs": -14.3,
+  "true_peak_dbfs": -1.5,
+  "checks": {
+    "loudness": "pass",
+    "true_peak": "pass"
+  },
+  "sfx_source": "templates/sound/sfx (synthesised in this project)",
+  "music_source": "original bed from tools/sound-design.mjs"
+}

@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "skill": "reel-builder",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-08-make-your-profile-buyer-facing",
+    "created_at": "2026-11-27T05:07:35.215Z",
+    "status": "partial",
+    "inputs_used": [
+      "content/2026-12-08-make-your-profile-buyer-facing/06-script.json (approved, hash checked)",
+      "memory/brand/marketing-guidelines.md",
+      "templates/video/creamstack-editorial.json",
+      "tools/motion (2D engine components)"
+    ],
+    "missing_inputs": [
+      "ElevenLabs voiceover under a paid plan with commercial rights (Dan, approved sample delivery)"
+    ],
+    "warnings": [
+      "Provisional timing at 2.3 words/s (approved Dan sample pace); scenes are re-timed to the real narration before render.",
+      "Animation-first: no footage, no screen recordings, no 3D."
+    ]
+  },
+  "result": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "total_duration_s": 35,
+    "audio": {
+      "voiceover": {
+        "mode": "tts"
+      },
+      "music": {
+        "note": "Original in-project music bed (tools/sound-design.mjs), ducked under the voice"
+      },
+      "ducking": true
+    },
+    "scenes": [
+      {
+        "n": 1,
+        "beat_ref": 1,
+        "duration_s": 5.28,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "A message card",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Warm paper with subtle grain",
+        "action": "A message card; a magnifier moves to a profile card (placeholder)",
+        "text_overlay": {
+          "text": "They check your profile first",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "They'll check your profile before they reply. What will they see?",
+        "transition_out": "slide_up",
+        "sfx": "whoosh in, soft slam on the key word"
+      },
+      {
+        "n": 2,
+        "beat_ref": 2,
+        "duration_s": 7.46,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Profile card with stacked job-title bars greyed out",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Warm paper with subtle grain",
+        "action": "Profile card with stacked job-title bars greyed out",
+        "text_overlay": {
+          "text": "Reads like a CV",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Most sales profiles read like a CV: past jobs, old titles, and nothing about the buyer.",
+        "transition_out": "slide_left",
+        "sfx": "soft pops"
+      },
+      {
+        "n": 3,
+        "beat_ref": 3,
+        "duration_s": 9.63,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Headline and About sections redraw, each gets a check",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Warm paper with subtle grain",
+        "action": "Headline and About sections redraw, each gets a check",
+        "text_overlay": {
+          "text": "Headline: who you help · About: the problem you solve",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Start with a headline that says who you help and how. Then an About section that names the problem you solve.",
+        "transition_out": "whip",
+        "sfx": "pop per chip / card"
+      },
+      {
+        "n": 4,
+        "beat_ref": 4,
+        "duration_s": 7.89,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "A post card slides into the profile with a chart icon",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Warm paper with subtle grain",
+        "action": "A post card slides into the profile with a chart icon",
+        "text_overlay": {
+          "text": "One useful recent post",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Add one recent post that's genuinely useful. It shows you know the field, not just the pitch.",
+        "transition_out": "crossfade",
+        "sfx": "pop per chip / card"
+      },
+      {
+        "n": 5,
+        "beat_ref": 5,
+        "duration_s": 4.74,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Save icon",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "zoom_out",
+        "background": "Warm paper with subtle grain",
+        "action": "Save icon; logo end card",
+        "text_overlay": {
+          "text": "Save · Update your headline",
+          "position": "center",
+          "style": "handwritten-feel draw-on lines, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Save this, and update your headline today.",
+        "transition_out": "none",
+        "sfx": "click on Save / Follow, brand reveal"
+      }
+    ],
+    "shots_to_film": [],
+    "ai_generated_footage": false
+  }
+}

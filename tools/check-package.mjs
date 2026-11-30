@@ -7,7 +7,7 @@
 // Status: incomplete (exit 1) → ready_for_approval (exit 0) → approved (exit 0) / approval_invalidated (exit 1).
 // --write saves deliverables.json and deliverables.md in the package.
 import { createHash } from "node:crypto";
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join, resolve, relative, sep } from "node:path";
 import { pathToFileURL } from "node:url";
 import { PROJECT_ROOT, readJson, createAjv, validateData } from "./lib/schemas.mjs";
@@ -34,6 +34,50 @@ export function approvalHashes(pkg, variant) {
   };
 }
 
+// Final reports of the animation renderers (tools/motion → reel-motion-report.json, studio/ → reel-studio-report.json),
+// normalised to the fields checked below. Only final-mode reports count; captions are drawn by the renderer from the
+// voice-aligned subtitles.json (no .ass burn-in), so that file is the one recorded.
+export function animationReport(pkg, load) {
+  for (const f of ["output/reel-studio-report.json", "output/reel-motion-report.json"]) {
+    const r = load(f);
+    if (!r || r.mode !== "final" || !r.output_sha256) continue;
+    return {
+      kind: "reel", source_report: f, placeholders: [], output_sha256: r.output_sha256, total_duration_s: r.duration_s,
+      template: r.composition ? `studio ${r.composition}` : `motion ${r.template ?? r.spec ?? ""}`.trim(),
+      voiceover: r.voice ? { file: r.voice.file, sha256: r.voice.sha256, unchanged: true } : null,
+      subtitles: r.captions ? { source: r.captions.source, file: r.captions.subtitles } : null,
+    };
+  }
+  return null;
+}
+
+/**
+ * Commercial-licence and voice-identity check for publishing (does not change the package status).
+ * Passes only when the rendered voice file has an ElevenLabs record (assets/voice-elevenlabs*.json) for the
+ * required voice, generated on a PAID plan tier and flagged commercial_licence=true, with a matching file hash.
+ * Free-plan or test takes never pass.
+ */
+export function commercialVoice(pkgDir, report, required = { provider: "ElevenLabs", voice_id: "XA3P1cj7XJexe6Zq0ATX" }) {
+  const pkg = resolve(pkgDir);
+  const vo = report?.voiceover;
+  if (!vo?.file || !existsSync(join(PROJECT_ROOT, vo.file))) return { ok: false, detail: "no rendered voiceover file" };
+  const voiceSha = fileSha(join(PROJECT_ROOT, vo.file));
+  const dir = join(pkg, "assets");
+  const records = existsSync(dir) ? readdirSync(dir).filter((f) => /^voice-elevenlabs.*\.json$/.test(f)).map((f) => ({ f, r: readJson(join(dir, f)) })) : [];
+  const fileName = vo.file.split(/[\\/]/).pop();
+  const rec = records.find(({ r }) => r.file === fileName || r.files?.wav === voiceSha || r.sha256 === voiceSha);
+  if (!rec) return { ok: false, detail: `no ElevenLabs voice record for ${fileName}` };
+  const r = rec.r, problems = [];
+  if (!String(r.provider ?? "").startsWith(required.provider)) problems.push(`provider is ${r.provider ?? "unknown"}`);
+  if (r.voice_id !== required.voice_id) problems.push(`voice ${r.voice_id ?? "unknown"} is not the locked voice`);
+  if (!r.plan_tier || r.plan_tier === "free") problems.push(`plan tier ${r.plan_tier ?? "not recorded"} (a paid plan is required)`);
+  if (r.commercial_licence !== true) problems.push("commercial licence not confirmed");
+  if (/TEST/i.test(String(r.status ?? "")) || /TEST/.test(fileName)) problems.push("marked as test audio");
+  const recordedSha = r.sha256 ?? r.files?.wav;
+  if (recordedSha && recordedSha !== voiceSha) problems.push("voice file changed since the record was written");
+  return problems.length ? { ok: false, detail: problems.join("; "), record: `assets/${rec.f}` } : { ok: true, detail: `${r.voice_name ?? r.voice_id}, ${r.plan_tier} plan, commercial licence confirmed`, record: `assets/${rec.f}` };
+}
+
 export function checkPackage(pkgDir) {
   const pkg = resolve(pkgDir);
   const ajv = createAjv();
@@ -49,7 +93,7 @@ export function checkPackage(pkgDir) {
 
   // 1. Final video.
   const reel = join(pkg, "output", "reel.mp4");
-  const report = load("output/reel-render-report.json");
+  const report = load("output/reel-render-report.json") ?? animationReport(pkg, load);
   const reelOk = existsSync(reel) && report?.kind === "reel" && !report.placeholders?.length && report.output_sha256 === fileSha(reel);
   item("reel.mp4", reelOk, !existsSync(reel) ? (existsSync(join(pkg, "output", "animatic.mp4")) ? "only an animatic (timing preview) exists" : "not rendered")
     : !reelOk ? "render report missing or does not match the file" : `${report.total_duration_s} s, template ${report.template}`, existsSync(reel) ? rel(reel) : null);
@@ -65,7 +109,7 @@ export function checkPackage(pkgDir) {
   if (!existsSync(srt) || !meta) item("subtitle file", false, "subtitles not built from the recorded voice yet");
   else {
     const r = checkSubtitles(srt, { metaFile: join(pkg, "subtitles", "subtitles.json"), video: existsSync(reel) ? reel : null });
-    const burned = report?.subtitles?.source === "voice-aligned" && report.subtitles.file === rel(join(pkg, "subtitles", "subtitles.ass"));
+    const burned = report?.subtitles?.source === "voice-aligned" && [rel(join(pkg, "subtitles", "subtitles.ass")), rel(join(pkg, "subtitles", "subtitles.json"))].includes(report.subtitles.file);
     const voiceMatch = !vo || meta.voice_sha256 === vo.sha256;
     item("subtitle file", r.result !== "fail" && burned && voiceMatch,
       r.result === "fail" ? r.problems.filter((p) => p.startsWith("fail")).join("; ") : !burned ? "the video was not rendered with these voice-synced subtitles" : !voiceMatch ? "subtitles were built from a different recording" : `${r.stats.cues} cues, ${r.result}${r.stats.max_sync_offset_s !== null ? `, max sync offset ${r.stats.max_sync_offset_s.toFixed(3)} s` : ""}`, rel(srt));
@@ -119,7 +163,8 @@ export function checkPackage(pkgDir) {
     else approval = { status: decision === "changes_requested" ? "changes_requested" : decision === "rejected" ? "rejected" : "unknown", note: "see approval.md" };
   }
   const status = !productionComplete ? "incomplete" : approval.status === "approved" ? "approved" : approval.status === "approval_invalidated" ? "approval_invalidated" : "ready_for_approval";
-  return { package: rel(pkg), status, production_complete: productionComplete, items, approval, checked_at: new Date().toISOString() };
+  const commercial_voice = commercialVoice(pkg, report);
+  return { package: rel(pkg), status, production_complete: productionComplete, items, approval, commercial_voice, checked_at: new Date().toISOString() };
 }
 
 export function toMarkdown(r) {
@@ -150,6 +195,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     console.log(`${r.status.toUpperCase()} — ${r.package}`);
     for (const i of r.items) console.log(`  ${i.status === "pass" ? "PASS" : "FAIL"}  ${i.name.padEnd(26)} ${i.detail}`);
     console.log(`  approval: ${r.approval.status}`);
+    console.log(`  commercial voice (publishing): ${r.commercial_voice.ok ? "PASS" : "FAIL"} ${r.commercial_voice.detail}`);
     process.exit(["ready_for_approval", "approved"].includes(r.status) ? 0 : 1);
   } catch (e) {
     console.error(`ERROR: ${e.message}`);

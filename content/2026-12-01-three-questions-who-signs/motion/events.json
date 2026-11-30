@@ -1,0 +1,135 @@
+{
+  "mode": "events",
+  "spec": "content/2026-12-01-three-questions-who-signs/motion/reel.json",
+  "duration_s": 30.3,
+  "frames": 909,
+  "events": [
+    {
+      "t": -0.33,
+      "kind": "reveal",
+      "scene": 1,
+      "component": "logo"
+    },
+    {
+      "t": 2.24,
+      "kind": "pop",
+      "scene": 1,
+      "component": "card"
+    },
+    {
+      "t": 4.48,
+      "kind": "whoosh",
+      "scene": 1,
+      "component": "transition:lens"
+    },
+    {
+      "t": 5.08,
+      "kind": "pop",
+      "scene": 2,
+      "component": "card"
+    },
+    {
+      "t": 5.23,
+      "kind": "pop",
+      "scene": 2,
+      "component": "card"
+    },
+    {
+      "t": 5.38,
+      "kind": "pop",
+      "scene": 2,
+      "component": "card"
+    },
+    {
+      "t": 8.11,
+      "kind": "slam",
+      "scene": 2,
+      "component": "bigText"
+    },
+    {
+      "t": 8.26,
+      "kind": "slam",
+      "scene": 2,
+      "component": "bigText"
+    },
+    {
+      "t": 8.41,
+      "kind": "slam",
+      "scene": 2,
+      "component": "bigText"
+    },
+    {
+      "t": 9.87,
+      "kind": "whoosh",
+      "scene": 2,
+      "component": "transition:wipe"
+    },
+    {
+      "t": 10.29,
+      "kind": "slam",
+      "scene": 3,
+      "component": "bigText"
+    },
+    {
+      "t": 10.29,
+      "kind": "pop",
+      "scene": 3,
+      "component": "tag"
+    },
+    {
+      "t": 12.56,
+      "kind": "slam",
+      "scene": 3,
+      "component": "bigText"
+    },
+    {
+      "t": 12.56,
+      "kind": "pop",
+      "scene": 3,
+      "component": "tag"
+    },
+    {
+      "t": 13.47,
+      "kind": "slam",
+      "scene": 3,
+      "component": "bigText"
+    },
+    {
+      "t": 13.47,
+      "kind": "pop",
+      "scene": 3,
+      "component": "tag"
+    },
+    {
+      "t": 14.06,
+      "kind": "whoosh",
+      "scene": 3,
+      "component": "transition:wipe"
+    },
+    {
+      "t": 26.42,
+      "kind": "whoosh",
+      "scene": 4,
+      "component": "transition:fade"
+    },
+    {
+      "t": 26.77,
+      "kind": "reveal",
+      "scene": 5,
+      "component": "logo"
+    },
+    {
+      "t": 26.92,
+      "kind": "pop",
+      "scene": 5,
+      "component": "button"
+    },
+    {
+      "t": 27.97,
+      "kind": "click",
+      "scene": 5,
+      "component": "button"
+    }
+  ],
+  "computed_at": "2026-11-27T09:07:12.416Z"
+}

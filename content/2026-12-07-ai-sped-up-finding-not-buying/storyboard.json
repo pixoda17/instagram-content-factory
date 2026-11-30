@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "skill": "reel-builder",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-07-ai-sped-up-finding-not-buying",
+    "created_at": "2026-11-26T11:05:48.820Z",
+    "status": "partial",
+    "inputs_used": [
+      "content/2026-12-07-ai-sped-up-finding-not-buying/06-script.json (approved, hash checked)",
+      "memory/brand/marketing-guidelines.md",
+      "templates/video/creamstack-editorial.json",
+      "tools/motion (2D engine components)"
+    ],
+    "missing_inputs": [
+      "ElevenLabs voiceover under a paid plan with commercial rights (Dan, approved sample delivery)"
+    ],
+    "warnings": [
+      "Provisional timing at 2.3 words/s (approved Dan sample pace); scenes are re-timed to the real narration before render.",
+      "Animation-first: no footage, no screen recordings, no 3D."
+    ]
+  },
+  "result": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "total_duration_s": 35.02,
+    "audio": {
+      "voiceover": {
+        "mode": "tts"
+      },
+      "music": {
+        "note": "Original in-project music bed (tools/sound-design.mjs), ducked under the voice"
+      },
+      "ducking": true
+    },
+    "scenes": [
+      {
+        "n": 1,
+        "beat_ref": 1,
+        "duration_s": 4.85,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Two progress bars: 'Find' races to full, 'Decide' crawls",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Two progress bars: 'Find' races to full, 'Decide' crawls",
+        "text_overlay": {
+          "text": "Finding: faster. Buying: not really.",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "AI made finding software faster. Buying it? Not so much.",
+        "transition_out": "zoom",
+        "sfx": "whoosh in, soft slam on the key word"
+      },
+      {
+        "n": 2,
+        "beat_ref": 2,
+        "duration_s": 9.2,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Journey timeline where the 'Evaluate' segment stretches",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Journey timeline where the 'Evaluate' segment stretches; kinetic 40%; source line: G2 2026 Buyer Behavior Report",
+        "text_overlay": {
+          "text": "Evaluation: longest stage for 40% of buyers · Source: G2 2026 Buyer Behavior Report",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "G2's 2026 buyer report found that evaluation is now the longest stage of the buying journey for 40% of buyers.",
+        "transition_out": "whip",
+        "sfx": "pop on the numeral, ticks while it counts"
+      },
+      {
+        "n": 3,
+        "beat_ref": 3,
+        "duration_s": 5.72,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Quote card with attribution",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Quote card with attribution",
+        "text_overlay": {
+          "text": "\"AI compressed discovery, not decision-making\" (G2)",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "As G2 puts it, AI compressed discovery, but it didn't compress decision-making.",
+        "transition_out": "slide_left",
+        "sfx": "soft pops"
+      },
+      {
+        "n": 4,
+        "beat_ref": 4,
+        "duration_s": 9.2,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Three cards slide onto the 'Evaluate' segment",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Three cards slide onto the 'Evaluate' segment",
+        "text_overlay": {
+          "text": "Comparisons · Pricing · Hard answers",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "So help buyers evaluate you, not just find you: clear comparisons, clear pricing, and honest answers to the hard questions.",
+        "transition_out": "crossfade",
+        "sfx": "pop per chip / card"
+      },
+      {
+        "n": 5,
+        "beat_ref": 5,
+        "duration_s": 6.05,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Save icon",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "zoom_out",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Save icon; logo end card",
+        "text_overlay": {
+          "text": "Save & check your site",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Save this, and check your website for those three things.",
+        "transition_out": "none",
+        "sfx": "click on Save / Follow, brand reveal"
+      }
+    ],
+    "shots_to_film": [],
+    "ai_generated_footage": false
+  }
+}

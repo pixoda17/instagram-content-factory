@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "skill": "claims-guard",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-25-cfo-undoes-the-yes",
+    "created_at": "2026-11-25T16:10:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-25-cfo-undoes-the-yes/06-script.json",
+      "memory/products/creamstack.md",
+      "shared/rules/claims-policy.md",
+      "G2 2026 Buyer Behavior Report (survey of 1,038 B2B decision-makers, June 2026): https://sell.g2.com/2026-buyer-behavior-report"
+    ],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "target": "content/2026-11-25-cfo-undoes-the-yes/06-script.json",
+    "product_slug": "creamstack",
+    "verdict": "pass",
+    "claims": [
+      {
+        "text": "Your deal got a yes. Then the CFO said no.",
+        "location": "beat 1",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Illustrative scenario matching the G2 finding; no number"
+      },
+      {
+        "text": "G2 surveyed over a thousand B2B buyers this year",
+        "location": "beat 2",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "G2 methodology: 1,038 B2B decision-makers, fielded June 2026. G2 2026 Buyer Behavior Report (survey of 1,038 B2B decision-makers, June 2026): https://sell.g2.com/2026-buyer-behavior-report"
+      },
+      {
+        "text": "49% said their CFO reversed a deal the team had already approved",
+        "location": "beat 2",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "G2 report: '49% say their CFO reversed a deal the buying team had already approved in the last 12 months'. Share of buyers, as worded."
+      },
+      {
+        "text": "finance now joins far more decisions: up from 31% to 46% in a single year",
+        "location": "beat 3",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "G2 report: 'Finance involvement jumped from 31% to 46% in a single year'"
+      },
+      {
+        "text": "So your champion's yes isn't the finish line.",
+        "location": "beat 4",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Interpretation of the cited findings; no number"
+      },
+      {
+        "text": "Reach the people who sign off early, and give finance its own reason to agree: cost, risk, payback.",
+        "location": "beat 5",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Advice; no claim"
+      },
+      {
+        "text": "Creamstack helps you find decision-makers by seniority",
+        "location": "beat 6",
+        "fact_ids": [
+          "F-CS-003"
+        ],
+        "verdict": "supported",
+        "reason": "People Prompt Search with seniority filters"
+      },
+      {
+        "text": "then reach them on LinkedIn and email",
+        "location": "beat 6",
+        "fact_ids": [
+          "F-CS-002",
+          "F-CS-007"
+        ],
+        "verdict": "supported",
+        "reason": "LinkedIn and email outreach; multichannel sequences"
+      },
+      {
+        "text": "Save this before your next deal reaches finance.",
+        "location": "beat 7",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "CTA"
+      }
+    ]
+  }
+}

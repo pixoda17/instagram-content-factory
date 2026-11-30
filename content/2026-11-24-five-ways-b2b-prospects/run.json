@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "skill": "content-factory",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-24-five-ways-b2b-prospects",
+    "created_at": "2026-11-24T06:08:40.164Z",
+    "status": "ok",
+    "inputs_used": [
+      "owner brief 2026-11-24: 5 ways to find better B2B prospects (approved 7-part structure)",
+      "docs/creative-direction/",
+      "memory/products/creamstack.md",
+      "config/factory.config.json"
+    ],
+    "missing_inputs": [
+      "Owner approval of the final Reel",
+      "Caption package (S10) after approval of the video"
+    ],
+    "warnings": [
+      "New, independent Reel; nothing from Reel V2 reused.",
+      "Visual identity: Creamstack blue primary accent, pink/yellow secondary (owner brief 2026-11-24).",
+      "No product claims in narration; brand sign-off only.",
+      "Production voice en-GB-RyanNeural chosen by the owner 2026-11-24 (AI voice; edge-tts commercial terms are the owner's decision)."
+    ]
+  },
+  "result": {
+    "workflow": "full",
+    "product_slug": "creamstack",
+    "package_dir": "content/2026-11-24-five-ways-b2b-prospects",
+    "stages": [
+      {
+        "id": "S1",
+        "name": "Product knowledge",
+        "required": true,
+        "status": "passed",
+        "skills": [
+          "product-intelligence"
+        ],
+        "output_files": [
+          "memory/products/creamstack.md"
+        ],
+        "validated": true,
+        "notes": "Verified facts available; none needed in the narration"
+      },
+      {
+        "id": "S5",
+        "name": "Hook generation",
+        "required": true,
+        "status": "passed",
+        "skills": [
+          "viral-hook-writer"
+        ],
+        "output_files": [
+          "content/2026-11-24-five-ways-b2b-prospects/06-script.json"
+        ],
+        "validated": true,
+        "notes": "Hook supplied by the owner"
+      },
+      {
+        "id": "S6",
+        "name": "Script writing",
+        "required": true,
+        "status": "passed",
+        "skills": [
+          "reel-scripter",
+          "claims-guard"
+        ],
+        "output_files": [
+          "content/2026-11-24-five-ways-b2b-prospects/06-script.json",
+          "content/2026-11-24-five-ways-b2b-prospects/06b-humanized.json",
+          "content/2026-11-24-five-ways-b2b-prospects/06c-claims.json",
+          "content/2026-11-24-five-ways-b2b-prospects/script.md"
+        ],
+        "validated": true,
+        "notes": "Script, humanizer pass, claims check (pass)"
+      },
+      {
+        "id": "S7",
+        "name": "Storyboard",
+        "required": true,
+        "status": "passed",
+        "skills": [
+          "reel-builder"
+        ],
+        "output_files": [
+          "content/2026-11-24-five-ways-b2b-prospects/storyboard.json",
+          "content/2026-11-24-five-ways-b2b-prospects/storyboard.md"
+        ],
+        "validated": true,
+        "notes": "Owner approved script + storyboard 2026-11-24 ('Approve, produce it')"
+      },
+      {
+        "id": "S8",
+        "name": "Video production",
+        "required": true,
+        "status": "passed",
+        "skills": [
+          "creamstack-ai-voice"
+        ],
+        "output_files": [
+          "content/2026-11-24-five-ways-b2b-prospects/output/reel.mp4",
+          "content/2026-11-24-five-ways-b2b-prospects/output/reel-motion-report.json",
+          "content/2026-11-24-five-ways-b2b-prospects/motion/reel-final.json",
+          "content/2026-11-24-five-ways-b2b-prospects/motion/audio/final-mix.wav"
+        ],
+        "validated": true,
+        "notes": "Final render with production voice en-GB-RyanNeural (owner choice 2026-11-24)"
+      },
+      {
+        "id": "S9",
+        "name": "Video quality check",
+        "required": true,
+        "status": "passed",
+        "skills": [
+          "video-qa"
+        ],
+        "output_files": [
+          "content/2026-11-24-five-ways-b2b-prospects/qa-report-final.json",
+          "content/2026-11-24-five-ways-b2b-prospects/qa-report-final.md"
+        ],
+        "validated": true,
+        "notes": "Motion QA pass; warnings: 42.7 s length, two caption cues 20.5-20.7 chars/s"
+      },
+      {
+        "id": "S10",
+        "required": true,
+        "validated": false,
+        "skills": [
+          "caption-hashtags",
+          "claims-guard",
+          "content-audit"
+        ],
+        "output_files": [],
+        "name": "Caption and metadata",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "S11",
+        "required": true,
+        "validated": false,
+        "skills": [],
+        "output_files": [],
+        "name": "Owner approval",
+        "status": "pending",
+        "notes": ""
+      }
+    ],
+    "approval": {
+      "status": "none"
+    },
+    "next_action": "Owner reviews output/reel.mp4; then caption package, content audit and approval.",
+    "open_questions": [
+      "Length 42.7 s vs 30-40 s target: keep, or trim the script?"
+    ]
+  }
+}

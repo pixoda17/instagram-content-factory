@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "skill": "reel-builder",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-10-no-linkedin-login-to-find-leads",
+    "created_at": "2026-11-27T05:07:35.215Z",
+    "status": "partial",
+    "inputs_used": [
+      "content/2026-12-10-no-linkedin-login-to-find-leads/06-script.json (approved, hash checked)",
+      "memory/brand/marketing-guidelines.md",
+      "templates/video/creamstack-editorial.json",
+      "tools/motion (2D engine components)"
+    ],
+    "missing_inputs": [
+      "ElevenLabs voiceover under a paid plan with commercial rights (Dan, approved sample delivery)"
+    ],
+    "warnings": [
+      "Provisional timing at 2.3 words/s (approved Dan sample pace); scenes are re-timed to the real narration before render.",
+      "Animation-first: no footage, no screen recordings, no 3D.",
+      "Product UI is conceptual and labelled Illustrative; placeholder contact values only."
+    ]
+  },
+  "result": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "total_duration_s": 34.58,
+    "audio": {
+      "voiceover": {
+        "mode": "tts"
+      },
+      "music": {
+        "note": "Original in-project music bed (tools/sound-design.mjs), ducked under the voice"
+      },
+      "ducking": true
+    },
+    "scenes": [
+      {
+        "n": 1,
+        "beat_ref": 1,
+        "duration_s": 4.85,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "A lock icon over a generic network icon",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Soft blue tint with layered 2D panels (parallax)",
+        "action": "A lock icon over a generic network icon",
+        "text_overlay": {
+          "text": "Connect LinkedIn just to find leads?",
+          "position": "center",
+          "style": "clean UI-card layout, Illustrative label on product UI; captions burned in the top zone"
+        },
+        "voiceover": "Worried about connecting your LinkedIn account just to find leads?",
+        "transition_out": "slide_left",
+        "sfx": "whoosh in, soft slam on the key word"
+      },
+      {
+        "n": 2,
+        "beat_ref": 2,
+        "duration_s": 7.46,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Person card with the lock staying closed",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Soft blue tint with layered 2D panels (parallax)",
+        "action": "Person card with the lock staying closed",
+        "text_overlay": {
+          "text": "Research without linking your account",
+          "position": "center",
+          "style": "clean UI-card layout, Illustrative label on product UI; captions burned in the top zone"
+        },
+        "voiceover": "Plenty of people want to research prospects without linking their own account. That's a fair concern.",
+        "transition_out": "zoom",
+        "sfx": "soft pops"
+      },
+      {
+        "n": 3,
+        "beat_ref": 3,
+        "duration_s": 9.63,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Illustrative: lead record fills (placeholders) while the lock stays closed",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Soft blue tint with layered 2D panels (parallax)",
+        "action": "Illustrative: lead record fills (placeholders) while the lock stays closed; label: Illustrative",
+        "text_overlay": {
+          "text": "Enrichment: no LinkedIn connection needed",
+          "position": "center",
+          "style": "clean UI-card layout, Illustrative label on product UI; captions burned in the top zone"
+        },
+        "voiceover": "With Creamstack, lead enrichment works without connecting a LinkedIn account. You only connect LinkedIn if you want to automate LinkedIn outreach.",
+        "transition_out": "slide_up",
+        "sfx": "soft UI clicks and typing"
+      },
+      {
+        "n": 4,
+        "beat_ref": 4,
+        "duration_s": 6.59,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Two-step path: 'Enrich' lit, 'Automate' dimmed",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Soft blue tint with layered 2D panels (parallax)",
+        "action": "Two-step path: 'Enrich' lit, 'Automate' dimmed",
+        "text_overlay": {
+          "text": "Find and enrich first. Automate later.",
+          "position": "center",
+          "style": "clean UI-card layout, Illustrative label on product UI; captions burned in the top zone"
+        },
+        "voiceover": "So you can start by finding and enriching leads, and decide about automation later.",
+        "transition_out": "crossfade",
+        "sfx": "pop per chip / card"
+      },
+      {
+        "n": 5,
+        "beat_ref": 5,
+        "duration_s": 6.05,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Logo end card",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "zoom_out",
+        "background": "Soft blue tint with layered 2D panels (parallax)",
+        "action": "Logo end card",
+        "text_overlay": {
+          "text": "Link in profile",
+          "position": "center",
+          "style": "clean UI-card layout, Illustrative label on product UI; captions burned in the top zone"
+        },
+        "voiceover": "See how it works. The link is in our profile.",
+        "transition_out": "none",
+        "sfx": "click on Save / Follow, brand reveal"
+      }
+    ],
+    "shots_to_film": [],
+    "ai_generated_footage": false
+  }
+}

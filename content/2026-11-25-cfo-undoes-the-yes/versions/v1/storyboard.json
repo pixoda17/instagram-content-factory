@@ -1,0 +1,183 @@
+{
+  "meta": {
+    "skill": "reel-builder",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-25-cfo-undoes-the-yes",
+    "created_at": "2026-11-25T16:10:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-25-cfo-undoes-the-yes/06-script.json",
+      "templates/motion/creamstack-editorial.json",
+      "tools/motion/engine.js"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Pure 2D: Canvas 2D motion engine (tools/motion); the isometric component and the 3D studio are not used.",
+      "Voice: ElevenLabs Dan (owner choice 2026-11-25).",
+      "Conceptual UI labelled Illustrative; statistics carry the G2 source on screen.",
+      "Scene durations set from the ElevenLabs narration word timings (whisper.cpp, corrected to measured speech onsets); voice 36.96 s + 0.94 s end hold."
+    ]
+  },
+  "result": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "total_duration_s": 37.9,
+    "audio": {
+      "voiceover": {
+        "mode": "tts",
+        "file": "content/2026-11-25-cfo-undoes-the-yes/assets/voice-elevenlabs.wav"
+      },
+      "music": {
+        "note": "Original in-project music bed"
+      },
+      "ducking": true
+    },
+    "scenes": [
+      {
+        "n": 1,
+        "beat_ref": 1,
+        "duration_s": 4.35,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Deal card stamped APPROVED, CFO card overturns it",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Warm paper",
+        "action": "Stamp APPROVED on frame 0; CFO card enters; strike; REVERSED stamp",
+        "text_overlay": {
+          "text": "APPROVED → REVERSED · CFO",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "Your deal got a yes. Then the CFO said no.",
+        "transition_out": "zoom",
+        "sfx": "on animation events"
+      },
+      {
+        "n": 2,
+        "beat_ref": 2,
+        "duration_s": 8.4,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "49% + buyer dot grid",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Warm paper",
+        "action": "Big 49%; half the dots turn accent; source line",
+        "text_overlay": {
+          "text": "49% of buyers: CFO reversed an approved deal · Source: G2 2026 Buyer Behavior Report · 1,038 B2B decision-makers, June 2026",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "G2 surveyed over a thousand B2B buyers this year. 49% said their CFO reversed a deal the team had already approved.",
+        "transition_out": "crossfade",
+        "sfx": "on animation events"
+      },
+      {
+        "n": 3,
+        "beat_ref": 3,
+        "duration_s": 6.7,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Bar chart 31% → 46%",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Warm paper",
+        "action": "Bar 31%, second bar grows to 46%; finance chip joins",
+        "text_overlay": {
+          "text": "Finance involvement 31% → 46% · Source: G2 2026 Buyer Behavior Report · 1,038 B2B decision-makers, June 2026",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "And finance now joins far more decisions: up from 31% to 46% in a single year.",
+        "transition_out": "whip",
+        "sfx": "on animation events"
+      },
+      {
+        "n": 4,
+        "beat_ref": 4,
+        "duration_s": 2.75,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Champion card and finish line",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "pan_right",
+        "background": "Warm paper",
+        "action": "Champion check; the finish line slides to the sign-off card",
+        "text_overlay": {
+          "text": "A champion's yes isn't the finish line",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "So your champion's yes isn't the finish line.",
+        "transition_out": "slide_left",
+        "sfx": "on animation events"
+      },
+      {
+        "n": 5,
+        "beat_ref": 5,
+        "duration_s": 6.4,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Buying-group cards",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Warm paper",
+        "action": "Connectors draw to sign-off; Cost / Risk / Payback chips",
+        "text_overlay": {
+          "text": "Reach sign-off early · Cost · Risk · Payback",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "Reach the people who sign off early, and give finance its own reason to agree: cost, risk, payback.",
+        "transition_out": "zoom",
+        "sfx": "on animation events"
+      },
+      {
+        "n": 6,
+        "beat_ref": 6,
+        "duration_s": 5.25,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Illustrative search card with seniority filter",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Warm paper",
+        "action": "Search types; Seniority chip; results; LinkedIn + Email chips",
+        "text_overlay": {
+          "text": "Find decision-makers by seniority · LinkedIn + Email",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "Creamstack helps you find decision-makers by seniority, then reach them on LinkedIn and email.",
+        "transition_out": "crossfade",
+        "sfx": "on animation events"
+      },
+      {
+        "n": 7,
+        "beat_ref": 7,
+        "duration_s": 4.05,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Logo + Save",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "pull_out",
+        "background": "Warm paper",
+        "action": "Logo reveal; Save pressed",
+        "text_overlay": {
+          "text": "Save this before your next deal reaches finance.",
+          "position": "top",
+          "style": "kinetic"
+        },
+        "voiceover": "Save this before your next deal reaches finance.",
+        "transition_out": "none",
+        "sfx": "on animation events"
+      }
+    ],
+    "shots_to_film": [],
+    "ai_generated_footage": false
+  }
+}

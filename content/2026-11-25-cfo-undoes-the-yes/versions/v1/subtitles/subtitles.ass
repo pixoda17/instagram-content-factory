@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Segoe UI,58,&H00FFFFFF,&H00FFFFFF,&H66000000,&H00000000,1,0,0,0,100,100,0,0,3,14,0,2,80,80,480,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.12,0:00:02.20,Sub,,0,0,0,,Your deal got a yes.
+Dialogue: 0,0:00:02.22,0:00:04.09,Sub,,0,0,0,,Then the CFO said no.
+Dialogue: 0,0:00:04.49,0:00:07.97,Sub,,0,0,0,,G2 surveyed over a thousand\NB2B buyers this year.
+Dialogue: 0,0:00:07.99,0:00:10.55,Sub,,0,0,0,,49% said their CFO\Nreversed a deal
+Dialogue: 0,0:00:10.57,0:00:12.90,Sub,,0,0,0,,the team had already approved.
+Dialogue: 0,0:00:12.92,0:00:15.51,Sub,,0,0,0,,And finance now joins\Nfar more decisions:
+Dialogue: 0,0:00:15.53,0:00:19.30,Sub,,0,0,0,,up from 31% to 46%\Nin a single year.
+Dialogue: 0,0:00:19.63,0:00:22.32,Sub,,0,0,0,,So your champion's yes\Nisn't the finish line.
+Dialogue: 0,0:00:22.34,0:00:24.38,Sub,,0,0,0,,Reach the people\Nwho sign off early,
+Dialogue: 0,0:00:24.40,0:00:28.34,Sub,,0,0,0,,and give finance its own reason\Nto agree: cost, risk, payback.
+Dialogue: 0,0:00:28.77,0:00:31.74,Sub,,0,0,0,,Creamstack helps you find\Ndecision-makers by seniority,
+Dialogue: 0,0:00:31.76,0:00:34.00,Sub,,0,0,0,,then reach them on\NLinkedIn and email.
+Dialogue: 0,0:00:34.02,0:00:37.05,Sub,,0,0,0,,Save this before your\Nnext deal reaches finance.

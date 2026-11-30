@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "skill": "reel-builder",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-03-procurement-now-decides",
+    "created_at": "2026-11-26T11:05:48.820Z",
+    "status": "partial",
+    "inputs_used": [
+      "content/2026-12-03-procurement-now-decides/06-script.json (approved, hash checked)",
+      "memory/brand/marketing-guidelines.md",
+      "templates/video/creamstack-editorial.json",
+      "tools/motion (2D engine components)"
+    ],
+    "missing_inputs": [
+      "ElevenLabs voiceover under a paid plan with commercial rights (Dan, approved sample delivery)"
+    ],
+    "warnings": [
+      "Provisional timing at 2.3 words/s (approved Dan sample pace); scenes are re-timed to the real narration before render.",
+      "Animation-first: no footage, no screen recordings, no 3D."
+    ]
+  },
+  "result": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "total_duration_s": 34.57,
+    "audio": {
+      "voiceover": {
+        "mode": "tts"
+      },
+      "music": {
+        "note": "Original in-project music bed (tools/sound-design.mjs), ducked under the voice"
+      },
+      "ducking": true
+    },
+    "scenes": [
+      {
+        "n": 1,
+        "beat_ref": 1,
+        "duration_s": 3.98,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "A 'Purchase order' card with a stamp",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "A 'Purchase order' card with a stamp; the card flips to read 'Decision-maker'",
+        "text_overlay": {
+          "text": "Procurement ≠ just paperwork",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Procurement isn't just signing the purchase order anymore.",
+        "transition_out": "zoom",
+        "sfx": "whoosh in, soft slam on the key word"
+      },
+      {
+        "n": 2,
+        "beat_ref": 2,
+        "duration_s": 7.89,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Kinetic 53% fills a semicircle gauge",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Kinetic 53% fills a semicircle gauge; source line: Forrester, State of Business Buying 2026",
+        "text_overlay": {
+          "text": "Procurement decides in 53% of buying cycles · Source: Forrester, State of Business Buying 2026",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "According to Forrester, procurement is now a decision-maker in more than half of business buying cycles. 53%.",
+        "transition_out": "whip",
+        "sfx": "pop on the numeral, ticks while it counts"
+      },
+      {
+        "n": 3,
+        "beat_ref": 3,
+        "duration_s": 8.33,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Timeline: the procurement card appears at the last step next to a price tag",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "pan_left",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Timeline: the procurement card appears at the last step next to a price tag",
+        "text_overlay": {
+          "text": "Met at the end → only price is left",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Most sellers meet them right at the end, when price is the only thing left to argue about.",
+        "transition_out": "slide_left",
+        "sfx": "low thud"
+      },
+      {
+        "n": 4,
+        "beat_ref": 4,
+        "duration_s": 8.76,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "The procurement card slides to the start of the timeline",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "The procurement card slides to the start of the timeline; a checklist ticks",
+        "text_overlay": {
+          "text": "Bring them in early · Ask what they need",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Bring procurement in early. Ask what they need to approve a new vendor, and send it before they ask.",
+        "transition_out": "crossfade",
+        "sfx": "pop per chip / card"
+      },
+      {
+        "n": 5,
+        "beat_ref": 5,
+        "duration_s": 5.61,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Follow button press",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "zoom_out",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Follow button press; logo end card",
+        "text_overlay": {
+          "text": "Follow for more",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Follow for more on how B2B buying really works.",
+        "transition_out": "none",
+        "sfx": "click on Save / Follow, brand reveal"
+      }
+    ],
+    "shots_to_film": [],
+    "ai_generated_footage": false
+  }
+}

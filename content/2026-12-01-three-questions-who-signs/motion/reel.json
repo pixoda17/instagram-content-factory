@@ -1,0 +1,535 @@
+{
+  "$comment": "FINAL (2026-12-01-three-questions-who-signs). Pure 2D Canvas engine. Scene cuts and cues from the ElevenLabs Dan narration (word timings); captions voice-aligned.",
+  "template": "creamstack-editorial",
+  "storyboard": "content/2026-12-01-three-questions-who-signs/storyboard.json",
+  "subtitles": "content/2026-12-01-three-questions-who-signs/subtitles/subtitles.json",
+  "from": 0,
+  "duration": 30.3,
+  "theme": {
+    "accent": "#2F7FD8",
+    "accentText": "#0062CC",
+    "named": {
+      "accent": "#2F7FD8",
+      "accentText": "#0062CC"
+    }
+  },
+  "captions": {
+    "emphasis": []
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 4.78,
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            4.78,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "lens",
+        "dur": 0.6,
+        "x": 540,
+        "y": 1100
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 90,
+          "y": 132,
+          "w": 360,
+          "t0": -0.33,
+          "dur": 0.4,
+          "fixed": true
+        },
+        {
+          "type": "card",
+          "x": 100,
+          "y": 760,
+          "w": 400,
+          "h": 300,
+          "header": "blue",
+          "dots": true,
+          "t0": -0.6,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 40,
+              "y": 120,
+              "w": 280,
+              "h": 22
+            },
+            {
+              "x": 40,
+              "y": 166,
+              "w": 200,
+              "h": 18
+            }
+          ],
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "mail",
+          "x": 300,
+          "y": 960,
+          "size": 110,
+          "colour": "blue",
+          "t0": -0.4,
+          "sfx": false
+        },
+        {
+          "type": "label",
+          "text": "The person replying",
+          "x": 100,
+          "y": 1120,
+          "size": 42,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 0.3
+        },
+        {
+          "type": "card",
+          "x": 580,
+          "y": 760,
+          "w": 400,
+          "h": 300,
+          "header": "yellow",
+          "dots": true,
+          "t0": 2.24,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 40,
+              "y": 120,
+              "w": 280,
+              "h": 22
+            },
+            {
+              "x": 40,
+              "y": 166,
+              "w": 200,
+              "h": 18
+            }
+          ],
+          "alpha": 1
+        },
+        {
+          "type": "icon",
+          "name": "pen",
+          "x": 780,
+          "y": 960,
+          "size": 120,
+          "colour": "yellow",
+          "t0": 3.33
+        },
+        {
+          "type": "label",
+          "text": "the person signing",
+          "x": 580,
+          "y": 1120,
+          "size": 42,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 3.33
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "start": 4.78,
+      "end": 10.17,
+      "header": {
+        "left": "// 3 questions"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            5.39,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "blue"
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "3 questions before you pitch",
+          "x": 90,
+          "y": 690,
+          "size": 56,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.1
+        },
+        {
+          "type": "card",
+          "x": 110,
+          "y": 900,
+          "w": 240,
+          "h": 300,
+          "header": "blue",
+          "dots": true,
+          "t0": 0.3,
+          "dur": 0.45,
+          "lines": []
+        },
+        {
+          "type": "card",
+          "x": 420,
+          "y": 900,
+          "w": 240,
+          "h": 300,
+          "header": "yellow",
+          "dots": true,
+          "t0": 0.44999999999999996,
+          "dur": 0.45,
+          "lines": []
+        },
+        {
+          "type": "card",
+          "x": 730,
+          "y": 900,
+          "w": 240,
+          "h": 300,
+          "header": "pink",
+          "dots": true,
+          "t0": 0.6,
+          "dur": 0.45,
+          "lines": []
+        },
+        {
+          "type": "bigText",
+          "text": "1",
+          "x": 230,
+          "y": 1120,
+          "size": 140,
+          "t0": 3.33
+        },
+        {
+          "type": "bigText",
+          "text": "2",
+          "x": 540,
+          "y": 1120,
+          "size": 140,
+          "t0": 3.48
+        },
+        {
+          "type": "bigText",
+          "text": "3",
+          "x": 850,
+          "y": 1120,
+          "size": 140,
+          "t0": 3.63
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "start": 10.17,
+      "end": 14.36,
+      "header": {
+        "left": "// before you pitch"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            4.19,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "yellow"
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "before you pitch",
+          "x": 90,
+          "y": 690,
+          "size": 48,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.05
+        },
+        {
+          "type": "bigText",
+          "text": "1",
+          "x": 150,
+          "y": 930,
+          "size": 90,
+          "t0": 0.12
+        },
+        {
+          "type": "tag",
+          "text": "Who else is involved?",
+          "x": 230,
+          "y": 880,
+          "size": 44,
+          "fill": "white",
+          "colour": "ink",
+          "t0": 0.12
+        },
+        {
+          "type": "bigText",
+          "text": "2",
+          "x": 150,
+          "y": 1070,
+          "size": 90,
+          "t0": 3.3
+        },
+        {
+          "type": "tag",
+          "text": "Who owns the budget?",
+          "x": 230,
+          "y": 1020,
+          "size": 44,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 3.3
+        },
+        {
+          "type": "bigText",
+          "text": "3",
+          "x": 150,
+          "y": 1210,
+          "size": 90,
+          "t0": 2.39
+        },
+        {
+          "type": "tag",
+          "text": "What could stop it?",
+          "x": 230,
+          "y": 1160,
+          "size": 44,
+          "fill": "pink",
+          "colour": "ink",
+          "t0": 2.39
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "start": 14.36,
+      "end": 26.67,
+      "header": {
+        "left": "// names budget objections"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            12.31,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "fade",
+        "dur": 0.5
+      },
+      "components": [
+        {
+          "type": "icon",
+          "name": "people",
+          "x": 240,
+          "y": 1000,
+          "size": 170,
+          "colour": "blue",
+          "t0": 6.93
+        },
+        {
+          "type": "label",
+          "text": "Names",
+          "x": 240,
+          "y": 1170,
+          "size": 42,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 6.93,
+          "align": "center"
+        },
+        {
+          "type": "icon",
+          "name": "coin",
+          "x": 540,
+          "y": 1000,
+          "size": 170,
+          "colour": "yellow",
+          "t0": 7.64
+        },
+        {
+          "type": "label",
+          "text": "Budget",
+          "x": 540,
+          "y": 1170,
+          "size": 42,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 7.64,
+          "align": "center"
+        },
+        {
+          "type": "icon",
+          "name": "warning",
+          "x": 840,
+          "y": 1000,
+          "size": 170,
+          "colour": "pink",
+          "t0": 9.01
+        },
+        {
+          "type": "label",
+          "text": "Objections",
+          "x": 840,
+          "y": 1170,
+          "size": 42,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 9.01,
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "start": 26.67,
+      "end": 30.3,
+      "header": {
+        "left": "// save this"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            3.63,
+            1,
+            0,
+            -10
+          ]
+        ]
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 230,
+          "y": 760,
+          "w": 620,
+          "t0": 0.1,
+          "dur": 0.6
+        },
+        {
+          "type": "button",
+          "text": "Save",
+          "x": 540,
+          "y": 1090,
+          "size": 56,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 0.25,
+          "pressAt": 1.3
+        },
+        {
+          "type": "label",
+          "text": "for your next discovery call",
+          "x": 540,
+          "y": 1260,
+          "size": 40,
+          "role": "ui",
+          "colour": "ink",
+          "align": "center",
+          "t0": 1.1
+        },
+        {
+          "type": "cursor",
+          "t0": 0.6,
+          "path": [
+            [
+              0.05,
+              820,
+              1480
+            ],
+            [
+              0.7,
+              575,
+              1110
+            ],
+            [
+              3,
+              575,
+              1110
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

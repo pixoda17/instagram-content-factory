@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "skill": "caption-hashtags",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-01-know-the-company-not-the-person",
+    "created_at": "2026-11-27T09:09:02.012Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-12-01-know-the-company-not-the-person/06-script.json (owner-approved)",
+      "content/2026-12-01-know-the-company-not-the-person/06c-claims.json",
+      "memory/brand/brand-voice.md",
+      "memory/products/creamstack.md"
+    ],
+    "missing_inputs": [
+      "04-strategy.json (concept from the campaign calendar)"
+    ],
+    "warnings": [
+      "All caption text is the approved script wording; no new claims",
+      "Voice is AI-generated (ElevenLabs Dan): use Instagram's AI label if prompted",
+      "Hashtags chosen for relevance only; no reach data for this account yet"
+    ]
+  },
+  "result": {
+    "captions": [
+      {
+        "variant": "A",
+        "text": "You know the company you want to sell to. You don't know who to ask.\n\nStart with the role, not the name: the seniority, the department, the location.\n\nSee how it works. The link is in our profile.",
+        "cta": "See how it works. The link is in our profile."
+      },
+      {
+        "variant": "B",
+        "text": "You know the company you want to sell to. You don't know who to ask.\n\nSo you message whoever you find first, and it goes nowhere. Start with the role, not the name: the seniority, the department, the location. Creamstack's People Prompt Search lets you filter by seniority, industry and location to find decision-makers. Now your first message goes to someone who can actually say yes.\n\nSee how it works. The link is in our profile.",
+        "cta": "See how it works. The link is in our profile."
+      },
+      {
+        "variant": "C",
+        "text": "You know the company, not the person:\n\n→ Start with the role, not the name: the seniority, the department, the location.\n→ Now your first message goes to someone who can actually say yes.\n→ Creamstack's People Prompt Search lets you filter by seniority, industry and location to find decision-makers.\n\nSee how it works. The link is in our profile.",
+        "cta": "See how it works. The link is in our profile."
+      }
+    ],
+    "hashtags": {
+      "broad": [
+        "#b2bsales",
+        "#leadgeneration",
+        "#b2bmarketing"
+      ],
+      "niche": [
+        "#salesprospecting",
+        "#linkedinprospecting",
+        "#outboundsales",
+        "#salestools"
+      ],
+      "brand": [
+        "#creamstack"
+      ]
+    },
+    "first_comment": "How do you handle this today?",
+    "cover_title": "Right company. Wrong person?",
+    "alt_text": "Flat 2D animated video: A company building icon with a row of identical grey people icons and a question mark; A message flies to a random icon and fades out; Three filter chips appear: Seniority · Department · Location; Illustrative search panel; chips snap into filters; result rows with placeholder bars (illustrative); A message flies to the highlighted decision-maker card, which lights up; Logo end card with profile-link arrow; the Creamstack logo and a link-in-profile button.",
+    "claims": [
+      {
+        "text": "Creamstack's People Prompt Search lets you filter by seniority, industry and location to find decision-makers",
+        "fact_ids": [
+          "F-CS-003"
+        ]
+      }
+    ]
+  }
+}

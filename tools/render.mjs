@@ -17,7 +17,7 @@
 // the frame. Motion: eased zoom/pan, text fade-and-rise, progress bar, end-card recap of the script's own steps.
 // Every visual setting comes from templates/video/<name>.json. Nothing is AI-generated.
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, writeFileSync, rmSync, copyFileSync, readFileSync, renameSync } from "node:fs";
+import { existsSync, mkdirSync, writeFileSync, rmSync, copyFileSync, readFileSync, renameSync, readdirSync } from "node:fs";
 import { join, resolve, dirname, extname, relative, sep } from "node:path";
 import { pathToFileURL } from "node:url";
 import { requireBin, runOrThrow } from "./lib/ffmpeg.mjs";
@@ -185,8 +185,10 @@ export function render(storyboardPath, { mode = "final", outDir = null, template
     copyFileSync(f ?? font, join(work, name));
     return { name, file: rel(f ?? font), sha256: sha256(f ?? font) };
   };
-  const fonts = { headline: fontRole("headline"), supporting: fontRole("supporting") };
-  tpl.runtime = { fontHead: fonts.headline.name, fontUi: fonts.supporting.name };
+  const fonts = { headline: fontRole("headline"), supporting: fontRole("supporting"), ...(tpl.fonts.body ? { body: fontRole("body") } : {}) };
+  tpl.runtime = { fontHead: fonts.headline.name, fontUi: fonts.supporting.name, fontBody: (fonts.body ?? fonts.supporting).name, fontUses: {} };
+  // Template transitions (e.g. softer wipes for a brand) override the defaults; storyboard transition names stay.
+  const xfadeName = (tr) => (XFADE[tr] ? (tpl.transitions?.[tr] ?? XFADE[tr]) : null);
   const enc = ["-c:v", "libx264", "-preset", fast ? "veryfast" : "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-r", String(FPS)];
   const report = { mode, storyboard: rel(sbFile), template: tpl.name, brand_specific_template: tpl.brand_specific, fonts, scenes: [], placeholders: [], warnings: [], ai_generated_footage: false };
   const fr = tpl.layouts.framed;
@@ -302,7 +304,8 @@ export function render(storyboardPath, { mode = "final", outDir = null, template
         writeFileSync(join(work, `ov${sc.n}.txt`), wrap(sc.text_overlay.text, 22));
         texts.push(textFilter(`ov${sc.n}.txt`, 64, String(560 + steps.length * 120 + 60), tpl, { delay: 0.25 + steps.length * 0.18, font: tpl.runtime.fontHead }));
       }
-    } else if (sc.text_overlay?.text && !(kind === "animation" && ["kinetic_text", "cta", "brand_reveal", "counter"].includes(entry.animation.type))) {
+    } else if (sc.text_overlay?.text && !(kind === "animation" && (tpl.animation.style === "editorial" || ["kinetic_text", "cta", "brand_reveal", "counter"].includes(entry.animation.type)))) {
+      // (Editorial scenes set their own headline from the script, so no separate overlay box is drawn.)
       // (Text-led animations already show the words; other scenes animate their overlay in.)
       const pos = kind === "animation" ? tpl.overlay.positions.top : (tpl.overlay.positions[sc.text_overlay.position] ?? tpl.overlay.positions.center);
       writeFileSync(join(work, `ov${sc.n}.txt`), wrap(sc.text_overlay.text, pos.wrap));
@@ -322,7 +325,7 @@ export function render(storyboardPath, { mode = "final", outDir = null, template
   const parts = segLens.map((_, i) => `[${i}:v]setpts=PTS-STARTPTS,fps=${FPS},settb=AVTB,setsar=1[s${i}]`);
   let acc = "s0", accLen = segLens[0];
   for (let i = 1; i < segLens.length; i++) {
-    const tr = XFADE[scenes[i - 1].transition_out];
+    const tr = xfadeName(scenes[i - 1].transition_out);
     if (tr) {
       parts.push(`[${acc}]settb=AVTB[a${i}]`, `[a${i}][s${i}]xfade=transition=${tr}:duration=${XFADE_S}:offset=${(accLen - XFADE_S).toFixed(3)}[j${i}]`);
       accLen += segLens[i] - XFADE_S;
@@ -396,9 +399,24 @@ export function render(storyboardPath, { mode = "final", outDir = null, template
   const outFile = join(out, `${name}.mp4`);
   if (hasVo && resolve(outFile) === voFile) throw new Error("output path would overwrite the voiceover file");
   writeFileSync(join(work, "graph.txt"), parts.join(";\n"));
-  runOrThrow(ffmpeg, ["-y", "-hide_banner", "-loglevel", "error", ...segInputs, ...audioInputs,
+  // With subtitles, run verbose so libass reports which font face it really selected for each style.
+  const fin = runOrThrow(ffmpeg, ["-y", "-hide_banner", "-loglevel", subtitles ? "verbose" : "error", ...segInputs, ...audioInputs,
     "-/filter_complex", "graph.txt", "-map", `[${acc}]`, "-map", aLabel.includes(":") ? aLabel : `[${aLabel}]`,
     "-t", total.toFixed(3), ...enc, "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", outFile], { cwd: work });
+  // Font proof: drawtext font files actually referenced by the scene graphs and card images, and libass selections.
+  const usage = {};
+  for (const f of readdirSync(work).filter((x) => /^seg\d+\.txt$/.test(x))) for (const m of readFileSync(join(work, f), "utf8").matchAll(/fontfile=([^:]+):/g)) usage[m[1]] = (usage[m[1]] ?? 0) + 1;
+  for (const [k, v] of Object.entries(tpl.runtime.fontUses ?? {})) usage[k] = (usage[k] ?? 0) + v;
+  fonts.drawtext_usage = usage;
+  if (subtitles) {
+    const sel = [...new Set([...fin.stderr.matchAll(/fontselect: \(([^,]+), (\d+), (\d+)\) -> ([^,\r\n]+)/g)].map((m) => `${m[1]}|${m[2]}|${m[4].trim()}`))]
+      .map((s) => { const [requested, weight, selected] = s.split("|"); return { requested, weight: Number(weight), selected }; });
+    const squash = (x) => x.toLowerCase().replace(/[\s-]/g, "");
+    const fallback = sel.filter((s) => !squash(s.selected).startsWith(squash(s.requested)));
+    fonts.subtitles = { fontsdir: "render work dir (template font roles only)", selections: sel, fallback: fallback.length > 0 };
+    if (!sel.length) report.warnings.push("libass did not report a font selection (no subtitle text rendered?)");
+    if (fallback.length) throw new Error(`subtitle font fallback: ${fallback.map((s) => `${s.requested} -> ${s.selected}`).join(", ")} (the requested font is not available to the renderer)`);
+  }
   const cover = join(out, `${name}-cover.jpg`);
   runOrThrow(ffmpeg, ["-y", "-hide_banner", "-loglevel", "error", "-ss", String(Math.min(1.2, total / 2)), "-i", outFile, "-frames:v", "1", "-q:v", "2", cover]);
 

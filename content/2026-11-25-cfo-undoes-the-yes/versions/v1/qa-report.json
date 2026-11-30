@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "skill": "video-qa",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-25-cfo-undoes-the-yes",
+    "created_at": "2026-11-25T11:02:28.399Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-25-cfo-undoes-the-yes/output/reel.mp4",
+      "content/2026-11-25-cfo-undoes-the-yes/output/reel-motion-report.json",
+      "content/2026-11-25-cfo-undoes-the-yes/qa-report-motion.json",
+      "content/2026-11-25-cfo-undoes-the-yes/storyboard.json",
+      "content/2026-11-25-cfo-undoes-the-yes/subtitles/subtitles.srt"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Voice is American English (owner's choice of Dan), not the Indian English in the original brief",
+      "ElevenLabs free-plan commercial-use terms unconfirmed"
+    ]
+  },
+  "result": {
+    "video_path": "content/2026-11-25-cfo-undoes-the-yes/output/reel.mp4",
+    "sha256": "4519cd74c1a4aa00b402bc7c9c40d3a3b3b9149755a68684fc31382486e0aeb5",
+    "checks": [
+      {
+        "check": "resolution",
+        "result": "pass",
+        "value": "1080x1920",
+        "method": "probe"
+      },
+      {
+        "check": "aspect_ratio",
+        "result": "pass",
+        "value": "0.5625 (9:16 = 0.5625)",
+        "method": "probe"
+      },
+      {
+        "check": "frame_rate",
+        "result": "pass",
+        "value": "30.000 fps",
+        "method": "probe"
+      },
+      {
+        "check": "duration",
+        "result": "pass",
+        "value": "37.9 s (target 37.9 s)",
+        "method": "probe"
+      },
+      {
+        "check": "codecs",
+        "result": "pass",
+        "value": "h264/yuv420p + aac, faststart",
+        "method": "probe"
+      },
+      {
+        "check": "audio_present",
+        "result": "pass",
+        "value": "audio present",
+        "method": "probe"
+      },
+      {
+        "check": "loudness",
+        "result": "pass",
+        "value": "-14.4 LUFS, peak -1.4 dBFS",
+        "method": "probe"
+      },
+      {
+        "check": "black_frames",
+        "result": "pass",
+        "value": "longest 0 s",
+        "method": "probe"
+      },
+      {
+        "check": "frozen_frames",
+        "result": "pass",
+        "value": "longest 0 s (check in visual review if planned)",
+        "method": "probe"
+      },
+      {
+        "check": "silence",
+        "result": "pass",
+        "value": "longest 0 s",
+        "method": "probe"
+      },
+      {
+        "check": "export_integrity",
+        "result": "pass",
+        "value": "0 decode error line(s)",
+        "method": "probe"
+      },
+      {
+        "check": "subtitles",
+        "result": "pass",
+        "value": "13 cues, max sync offset 0.000 s: readable, synced to the voice track",
+        "method": "probe"
+      },
+      {
+        "check": "text_readability",
+        "result": "pass",
+        "value": "Captions DM Sans 72 px on warm paper; on-screen text 34-56 px; source and Illustrative 28 px (template minimum); contact sheets at 28 timestamps incl. every transition midpoint",
+        "method": "visual"
+      },
+      {
+        "check": "safe_zones",
+        "result": "pass",
+        "value": "All content between y 600 and 1562 with 90 px side margins; captions in the top zone; nothing cut at the frame edges",
+        "method": "visual"
+      },
+      {
+        "check": "scene_consistency",
+        "result": "pass",
+        "value": "7 scenes in storyboard order; each visual explains its line (stamp reversal, 49% people grid, 31%->46% bars, champion -> sign-off, buying group + cost/risk/payback, illustrative search, Save). Pure 2D: no 3D geometry, isometric or extruded elements",
+        "method": "visual"
+      },
+      {
+        "check": "brand_consistency",
+        "result": "pass",
+        "value": "Official logo at opening and CTA (uniform scale, colours measured); Creamstack blue accent; DM Sans + Satoshi hash-checked; conceptual UI labelled Illustrative",
+        "method": "visual"
+      }
+    ],
+    "verdict": "pass_with_warnings",
+    "fixes": [
+      "Owner: confirm the ElevenLabs licence for commercial posting before publishing"
+    ]
+  }
+}

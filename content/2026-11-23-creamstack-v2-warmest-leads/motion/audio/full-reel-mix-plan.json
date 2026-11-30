@@ -1,0 +1,424 @@
+{
+  "mix": "D:\\project\\instagram-content-factory\\content\\2026-11-23-creamstack-v2-warmest-leads\\motion\\audio\\full-reel-mix.wav",
+  "voice": "D:\\project\\instagram-content-factory\\content\\2026-11-23-creamstack-v2-warmest-leads\\sandbox\\voice-brian\\assets\\voice-ai.wav",
+  "music": "D:\\project\\instagram-content-factory\\content\\2026-11-23-creamstack-v2-warmest-leads\\sandbox\\voice-brian\\assets\\sound\\music-bed.wav",
+  "duration_s": 24.933,
+  "events": [
+    {
+      "t": 0.75,
+      "kind": "pop",
+      "scene": 1,
+      "component": "card"
+    },
+    {
+      "t": 1.7,
+      "kind": "pop",
+      "scene": 1,
+      "component": "character"
+    },
+    {
+      "t": 1.8,
+      "kind": "pop",
+      "scene": 5,
+      "component": "character"
+    },
+    {
+      "t": 2,
+      "kind": "pop",
+      "scene": 1,
+      "component": "character"
+    },
+    {
+      "t": 2.2,
+      "kind": "pop",
+      "scene": 5,
+      "component": "character"
+    },
+    {
+      "t": 2.42,
+      "kind": "draw",
+      "scene": 1,
+      "component": "strike"
+    },
+    {
+      "t": 3.12,
+      "kind": "pop",
+      "scene": 1,
+      "component": "card"
+    },
+    {
+      "t": 3.32,
+      "kind": "pop",
+      "scene": 5,
+      "component": "tag"
+    },
+    {
+      "t": 3.55,
+      "kind": "pop",
+      "scene": 1,
+      "component": "character"
+    },
+    {
+      "t": 3.8,
+      "kind": "pop",
+      "scene": 1,
+      "component": "character"
+    },
+    {
+      "t": 4.38,
+      "kind": "pop",
+      "scene": 5,
+      "component": "tag"
+    },
+    {
+      "t": 4.64,
+      "kind": "whoosh",
+      "scene": 1,
+      "component": "transition:blinds"
+    },
+    {
+      "t": 4.85,
+      "kind": "tick",
+      "scene": 5,
+      "component": "progress"
+    },
+    {
+      "t": 4.94,
+      "kind": "pop",
+      "scene": 2,
+      "component": "search"
+    },
+    {
+      "t": 5.07,
+      "kind": "pop",
+      "scene": 2,
+      "component": "character"
+    },
+    {
+      "t": 5.19,
+      "kind": "pop",
+      "scene": 2,
+      "component": "character"
+    },
+    {
+      "t": 5.43,
+      "kind": "pop",
+      "scene": 2,
+      "component": "character"
+    },
+    {
+      "t": 5.81,
+      "kind": "slam",
+      "scene": 2,
+      "component": "stamp"
+    },
+    {
+      "t": 6,
+      "kind": "pop",
+      "scene": 5,
+      "component": "card"
+    },
+    {
+      "t": 6.42,
+      "kind": "pop",
+      "scene": 1,
+      "component": "character"
+    },
+    {
+      "t": 6.7,
+      "kind": "whoosh",
+      "scene": 2,
+      "component": "transition:wipe"
+    },
+    {
+      "t": 7,
+      "kind": "pop",
+      "scene": 3,
+      "component": "card"
+    },
+    {
+      "t": 7.07,
+      "kind": "draw",
+      "scene": 3,
+      "component": "connector"
+    },
+    {
+      "t": 7.2,
+      "kind": "pop",
+      "scene": 3,
+      "component": "character"
+    },
+    {
+      "t": 7.23,
+      "kind": "draw",
+      "scene": 3,
+      "component": "connector"
+    },
+    {
+      "t": 7.39,
+      "kind": "draw",
+      "scene": 3,
+      "component": "connector"
+    },
+    {
+      "t": 7.41,
+      "kind": "pop",
+      "scene": 3,
+      "component": "character"
+    },
+    {
+      "t": 7.55,
+      "kind": "pop",
+      "scene": 3,
+      "component": "bubble"
+    },
+    {
+      "t": 8,
+      "kind": "pop",
+      "scene": 3,
+      "component": "tag"
+    },
+    {
+      "t": 8.7,
+      "kind": "pop",
+      "scene": 3,
+      "component": "bubble"
+    },
+    {
+      "t": 8.85,
+      "kind": "pop",
+      "scene": 3,
+      "component": "bubble"
+    },
+    {
+      "t": 9,
+      "kind": "pop",
+      "scene": 3,
+      "component": "bubble"
+    },
+    {
+      "t": 9.5,
+      "kind": "pop",
+      "scene": 5,
+      "component": "card"
+    },
+    {
+      "t": 9.88,
+      "kind": "whoosh",
+      "scene": 3,
+      "component": "transition:push"
+    },
+    {
+      "t": 10.21,
+      "kind": "pop",
+      "scene": 4,
+      "component": "tag"
+    },
+    {
+      "t": 10.33,
+      "kind": "pop",
+      "scene": 4,
+      "component": "card"
+    },
+    {
+      "t": 10.63,
+      "kind": "click",
+      "scene": 4,
+      "component": "cursor"
+    },
+    {
+      "t": 10.78,
+      "kind": "pop",
+      "scene": 4,
+      "component": "card"
+    },
+    {
+      "t": 11.38,
+      "kind": "click",
+      "scene": 4,
+      "component": "cursor"
+    },
+    {
+      "t": 11.68,
+      "kind": "tick",
+      "scene": 4,
+      "component": "progress"
+    },
+    {
+      "t": 12.43,
+      "kind": "pop",
+      "scene": 4,
+      "component": "card"
+    },
+    {
+      "t": 12.63,
+      "kind": "pop",
+      "scene": 4,
+      "component": "card"
+    },
+    {
+      "t": 12.83,
+      "kind": "pop",
+      "scene": 4,
+      "component": "card"
+    },
+    {
+      "t": 14.63,
+      "kind": "pop",
+      "scene": 4,
+      "component": "character"
+    },
+    {
+      "t": 15.03,
+      "kind": "pop",
+      "scene": 4,
+      "component": "character"
+    },
+    {
+      "t": 15.43,
+      "kind": "pop",
+      "scene": 4,
+      "component": "character"
+    },
+    {
+      "t": 15.92,
+      "kind": "slam",
+      "scene": 5,
+      "component": "stamp"
+    },
+    {
+      "t": 16.15,
+      "kind": "pop",
+      "scene": 4,
+      "component": "tag"
+    },
+    {
+      "t": 16.43,
+      "kind": "pop",
+      "scene": 4,
+      "component": "tag"
+    },
+    {
+      "t": 16.65,
+      "kind": "pop",
+      "scene": 4,
+      "component": "tag"
+    },
+    {
+      "t": 16.93,
+      "kind": "pop",
+      "scene": 4,
+      "component": "tag"
+    },
+    {
+      "t": 17.15,
+      "kind": "pop",
+      "scene": 5,
+      "component": "card"
+    },
+    {
+      "t": 17.6,
+      "kind": "pop",
+      "scene": 5,
+      "component": "tag"
+    },
+    {
+      "t": 18.05,
+      "kind": "pop",
+      "scene": 5,
+      "component": "card"
+    },
+    {
+      "t": 18.35,
+      "kind": "draw",
+      "scene": 5,
+      "component": "strike"
+    },
+    {
+      "t": 18.45,
+      "kind": "slam",
+      "scene": 5,
+      "component": "stamp"
+    },
+    {
+      "t": 18.9,
+      "kind": "pop",
+      "scene": 5,
+      "component": "card"
+    },
+    {
+      "t": 19.05,
+      "kind": "pop",
+      "scene": 5,
+      "component": "card"
+    },
+    {
+      "t": 19.15,
+      "kind": "draw",
+      "scene": 5,
+      "component": "connector"
+    },
+    {
+      "t": 21.7,
+      "kind": "whoosh",
+      "scene": 5,
+      "component": "transition:dip"
+    },
+    {
+      "t": 21.95,
+      "kind": "reveal",
+      "scene": 6,
+      "component": "logo"
+    },
+    {
+      "t": 22.05,
+      "kind": "pop",
+      "scene": 6,
+      "component": "button"
+    },
+    {
+      "t": 22.4,
+      "kind": "click",
+      "scene": 6,
+      "component": "button"
+    },
+    {
+      "t": 22.45,
+      "kind": "pop",
+      "scene": 6,
+      "component": "character"
+    },
+    {
+      "t": 22.55,
+      "kind": "pop",
+      "scene": 5,
+      "component": "character"
+    },
+    {
+      "t": 23,
+      "kind": "pop",
+      "scene": 6,
+      "component": "tag"
+    },
+    {
+      "t": 23.77,
+      "kind": "pop",
+      "scene": 5,
+      "component": "tag"
+    },
+    {
+      "t": 24.65,
+      "kind": "pop",
+      "scene": 5,
+      "component": "tag"
+    }
+  ],
+  "loudness_lufs": -14.4,
+  "true_peak_dbfs": -1.5,
+  "checks": {
+    "loudness": "pass",
+    "true_peak": "pass"
+  },
+  "sfx_source": "templates/sound/sfx (synthesised in this project)",
+  "music_source": "original bed from tools/sound-design.mjs"
+}

@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "skill": "reel-builder",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-01-no-decision-is-the-rival",
+    "created_at": "2026-11-27T09:05:12.325Z",
+    "status": "partial",
+    "inputs_used": [
+      "content/2026-12-01-no-decision-is-the-rival/06-script.json (approved, hash checked)",
+      "memory/brand/marketing-guidelines.md",
+      "templates/video/creamstack-editorial.json",
+      "tools/motion (2D engine components)"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Re-timed to the ElevenLabs Dan narration (content/2026-12-01-no-decision-is-the-rival/assets/voice-elevenlabs.wav).",
+      "Animation-first: no footage, no screen recordings, no 3D."
+    ]
+  },
+  "result": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "total_duration_s": 31.38,
+    "audio": {
+      "voiceover": {
+        "mode": "tts",
+        "file": "content/2026-12-01-no-decision-is-the-rival/assets/voice-elevenlabs.wav"
+      },
+      "music": {
+        "note": "Original in-project music bed (tools/sound-design.mjs), ducked under the voice"
+      },
+      "ducking": true
+    },
+    "scenes": [
+      {
+        "n": 1,
+        "beat_ref": 1,
+        "duration_s": 4.99,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Two vendor cards face off",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Two vendor cards face off; a third card labelled 'No decision' slides between them and both dim",
+        "text_overlay": {
+          "text": "Your biggest competitor: NO DECISION",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Your biggest competitor isn't another company. It's \"let's not decide yet\".",
+        "transition_out": "zoom",
+        "sfx": "whoosh in, soft slam on the key word"
+      },
+      {
+        "n": 2,
+        "beat_ref": 2,
+        "duration_s": 9.19,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Big kinetic 38%",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Big kinetic 38%; a ring chart drains 38% into a tray labelled 'No decision'; source line: VML Future Buyer 2026, as reported",
+        "text_overlay": {
+          "text": "38% of major buying projects end with no decision · Source: VML Future Buyer Report 2026, as reported · 750 B2B buyers",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "In VML's 2026 survey of 750 B2B buyers, 38% of major buying projects ended with no decision at all.",
+        "transition_out": "whip",
+        "sfx": "pop on the numeral, ticks while it counts"
+      },
+      {
+        "n": 3,
+        "beat_ref": 3,
+        "duration_s": 5.73,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Two horizontal bars grow to 39 and 34 with shield and coin icons",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Two horizontal bars grow to 39 and 34 with shield and coin icons",
+        "text_overlay": {
+          "text": "Risk & compliance 39% · Budget / ROI 34% · Source: VML Future Buyer Report 2026, as reported",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "The top reasons? Worries about risk and compliance, then doubts about budget and return.",
+        "transition_out": "slide_left",
+        "sfx": "soft pops"
+      },
+      {
+        "n": 4,
+        "beat_ref": 4,
+        "duration_s": 8.17,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Three chips stack into a shield: How it works · What it costs · Plan B",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Three chips stack into a shield: How it works · What it costs · Plan B",
+        "text_overlay": {
+          "text": "Make the decision feel SAFE · How it works · What it costs · If something goes wrong",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "So don't just prove you're better. Make choosing you feel safe: how it works, what it costs, and what happens if something goes wrong.",
+        "transition_out": "crossfade",
+        "sfx": "pop per chip / card"
+      },
+      {
+        "n": 5,
+        "beat_ref": 5,
+        "duration_s": 3.3,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Save icon pulses",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "zoom_out",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Save icon pulses; logo end card",
+        "text_overlay": {
+          "text": "Save for your next proposal",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Save this for your next proposal.",
+        "transition_out": "none",
+        "sfx": "click on Save / Follow, brand reveal"
+      }
+    ],
+    "shots_to_film": [],
+    "ai_generated_footage": false
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "skill": "reel-builder",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-02-twenty-two-people-in-your-deal",
+    "created_at": "2026-11-26T11:05:48.820Z",
+    "status": "partial",
+    "inputs_used": [
+      "content/2026-12-02-twenty-two-people-in-your-deal/06-script.json (approved, hash checked)",
+      "memory/brand/marketing-guidelines.md",
+      "templates/video/creamstack-editorial.json",
+      "tools/motion (2D engine components)"
+    ],
+    "missing_inputs": [
+      "ElevenLabs voiceover under a paid plan with commercial rights (Dan, approved sample delivery)"
+    ],
+    "warnings": [
+      "Provisional timing at 2.3 words/s (approved Dan sample pace); scenes are re-timed to the real narration before render.",
+      "Animation-first: no footage, no screen recordings, no 3D."
+    ]
+  },
+  "result": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "total_duration_s": 38.05,
+    "audio": {
+      "voiceover": {
+        "mode": "tts"
+      },
+      "music": {
+        "note": "Original in-project music bed (tools/sound-design.mjs), ducked under the voice"
+      },
+      "ducking": true
+    },
+    "scenes": [
+      {
+        "n": 1,
+        "beat_ref": 1,
+        "duration_s": 5.28,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Two bright contact cards",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Two bright contact cards; twenty dim cards fade in around them",
+        "text_overlay": {
+          "text": "22 people. You've met 2.",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Your deal has 22 people in it. You've probably met two.",
+        "transition_out": "zoom",
+        "sfx": "whoosh in, soft slam on the key word"
+      },
+      {
+        "n": 2,
+        "beat_ref": 2,
+        "duration_s": 11.37,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Org chart grows node by node: 13 in a 'Company' frame, 9 outside it",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Org chart grows node by node: 13 in a 'Company' frame, 9 outside it; source line: Forrester, State of Business Buying 2026",
+        "text_overlay": {
+          "text": "13 inside + 9 outside = 22 influencers · Source: Forrester, State of Business Buying 2026",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Forrester's research with nearly 18,000 business buyers found that, on average, 13 people inside the company and nine outside it influence a buying decision.",
+        "transition_out": "whip",
+        "sfx": "pop on the numeral, ticks while it counts"
+      },
+      {
+        "n": 3,
+        "beat_ref": 3,
+        "duration_s": 6.15,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "A message passes along a chain of cards and gets fainter at each step",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "pan_left",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "A message passes along a chain of cards and gets fainter at each step",
+        "text_overlay": {
+          "text": "Everyone else hears it second-hand",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "If you only talk to one contact, everyone else hears about you second-hand.",
+        "transition_out": "slide_left",
+        "sfx": "low thud"
+      },
+      {
+        "n": 4,
+        "beat_ref": 4,
+        "duration_s": 10.07,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Four labels attach to nodes in the chart",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Four labels attach to nodes in the chart",
+        "text_overlay": {
+          "text": "Uses it · Pays for it · Could block it · Advises from outside",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Before your next pitch, list who uses it, who pays for it, who could block it, and who advises them from outside.",
+        "transition_out": "crossfade",
+        "sfx": "pop per chip / card"
+      },
+      {
+        "n": 5,
+        "beat_ref": 5,
+        "duration_s": 5.18,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Save icon",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "zoom_out",
+        "background": "Cool white with a slow-drifting dot grid",
+        "action": "Save icon; logo end card",
+        "text_overlay": {
+          "text": "Save it · Map your biggest deal",
+          "position": "center",
+          "style": "kinetic numerals, DM Sans headline; captions burned in the top zone"
+        },
+        "voiceover": "Save this, and map your biggest deal today.",
+        "transition_out": "none",
+        "sfx": "click on Save / Follow, brand reveal"
+      }
+    ],
+    "shots_to_film": [],
+    "ai_generated_footage": false
+  }
+}

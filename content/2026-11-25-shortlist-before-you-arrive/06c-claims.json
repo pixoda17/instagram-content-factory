@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "skill": "claims-guard",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-25-shortlist-before-you-arrive",
+    "created_at": "2026-11-25T14:00:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-25-shortlist-before-you-arrive/06-script.json",
+      "memory/products/creamstack.md",
+      "shared/rules/claims-policy.md",
+      "6sense 2026 B2B Buyer Experience Report (press release 2026-11-02, findings blog 2026-11-05): https://6sense.com/blog/9-findings-2026-b2b-buyer-experience-report"
+    ],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "target": "content/2026-11-25-shortlist-before-you-arrive/06-script.json",
+    "product_slug": "creamstack",
+    "verdict": "pass",
+    "claims": [
+      {
+        "text": "they've usually already picked a favourite",
+        "location": "beat 1",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Paraphrase of 6sense: buyers choose the vendor they favoured before contacting a seller 82% of the time ('usually' = majority). 6sense 2026 B2B Buyer Experience Report (press release 2026-11-02, findings blog 2026-11-05): https://6sense.com/blog/9-findings-2026-b2b-buyer-experience-report"
+      },
+      {
+        "text": "on an average ten-month journey, buyers don't contact sellers until month six",
+        "location": "beat 2",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Verbatim on the 6sense findings blog (2026-11-05). Press release says 10.3-month cycle; 'ten-month' matches the blog."
+      },
+      {
+        "text": "That early favourite wins 82% of deals",
+        "location": "beat 3",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "6sense blog: the pre-contact favourite 'goes on to win 82% of deals'."
+      },
+      {
+        "text": "92% of winners were on the day-one shortlist",
+        "location": "beat 3",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "6sense blog: 'The eventual winner was on the Day 1 shortlist 92% of the time'."
+      },
+      {
+        "text": "So outreach isn't where their search starts. It's where you're tested.",
+        "location": "beat 4",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Interpretation of the cited research, framed as advice; no number"
+      },
+      {
+        "text": "Reach the right people early, with messages built on what they've shared.",
+        "location": "beat 5",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Advice; no claim"
+      },
+      {
+        "text": "Creamstack helps you find decision-makers",
+        "location": "beat 6",
+        "fact_ids": [
+          "F-CS-003"
+        ],
+        "verdict": "supported",
+        "reason": "People Prompt Search with seniority filters (F-CS-003)"
+      },
+      {
+        "text": "write first lines from their recent posts",
+        "location": "beat 6",
+        "fact_ids": [
+          "F-CS-008"
+        ],
+        "verdict": "supported",
+        "reason": "AI personalisation writes 1:1 icebreakers based on a prospect's recent posts (F-CS-008)"
+      },
+      {
+        "text": "Save this for your next campaign.",
+        "location": "beat 7",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "CTA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-10-no-linkedin-login-to-find-leads",
+    "created_at": "2026-11-27T05:02:19.658Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved).",
+      "Product UI is illustrative and labelled; contact values are placeholders; no 'direct' phone or 'verified' email wording."
+    ]
+  },
+  "result": {
+    "title": "No LinkedIn login needed to find leads",
+    "hook_id": "CAL-2026-12-10-C",
+    "target_duration_s": 35,
+    "estimated_duration_s": 31.4,
+    "word_count": 71,
+    "main_message": "With Creamstack, lead enrichment works without connecting a LinkedIn account. You only connect LinkedIn if you want to automate LinkedIn outreach. So you can start by finding and enriching leads, and decide about automation later.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "Worried about connecting your LinkedIn account just to find leads?",
+        "on_screen_text": "Connect LinkedIn just to find leads?",
+        "visual_ref": "2D: A lock icon over a generic network icon",
+        "est_seconds": 4.6
+      },
+      {
+        "n": 2,
+        "purpose": "context",
+        "voiceover": "Plenty of people want to research prospects without linking their own account. That's a fair concern.",
+        "on_screen_text": "Research without linking your account",
+        "visual_ref": "2D: Person card with the lock staying closed",
+        "est_seconds": 7
+      },
+      {
+        "n": 3,
+        "purpose": "product",
+        "voiceover": "With Creamstack, lead enrichment works without connecting a LinkedIn account. You only connect LinkedIn if you want to automate LinkedIn outreach.",
+        "on_screen_text": "Enrichment: no LinkedIn connection needed",
+        "visual_ref": "2D: Illustrative: lead record fills (placeholders) while the lock stays closed; label: Illustrative",
+        "est_seconds": 9
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "So you can start by finding and enriching leads, and decide about automation later.",
+        "on_screen_text": "Find and enrich first. Automate later.",
+        "visual_ref": "2D: Two-step path: 'Enrich' lit, 'Automate' dimmed",
+        "est_seconds": 6.2
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "See how it works. The link is in our profile.",
+        "on_screen_text": "Link in profile",
+        "visual_ref": "2D: Logo end card",
+        "est_seconds": 4.6
+      }
+    ],
+    "product_integration": "Beat 3: With Creamstack, lead enrichment works without connecting a LinkedIn account. You only connect LinkedIn if you want to automate LinkedIn outreach.",
+    "benefits": [
+      {
+        "text": "Lead enrichment works without connecting a LinkedIn account; LinkedIn is connected only for LinkedIn outreach automation",
+        "fact_ids": [
+          "F-CS-013"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "Lead enrichment works without connecting a LinkedIn account; LinkedIn is connected only for LinkedIn outreach automation",
+        "fact_ids": [
+          "F-CS-013"
+        ]
+      }
+    ],
+    "cta": {
+      "text": "See how it works. The link is in our profile.",
+      "objective": "profile visits"
+    },
+    "originality_checked": true
+  }
+}

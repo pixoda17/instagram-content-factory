@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "skill": "claims-guard",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-01-three-questions-who-signs",
+    "created_at": "2026-11-27T09:09:01.071Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-12-01-three-questions-who-signs/10-caption.json",
+      "memory/products/creamstack.md",
+      "content/2026-12-01-three-questions-who-signs/06c-claims.json"
+    ],
+    "missing_inputs": [],
+    "warnings": []
+  },
+  "result": {
+    "target": "content/2026-12-01-three-questions-who-signs/10-caption.json",
+    "product_slug": "creamstack",
+    "claims": [
+      {
+        "text": "Practical advice only; no statistics or product claims",
+        "location": "captions",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Advice from the approved script; nothing factual to verify"
+      },
+      {
+        "text": "Hashtags: #b2bsales #salestips #leadgeneration #salesprospecting #outboundsales #prospectingtips #salesstrategy #creamstack",
+        "location": "hashtags",
+        "fact_ids": [],
+        "verdict": "supported",
+        "reason": "Topic and brand tags only; no claims"
+      }
+    ],
+    "verdict": "pass"
+  }
+}

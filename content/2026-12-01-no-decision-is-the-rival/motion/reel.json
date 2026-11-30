@@ -1,0 +1,665 @@
+{
+  "$comment": "FINAL (2026-12-01-no-decision-is-the-rival). Pure 2D Canvas engine. Scene cuts and cues from the ElevenLabs Dan narration (word timings); captions voice-aligned.",
+  "template": "creamstack-editorial",
+  "storyboard": "content/2026-12-01-no-decision-is-the-rival/storyboard.json",
+  "subtitles": "content/2026-12-01-no-decision-is-the-rival/subtitles/subtitles.json",
+  "from": 0,
+  "duration": 31.38,
+  "theme": {
+    "accent": "#2F7FD8",
+    "accentText": "#0062CC",
+    "named": {
+      "accent": "#2F7FD8",
+      "accentText": "#0062CC"
+    }
+  },
+  "captions": {
+    "emphasis": [
+      "38%"
+    ]
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 4.99,
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            4.99,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "lens",
+        "dur": 0.6,
+        "x": 540,
+        "y": 1100
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 90,
+          "y": 132,
+          "w": 360,
+          "t0": -0.33,
+          "dur": 0.4,
+          "fixed": true
+        },
+        {
+          "type": "label",
+          "text": "Your biggest competitor",
+          "x": 90,
+          "y": 660,
+          "size": 56,
+          "role": "head",
+          "colour": "ink",
+          "t0": -0.4,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 100,
+          "y": 760,
+          "w": 410,
+          "h": 330,
+          "header": "blue",
+          "dots": true,
+          "t0": -0.6,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 40,
+              "y": 120,
+              "w": 280,
+              "h": 22
+            },
+            {
+              "x": 40,
+              "y": 166,
+              "w": 200,
+              "h": 18
+            },
+            {
+              "x": 40,
+              "y": 206,
+              "w": 240,
+              "h": 18
+            }
+          ],
+          "sfx": false,
+          "react": {
+            "type": "shake",
+            "t": 2.79,
+            "dur": 0.4,
+            "amp": 8
+          }
+        },
+        {
+          "type": "card",
+          "x": 570,
+          "y": 760,
+          "w": 410,
+          "h": 330,
+          "header": "yellow",
+          "dots": true,
+          "t0": -0.5,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 40,
+              "y": 120,
+              "w": 280,
+              "h": 22
+            },
+            {
+              "x": 40,
+              "y": 166,
+              "w": 220,
+              "h": 18
+            },
+            {
+              "x": 40,
+              "y": 206,
+              "w": 180,
+              "h": 18
+            }
+          ],
+          "sfx": false,
+          "react": {
+            "type": "shake",
+            "t": 2.79,
+            "dur": 0.4,
+            "amp": 8
+          }
+        },
+        {
+          "type": "icon",
+          "name": "building",
+          "x": 305,
+          "y": 1010,
+          "size": 90,
+          "colour": "blue",
+          "t0": -0.4,
+          "sfx": false
+        },
+        {
+          "type": "icon",
+          "name": "building",
+          "x": 775,
+          "y": 1010,
+          "size": 90,
+          "colour": "yellow",
+          "t0": -0.3,
+          "sfx": false
+        },
+        {
+          "type": "stamp",
+          "text": "NO DECISION",
+          "x": 540,
+          "y": 1260,
+          "size": 86,
+          "colour": "accent",
+          "rotate": -5,
+          "t0": 2.74
+        },
+        {
+          "type": "icon",
+          "name": "clock",
+          "x": 540,
+          "y": 1460,
+          "size": 110,
+          "colour": "accent",
+          "t0": 3.96
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "start": 4.99,
+      "end": 14.18,
+      "header": {
+        "left": "// no decision"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            9.19,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "blue"
+      },
+      "components": [
+        {
+          "type": "ring",
+          "x": 540,
+          "y": 1290,
+          "r": 272,
+          "dashed": true,
+          "colour": "#857E76",
+          "lw": 3,
+          "dur": 0.6,
+          "t0": 0.1,
+          "sfx": false
+        },
+        {
+          "type": "dots",
+          "x": 540,
+          "y": 1290,
+          "r": 255,
+          "n": 150,
+          "seed": 7,
+          "t0": 0.15,
+          "rk": [
+            [
+              0,
+              255
+            ],
+            [
+              4.61,
+              255
+            ],
+            [
+              5.710000000000001,
+              157
+            ]
+          ],
+          "sfx": "draw"
+        },
+        {
+          "type": "tag",
+          "text": "750 B2B buyers",
+          "x": 90,
+          "y": 1590,
+          "size": 36,
+          "fill": "white",
+          "colour": "ink",
+          "t0": 2.28
+        },
+        {
+          "type": "bigText",
+          "text": "38%",
+          "x": 540,
+          "y": 760,
+          "size": 210,
+          "t0": 4.61
+        },
+        {
+          "type": "label",
+          "text": "of major buying projects",
+          "x": 90,
+          "y": 905,
+          "size": 42,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 5.41
+        },
+        {
+          "type": "label",
+          "text": "end with no decision",
+          "x": 90,
+          "y": 960,
+          "size": 42,
+          "role": "ui",
+          "colour": "accentText",
+          "t0": 7.69
+        },
+        {
+          "type": "label",
+          "text": "Source: VML Future Buyer Report 2026, as reported",
+          "x": 90,
+          "y": 1690,
+          "size": 28,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 0.5,
+          "sfx": false
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "start": 14.18,
+      "end": 19.91,
+      "header": {
+        "left": "// the top reasons"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            5.73,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "yellow"
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "The top reasons?",
+          "x": 90,
+          "y": 690,
+          "size": 60,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.1
+        },
+        {
+          "type": "label",
+          "text": "Risk & compliance",
+          "x": 90,
+          "y": 820,
+          "size": 42,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 1.26
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 470,
+          "y": 900,
+          "w": 760,
+          "h": 64,
+          "r": 32,
+          "fill": "#E9E2D8",
+          "lw": 3,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.3,
+          "t0": 1.31,
+          "sfx": false
+        },
+        {
+          "type": "progress",
+          "x": 90,
+          "y": 868,
+          "w": 296,
+          "h": 64,
+          "colour": "accent",
+          "delay": 0.05,
+          "fill": 0.8,
+          "t0": 1.94
+        },
+        {
+          "type": "label",
+          "text": "39%",
+          "x": 420,
+          "y": 920,
+          "size": 52,
+          "role": "head",
+          "colour": "accentText",
+          "t0": 2.54
+        },
+        {
+          "type": "icon",
+          "name": "shield",
+          "x": 930,
+          "y": 900,
+          "size": 90,
+          "colour": "accent",
+          "t0": 1.94
+        },
+        {
+          "type": "label",
+          "text": "Budget and return",
+          "x": 90,
+          "y": 1050,
+          "size": 42,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 0.12
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 470,
+          "y": 1130,
+          "w": 760,
+          "h": 64,
+          "r": 32,
+          "fill": "#E9E2D8",
+          "lw": 3,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.3,
+          "t0": 0.16999999999999998,
+          "sfx": false
+        },
+        {
+          "type": "progress",
+          "x": 90,
+          "y": 1098,
+          "w": 258,
+          "h": 64,
+          "colour": "blue",
+          "delay": 0.05,
+          "fill": 0.8,
+          "t0": 4.3
+        },
+        {
+          "type": "label",
+          "text": "34%",
+          "x": 382,
+          "y": 1150,
+          "size": 52,
+          "role": "head",
+          "colour": "ink",
+          "t0": 4.8999999999999995
+        },
+        {
+          "type": "icon",
+          "name": "coin",
+          "x": 930,
+          "y": 1130,
+          "size": 90,
+          "colour": "yellow",
+          "t0": 4.3
+        },
+        {
+          "type": "label",
+          "text": "Source: VML Future Buyer Report 2026, as reported",
+          "x": 90,
+          "y": 1660,
+          "size": 28,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 0.4,
+          "sfx": false
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "start": 19.91,
+      "end": 28.08,
+      "header": {
+        "left": "// feel safe"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            8.17,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "fade",
+        "dur": 0.5
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "Don't just prove you're better.",
+          "x": 90,
+          "y": 690,
+          "size": 50,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.1,
+          "out": 1.56
+        },
+        {
+          "type": "label",
+          "text": "Make choosing you feel safe",
+          "x": 90,
+          "y": 690,
+          "size": 56,
+          "role": "head",
+          "colour": "accentText",
+          "t0": 1.96
+        },
+        {
+          "type": "icon",
+          "name": "shield",
+          "x": 540,
+          "y": 1000,
+          "size": 280,
+          "colour": "blue",
+          "t0": 1.6099999999999999,
+          "react": {
+            "type": "pulse",
+            "t": 3.29,
+            "dur": 0.5,
+            "amp": 0.08
+          }
+        },
+        {
+          "type": "tag",
+          "text": "How it works",
+          "x": 300,
+          "y": 1250,
+          "size": 48,
+          "fill": "white",
+          "colour": "ink",
+          "t0": 4.03,
+          "enter": "drop"
+        },
+        {
+          "type": "tag",
+          "text": "What it costs",
+          "x": 300,
+          "y": 1360,
+          "size": 48,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 5.36,
+          "enter": "drop"
+        },
+        {
+          "type": "tag",
+          "text": "If something goes wrong",
+          "x": 300,
+          "y": 1470,
+          "size": 48,
+          "fill": "pink",
+          "colour": "ink",
+          "t0": 6.28,
+          "enter": "drop"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "start": 28.08,
+      "end": 31.38,
+      "header": {
+        "left": "// save this"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            3.3,
+            1,
+            0,
+            -10
+          ]
+        ]
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 230,
+          "y": 760,
+          "w": 620,
+          "t0": 0.1,
+          "dur": 0.6
+        },
+        {
+          "type": "button",
+          "text": "Save",
+          "x": 540,
+          "y": 1090,
+          "size": 56,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 0.25,
+          "pressAt": 1.3
+        },
+        {
+          "type": "label",
+          "text": "for your next proposal",
+          "x": 540,
+          "y": 1260,
+          "size": 40,
+          "role": "ui",
+          "colour": "ink",
+          "align": "center",
+          "t0": 1.1
+        },
+        {
+          "type": "cursor",
+          "t0": 0.6,
+          "path": [
+            [
+              0.05,
+              820,
+              1480
+            ],
+            [
+              0.7,
+              575,
+              1110
+            ],
+            [
+              3,
+              575,
+              1110
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

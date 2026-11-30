@@ -1,0 +1,42 @@
+{
+  "$schema": "./campaign.schema.json",
+  "campaign_id": "campaign-2026-12",
+  "calendar": "content/calendar-2026-12-01.json",
+  "timezone": "Asia/Kolkata",
+  "utc_offset_minutes": 330,
+  "start_date": "2026-12-01",
+  "end_date": "2026-12-30",
+  "slots": ["09:00", "13:30", "19:30"],
+  "slot_window_minutes": 20,
+  "max_per_day": 3,
+  "dry_run": true,
+  "require_owner_approval": true,
+  "default_caption_variant": "C",
+  "voice": {
+    "provider": "ElevenLabs",
+    "voice_id": "XA3P1cj7XJexe6Zq0ATX",
+    "voice_name": "Dan - Friendly, Relaxed & Real",
+    "model_id": "eleven_v4",
+    "commercial_licence_required": true
+  },
+  "api": {
+    "login_path": "facebook_login_for_business",
+    "graph_host": "https://graph.facebook.com",
+    "upload_host": "https://rupload.facebook.com",
+    "version": "v27.0",
+    "timeout_ms": 60000,
+    "status_poll_seconds": 60,
+    "status_poll_max": 5
+  },
+  "files": {
+    "ledger": "content/campaign-2026-12/publish-ledger.jsonl",
+    "metrics": "content/campaign-2026-12/metrics.jsonl",
+    "kill_switch": "content/campaign-2026-12/KILL"
+  },
+  "insights": {
+    "after_hours": [24, 72, 168],
+    "metrics": ["views", "reach", "saved", "shares", "total_interactions", "ig_reels_avg_watch_time"],
+    "metrics_verified": false
+  },
+  "max_attempts_per_reel": 2
+}

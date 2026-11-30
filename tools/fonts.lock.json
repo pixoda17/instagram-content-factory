@@ -20,7 +20,9 @@
     "files": {
       "Satoshi-Bold.otf": "50e4f9b7c1864c50761d729d6001bfac708c80457fa6fc41559a8ab1bd2573ff",
       "Satoshi-Medium.otf": "93330866d109f6b2e298748958ec6fa4010cacef586783f281a0b268cab7fc6e",
-      "FFL.txt": "145e7fe2429a3336ba215c070ef722000e01348a3e1baaa127e871bb5012f554"
-    }
+      "FFL.txt": "145e7fe2429a3336ba215c070ef722000e01348a3e1baaa127e871bb5012f554",
+      "Satoshi-BoldItalic.otf": "b7ae114a1ac1850676e4c89e83ecc4e784409c4044b27622ae042912cc13b864"
+    },
+    "added_2026_11_24": "Satoshi-BoldItalic.otf added from the same verified download (zip sha256 above) for editorial emphasis words."
   }
 }

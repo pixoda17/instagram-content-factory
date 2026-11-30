@@ -1,0 +1,28 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Satoshi,54,&H002A170F,&H008B7464,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,2,90,90,410,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.31,0:00:02.04,Sub,,0,0,0,,{\blur3}{\k29}Looking {\k20}for {\k56}B2B {\k69}leads?
+Dialogue: 0,0:00:02.12,0:00:03.79,Sub,,0,0,0,,{\blur3}{\k35}Stop {\k46}searching {\k88}randomly.
+Dialogue: 0,0:00:03.88,0:00:06.00,Sub,,0,0,0,,{\blur3}{\k34}One: {\k45}define {\k18}your {\k35}ideal {\k82}customer.
+Dialogue: 0,0:00:06.11,0:00:10.03,Sub,,0,0,0,,{\blur3}{\k56}Industry, {\k36}company {\k71}size, {\k68}location\N{\k20}and {\k9}the {\k72}decision-maker's {\k1}{\k60}role.
+Dialogue: 0,0:00:10.08,0:00:13.72,Sub,,0,0,0,,{\blur3}{\k79}Two: {\k38}search {\k47}LinkedIn {\k16}by\N{\k101}industry, {\k32}job {\k41}title {\k10}and
+Dialogue: 0,0:00:13.74,0:00:16.38,Sub,,0,0,0,,{\blur3}{\k48}location {\k10}to {\k31}find {\k51}companies\N{\k1}{\k16}and {\k108}decision-makers.
+Dialogue: 0,0:00:16.45,0:00:18.55,Sub,,0,0,0,,{\blur3}{\k48}Three: {\k50}explore\N{\k34}business {\k78}directories,
+Dialogue: 0,0:00:18.57,0:00:21.26,Sub,,0,0,0,,{\blur3}{\k44}industry {\k55}listings {\k20}and\N{\k47}professional {\k104}associations.
+Dialogue: 0,0:00:21.33,0:00:23.61,Sub,,0,0,0,,{\blur3}{\k66}Four: {\k49}research {\k14}your {\k1}{\k99}competitors.
+Dialogue: 0,0:00:23.72,0:00:25.90,Sub,,0,0,0,,{\blur3}{\k39}Similar {\k50}companies\N{\k22}are {\k1}{\k107}opportunities,
+Dialogue: 0,0:00:25.97,0:00:28.23,Sub,,0,0,0,,{\blur3}{\k34}not {\k36}proof {\k20}that\N{\k37}anyone {\k27}wants {\k10}to {\k63}buy.
+Dialogue: 0,0:00:28.30,0:00:30.45,Sub,,0,0,0,,{\blur3}{\k45}Five: {\k36}join {\k46}industry {\k89}communities.
+Dialogue: 0,0:00:30.55,0:00:33.32,Sub,,0,0,0,,{\blur3}{\k38}Groups {\k10}and {\k30}events {\k32}show\N{\k26}who's {\k45}active {\k12}in {\k11}your {\k72}market.
+Dialogue: 0,0:00:33.38,0:00:36.63,Sub,,0,0,0,,{\blur3}{\k18}Then {\k34}check {\k26}every {\k53}prospect {\k16}is\N{\k50}relevant {\k34}before {\k13}you {\k24}reach {\k57}out.
+Dialogue: 0,0:00:36.74,0:00:39.09,Sub,,0,0,0,,{\blur3}{\k30}Better {\k66}targeting,\N{\k29}better {\k111}conversations.
+Dialogue: 0,0:00:39.19,0:00:41.67,Sub,,0,0,0,,{\blur3}{\k30}Save {\k29}this {\k17}for {\k14}your {\k29}next\N{\k1}{\k56}prospecting {\k48}session.

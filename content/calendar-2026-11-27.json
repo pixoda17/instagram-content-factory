@@ -1,0 +1,365 @@
+{
+  "meta": {
+    "skill": "content-calendar",
+    "skill_version": "0.1.0",
+    "created_at": "2026-11-27T04:59:09.126Z",
+    "status": "partial",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json (days 1-10 re-dated)",
+      "memory/content/production-history.md",
+      "memory/products/creamstack.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "research/2026-11-25-trend-research.md",
+      "research/2026-11-25-trend-research-v2.md"
+    ],
+    "missing_inputs": [
+      "memory/analytics/performance-insights.md (no account analytics yet)",
+      "Voice decision: ElevenLabs free plan has no commercial licence and ~8,544 characters left"
+    ],
+    "warnings": [
+      "10-day campaign (owner change 2026-11-27): 30 Reels, 27 Nov - 6 Dec 2026; content of the former 1-10 Dec entries, same order",
+      "Day 1 is today: nothing is publishable today (no commercial voice, no Meta app, no finished Reel)",
+      "3 Reels/day is above target_reels_per_day (1) and within max_reels_per_day (5); config not changed",
+      "C slots rely on 20 verified product facts; several features appear more than once with different problems",
+      "N1 (VML) and N8 (DPDP) are reported, not verified on primary pages; two Gartner items were read as headlines only"
+    ]
+  },
+  "result": {
+    "period": "month",
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-06",
+    "reels_per_day": 3,
+    "categories": [
+      {
+        "name": "Trend & Discovery",
+        "share_pct": 33.3
+      },
+      {
+        "name": "Education & Value",
+        "share_pct": 33.3
+      },
+      {
+        "name": "Problem & Solution",
+        "share_pct": 33.4
+      }
+    ],
+    "campaigns": [
+      {
+        "name": "10-day launch campaign",
+        "objective": "Awareness, saves and profile visits; 3 Reels/day (A trend, B education, C problem/solution)",
+        "start": "2026-11-27",
+        "end": "2026-12-06"
+      }
+    ],
+    "entries": [
+      {
+        "date": "2026-11-27",
+        "slot": 1,
+        "title": "38% of big purchases end in no decision",
+        "category": "Trend & Discovery",
+        "objective": "shares",
+        "format": "2D: Kinetic numerals; a pie that empties into a 'No decision' tray",
+        "hook_idea": "38% of big B2B buying projects end with no decision at all.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-11-27",
+        "slot": 2,
+        "title": "3 questions to find who signs off",
+        "category": "Education & Value",
+        "objective": "saves",
+        "format": "2D: Three question cards stacking",
+        "hook_idea": "The person replying to you often isn't the one who signs.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-11-27",
+        "slot": 3,
+        "title": "You know the company, not the person",
+        "category": "Problem & Solution",
+        "objective": "profile visits",
+        "format": "2D: Illustrative search UI with filters",
+        "hook_idea": "You know the company. You don't know who to ask.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-11-28",
+        "slot": 1,
+        "title": "22 people influence your deal",
+        "category": "Trend & Discovery",
+        "objective": "shares",
+        "format": "2D: Org chart that grows node by node from one contact",
+        "hook_idea": "Your deal has 22 people in it. You've probably met two.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-11-28",
+        "slot": 2,
+        "title": "Map an account in four boxes",
+        "category": "Education & Value",
+        "objective": "saves",
+        "format": "2D: 2x2 grid drawn on, names dropping in (placeholders)",
+        "hook_idea": "Draw this before your next sales call.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-11-28",
+        "slot": 3,
+        "title": "Start from a website",
+        "category": "Problem & Solution",
+        "objective": "profile visits",
+        "format": "2D: URL bar turning into people cards",
+        "hook_idea": "All you have is a company website. That can be enough to start.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-11-29",
+        "slot": 1,
+        "title": "Procurement now decides",
+        "category": "Trend & Discovery",
+        "objective": "reach",
+        "format": "2D: Card flip: 'Paperwork' becomes 'Decision-maker'",
+        "hook_idea": "Procurement isn't just signing the PO anymore.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-11-29",
+        "slot": 2,
+        "title": "Decode job titles",
+        "category": "Education & Value",
+        "objective": "saves",
+        "format": "2D: Title cards flipping to show responsibilities",
+        "hook_idea": "'Head of Growth' can mean three different jobs.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-11-29",
+        "slot": 3,
+        "title": "Found them on LinkedIn. Now what?",
+        "category": "Problem & Solution",
+        "objective": "profile visits",
+        "format": "2D: Profile card expanding into a lead record (placeholders)",
+        "hook_idea": "Found the right person on LinkedIn. Now what?",
+        "status": "planned"
+      },
+      {
+        "date": "2026-11-30",
+        "slot": 1,
+        "title": "Buyers choose what they can defend",
+        "category": "Trend & Discovery",
+        "objective": "shares",
+        "format": "2D: Shield icon built from proof cards",
+        "hook_idea": "Buyers don't always pick the best product. They pick the one they can defend.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-11-30",
+        "slot": 2,
+        "title": "Reach a second contact politely",
+        "category": "Education & Value",
+        "objective": "saves",
+        "format": "2D: Two contact cards connected by a visible, dotted line",
+        "hook_idea": "Emailing a second person at the account? Don't go behind your champion.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-11-30",
+        "slot": 3,
+        "title": "Five tabs to research one lead",
+        "category": "Problem & Solution",
+        "objective": "leads",
+        "format": "2D: Browser tabs collapsing into one card",
+        "hook_idea": "Five tabs open to research one lead?",
+        "status": "planned"
+      },
+      {
+        "date": "2026-12-01",
+        "slot": 1,
+        "title": "Five more weeks after they pick you",
+        "category": "Trend & Discovery",
+        "objective": "saves",
+        "format": "2D: Horizontal timeline that keeps extending",
+        "hook_idea": "They picked you. Then five more weeks of meetings started.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-12-01",
+        "slot": 2,
+        "title": "Your ICP in four questions",
+        "category": "Education & Value",
+        "objective": "saves",
+        "format": "2D: A funnel of four filters narrowing a crowd of dots",
+        "hook_idea": "If your ideal customer is 'any business', you don't have one.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-12-01",
+        "slot": 3,
+        "title": "One channel isn't enough",
+        "category": "Problem & Solution",
+        "objective": "profile visits",
+        "format": "2D: Two lanes merging into one path",
+        "hook_idea": "They ignored your email. Maybe they live on LinkedIn.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-12-02",
+        "slot": 1,
+        "title": "New category, bigger group",
+        "category": "Trend & Discovery",
+        "objective": "shares",
+        "format": "2D: People-icon grid growing, with a month counter",
+        "hook_idea": "Buying something new? Expect two or three more people at the table.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-12-02",
+        "slot": 2,
+        "title": "CEO or manager first?",
+        "category": "Education & Value",
+        "objective": "comments",
+        "format": "2D: Ladder with arrows to different rungs",
+        "hook_idea": "Pitching the CEO isn't always a shortcut.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-12-02",
+        "slot": 3,
+        "title": "Target one industry, not everyone",
+        "category": "Problem & Solution",
+        "objective": "saves",
+        "format": "2D: Crowd of dots filtering to one colour",
+        "hook_idea": "Selling to fintech? Stop scrolling through everyone else.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-12-03",
+        "slot": 1,
+        "title": "AI sped up finding, not buying",
+        "category": "Trend & Discovery",
+        "objective": "reach",
+        "format": "2D: Two progress bars: one races, one crawls",
+        "hook_idea": "AI made finding software faster. Buying it? Not so much.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-12-03",
+        "slot": 2,
+        "title": "A 15-minute Monday research routine",
+        "category": "Education & Value",
+        "objective": "saves",
+        "format": "2D: Checklist with a 15-minute timer ring",
+        "hook_idea": "Do this 15-minute check before Monday's outreach.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-12-03",
+        "slot": 3,
+        "title": "'I came across your profile' isn't personal",
+        "category": "Problem & Solution",
+        "objective": "profile visits",
+        "format": "2D: Generic line morphing into a specific one (illustrative text)",
+        "hook_idea": "'I came across your profile' isn't personalisation.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-12-04",
+        "slot": 1,
+        "title": "CMOs now write for AI readers",
+        "category": "Trend & Discovery",
+        "objective": "saves",
+        "format": "2D: A web page scanned line by line by a 2D 'reader' beam",
+        "hook_idea": "Your next reader might be an AI. 61% of CMOs are already writing for it.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-12-04",
+        "slot": 2,
+        "title": "Make your profile buyer-facing",
+        "category": "Education & Value",
+        "objective": "saves",
+        "format": "2D: Profile wireframe getting each section fixed (illustrative)",
+        "hook_idea": "They'll check your profile before they reply. What will they see?",
+        "status": "planned"
+      },
+      {
+        "date": "2026-12-04",
+        "slot": 3,
+        "title": "Writing the same email 40 times",
+        "category": "Problem & Solution",
+        "objective": "saves",
+        "format": "2D: Template card stamping variables into copies",
+        "hook_idea": "Writing the same email from scratch 40 times a day?",
+        "status": "planned"
+      },
+      {
+        "date": "2026-12-05",
+        "slot": 1,
+        "title": "Is AI wrong about your brand?",
+        "category": "Trend & Discovery",
+        "objective": "comments",
+        "format": "2D: Illustrative chat bubbles with a 'Check' stamp",
+        "hook_idea": "What do AI assistants say about your company? Most CMOs aren't checking.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-12-05",
+        "slot": 2,
+        "title": "A one-pager your champion can forward",
+        "category": "Education & Value",
+        "objective": "saves",
+        "format": "2D: Single page assembling block by block",
+        "hook_idea": "Your champion needs to sell you when you're not in the room.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-12-05",
+        "slot": 3,
+        "title": "The deal died on day four",
+        "category": "Problem & Solution",
+        "objective": "profile visits",
+        "format": "2D: Calendar with a missed day lighting up, then automated steps",
+        "hook_idea": "The deal didn't die. You forgot day four.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-12-06",
+        "slot": 1,
+        "title": "AI and the CMO's job",
+        "category": "Trend & Discovery",
+        "objective": "comments",
+        "format": "2D: Job card splitting into 'AI' and 'Human' halves",
+        "hook_idea": "91% of executives expect AI to do a quarter of the CMO's job within two years.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-12-06",
+        "slot": 2,
+        "title": "No case studies? Don't invent them",
+        "category": "Education & Value",
+        "objective": "saves",
+        "format": "2D: A crossed-out fake quote card replaced by a 'Pilot' card",
+        "hook_idea": "No case studies yet? Don't invent them. Do this instead.",
+        "status": "planned"
+      },
+      {
+        "date": "2026-12-06",
+        "slot": 3,
+        "title": "No LinkedIn login needed to find leads",
+        "category": "Problem & Solution",
+        "objective": "profile visits",
+        "format": "2D: Lock icon staying closed while results appear",
+        "hook_idea": "Do you have to connect your LinkedIn to find leads? Not for this.",
+        "status": "planned"
+      }
+    ],
+    "posting_time_basis": "no_data_yet",
+    "notes": [
+      "Slot 1 = Reel A (Trend & Discovery), slot 2 = Reel B (Education & Value), slot 3 = Reel C (Problem & Solution).",
+      "All visuals are 2D. Any product UI is illustrative and labelled; contact values are placeholders.",
+      "Already produced and excluded: CFO reversals (G2 49%), 6sense shortlist (82% / month 6 / 92%), post engagers, 'N ways to find prospects', 'one inbox' demo.",
+      "No posting times recommended: no account analytics yet.",
+      "Supersedes the 30-day plan for publishing (2026-11-27). The 30-day calendar file is kept for reference."
+    ]
+  }
+}

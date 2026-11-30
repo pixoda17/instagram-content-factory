@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-05-one-channel-isnt-enough",
+    "created_at": "2026-11-26T10:40:39.148Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved).",
+      "Product UI is illustrative and labelled; contact values are placeholders; no 'direct' phone or 'verified' email wording."
+    ]
+  },
+  "result": {
+    "title": "One channel isn't enough",
+    "hook_id": "CAL-2026-12-05-C",
+    "target_duration_s": 35,
+    "estimated_duration_s": 31,
+    "word_count": 70,
+    "main_message": "Creamstack runs sequences across LinkedIn and email together. For example: connect on LinkedIn, wait two days if they accept, then send a personalised email. One plan across two channels, with each follow-up on schedule.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "They ignored your email. Maybe they live on LinkedIn.",
+        "on_screen_text": "Ignored on email ≠ ignored everywhere",
+        "visual_ref": "2D: An unopened envelope; a LinkedIn-style generic icon glows next to it",
+        "est_seconds": 4.2
+      },
+      {
+        "n": 2,
+        "purpose": "context",
+        "voiceover": "People don't all read messages the same way. Some answer on LinkedIn, some only reply to email.",
+        "on_screen_text": "Different people, different channels",
+        "visual_ref": "2D: Two lanes of people icons: one lane LinkedIn, one lane email",
+        "est_seconds": 7.4
+      },
+      {
+        "n": 3,
+        "purpose": "product",
+        "voiceover": "Creamstack runs sequences across LinkedIn and email together. For example: connect on LinkedIn, wait two days if they accept, then send a personalised email.",
+        "on_screen_text": "Connect → wait 2 days if accepted → email",
+        "visual_ref": "2D: Illustrative sequence builder: three blocks snap together with a condition diamond; label: Illustrative",
+        "est_seconds": 10.2
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "One plan across two channels, with each follow-up on schedule.",
+        "on_screen_text": "One plan. Two channels.",
+        "visual_ref": "2D: The two lanes merge into one path",
+        "est_seconds": 4.6
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "See how it works. The link is in our profile.",
+        "on_screen_text": "Link in profile",
+        "visual_ref": "2D: Logo end card",
+        "est_seconds": 4.6
+      }
+    ],
+    "product_integration": "Beat 3: Creamstack runs sequences across LinkedIn and email together. For example: connect on LinkedIn, wait two days if they accept, then send a personalised email.",
+    "benefits": [
+      {
+        "text": "Multi-channel sequences across LinkedIn and email with conditions, e.g. connect on LinkedIn, wait two days if accepted, then a personalised email",
+        "fact_ids": [
+          "F-CS-007"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "Multi-channel sequences across LinkedIn and email with conditions, e.g. connect on LinkedIn, wait two days if accepted, then a personalised email",
+        "fact_ids": [
+          "F-CS-007"
+        ]
+      }
+    ],
+    "cta": {
+      "text": "See how it works. The link is in our profile.",
+      "objective": "profile visits"
+    },
+    "originality_checked": true
+  }
+}

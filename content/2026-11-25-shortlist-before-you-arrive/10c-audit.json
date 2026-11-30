@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "skill": "content-audit",
+    "skill_version": "0.1.0",
+    "run_id": "2026-11-25-shortlist-before-you-arrive",
+    "created_at": "2026-11-25T15:40:00+05:30",
+    "status": "ok",
+    "inputs_used": [
+      "content/2026-11-25-shortlist-before-you-arrive/06-script.json",
+      "content/2026-11-25-shortlist-before-you-arrive/06c-claims.json",
+      "content/2026-11-25-shortlist-before-you-arrive/10-caption.json",
+      "content/2026-11-25-shortlist-before-you-arrive/10d-claims.json",
+      "content/2026-11-25-shortlist-before-you-arrive/qa-report.json",
+      "content/2026-11-25-shortlist-before-you-arrive/output/reel-studio-report.json",
+      "memory/brand/brand-voice.md",
+      "memory/brand/marketing-guidelines.md",
+      "memory/content/production-history.md",
+      "memory/competitors/competitor-index.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "No analytics yet: scores are ai_interpretation, not predictions",
+      "Competitor material is stored as structure notes only; originality checked against own content and those notes"
+    ]
+  },
+  "result": {
+    "scope": "package",
+    "scores": {
+      "brand_consistency": {
+        "score": 4,
+        "reason": "Official logo at opening and CTA, brand palette and hash-checked DM Sans/Satoshi fonts; glass card reads slightly grey"
+      },
+      "content_quality": {
+        "score": 4,
+        "reason": "Seven clear beats in 34 s, voice-synced captions, original SFX and music, QA pass_with_warnings"
+      },
+      "hook_quality": {
+        "score": 4,
+        "reason": "Card already stamped 'favourite' on frame 0; 'picked a favourite' line lands at 3.2 s, slightly later than ideal"
+      },
+      "storytelling": {
+        "score": 5,
+        "reason": "Insight → evidence (82/92) → tension (outreach is the test) → advice → product → save; each visual explains its line"
+      },
+      "product_accuracy": {
+        "score": 5,
+        "reason": "Product lines cite F-CS-003 and F-CS-008; statistics quoted from 6sense with source on screen and in every caption; no claim that Creamstack gets vendors shortlisted"
+      },
+      "cta": {
+        "score": 5,
+        "reason": "Single save CTA, consistent in voice, button and captions"
+      },
+      "visual_quality": {
+        "score": 4,
+        "reason": "Real 3D (timeline, extruded numerals, cards, laptop) with editorial 2D captions; safe-zone issues fixed in review"
+      },
+      "originality": {
+        "score": 5,
+        "reason": "Original concept from own trend research; no competitor wording or visuals; statistics attributed, not copied as content"
+      },
+      "repetition": {
+        "score": 4,
+        "reason": "New topic (buyer timing) and new CTA wording versus earlier runs; same visual system as recent Reels"
+      }
+    },
+    "issues": [
+      {
+        "severity": "minor",
+        "area": "content_quality",
+        "finding": "Caption cue 2 reads at 20.9 chars/s (aim ≤ 20)",
+        "fix": "Acceptable; split the cue in a future re-render if the owner wants"
+      },
+      {
+        "severity": "minor",
+        "area": "product_accuracy",
+        "finding": "AI voice can occasionally say 'Creme stack'",
+        "fix": "Owner listens to scene 6 before approving; regenerate that segment if needed"
+      },
+      {
+        "severity": "minor",
+        "area": "brand_consistency",
+        "finding": "Third-party statistics depend on a November 2026 report; they will date",
+        "fix": "Keep the source line; avoid reposting after the next edition"
+      }
+    ],
+    "verdict": "pass",
+    "double_down": [],
+    "stop_doing": []
+  }
+}

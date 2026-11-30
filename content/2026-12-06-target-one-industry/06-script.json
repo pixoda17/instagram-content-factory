@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-06-target-one-industry",
+    "created_at": "2026-11-26T10:40:39.148Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved).",
+      "Product UI is illustrative and labelled; contact values are placeholders; no 'direct' phone or 'verified' email wording."
+    ]
+  },
+  "result": {
+    "title": "Target one industry, not everyone",
+    "hook_id": "CAL-2026-12-06-C",
+    "target_duration_s": 35,
+    "estimated_duration_s": 32.6,
+    "word_count": 74,
+    "main_message": "In Creamstack's People Prompt Search, filter by industry first, then by seniority and location, so your list starts with the companies you actually sell to. A smaller, sharper list is easier to personalise than a huge one.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "Selling to fintech? Stop scrolling through everyone else.",
+        "on_screen_text": "Selling to fintech?",
+        "visual_ref": "2D: An endless scroll of mixed company cards",
+        "est_seconds": 3.8
+      },
+      {
+        "n": 2,
+        "purpose": "tension",
+        "voiceover": "A broad search gives you thousands of profiles, and most of them will never buy from you.",
+        "on_screen_text": "Thousands of profiles. Mostly wrong.",
+        "visual_ref": "2D: Most cards turn grey",
+        "est_seconds": 7.4
+      },
+      {
+        "n": 3,
+        "purpose": "product",
+        "voiceover": "In Creamstack's People Prompt Search, filter by industry first, then by seniority and location, so your list starts with the companies you actually sell to.",
+        "on_screen_text": "Industry → Seniority → Location",
+        "visual_ref": "2D: Illustrative filter panel; dots filter down to one colour; label: Illustrative. 'Fintech' is an example",
+        "est_seconds": 10.6
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "A smaller, sharper list is easier to personalise than a huge one.",
+        "on_screen_text": "Smaller list. Sharper messages.",
+        "visual_ref": "2D: A short list with a message composer beside it",
+        "est_seconds": 5.4
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "Save this. And see the tool from the link in our profile.",
+        "on_screen_text": "Save · Link in profile",
+        "visual_ref": "2D: Logo end card",
+        "est_seconds": 5.4
+      }
+    ],
+    "product_integration": "Beat 3: In Creamstack's People Prompt Search, filter by industry first, then by seniority and location, so your list starts with the companies you actually sell to.",
+    "benefits": [
+      {
+        "text": "People Prompt Search filters by industry, seniority and location",
+        "fact_ids": [
+          "F-CS-003"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "People Prompt Search filters by industry, seniority and location",
+        "fact_ids": [
+          "F-CS-003"
+        ]
+      }
+    ],
+    "cta": {
+      "text": "Save this. And see the tool from the link in our profile.",
+      "objective": "saves"
+    },
+    "originality_checked": true
+  }
+}

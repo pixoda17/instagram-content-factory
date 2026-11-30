@@ -1,0 +1,554 @@
+{
+  "$comment": "Week 1 SILENT PREVIEW (2026-12-07-came-across-your-profile). Pure 2D Canvas engine. Provisional timing (2.3 words/s); re-time to the Dan narration before any final render. No captions (no voice yet).",
+  "template": "creamstack-editorial",
+  "storyboard": "content/2026-12-07-came-across-your-profile/storyboard.json",
+  "subtitles": null,
+  "from": 0,
+  "duration": 35.43,
+  "theme": {
+    "accent": "#2F7FD8",
+    "accentText": "#0062CC",
+    "named": {
+      "accent": "#2F7FD8",
+      "accentText": "#0062CC"
+    }
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 3.54,
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            3.54,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "lens",
+        "dur": 0.6,
+        "x": 540,
+        "y": 1100
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 90,
+          "y": 132,
+          "w": 360,
+          "t0": -0.33,
+          "dur": 0.4,
+          "fixed": true
+        },
+        {
+          "type": "card",
+          "x": 90,
+          "y": 780,
+          "w": 430,
+          "h": 220,
+          "header": "white",
+          "dots": false,
+          "t0": -0.6,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 100,
+              "w": 320,
+              "h": 20
+            },
+            {
+              "x": 30,
+              "y": 140,
+              "w": 220,
+              "h": 16
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 560,
+          "y": 780,
+          "w": 430,
+          "h": 220,
+          "header": "white",
+          "dots": false,
+          "t0": -0.5499999999999999,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 100,
+              "w": 320,
+              "h": 20
+            },
+            {
+              "x": 30,
+              "y": 140,
+              "w": 220,
+              "h": 16
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 90,
+          "y": 1040,
+          "w": 430,
+          "h": 220,
+          "header": "white",
+          "dots": false,
+          "t0": -0.5,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 100,
+              "w": 320,
+              "h": 20
+            },
+            {
+              "x": 30,
+              "y": 140,
+              "w": 220,
+              "h": 16
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 560,
+          "y": 1040,
+          "w": 430,
+          "h": 220,
+          "header": "white",
+          "dots": false,
+          "t0": -0.44999999999999996,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 100,
+              "w": 320,
+              "h": 20
+            },
+            {
+              "x": 30,
+              "y": 140,
+              "w": 220,
+              "h": 16
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 90,
+          "y": 1300,
+          "w": 430,
+          "h": 220,
+          "header": "white",
+          "dots": false,
+          "t0": -0.39999999999999997,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 100,
+              "w": 320,
+              "h": 20
+            },
+            {
+              "x": 30,
+              "y": 140,
+              "w": 220,
+              "h": 16
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 560,
+          "y": 1300,
+          "w": 430,
+          "h": 220,
+          "header": "white",
+          "dots": false,
+          "t0": -0.35,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 100,
+              "w": 320,
+              "h": 20
+            },
+            {
+              "x": 30,
+              "y": 140,
+              "w": 220,
+              "h": 16
+            }
+          ],
+          "headerH": 50,
+          "sfx": false
+        },
+        {
+          "type": "label",
+          "text": "\"I came across your profile…\"",
+          "x": 90,
+          "y": 1600,
+          "size": 44,
+          "role": "head",
+          "colour": "ink",
+          "t0": 2.86
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "start": 3.54,
+      "end": 9.69,
+      "header": {
+        "left": "// sent to everyone"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            6.15,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "blue"
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "Sent to everyone",
+          "x": 90,
+          "y": 690,
+          "size": 56,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.1
+        },
+        {
+          "type": "dots",
+          "x": 540,
+          "y": 1150,
+          "r": 330,
+          "n": 140,
+          "seed": 2,
+          "t0": 5.03,
+          "sfx": "draw"
+        },
+        {
+          "type": "icon",
+          "name": "mail",
+          "x": 540,
+          "y": 1150,
+          "size": 160,
+          "colour": "white",
+          "t0": 0.2
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "start": 9.69,
+      "end": 16.71,
+      "header": {
+        "left": "// specific"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            7.02,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "yellow"
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "Specific: a post · funding · their tools",
+          "x": 90,
+          "y": 690,
+          "size": 46,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.1
+        },
+        {
+          "type": "card",
+          "x": 240,
+          "y": 820,
+          "w": 600,
+          "h": 460,
+          "header": "blue",
+          "dots": true,
+          "t0": 0.2,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 40,
+              "y": 120,
+              "w": 280,
+              "h": 22
+            },
+            {
+              "x": 40,
+              "y": 166,
+              "w": 200,
+              "h": 18
+            }
+          ]
+        },
+        {
+          "type": "icon",
+          "name": "chart",
+          "x": 300,
+          "y": 1400,
+          "size": 120,
+          "colour": "blue",
+          "t0": 3.29
+        },
+        {
+          "type": "icon",
+          "name": "coin",
+          "x": 540,
+          "y": 1400,
+          "size": 120,
+          "colour": "yellow",
+          "t0": 4.16
+        },
+        {
+          "type": "icon",
+          "name": "network",
+          "x": 780,
+          "y": 1400,
+          "size": 120,
+          "colour": "pink",
+          "t0": 5.47
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "start": 16.71,
+      "end": 29.38,
+      "header": {
+        "left": "// 1:1 icebreakers"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            12.67,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "fade",
+        "dur": 0.5
+      },
+      "components": [
+        {
+          "type": "card",
+          "x": 90,
+          "y": 760,
+          "w": 900,
+          "h": 640,
+          "header": "ink",
+          "dots": true,
+          "t0": -0.1,
+          "dur": 0.45,
+          "lines": [],
+          "title": "Creamstack",
+          "titleSize": 40,
+          "titleColour": "#FFFFFF",
+          "titleX": 130
+        },
+        {
+          "type": "tag",
+          "text": "1:1 icebreakers from posts, funding, tech stack",
+          "x": 130,
+          "y": 900,
+          "size": 36,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 2.42
+        },
+        {
+          "type": "icon",
+          "name": "composer",
+          "x": 540,
+          "y": 1180,
+          "size": 360,
+          "colour": "blue",
+          "t0": 5.03
+        },
+        {
+          "type": "icon",
+          "name": "pen",
+          "x": 860,
+          "y": 1500,
+          "size": 120,
+          "colour": "blue",
+          "t0": 11.99
+        },
+        {
+          "type": "label",
+          "text": "Illustrative",
+          "x": 90,
+          "y": 1690,
+          "size": 28,
+          "role": "ui",
+          "colour": "ink",
+          "t0": 0.3,
+          "sfx": false
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "start": 29.38,
+      "end": 35.43,
+      "header": {
+        "left": "// link in profile"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1050
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            6.05,
+            1,
+            0,
+            -10
+          ]
+        ]
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 230,
+          "y": 760,
+          "w": 620,
+          "t0": 0.1,
+          "dur": 0.6
+        },
+        {
+          "type": "button",
+          "text": "Link in profile",
+          "x": 540,
+          "y": 1090,
+          "size": 56,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 0.25,
+          "pressAt": 1.3
+        },
+        {
+          "type": "cursor",
+          "t0": 0.6,
+          "path": [
+            [
+              0.05,
+              820,
+              1480
+            ],
+            [
+              0.7,
+              575,
+              1110
+            ],
+            [
+              3,
+              575,
+              1110
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

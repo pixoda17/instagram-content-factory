@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-01-three-questions-who-signs",
+    "created_at": "2026-11-26T10:40:39.148Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved)."
+    ]
+  },
+  "result": {
+    "title": "3 questions to find who signs off",
+    "hook_id": "CAL-2026-12-01-B",
+    "target_duration_s": 35,
+    "estimated_duration_s": 30.6,
+    "word_count": 69,
+    "main_message": "One: who else will be involved in this decision? Two: who owns the budget for it? Three: what could stop this from going ahead? Their answers give you names, the money, and the real objections, before they surprise you.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "The person replying to your email often isn't the one who signs.",
+        "on_screen_text": "The person replying ≠ the person signing",
+        "visual_ref": "2D: Email reply card from 'Contact'; a pen hovers over a different, greyed-out card",
+        "est_seconds": 5.4
+      },
+      {
+        "n": 2,
+        "purpose": "context",
+        "voiceover": "Before you pitch, find out who actually decides. Three questions help.",
+        "on_screen_text": "3 questions before you pitch",
+        "visual_ref": "2D: Three blank cards drop in, numbered",
+        "est_seconds": 5
+      },
+      {
+        "n": 3,
+        "purpose": "value",
+        "voiceover": "One: who else will be involved in this decision? Two: who owns the budget for it? Three: what could stop this from going ahead?",
+        "on_screen_text": "1 Who else is involved? · 2 Who owns the budget? · 3 What could stop it?",
+        "visual_ref": "2D: Each card flips to its question in turn",
+        "est_seconds": 10.2
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "Their answers give you names, the money, and the real objections, before they surprise you.",
+        "on_screen_text": "Names · Budget · Objections",
+        "visual_ref": "2D: Answers turn into three icons: people, coin, warning sign",
+        "est_seconds": 6.6
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "Save this for your next discovery call.",
+        "on_screen_text": "Save for your next discovery call",
+        "visual_ref": "2D: Save icon; logo end card",
+        "est_seconds": 3.4
+      }
+    ],
+    "product_integration": "No product mention in the voiceover; Creamstack logo on the end card only (educational Reel).",
+    "benefits": [],
+    "claims": [],
+    "cta": {
+      "text": "Save this for your next discovery call.",
+      "objective": "saves"
+    },
+    "originality_checked": true
+  }
+}

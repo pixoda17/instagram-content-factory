@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "skill": "reel-builder",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-05-one-channel-isnt-enough",
+    "created_at": "2026-11-26T11:05:48.820Z",
+    "status": "partial",
+    "inputs_used": [
+      "content/2026-12-05-one-channel-isnt-enough/06-script.json (approved, hash checked)",
+      "memory/brand/marketing-guidelines.md",
+      "templates/video/creamstack-editorial.json",
+      "tools/motion (2D engine components)"
+    ],
+    "missing_inputs": [
+      "ElevenLabs voiceover under a paid plan with commercial rights (Dan, approved sample delivery)"
+    ],
+    "warnings": [
+      "Provisional timing at 2.3 words/s (approved Dan sample pace); scenes are re-timed to the real narration before render.",
+      "Animation-first: no footage, no screen recordings, no 3D.",
+      "Product UI is conceptual and labelled Illustrative; placeholder contact values only."
+    ]
+  },
+  "result": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "total_duration_s": 34.13,
+    "audio": {
+      "voiceover": {
+        "mode": "tts"
+      },
+      "music": {
+        "note": "Original in-project music bed (tools/sound-design.mjs), ducked under the voice"
+      },
+      "ducking": true
+    },
+    "scenes": [
+      {
+        "n": 1,
+        "beat_ref": 1,
+        "duration_s": 4.41,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "An unopened envelope",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Soft blue tint with layered 2D panels (parallax)",
+        "action": "An unopened envelope; a LinkedIn-style generic icon glows next to it",
+        "text_overlay": {
+          "text": "Ignored on email ≠ ignored everywhere",
+          "position": "center",
+          "style": "clean UI-card layout, Illustrative label on product UI; captions burned in the top zone"
+        },
+        "voiceover": "They ignored your email. Maybe they live on LinkedIn.",
+        "transition_out": "slide_left",
+        "sfx": "whoosh in, soft slam on the key word"
+      },
+      {
+        "n": 2,
+        "beat_ref": 2,
+        "duration_s": 7.89,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Two lanes of people icons: one lane LinkedIn, one lane email",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Soft blue tint with layered 2D panels (parallax)",
+        "action": "Two lanes of people icons: one lane LinkedIn, one lane email",
+        "text_overlay": {
+          "text": "Different people, different channels",
+          "position": "center",
+          "style": "clean UI-card layout, Illustrative label on product UI; captions burned in the top zone"
+        },
+        "voiceover": "People don't all read messages the same way. Some answer on LinkedIn, some only reply to email.",
+        "transition_out": "zoom",
+        "sfx": "soft pops"
+      },
+      {
+        "n": 3,
+        "beat_ref": 3,
+        "duration_s": 10.93,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Illustrative sequence builder: three blocks snap together with a condition diamond",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "push_in",
+        "background": "Soft blue tint with layered 2D panels (parallax)",
+        "action": "Illustrative sequence builder: three blocks snap together with a condition diamond; label: Illustrative",
+        "text_overlay": {
+          "text": "Connect → wait 2 days if accepted → email",
+          "position": "center",
+          "style": "clean UI-card layout, Illustrative label on product UI; captions burned in the top zone"
+        },
+        "voiceover": "Creamstack runs sequences across LinkedIn and email together. For example: connect on LinkedIn, wait two days if they accept, then send a personalised email.",
+        "transition_out": "slide_up",
+        "sfx": "soft UI clicks and typing"
+      },
+      {
+        "n": 4,
+        "beat_ref": 4,
+        "duration_s": 4.85,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "The two lanes merge into one path",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "static",
+        "background": "Soft blue tint with layered 2D panels (parallax)",
+        "action": "The two lanes merge into one path",
+        "text_overlay": {
+          "text": "One plan. Two channels.",
+          "position": "center",
+          "style": "clean UI-card layout, Illustrative label on product UI; captions burned in the top zone"
+        },
+        "voiceover": "One plan across two channels, with each follow-up on schedule.",
+        "transition_out": "crossfade",
+        "sfx": "pop per chip / card"
+      },
+      {
+        "n": 5,
+        "beat_ref": 5,
+        "duration_s": 6.05,
+        "visual_type": "text_card",
+        "asset": null,
+        "subject": "Logo end card",
+        "camera_angle": "flat 2D editorial (no 3D)",
+        "camera_movement": "zoom_out",
+        "background": "Soft blue tint with layered 2D panels (parallax)",
+        "action": "Logo end card",
+        "text_overlay": {
+          "text": "Link in profile",
+          "position": "center",
+          "style": "clean UI-card layout, Illustrative label on product UI; captions burned in the top zone"
+        },
+        "voiceover": "See how it works. The link is in our profile.",
+        "transition_out": "none",
+        "sfx": "click on Save / Follow, brand reveal"
+      }
+    ],
+    "shots_to_film": [],
+    "ai_generated_footage": false
+  }
+}

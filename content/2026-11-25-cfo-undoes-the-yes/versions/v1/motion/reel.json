@@ -1,0 +1,1135 @@
+{
+  "$comment": "The CFO undoes the yes. PURE 2D (Canvas 2D motion engine; no iso, no 3D). Scene times from the ElevenLabs narration (Dan, eleven_v4); component t0 relative to scene start, keyed to spoken words. Text from the approved script/overlays or generic UI words; conceptual UI labelled Illustrative.",
+  "template": "creamstack-editorial",
+  "storyboard": "content/2026-11-25-cfo-undoes-the-yes/storyboard.json",
+  "subtitles": "content/2026-11-25-cfo-undoes-the-yes/subtitles/subtitles.json",
+  "from": 0,
+  "duration": 37.9,
+  "theme": {
+    "accent": "#2F7FD8",
+    "accentText": "#0062CC",
+    "named": {
+      "accent": "#2F7FD8"
+    }
+  },
+  "captions": {
+    "emphasis": [
+      "yes.",
+      "no.",
+      "49%",
+      "31%",
+      "46%",
+      "finish line.",
+      "sign off early,",
+      "cost,",
+      "risk,",
+      "payback.",
+      "decision-makers",
+      "Save"
+    ]
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 4.35,
+      "stage": {
+        "pivot": [
+          540,
+          1000
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            4.35,
+            1.06,
+            0,
+            -30
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "lens",
+        "dur": 0.6,
+        "x": 560,
+        "y": 1060
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 90,
+          "y": 132,
+          "w": 360,
+          "t0": -0.33,
+          "dur": 0.4,
+          "fixed": true
+        },
+        {
+          "type": "card",
+          "x": 150,
+          "y": 640,
+          "w": 780,
+          "h": 560,
+          "header": "blush",
+          "dots": true,
+          "title": "Deal",
+          "titleX": 130,
+          "titleSize": 40,
+          "t0": -0.6,
+          "dur": 0.45,
+          "sfx": false,
+          "lines": [
+            {
+              "x": 50,
+              "y": 130,
+              "w": 420,
+              "h": 24
+            },
+            {
+              "x": 50,
+              "y": 176,
+              "w": 300,
+              "h": 18
+            }
+          ]
+        },
+        {
+          "type": "stamp",
+          "text": "APPROVED",
+          "x": 540,
+          "y": 950,
+          "size": 84,
+          "colour": "blue",
+          "rotate": -7,
+          "t0": -0.5,
+          "sfx": false
+        },
+        {
+          "type": "card",
+          "x": 610,
+          "y": 1270,
+          "w": 370,
+          "h": 170,
+          "header": "pink",
+          "headerH": 70,
+          "title": "CFO",
+          "titleSize": 42,
+          "titleY": 48,
+          "enter": "slideLeft",
+          "from": 700,
+          "t0": 2.12,
+          "dur": 0.5,
+          "sfx": "whoosh",
+          "lines": [
+            {
+              "x": 30,
+              "y": 104,
+              "w": 240,
+              "h": 18
+            }
+          ],
+          "react": {
+            "type": "shake",
+            "t": 3.29,
+            "dur": 0.45,
+            "amp": 12
+          }
+        },
+        {
+          "type": "strike",
+          "x1": 300,
+          "y1": 975,
+          "x2": 790,
+          "y2": 925,
+          "t0": 3.2,
+          "dur": 0.25,
+          "colour": "ink",
+          "lw": 12
+        },
+        {
+          "type": "stamp",
+          "text": "REVERSED",
+          "x": 560,
+          "y": 1120,
+          "size": 82,
+          "colour": "accent",
+          "rotate": 4,
+          "t0": 3.32
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "start": 4.35,
+      "end": 12.75,
+      "header": {
+        "left": "// 49% of buyers",
+        "right": {
+          "text": "",
+          "values": [
+            {
+              "t": 0,
+              "v": "G2 2026"
+            }
+          ]
+        }
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1100
+        ],
+        "keys": [
+          [
+            0,
+            1.04,
+            0,
+            0
+          ],
+          [
+            8.4,
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "blue"
+      },
+      "components": [
+        {
+          "type": "ring",
+          "x": 540,
+          "y": 1150,
+          "r": 262,
+          "dashed": true,
+          "colour": "#857E76",
+          "lw": 3,
+          "dur": 0.6,
+          "t0": 0.1,
+          "sfx": false
+        },
+        {
+          "type": "dots",
+          "x": 540,
+          "y": 1150,
+          "r": 245,
+          "n": 150,
+          "seed": 31,
+          "t0": 0.14,
+          "rk": [
+            [
+              0,
+              245
+            ],
+            [
+              3.6,
+              245
+            ],
+            [
+              4.6,
+              172
+            ]
+          ],
+          "sfx": "draw"
+        },
+        {
+          "type": "tag",
+          "text": "B2B buyers",
+          "x": 90,
+          "y": 1425,
+          "size": 34,
+          "fill": "white",
+          "colour": "ink",
+          "t0": 2.41
+        },
+        {
+          "type": "bigText",
+          "text": "49%",
+          "x": 540,
+          "y": 790,
+          "size": 240,
+          "colour": "accent",
+          "t0": 3.6,
+          "dur": 0.5
+        },
+        {
+          "type": "label",
+          "text": "of buyers: CFO reversed an approved deal",
+          "x": 540,
+          "y": 855,
+          "size": 36,
+          "align": "center",
+          "role": "ui",
+          "colour": "ink",
+          "t0": 3.95
+        },
+        {
+          "type": "tag",
+          "text": "CFO",
+          "x": 850,
+          "y": 1425,
+          "size": 34,
+          "fill": "pink",
+          "colour": "ink",
+          "t0": 4.89,
+          "react": {
+            "type": "pulse",
+            "t": 9.49,
+            "dur": 0.4,
+            "amp": 0.12
+          }
+        },
+        {
+          "type": "connector",
+          "from": [
+            905,
+            1425
+          ],
+          "to": [
+            700,
+            1235
+          ],
+          "t0": 5.1,
+          "dur": 0.45,
+          "colour": "ink",
+          "lw": 3,
+          "dot": true
+        },
+        {
+          "type": "label",
+          "text": "Source: G2 2026 Buyer Behavior Report",
+          "x": 90,
+          "y": 1522,
+          "size": 28,
+          "role": "body",
+          "colour": "#857E76",
+          "enter": "fade",
+          "t0": 0.3,
+          "sfx": false
+        },
+        {
+          "type": "label",
+          "text": "1,038 B2B decision-makers, June 2026",
+          "x": 90,
+          "y": 1558,
+          "size": 28,
+          "role": "body",
+          "colour": "#857E76",
+          "enter": "fade",
+          "t0": 0.4,
+          "sfx": false
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "start": 12.75,
+      "end": 19.45,
+      "header": {
+        "left": "// finance",
+        "right": {
+          "text": "",
+          "values": [
+            {
+              "t": 0,
+              "v": "G2 2026"
+            }
+          ]
+        }
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1000
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            6.7,
+            1.04,
+            0,
+            -10
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "push",
+        "dur": 0.55
+      },
+      "components": [
+        {
+          "type": "label",
+          "text": "Finance involvement",
+          "x": 90,
+          "y": 690,
+          "size": 56,
+          "role": "head",
+          "colour": "ink",
+          "t0": 0.2
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 520,
+          "y": 812,
+          "w": 860,
+          "h": 64,
+          "r": 32,
+          "fill": "#E9E2D8",
+          "lw": 3,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.3,
+          "t0": 0.5,
+          "sfx": false
+        },
+        {
+          "type": "progress",
+          "x": 90,
+          "y": 780,
+          "w": 267,
+          "h": 64,
+          "colour": "blue",
+          "delay": 0.05,
+          "fill": 0.8,
+          "t0": 3.2
+        },
+        {
+          "type": "label",
+          "text": "31%",
+          "x": 381,
+          "y": 832,
+          "size": 52,
+          "role": "head",
+          "colour": "ink",
+          "t0": 3.9
+        },
+        {
+          "type": "shape",
+          "kind": "rect",
+          "x": 520,
+          "y": 972,
+          "w": 860,
+          "h": 64,
+          "r": 32,
+          "fill": "#E9E2D8",
+          "lw": 3,
+          "shadow": 0,
+          "enter": "fade",
+          "dur": 0.3,
+          "t0": 0.62,
+          "sfx": false
+        },
+        {
+          "type": "progress",
+          "x": 90,
+          "y": 940,
+          "w": 396,
+          "h": 64,
+          "colour": "accent",
+          "delay": 0.05,
+          "fill": 0.8,
+          "t0": 4.1
+        },
+        {
+          "type": "label",
+          "text": "46%",
+          "x": 510,
+          "y": 992,
+          "size": 52,
+          "role": "head",
+          "colour": "accentText",
+          "t0": 4.8
+        },
+        {
+          "type": "label",
+          "text": "in a single year",
+          "x": 90,
+          "y": 1120,
+          "size": 40,
+          "role": "ui",
+          "colour": "accentText",
+          "t0": 4.95
+        },
+        {
+          "type": "tag",
+          "text": "Champion",
+          "x": 90,
+          "y": 1250,
+          "size": 40,
+          "fill": "white",
+          "colour": "ink",
+          "t0": 0.05,
+          "sfx": false
+        },
+        {
+          "type": "tag",
+          "text": "CFO",
+          "x": 370,
+          "y": 1250,
+          "size": 40,
+          "fill": "pink",
+          "colour": "ink",
+          "t0": 0.12,
+          "sfx": false
+        },
+        {
+          "type": "tag",
+          "text": "Finance",
+          "x": 560,
+          "y": 1250,
+          "size": 40,
+          "fill": "yellow",
+          "colour": "ink",
+          "enter": "drop",
+          "t0": 0.21,
+          "react": {
+            "type": "pulse",
+            "t": 1.89,
+            "dur": 0.45,
+            "amp": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "start": 19.45,
+      "end": 22.2,
+      "header": {
+        "left": "// champion"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1000
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            2.75,
+            1.03,
+            -20,
+            0
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "push",
+        "dur": 0.55
+      },
+      "components": [
+        {
+          "type": "card",
+          "x": 90,
+          "y": 700,
+          "w": 420,
+          "h": 260,
+          "header": "blue",
+          "headerH": 70,
+          "title": "Champion",
+          "titleSize": 40,
+          "titleY": 48,
+          "t0": 0,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 120,
+              "w": 250,
+              "h": 20
+            },
+            {
+              "x": 30,
+              "y": 160,
+              "w": 180,
+              "h": 16
+            }
+          ],
+          "children": [
+            {
+              "type": "icon",
+              "name": "check",
+              "x": 350,
+              "y": 190,
+              "size": 90,
+              "colour": "blue",
+              "t0": 0.76
+            }
+          ]
+        },
+        {
+          "type": "connector",
+          "from": [
+            300,
+            960
+          ],
+          "to": [
+            520,
+            1290
+          ],
+          "t0": 1.55,
+          "dur": 0.55,
+          "colour": "ink",
+          "lw": 4,
+          "dashed": true
+        },
+        {
+          "type": "card",
+          "x": 520,
+          "y": 1150,
+          "w": 470,
+          "h": 280,
+          "header": "pink",
+          "headerH": 70,
+          "title": "Sign-off",
+          "titleSize": 40,
+          "titleY": 48,
+          "enter": "rise",
+          "t0": 1.35,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 120,
+              "w": 300,
+              "h": 20
+            }
+          ]
+        },
+        {
+          "type": "tag",
+          "text": "finish line",
+          "x": 560,
+          "y": 790,
+          "size": 36,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 0.55,
+          "move": [
+            [
+              1.19,
+              0,
+              0
+            ],
+            [
+              1.95,
+              20,
+              520
+            ]
+          ],
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "start": 22.2,
+      "end": 28.6,
+      "header": {
+        "left": "// sign-off"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1000
+        ],
+        "keys": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            6.4,
+            1.05,
+            0,
+            -20
+          ]
+        ]
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "dur": 0.6,
+        "colour": "pink"
+      },
+      "components": [
+        {
+          "type": "card",
+          "x": 90,
+          "y": 860,
+          "w": 300,
+          "h": 170,
+          "header": "blue",
+          "headerH": 66,
+          "title": "You",
+          "titleSize": 40,
+          "titleY": 46,
+          "t0": 0.1,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 104,
+              "w": 200,
+              "h": 18
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "x": 640,
+          "y": 630,
+          "w": 350,
+          "h": 170,
+          "header": "pink",
+          "headerH": 66,
+          "title": "CFO",
+          "titleSize": 40,
+          "titleY": 46,
+          "t0": 0.55,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 104,
+              "w": 220,
+              "h": 18
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "x": 640,
+          "y": 890,
+          "w": 350,
+          "h": 170,
+          "header": "yellow",
+          "headerH": 66,
+          "title": "Finance",
+          "titleSize": 40,
+          "titleY": 46,
+          "t0": 1.15,
+          "dur": 0.45,
+          "lines": [
+            {
+              "x": 30,
+              "y": 104,
+              "w": 220,
+              "h": 18
+            }
+          ],
+          "react": [
+            {
+              "type": "pulse",
+              "t": 2.47,
+              "dur": 0.45,
+              "amp": 0.08
+            },
+            {
+              "type": "nod",
+              "t": 3.35,
+              "dur": 0.5
+            }
+          ]
+        },
+        {
+          "type": "connector",
+          "from": [
+            390,
+            920
+          ],
+          "to": [
+            640,
+            715
+          ],
+          "t0": 0.7,
+          "dur": 0.5,
+          "colour": "ink",
+          "lw": 4,
+          "dot": true
+        },
+        {
+          "type": "connector",
+          "from": [
+            390,
+            975
+          ],
+          "to": [
+            640,
+            975
+          ],
+          "t0": 1.25,
+          "dur": 0.5,
+          "colour": "ink",
+          "lw": 4,
+          "dot": true
+        },
+        {
+          "type": "tag",
+          "text": "early",
+          "x": 130,
+          "y": 1080,
+          "size": 38,
+          "fill": "accent",
+          "colour": "white",
+          "t0": 1.66
+        },
+        {
+          "type": "connector",
+          "from": [
+            815,
+            1060
+          ],
+          "to": [
+            815,
+            1120
+          ],
+          "t0": 4.3,
+          "dur": 0.25,
+          "colour": "ink",
+          "lw": 4,
+          "sfx": false
+        },
+        {
+          "type": "tag",
+          "text": "Cost",
+          "x": 690,
+          "y": 1130,
+          "size": 40,
+          "fill": "blue",
+          "colour": "ink",
+          "enter": "drop",
+          "t0": 4.48
+        },
+        {
+          "type": "tag",
+          "text": "Risk",
+          "x": 690,
+          "y": 1230,
+          "size": 40,
+          "fill": "pink",
+          "colour": "ink",
+          "enter": "drop",
+          "t0": 4.78
+        },
+        {
+          "type": "tag",
+          "text": "Payback",
+          "x": 690,
+          "y": 1330,
+          "size": 40,
+          "fill": "yellow",
+          "colour": "ink",
+          "enter": "drop",
+          "t0": 5.2
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "start": 28.6,
+      "end": 33.85,
+      "header": {
+        "left": "// creamstack"
+      },
+      "transitionOut": {
+        "type": "fade",
+        "dur": 0.5
+      },
+      "components": [
+        {
+          "type": "card",
+          "x": 70,
+          "y": 600,
+          "w": 940,
+          "h": 920,
+          "header": "blush",
+          "headerH": 76,
+          "dots": true,
+          "title": "Creamstack",
+          "titleX": 130,
+          "titleSize": 38,
+          "t0": 0.05,
+          "dur": 0.45,
+          "enter": "rise"
+        },
+        {
+          "type": "search",
+          "x": 110,
+          "y": 710,
+          "w": 860,
+          "h": 110,
+          "text": "decision-makers",
+          "size": 40,
+          "typeAt": 0.45,
+          "typeDur": 0.7,
+          "t0": 0.35
+        },
+        {
+          "type": "tag",
+          "text": "Seniority",
+          "x": 110,
+          "y": 860,
+          "size": 34,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 2.45
+        },
+        {
+          "type": "card",
+          "x": 110,
+          "y": 960,
+          "w": 860,
+          "h": 120,
+          "r": 22,
+          "shadow": 8,
+          "lw": 4,
+          "enter": "rise",
+          "t0": 1.35,
+          "dur": 0.35,
+          "sfx": "pop",
+          "lines": [
+            {
+              "x": 120,
+              "y": 36,
+              "w": 320,
+              "h": 20
+            },
+            {
+              "x": 120,
+              "y": 72,
+              "w": 210,
+              "h": 16
+            }
+          ],
+          "children": [
+            {
+              "type": "shape",
+              "kind": "ellipse",
+              "x": 64,
+              "y": 60,
+              "w": 64,
+              "h": 64,
+              "fill": "blue",
+              "lw": 4,
+              "shadow": 0,
+              "t0": 1.4,
+              "sfx": false
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "x": 110,
+          "y": 1100,
+          "w": 860,
+          "h": 120,
+          "r": 22,
+          "shadow": 8,
+          "lw": 4,
+          "enter": "rise",
+          "t0": 1.5,
+          "dur": 0.35,
+          "sfx": false,
+          "lines": [
+            {
+              "x": 120,
+              "y": 36,
+              "w": 280,
+              "h": 20
+            },
+            {
+              "x": 120,
+              "y": 72,
+              "w": 240,
+              "h": 16
+            }
+          ],
+          "children": [
+            {
+              "type": "shape",
+              "kind": "ellipse",
+              "x": 64,
+              "y": 60,
+              "w": 64,
+              "h": 64,
+              "fill": "pink",
+              "lw": 4,
+              "shadow": 0,
+              "t0": 1.55,
+              "sfx": false
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "x": 110,
+          "y": 1240,
+          "w": 860,
+          "h": 120,
+          "r": 22,
+          "shadow": 8,
+          "lw": 4,
+          "enter": "rise",
+          "t0": 1.65,
+          "dur": 0.35,
+          "sfx": false,
+          "lines": [
+            {
+              "x": 120,
+              "y": 36,
+              "w": 340,
+              "h": 20
+            },
+            {
+              "x": 120,
+              "y": 72,
+              "w": 180,
+              "h": 16
+            }
+          ],
+          "children": [
+            {
+              "type": "shape",
+              "kind": "ellipse",
+              "x": 64,
+              "y": 60,
+              "w": 64,
+              "h": 64,
+              "fill": "yellow",
+              "lw": 4,
+              "shadow": 0,
+              "t0": 1.7,
+              "sfx": false
+            }
+          ]
+        },
+        {
+          "type": "tag",
+          "text": "LinkedIn",
+          "x": 110,
+          "y": 1400,
+          "size": 36,
+          "fill": "blue",
+          "colour": "ink",
+          "t0": 4
+        },
+        {
+          "type": "tag",
+          "text": "Email",
+          "x": 400,
+          "y": 1400,
+          "size": 36,
+          "fill": "pink",
+          "colour": "ink",
+          "t0": 4.66
+        },
+        {
+          "type": "label",
+          "text": "Illustrative",
+          "x": 90,
+          "y": 1562,
+          "size": 28,
+          "role": "body",
+          "colour": "#857E76",
+          "enter": "fade",
+          "t0": 0.3,
+          "sfx": false
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "start": 33.85,
+      "end": 37.9,
+      "header": {
+        "left": "// save this"
+      },
+      "stage": {
+        "pivot": [
+          540,
+          1000
+        ],
+        "keys": [
+          [
+            0,
+            1.04,
+            0,
+            0
+          ],
+          [
+            4.05,
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      "components": [
+        {
+          "type": "logo",
+          "image": "logo",
+          "x": 230,
+          "y": 760,
+          "w": 620,
+          "t0": 0.1,
+          "dur": 0.6
+        },
+        {
+          "type": "button",
+          "text": "Save",
+          "x": 540,
+          "y": 1090,
+          "size": 56,
+          "fill": "yellow",
+          "colour": "ink",
+          "t0": 0.25,
+          "pressAt": 1.3
+        },
+        {
+          "type": "cursor",
+          "t0": 0,
+          "path": [
+            [
+              0.5,
+              820,
+              1420
+            ],
+            [
+              1.15,
+              575,
+              1110
+            ],
+            [
+              4.05,
+              575,
+              1110
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

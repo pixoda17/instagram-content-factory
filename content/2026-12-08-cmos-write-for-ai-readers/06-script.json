@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-08-cmos-write-for-ai-readers",
+    "created_at": "2026-11-27T05:02:19.658Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved).",
+      "Third-party statistic (verified): Gartner survey of 408 senior marketing leaders (Jul-Aug 2026), press release Nov 9, 2026: 61% of CMOs have adapted content strategies to improve machine readability and visibility in AI-driven experiences. Source line shown on screen."
+    ]
+  },
+  "result": {
+    "title": "CMOs now write for AI readers",
+    "hook_id": "CAL-2026-12-08-A",
+    "target_duration_s": 35,
+    "estimated_duration_s": 39.4,
+    "word_count": 91,
+    "main_message": "So make your facts easy to find and hard to misread: what you do, who it's for, and what it costs, said the same way everywhere.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "Your next reader might not be a person. It might be an AI.",
+        "on_screen_text": "Your next reader: an AI",
+        "visual_ref": "2D: A web page; a 2D 'reader' beam scans it line by line",
+        "est_seconds": 5.8
+      },
+      {
+        "n": 2,
+        "purpose": "proof",
+        "voiceover": "Gartner surveyed 408 senior marketing leaders this year. 61% of CMOs said they've adapted their content so AI systems can read it and show it.",
+        "on_screen_text": "61% of CMOs adapted content for AI readability",
+        "visual_ref": "2D: Kinetic 61% fills a ring; source line: Gartner, Nov 2026",
+        "est_seconds": 10.6
+      },
+      {
+        "n": 3,
+        "purpose": "context",
+        "voiceover": "Because buyers now ask AI tools about vendors, and the answer is built from whatever is out there about you.",
+        "on_screen_text": "Buyers ask AI about vendors",
+        "visual_ref": "2D: Chat bubble (illustrative) pulling fragments from cards: site, profile, listing",
+        "est_seconds": 8.6
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "So make your facts easy to find and hard to misread: what you do, who it's for, and what it costs, said the same way everywhere.",
+        "on_screen_text": "What you do · Who it's for · What it costs",
+        "visual_ref": "2D: Three cards align into one consistent stack with checks",
+        "est_seconds": 11
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "Save this, and check your homepage today.",
+        "on_screen_text": "Save · Check your homepage",
+        "visual_ref": "2D: Save icon; logo end card",
+        "est_seconds": 3.4
+      }
+    ],
+    "product_integration": "No product mention in the voiceover; Creamstack logo on the end card only (educational Reel).",
+    "benefits": [],
+    "claims": [],
+    "cta": {
+      "text": "Save this, and check your homepage today.",
+      "objective": "saves"
+    },
+    "originality_checked": true
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "$schema": "../../shared/schemas/assets.schema.json",
+  "run_id": "2026-11-23-creamstack-v2-warmest-leads",
+  "voiceover": {
+    "file": "content/2026-11-23-creamstack-v2-warmest-leads/sandbox/voice-brian/assets/voice-ai.wav",
+    "source": "ai_tts",
+    "manifest": "content/2026-11-23-creamstack-v2-warmest-leads/sandbox/voice-brian/assets/voice-ai/manifest.json",
+    "notes": "SANDBOX: AI-generated voice candidate A (en-US-BrianNeural via edge-tts). Not the production voice."
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "file": null,
+      "in": 0,
+      "out": null,
+      "layout": "auto",
+      "focus": null,
+      "blur": [],
+      "real_people_visible": "no",
+      "animation": {
+        "type": "kinetic_text",
+        "emphasis": [
+          "comments"
+        ],
+        "mute": [
+          "search"
+        ],
+        "brand": "logo",
+        "lines": [
+          "The warmest leads",
+          "on LinkedIn",
+          "aren't in search.",
+          "They're in",
+          "the comments."
+        ]
+      },
+      "notes": "Animation-first; no recording needed."
+    },
+    {
+      "n": 2,
+      "file": null,
+      "in": 0,
+      "out": null,
+      "layout": "auto",
+      "focus": null,
+      "blur": [],
+      "real_people_visible": "no",
+      "animation": {
+        "type": "kinetic_text",
+        "lines": [
+          "Search gives",
+          "you strangers."
+        ],
+        "emphasis": [
+          "strangers"
+        ]
+      },
+      "notes": "Animation-first; no recording needed."
+    },
+    {
+      "n": 3,
+      "file": null,
+      "in": 0,
+      "out": null,
+      "layout": "auto",
+      "focus": null,
+      "blur": [],
+      "real_people_visible": "no",
+      "animation": {
+        "type": "dashboard_cards",
+        "items": [
+          "Commenters have already told you",
+          "what they care about"
+        ],
+        "lines": [
+          "Commenters have",
+          "already told you",
+          "what they care about."
+        ],
+        "emphasis": [
+          "what they care about"
+        ]
+      },
+      "notes": "Animation-first; no recording needed."
+    },
+    {
+      "n": 4,
+      "file": null,
+      "in": 0,
+      "out": null,
+      "layout": "auto",
+      "focus": null,
+      "blur": [],
+      "real_people_visible": "no",
+      "animation": {
+        "type": "ui_mockup",
+        "title": "Creamstack",
+        "columns": [
+          "Name",
+          "Role",
+          "Company"
+        ],
+        "rows": 5,
+        "highlight_row": 1,
+        "lines": [
+          "Paste the post link",
+          "into Creamstack"
+        ],
+        "emphasis": [
+          "Creamstack"
+        ]
+      },
+      "notes": "Animation-first; no recording needed."
+    },
+    {
+      "n": 5,
+      "file": null,
+      "in": 0,
+      "out": null,
+      "layout": "auto",
+      "focus": null,
+      "blur": [],
+      "real_people_visible": "no",
+      "animation": {
+        "type": "workflow",
+        "items": [
+          "Paste the post link into Creamstack",
+          "Keep the decision-makers",
+          "Open with the post, not a pitch",
+          "Let Creamstack's AI help with the first line"
+        ]
+      },
+      "notes": "Animation-first; no recording needed."
+    },
+    {
+      "n": 6,
+      "file": null,
+      "in": 0,
+      "out": null,
+      "layout": "auto",
+      "focus": null,
+      "blur": [],
+      "real_people_visible": "no",
+      "animation": {
+        "type": "cta",
+        "title": "Creamstack",
+        "text": "Save this for your next prospecting day",
+        "button": "Save",
+        "lines": [
+          "Save this for your",
+          "next prospecting day"
+        ]
+      },
+      "notes": "Animation-first; no recording needed."
+    }
+  ],
+  "sound": {
+    "mix": "content/2026-11-23-creamstack-v2-warmest-leads/sandbox/voice-brian/assets/sound/mix.wav",
+    "plan": "content/2026-11-23-creamstack-v2-warmest-leads/sandbox/voice-brian/assets/sound/sound-plan.json",
+    "voice_sha256": "34fdbd3b6bb7ef8dee89bb3381f1d9f388accc34aa733392d19883393fb6ee0f",
+    "music_licence": "original (project-owned)"
+  }
+}

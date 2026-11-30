@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "skill": "reel-scripter",
+    "skill_version": "0.1.0",
+    "run_id": "2026-12-08-same-email-forty-times",
+    "created_at": "2026-11-27T05:02:19.658Z",
+    "status": "ok",
+    "inputs_used": [
+      "content/calendar-2026-12-01.json",
+      "memory/content/calendar-2026-12-01.md",
+      "research/2026-11-26-campaign-trend-research.md",
+      "memory/products/creamstack.md",
+      "memory/brand/brand-voice.md"
+    ],
+    "missing_inputs": [],
+    "warnings": [
+      "Draft for owner approval. No voice generated (ElevenLabs licence and credits unresolved).",
+      "Product UI is illustrative and labelled; contact values are placeholders; no 'direct' phone or 'verified' email wording."
+    ]
+  },
+  "result": {
+    "title": "Writing the same email 40 times",
+    "hook_id": "CAL-2026-12-08-C",
+    "target_duration_s": 35,
+    "estimated_duration_s": 30.2,
+    "word_count": 68,
+    "main_message": "Creamstack lets you build message templates with variables like name and company, or write with AI assistance. You keep one strong structure, and every message still names the right person and company. Less copying, fewer mistakes.",
+    "beats": [
+      {
+        "n": 1,
+        "purpose": "hook",
+        "voiceover": "Writing the same email from scratch 40 times a day?",
+        "on_screen_text": "Same email. 40 times.",
+        "visual_ref": "2D: A counter ticks up beside a stack of identical message cards",
+        "est_seconds": 4.6
+      },
+      {
+        "n": 2,
+        "purpose": "tension",
+        "voiceover": "By number 12, every message sounds tired, and the details start slipping.",
+        "on_screen_text": "Tired messages · slipping details",
+        "visual_ref": "2D: One card shows a wrong-name placeholder highlighted",
+        "est_seconds": 5.4
+      },
+      {
+        "n": 3,
+        "purpose": "product",
+        "voiceover": "Creamstack lets you build message templates with variables like name and company, or write with AI assistance.",
+        "on_screen_text": "Templates with variables · AI-assisted writing",
+        "visual_ref": "2D: Illustrative template card; variable chips {name} {company} stamp into copies; label: Illustrative",
+        "est_seconds": 7.4
+      },
+      {
+        "n": 4,
+        "purpose": "value",
+        "voiceover": "You keep one strong structure, and every message still names the right person and company. Less copying, fewer mistakes.",
+        "on_screen_text": "One structure. The right details.",
+        "visual_ref": "2D: Copies fan out, each with a check",
+        "est_seconds": 8.2
+      },
+      {
+        "n": 5,
+        "purpose": "cta",
+        "voiceover": "See how it works. The link is in our profile.",
+        "on_screen_text": "Link in profile",
+        "visual_ref": "2D: Logo end card",
+        "est_seconds": 4.6
+      }
+    ],
+    "product_integration": "Beat 3: Creamstack lets you build message templates with variables like name and company, or write with AI assistance.",
+    "benefits": [
+      {
+        "text": "Creamstack lets you build message templates with variables like name and company, or write with AI assistance",
+        "fact_ids": [
+          "F-CS-012"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "Creamstack lets you build message templates with variables like name and company, or write with AI assistance",
+        "fact_ids": [
+          "F-CS-012"
+        ]
+      }
+    ],
+    "cta": {
+      "text": "See how it works. The link is in our profile.",
+      "objective": "saves"
+    },
+    "originality_checked": true
+  }
+}

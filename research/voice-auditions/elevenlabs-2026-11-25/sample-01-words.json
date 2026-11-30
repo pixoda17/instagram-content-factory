@@ -1,0 +1,159 @@
+{
+  "source": "whisper.cpp",
+  "model": "ggml-base.en",
+  "voice_file": "research/voice-auditions/elevenlabs-2026-11-25/sample-01-roland-v4.wav",
+  "voice_sha256": "76946615e9f53b8862bd2c8ea762df1a8758f5388014712b971131b4e8989126",
+  "created_at": "2026-11-25T10:22:31.250Z",
+  "words": [
+    {
+      "word": "\"Your",
+      "start": 0.07,
+      "end": 0.55
+    },
+    {
+      "word": "deal",
+      "start": 0.55,
+      "end": 0.99
+    },
+    {
+      "word": "got",
+      "start": 0.99,
+      "end": 1.33
+    },
+    {
+      "word": "a",
+      "start": 1.33,
+      "end": 1.43
+    },
+    {
+      "word": "yes.\"",
+      "start": 1.43,
+      "end": 2.22
+    },
+    {
+      "word": "Then",
+      "start": 2.22,
+      "end": 2.66
+    },
+    {
+      "word": "the",
+      "start": 2.66,
+      "end": 2.99
+    },
+    {
+      "word": "CFO",
+      "start": 2.99,
+      "end": 3.31
+    },
+    {
+      "word": "said",
+      "start": 3.31,
+      "end": 3.76
+    },
+    {
+      "word": "no.",
+      "start": 3.76,
+      "end": 4.32
+    },
+    {
+      "word": "G2",
+      "start": 4.32,
+      "end": 4.67
+    },
+    {
+      "word": "surveyed",
+      "start": 4.67,
+      "end": 5.09
+    },
+    {
+      "word": "over",
+      "start": 5.09,
+      "end": 5.39
+    },
+    {
+      "word": "1,000",
+      "start": 5.39,
+      "end": 6.26
+    },
+    {
+      "word": "B2B",
+      "start": 6.26,
+      "end": 6.57
+    },
+    {
+      "word": "buyers",
+      "start": 6.57,
+      "end": 6.96
+    },
+    {
+      "word": "this",
+      "start": 6.96,
+      "end": 7.22
+    },
+    {
+      "word": "year.",
+      "start": 7.22,
+      "end": 7.76
+    },
+    {
+      "word": "49%",
+      "start": 7.76,
+      "end": 8.41
+    },
+    {
+      "word": "said",
+      "start": 8.41,
+      "end": 8.78
+    },
+    {
+      "word": "their",
+      "start": 8.78,
+      "end": 9.24
+    },
+    {
+      "word": "CFO",
+      "start": 9.24,
+      "end": 10.01
+    },
+    {
+      "word": "reversed",
+      "start": 10.01,
+      "end": 10.25
+    },
+    {
+      "word": "a",
+      "start": 10.25,
+      "end": 10.34
+    },
+    {
+      "word": "deal",
+      "start": 10.34,
+      "end": 10.76
+    },
+    {
+      "word": "the",
+      "start": 10.76,
+      "end": 10.96
+    },
+    {
+      "word": "team",
+      "start": 10.96,
+      "end": 11.23
+    },
+    {
+      "word": "had",
+      "start": 11.23,
+      "end": 11.42
+    },
+    {
+      "word": "already",
+      "start": 11.42,
+      "end": 11.9
+    },
+    {
+      "word": "approved.",
+      "start": 11.9,
+      "end": 12.52
+    }
+  ]
+}
